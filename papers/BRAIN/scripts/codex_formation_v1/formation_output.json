@@ -1,0 +1,1123 @@
+{
+  "environment": {
+    "python": "3.14.3",
+    "numpy": "2.4.2"
+  },
+  "parameters": {
+    "K": 8,
+    "eta": 0.1,
+    "bath": 0.05,
+    "seeds": [
+      27001,
+      27002,
+      27003
+    ],
+    "histories_per_seed": 400,
+    "task_risk": "exact conditional finite polynomial summation",
+    "dynamic_window": 128,
+    "phase_length": 256
+  },
+  "exact_checks": {
+    "q_three_peers_exact": "7/250",
+    "world_risk_exact": "47/625",
+    "stale_reversal_risk": 0.972,
+    "stale_reversal_world_risk": 0.9248
+  },
+  "static": [
+    {
+      "n": 8,
+      "training_reads": 64,
+      "graph_failure_bound": 1.0,
+      "own_risk": {
+        "mean": 0.3063470866666667,
+        "se_across_histories": 0.003944916944672761,
+        "histories": 1200,
+        "block_means": [
+          0.3043804600000001,
+          0.30347360000000007,
+          0.31118720000000005
+        ]
+      },
+      "donor_risk": {
+        "mean": 0.5099331800000002,
+        "se_across_histories": 0.006642189492520656,
+        "histories": 1200,
+        "block_means": [
+          0.5018968400000002,
+          0.5078858600000002,
+          0.5200168400000001
+        ]
+      },
+      "broken_pair_risk": {
+        "mean": 0.4507672333333334,
+        "se_across_histories": 0.006264216050442931,
+        "histories": 1200,
+        "block_means": [
+          0.45148216000000013,
+          0.4404427600000001,
+          0.46037678000000004
+        ]
+      },
+      "exact_graph": {
+        "mean": 0.05583333333333333,
+        "se_across_histories": 0.0066307326667772604,
+        "histories": 1200,
+        "block_means": [
+          0.05,
+          0.06,
+          0.0575
+        ]
+      },
+      "components": {
+        "mean": 1.2666666666666666,
+        "se_across_histories": 0.015159853140856605,
+        "histories": 1200,
+        "block_means": [
+          1.285,
+          1.275,
+          1.24
+        ]
+      },
+      "artifact_any_edge": {
+        "mean": 1.0,
+        "se_across_histories": 0.0,
+        "histories": 1200,
+        "block_means": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "world_risk": {
+        "mean": 0.3257123780000001,
+        "se_across_histories": 0.0035504252502054847,
+        "histories": 1200
+      },
+      "donor_risk_minus_own": {
+        "mean": 0.20358609333333338,
+        "se_across_histories": 0.0075754371998166805,
+        "histories": 1200
+      },
+      "broken_pair_risk_minus_own": {
+        "mean": 0.1444201466666667,
+        "se_across_histories": 0.007382973216237904,
+        "histories": 1200
+      }
+    },
+    {
+      "n": 16,
+      "training_reads": 128,
+      "graph_failure_bound": 1.0,
+      "own_risk": {
+        "mean": 0.2909211266666667,
+        "se_across_histories": 0.004034081437671928,
+        "histories": 1200,
+        "block_means": [
+          0.28877004,
+          0.283571,
+          0.30042234000000007
+        ]
+      },
+      "donor_risk": {
+        "mean": 0.5083055000000002,
+        "se_across_histories": 0.006777815982793914,
+        "histories": 1200,
+        "block_means": [
+          0.5045294000000002,
+          0.5000983400000001,
+          0.5202887600000001
+        ]
+      },
+      "broken_pair_risk": {
+        "mean": 0.46933349333333335,
+        "se_across_histories": 0.00594513502185784,
+        "histories": 1200,
+        "block_means": [
+          0.48049412000000014,
+          0.46298952000000004,
+          0.46451684
+        ]
+      },
+      "exact_graph": {
+        "mean": 0.13416666666666666,
+        "se_across_histories": 0.009843054147348856,
+        "histories": 1200,
+        "block_means": [
+          0.1475,
+          0.1375,
+          0.1175
+        ]
+      },
+      "components": {
+        "mean": 1.2033333333333334,
+        "se_across_histories": 0.011801418077132374,
+        "histories": 1200,
+        "block_means": [
+          1.205,
+          1.2225,
+          1.1825
+        ]
+      },
+      "artifact_any_edge": {
+        "mean": 0.9991666666666666,
+        "se_across_histories": 0.0008333333333333333,
+        "histories": 1200,
+        "block_means": [
+          1.0,
+          0.9975,
+          1.0
+        ]
+      },
+      "world_risk": {
+        "mean": 0.31182901400000007,
+        "se_across_histories": 0.0036306732939047357,
+        "histories": 1200
+      },
+      "donor_risk_minus_own": {
+        "mean": 0.21738437333333338,
+        "se_across_histories": 0.007890857913677057,
+        "histories": 1200
+      },
+      "broken_pair_risk_minus_own": {
+        "mean": 0.17841236666666666,
+        "se_across_histories": 0.007192850710388724,
+        "histories": 1200
+      }
+    },
+    {
+      "n": 32,
+      "training_reads": 256,
+      "graph_failure_bound": 1.0,
+      "own_risk": {
+        "mean": 0.14354477333333335,
+        "se_across_histories": 0.00466033025953066,
+        "histories": 1200,
+        "block_means": [
+          0.14473388000000006,
+          0.14346176000000002,
+          0.14243868000000007
+        ]
+      },
+      "donor_risk": {
+        "mean": 0.5108684400000001,
+        "se_across_histories": 0.006995834062599794,
+        "histories": 1200,
+        "block_means": [
+          0.5062559400000001,
+          0.5082695600000001,
+          0.5180798200000001
+        ]
+      },
+      "broken_pair_risk": {
+        "mean": 0.48784953333333325,
+        "se_across_histories": 0.0036950138555417794,
+        "histories": 1200,
+        "block_means": [
+          0.48304139999999995,
+          0.48641000000000006,
+          0.4940972
+        ]
+      },
+      "exact_graph": {
+        "mean": 0.5533333333333333,
+        "se_across_histories": 0.01435739328410831,
+        "histories": 1200,
+        "block_means": [
+          0.5575,
+          0.5325,
+          0.57
+        ]
+      },
+      "components": {
+        "mean": 1.6666666666666667,
+        "se_across_histories": 0.013916893275819882,
+        "histories": 1200,
+        "block_means": [
+          1.6675,
+          1.6675,
+          1.665
+        ]
+      },
+      "artifact_any_edge": {
+        "mean": 0.78,
+        "se_across_histories": 0.011963246468038927,
+        "histories": 1200,
+        "block_means": [
+          0.7725,
+          0.79,
+          0.7775
+        ]
+      },
+      "world_risk": {
+        "mean": 0.17919029600000003,
+        "se_across_histories": 0.0041942972335775935,
+        "histories": 1200
+      },
+      "donor_risk_minus_own": {
+        "mean": 0.36732366666666666,
+        "se_across_histories": 0.008478129696864118,
+        "histories": 1200
+      },
+      "broken_pair_risk_minus_own": {
+        "mean": 0.34430476,
+        "se_across_histories": 0.005868796031569747,
+        "histories": 1200
+      }
+    },
+    {
+      "n": 64,
+      "training_reads": 512,
+      "graph_failure_bound": 1.0,
+      "own_risk": {
+        "mean": 0.05874472000000002,
+        "se_across_histories": 0.0028233218685700646,
+        "histories": 1200,
+        "block_means": [
+          0.06301482000000001,
+          0.054474620000000015,
+          0.05874472000000003
+        ]
+      },
+      "donor_risk": {
+        "mean": 0.5103128866666667,
+        "se_across_histories": 0.007186177584379615,
+        "histories": 1200,
+        "block_means": [
+          0.50103978,
+          0.5097668,
+          0.5201320800000001
+        ]
+      },
+      "broken_pair_risk": {
+        "mean": 0.4928333333333333,
+        "se_across_histories": 0.0020655047537755803,
+        "histories": 1200,
+        "block_means": [
+          0.493,
+          0.48849999999999993,
+          0.49700000000000005
+        ]
+      },
+      "exact_graph": {
+        "mean": 0.89,
+        "se_across_histories": 0.009036115102564208,
+        "histories": 1200,
+        "block_means": [
+          0.8775,
+          0.9,
+          0.8925
+        ]
+      },
+      "components": {
+        "mean": 1.91,
+        "se_across_histories": 0.008264800205411066,
+        "histories": 1200,
+        "block_means": [
+          1.8975,
+          1.9225,
+          1.91
+        ]
+      },
+      "artifact_any_edge": {
+        "mean": 0.2125,
+        "se_across_histories": 0.011813950772739711,
+        "histories": 1200,
+        "block_means": [
+          0.1975,
+          0.215,
+          0.225
+        ]
+      },
+      "world_risk": {
+        "mean": 0.10287024800000003,
+        "se_across_histories": 0.0025409896817130575,
+        "histories": 1200
+      },
+      "donor_risk_minus_own": {
+        "mean": 0.45156816666666677,
+        "se_across_histories": 0.007750326388855398,
+        "histories": 1200
+      },
+      "broken_pair_risk_minus_own": {
+        "mean": 0.4340886133333333,
+        "se_across_histories": 0.0035135128642560277,
+        "histories": 1200
+      }
+    },
+    {
+      "n": 128,
+      "training_reads": 1024,
+      "graph_failure_bound": 0.07979868053877796,
+      "own_risk": {
+        "mean": 0.02999271333333334,
+        "se_across_histories": 0.0007512879738401057,
+        "histories": 1200,
+        "block_means": [
+          0.029708040000000012,
+          0.03141608000000001,
+          0.028854020000000008
+        ]
+      },
+      "donor_risk": {
+        "mean": 0.5099287466666668,
+        "se_across_histories": 0.0072233751331152625,
+        "histories": 1200,
+        "block_means": [
+          0.4970462400000001,
+          0.5117200000000001,
+          0.52102
+        ]
+      },
+      "broken_pair_risk": {
+        "mean": 0.4996666666666667,
+        "se_across_histories": 0.0003333333333333334,
+        "histories": 1200,
+        "block_means": [
+          0.5,
+          0.5,
+          0.499
+        ]
+      },
+      "exact_graph": {
+        "mean": 0.9941666666666666,
+        "se_across_histories": 0.0021992692613759207,
+        "histories": 1200,
+        "block_means": [
+          0.995,
+          0.99,
+          0.9975
+        ]
+      },
+      "components": {
+        "mean": 1.9941666666666666,
+        "se_across_histories": 0.0021992692613759207,
+        "histories": 1200,
+        "block_means": [
+          1.995,
+          1.99,
+          1.9975
+        ]
+      },
+      "artifact_any_edge": {
+        "mean": 0.0075,
+        "se_across_histories": 0.0024916457577576698,
+        "histories": 1200,
+        "block_means": [
+          0.01,
+          0.0125,
+          0.0
+        ]
+      },
+      "world_risk": {
+        "mean": 0.07699344200000004,
+        "se_across_histories": 0.0006761591764560954,
+        "histories": 1200
+      },
+      "donor_risk_minus_own": {
+        "mean": 0.4799360333333334,
+        "se_across_histories": 0.0072706228970764245,
+        "histories": 1200
+      },
+      "broken_pair_risk_minus_own": {
+        "mean": 0.4696739533333332,
+        "se_across_histories": 0.0008212409783145356,
+        "histories": 1200
+      }
+    },
+    {
+      "n": 256,
+      "training_reads": 2048,
+      "graph_failure_bound": 0.00011371123956660606,
+      "own_risk": {
+        "mean": 0.028000000000000008,
+        "se_across_histories": 0.0,
+        "histories": 1200,
+        "block_means": [
+          0.02800000000000001,
+          0.02800000000000001,
+          0.02800000000000001
+        ]
+      },
+      "donor_risk": {
+        "mean": 0.5100866666666667,
+        "se_across_histories": 0.007225215657884382,
+        "histories": 1200,
+        "block_means": [
+          0.49752,
+          0.5117200000000001,
+          0.52102
+        ]
+      },
+      "broken_pair_risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200,
+        "block_means": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "exact_graph": {
+        "mean": 1.0,
+        "se_across_histories": 0.0,
+        "histories": 1200,
+        "block_means": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "components": {
+        "mean": 2.0,
+        "se_across_histories": 0.0,
+        "histories": 1200,
+        "block_means": [
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "artifact_any_edge": {
+        "mean": 0.0,
+        "se_across_histories": 0.0,
+        "histories": 1200,
+        "block_means": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "world_risk": {
+        "mean": 0.07520000000000003,
+        "se_across_histories": 4.007842545741184e-19,
+        "histories": 1200
+      },
+      "donor_risk_minus_own": {
+        "mean": 0.4820866666666668,
+        "se_across_histories": 0.007225215657884382,
+        "histories": 1200
+      },
+      "broken_pair_risk_minus_own": {
+        "mean": 0.47199999999999986,
+        "se_across_histories": 3.206274036592947e-18,
+        "histories": 1200
+      }
+    }
+  ],
+  "dynamic": [
+    {
+      "phase": 0,
+      "post_switch_training_trials": 256,
+      "risk": {
+        "mean": 0.02999271333333334,
+        "se_across_histories": 0.0007512879738401057,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.02999271333333334,
+        "se_across_histories": 0.0007512879738401057,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9941666666666666,
+        "se_across_histories": 0.0021992692613759207,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.9941666666666666,
+        "se_across_histories": 0.0021992692613759207,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 1,
+      "post_switch_training_trials": 0,
+      "risk": {
+        "mean": 0.9700072866666668,
+        "se_across_histories": 0.0007512879738401055,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.9700072866666668,
+        "se_across_histories": 0.0007512879738401055,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9941666666666666,
+        "se_across_histories": 0.0021992692613759207,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.0,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 1,
+      "post_switch_training_trials": 16,
+      "risk": {
+        "mean": 0.9711459800000002,
+        "se_across_histories": 0.0004926572720015879,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.9700072866666668,
+        "se_across_histories": 0.0007512879738401055,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9975,
+        "se_across_histories": 0.0014421713543054846,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.0,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 1,
+      "post_switch_training_trials": 32,
+      "risk": {
+        "mean": 0.8576486600000002,
+        "se_across_histories": 0.005837705256747515,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.9700072866666668,
+        "se_across_histories": 0.0007512879738401055,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 2.2391666666666667,
+        "se_across_histories": 0.012375573849219626,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.0,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 1,
+      "post_switch_training_trials": 64,
+      "risk": {
+        "mean": 0.5,
+        "se_across_histories": 9.255715890613231e-20,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.9700072866666668,
+        "se_across_histories": 0.0007512879738401055,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 2.9966666666666666,
+        "se_across_histories": 0.001664580289883832,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.0,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 1,
+      "post_switch_training_trials": 96,
+      "risk": {
+        "mean": 0.1289780066666667,
+        "se_across_histories": 0.005587124943127682,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.9700072866666668,
+        "se_across_histories": 0.0007512879738401055,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 2.2116666666666664,
+        "se_across_histories": 0.011855769158863255,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.2375,
+        "se_across_histories": 0.012289724275547196,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 1,
+      "post_switch_training_trials": 128,
+      "risk": {
+        "mean": 0.029423366666666673,
+        "se_across_histories": 0.0006354862379558404,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.9700072866666668,
+        "se_across_histories": 0.0007512879738401055,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9958333333333333,
+        "se_across_histories": 0.0018602791443872513,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.9958333333333333,
+        "se_across_histories": 0.0018602791443872513,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 1,
+      "post_switch_training_trials": 192,
+      "risk": {
+        "mean": 0.029423366666666673,
+        "se_across_histories": 0.0006354862379558405,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.9700072866666668,
+        "se_across_histories": 0.0007512879738401055,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9958333333333333,
+        "se_across_histories": 0.001860279144387251,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.9958333333333333,
+        "se_across_histories": 0.001860279144387251,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 1,
+      "post_switch_training_trials": 256,
+      "risk": {
+        "mean": 0.028854020000000008,
+        "se_across_histories": 0.0004926572720015882,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.9700072866666668,
+        "se_across_histories": 0.0007512879738401055,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9975,
+        "se_across_histories": 0.0014421713543054846,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.9975,
+        "se_across_histories": 0.0014421713543054846,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 2,
+      "post_switch_training_trials": 0,
+      "risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9975,
+        "se_across_histories": 0.0014421713543054846,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.0,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 2,
+      "post_switch_training_trials": 16,
+      "risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9975,
+        "se_across_histories": 0.0014421713543054846,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.0,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 2,
+      "post_switch_training_trials": 32,
+      "risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9958333333333333,
+        "se_across_histories": 0.0027623866999141964,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.0,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 2,
+      "post_switch_training_trials": 64,
+      "risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 3.2516666666666665,
+        "se_across_histories": 0.033117140164307717,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.0016666666666666668,
+        "se_across_histories": 0.0011780197435403547,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 2,
+      "post_switch_training_trials": 96,
+      "risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 7.67,
+        "se_across_histories": 0.016194021006987632,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.7108333333333333,
+        "se_across_histories": 0.013093278794389861,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 2,
+      "post_switch_training_trials": 128,
+      "risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 7.993333333333333,
+        "se_across_histories": 0.002350132149359136,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.9933333333333333,
+        "se_across_histories": 0.002350132149359136,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 2,
+      "post_switch_training_trials": 192,
+      "risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 7.995833333333334,
+        "se_across_histories": 0.0018602791443872513,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.9958333333333333,
+        "se_across_histories": 0.0018602791443872513,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 2,
+      "post_switch_training_trials": 256,
+      "risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.5,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 7.990833333333334,
+        "se_across_histories": 0.0027523041963777497,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.9908333333333333,
+        "se_across_histories": 0.00275230419637775,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 3,
+      "post_switch_training_trials": 0,
+      "risk": {
+        "mean": 0.501,
+        "se_across_histories": 0.0005768685417221939,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.49776818,
+        "se_across_histories": 0.007098239248434683,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 7.990833333333334,
+        "se_across_histories": 0.0027523041963777497,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.0,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 3,
+      "post_switch_training_trials": 16,
+      "risk": {
+        "mean": 0.49566666666666664,
+        "se_across_histories": 0.0011958210371638945,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.49776818,
+        "se_across_histories": 0.007098239248434683,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 7.956666666666667,
+        "se_across_histories": 0.005880060279200842,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.0,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 3,
+      "post_switch_training_trials": 32,
+      "risk": {
+        "mean": 0.46887999999999996,
+        "se_across_histories": 0.0031018552386598143,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.49776818,
+        "se_across_histories": 0.007098239248434683,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 7.644166666666667,
+        "se_across_histories": 0.01805566961035525,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.0,
+        "se_across_histories": 0.0,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 3,
+      "post_switch_training_trials": 64,
+      "risk": {
+        "mean": 0.12127023333333334,
+        "se_across_histories": 0.004713923541055129,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.49776818,
+        "se_across_histories": 0.007098239248434683,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 3.2391666666666667,
+        "se_across_histories": 0.032506700050019995,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.0008333333333333334,
+        "se_across_histories": 0.0008333333333333331,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 3,
+      "post_switch_training_trials": 96,
+      "risk": {
+        "mean": 0.028914020000000006,
+        "se_across_histories": 0.0004962113606401581,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.49776818,
+        "se_across_histories": 0.007098239248434683,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9983333333333333,
+        "se_across_histories": 0.0016666666666666666,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.8416666666666667,
+        "se_across_histories": 0.010542573798302353,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 3,
+      "post_switch_training_trials": 128,
+      "risk": {
+        "mean": 0.028854020000000008,
+        "se_across_histories": 0.0004926572720015883,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.49776818,
+        "se_across_histories": 0.007098239248434683,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9975,
+        "se_across_histories": 0.0014421713543054846,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.9966666666666667,
+        "se_across_histories": 0.001664580289883832,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 3,
+      "post_switch_training_trials": 192,
+      "risk": {
+        "mean": 0.028569346666666676,
+        "se_across_histories": 0.00040242096855133355,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.49776818,
+        "se_across_histories": 0.007098239248434683,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9983333333333333,
+        "se_across_histories": 0.0011780197435403547,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.9983333333333333,
+        "se_across_histories": 0.0011780197435403547,
+        "histories": 1200
+      }
+    },
+    {
+      "phase": 3,
+      "post_switch_training_trials": 256,
+      "risk": {
+        "mean": 0.028569346666666676,
+        "se_across_histories": 0.00040242096855133355,
+        "histories": 1200
+      },
+      "frozen_risk": {
+        "mean": 0.49776818,
+        "se_across_histories": 0.007098239248434683,
+        "histories": 1200
+      },
+      "components": {
+        "mean": 1.9983333333333333,
+        "se_across_histories": 0.0011780197435403547,
+        "histories": 1200
+      },
+      "exact_graph": {
+        "mean": 0.9983333333333333,
+        "se_across_histories": 0.0011780197435403547,
+        "histories": 1200
+      }
+    }
+  ],
+  "capacity": {
+    "pair_count": 28,
+    "counter_bits_at_256": 10,
+    "pair_counter_bits": 280,
+    "window_record_bits": 1024,
+    "graph_bits": 56
+  },
+  "caveats": [
+    "Known eta, source family, aligned acquisition, physical flips and candidate connectivity.",
+    "Readout learning forms routing; it does not infer unique causal structure from passive correlation.",
+    "Dynamic curves are fresh held-out tasks at each snapshot, not one continuously controlled world.",
+    "Conditional integration removes task Monte Carlo but not finite-history uncertainty."
+  ]
+}

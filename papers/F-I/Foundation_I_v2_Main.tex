@@ -1,0 +1,379 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{Foundation_I_v2_Appendices}[Foundation_I_v2_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+What does a source, its noise and a physical reader determine about the
+structure in which a world can be read? We begin with a weak pointer
+probe: every nonzero gain generates the same ideal algebra, yet finite
+measurement ability depends strongly on gain. Repeated fresh probes
+approximate the sharp instrument, including its action on old references,
+and transfer that approximation to finite adaptive tasks. We then follow
+a retained seed into the source's modular flow. Faithful stationarity
+makes the noise-fixed algebra modular invariant and supplies its
+state-preserving expectation, without implying trajectory relaxation.
+A minimal stable hull inherits the source's modular data. Positive
+ambient translations, forward closure and a unique invariant vacuum
+give a proper internal Cut; standardness is a further condition.
+In the SU(2) level-one net, current and positive log-bump stress seeds
+give explicit modular-only constructions, and compact symmetry classifies
+their hulls. Different seeds can select nonisomorphic conformal subnets
+on one inherited light ray. Stress excitations have equal relative
+entropy across these hulls, whereas current excitations distinguish them.
+The ambient net, physical couplings and seed preparations remain inputs
+to this conditional source-to-manifestation mechanism.
+\end{abstract}
+
+\section{Reading something is not yet possessing a world}
+\label{read:question}
+
+A physical reader obtains effects through a coupling, not a complete
+algebra of freely executable operations. Even after an ideal algebra is
+identified, it need not support the geometric boundary that a modular
+reconstruction uses. Two questions must therefore meet: what can the
+reader actually do with its access, and what organized structure does
+that access support inside the source?
+
+Genesis Trilogy asks how world, interface and subject form together.
+HAFF studies stable structure and records; Q-RAIF studies physical
+reading and action; T-DOME studies how history selects and revises
+the reader's own frame. Foundation follows their relation through
+manifestation, sharing and return. Here the source-end question is
+precise: given a source and an admitted seed, how much of the accessible
+structure follows, and which geometric inputs have not been generated?
+
+An algebra alone cannot answer. HAFF-A allows different channels to
+generate the same algebra while resolving different
+distinctions\cite{HAFFA}. HAFF-B derives stable blocks in its
+commuting-coupling class\cite{HAFFB}; these do not themselves supply
+tensor-product sites or a continuum net. Consciousness I reconstructs
+geometry relative to a suitable internal Cut\cite{PaperI}. We connect
+these responsibilities without identifying their objects: first a
+finite instrument bridge, then a seed's stable closure, then the
+additional conditions for a Cut and explicit seed-dependent examples.
+
+\section{A weak effect and a sharp instrument are different permissions}
+
+Let $P_0,P_1$ be a source qubit's pointer projections. A fresh memory
+of polarization $0\le\alpha\le1$, in state
+$(1+\alpha Z)/2$, undergoes the controlled flip
+$V=P_0\otimes1+P_1\otimes X$ and is read in $Z$.
+The effect for its first outcome is
+\[
+ F_\alpha=\tfrac{1+\alpha}{2}P_0+
+                  \tfrac{1-\alpha}{2}P_1.
+\]
+At every $\alpha>0$, its spectral algebra $W^*(F_\alpha)$ is
+$W^*(P_0)$. One can recover the projection algebraically by subtracting
+a scalar and dividing by $\alpha$. That inverse is not a randomization
+of allowed tests: its negative coefficient need not be implementable.
+Even with arbitrary memory effects, a single collision's best
+operator-norm approximation to $P_0$ has error $(1-\alpha)/2$
+(Proposition~\ref{prop:unsharp}). As gain tends to zero, ideal algebra
+stays constant while one-shot permission becomes uninformative.
+
+There is a finite physical way to sharpen this particular reading.
+Use $m$ fresh independent memories with the same source pointer, no
+intervening source rotation, and retain a majority label with a fair
+independent tie breaker. Conditional on the unchanged pointer, the
+outcomes are independent binary tests of error $(1-\alpha)/2$.
+The resulting coarse instrument includes the output source, not only
+the outcome probabilities. Proposition~\ref{prop:readbridge} proves
+\[
+ \tfrac12\|\mathcal I_m-\mathcal I_{\rm sh}\|_\diamond=e_m
+ \le e^{-m\alpha^2/2},
+\]
+where $\mathcal I_{\rm sh}$ is the sharp L\"uders pointer instrument
+and $e_m$ the majority error. The bound holds with arbitrary old
+references of the source. For target error $\epsilon$, it suffices
+to allow $m\ge2\alpha^{-2}\log(1/\epsilon)$ ports.
+
+This budget includes couplings, preparations, reads, majority logic
+and storage; an unknown gain or orientation needs calibration as well.
+Discarding fine records from the task output is not resetting their
+physical memories. The first reading removes pointer coherence just
+as the comparison sharp instrument does. This is not nondisturbing
+access to an arbitrary unknown quantum state.
+
+The distinction between effect and instrument is decisive downstream.
+Applying a source flip after the sharp measurement leaves its effects
+unchanged but sends a $P_0$ input to $P_1$: the post-read states have
+trace distance one. Nearby effects alone cannot certify a later task.
+For a finite adaptive circuit, however, full instrument bounds do
+compose. If $q$ sharp slots are replaced with uniform half-diamond
+errors $e_i$ while every other operation is unchanged, output trace
+distance is at most $\min(1,\sum_i e_i)$, and a loss in $[0,L]$
+changes by at most $L\min(1,\sum_i e_i)$
+(Corollary~\ref{cor:tasktransfer}). Appendix~\ref{sec:permission}
+contains the complete maps and proofs.
+
+This bridge makes ideal pointer distinctions usable in a specified
+finite task. It does not grant every spectral function, modular time
+or operator limit in the algebra. Those describe structure; a physical
+compiler must still supply its channels.
+
+\section{What persists in a stationary source?}
+
+We now keep the source itself explicit. Let $\AU$ be a von Neumann
+algebra with cyclic and separating vector $\Omega$, giving faithful
+state $\omega(x)=\langle\Omega,x\Omega\rangle$. The noise is a
+pointwise $\sigma$-weakly continuous semigroup of normal unital
+completely positive Heisenberg maps $\mathcal E_t$. Stationarity means
+$\omega\circ\mathcal E_t=\omega$. The source state determines its
+modular flow $\sigma_s(x)=\Delta^{is}x\Delta^{-is}$; this is not a
+new independently chosen time evolution. For a faithful finite density
+matrix it is $\rho^{is}x\rho^{-is}$.
+
+What noise leaves pointwise unchanged is
+$\Fix(\mathcal E)=\{x:\mathcal E_t(x)=x\text{ for all }t\}$.
+For a stationary source, Theorem~\ref{thm:stationary} proves that this
+is a von Neumann algebra, invariant under $\sigma_s$, with a unique
+normal state-preserving conditional expectation $E_{\rm fix}$.
+An expectation is a positive projection that keeps the fixed algebra
+and preserves multiplication by its elements on either side.
+The key mechanism is faithfulness: stationarity turns the positive
+Kadison--Schwarz difference at a fixed element into zero, placing that
+element in the noise's multiplicative domain. Modular invariance then
+follows from the state-preserving expectation.
+
+The Ces\`aro mean of $\mathcal E_t$ gives that expectation. It need
+not be the long-time limit of each trajectory. A qubit rotating under
+$Z$ has diagonal fixed algebra and a pinching time mean, yet a
+transverse initial state stays a constant distance from its mean
+(Example~\ref{ex:mean}). The persistent fixed-sector projection has
+no coupling memory kernel to its complement; the complement need not
+decay. Appendix~\ref{sec:stationary} retains both derivation and
+counterexamples.
+
+The state cannot be silently changed. Dephasing a qubit with a
+faithful non-diagonal source state leaves the diagonal algebra fixed,
+but that state's modular rotations move its pointer projection; its
+modular hull becomes all of $M_2$. The pinched stationary state gives
+the two-dimensional pointer hull instead (Example~\ref{ex:qubit}).
+An invariant expectation can supply a stationary partner agreeing on
+the fixed sector (Proposition~\ref{prop:asymptotic}), but it is a
+different source-state pair.
+
+\section{A seed grows into a minimal hull}
+
+A seed $S$ is a retained set of bounded self-adjoint observables.
+A physical effect seed comes from the actual probe menu; an ideal
+spectral seed also admits bounded Borel functions. Once the seed is
+admitted, define $\Hull_\Gamma(S)$ as the intersection of all von
+Neumann subalgebras containing it and preserved by every map in
+$\Gamma$. Three closures have different responsibilities:
+\begin{center}
+\begin{tabular}{@{}lp{.70\linewidth}@{}}
+\toprule
+Family&Required closure\\
+\midrule
+$\Gamma_\sigma$&All source modular times $\sigma_s$.\\
+$\Gamma_2$&Modular times and noise maps $\mathcal E_t$.\\
+$\Gamma_3$&The preceding maps and supplied forward translations
+$\Ad U(a)$, $a\ge0$.\\
+\bottomrule
+\end{tabular}
+\end{center}
+Theorem~\ref{thm:hull} constructs the minimal closure by iterating
+algebraic generation and the admitted maps. The hull has a unique
+$\omega$-preserving expectation. On its own vacuum-cyclic space
+$\mathcal K=\overline{\Hull_\Gamma(S)\Omega}$, its modular operator
+and conjugation are the restrictions of the source's. It inherits
+those data rather than receiving a replacement modular flow.
+
+For a stationary source and stable seed
+$S\subseteq\Fix(\mathcal E)$,
+\[
+ \Hull_{\Gamma_2}(S)=\Hull_{\Gamma_\sigma}(S)
+ =W^*(\sigma_s(S):s\in\mathbb R)\subseteq\Fix(\mathcal E).
+\]
+The noise acts identically throughout this hull. Joins of stable seeds
+give joins of hulls, and their expectations remain persistent
+(Theorem~\ref{thm:stableseed}, Appendix~\ref{sec:hull}). The
+$\Gamma_3$ version stays in the fixed algebra when noise commutes
+with forward translations. Merely possessing ambient translations
+does not make a $\Gamma_2$ hull forward closed.
+
+This produces nontrivial structure only when the seed and state allow
+it. Central record projections that commute with the state do not
+grow under the modular flow; their stable hull is just their abelian
+algebra and has no proper half-sided modular inclusion
+(Proposition~\ref{prop:records}). In a finite three-qubit example,
+a noncentral stable seed instead has algebra dimension three, hull
+dimension ten and fixed algebra dimension twenty. The source state
+and noise determine the room in which the seed can grow. Neither
+example produces a continuum geometry by increasing matrix dimension.
+
+\section{When does the hull contain a genuine Cut?}
+
+A Cut is a proper inclusion $N\subset H$ whose modular flow carries
+$N$ into itself for one time direction. Properness excludes equality.
+Standardness additionally requires the vacuum to be cyclic for the
+relative commutant, as well as cyclic and separating for the two
+algebras. These conditions let modular reconstruction recover a
+conformal net; ordinary finite stable blocks do not imply them.
+
+For the inheritance route, supply an ambient translation group
+$U(a)=e^{iaP}$ with $P\ge0$, fixed vacuum and
+$U(a)\AU U(a)^*\subseteq\AU$ for $a\ge0$.
+If a hull $H$ is modular invariant and forward-translation closed,
+Theorem~\ref{thm:cut} makes
+\[
+ N_H=U(1)HU(1)^*\subseteq H
+\]
+a half-sided modular inclusion on $\overline{H\Omega}$, with the
+restricted ambient translations. It is proper precisely when that
+translation group is nontrivial there. A unique invariant vacuum
+therefore makes every nonscalar such hull contain a proper Cut.
+Appendix~\ref{sec:cut} gives the reduction and properness proof.
+
+Standardness does not follow from this theorem. It must be established
+for the chosen inclusion's relative commutant. Nor does this construction
+originate translations: it selects an algebra and subspace on which the
+supplied group acts. Two nested hulls invariant under the same modular
+flow give a two-sided invariant inclusion, not the one-sided boundary
+required here. A concrete seed construction is needed to complete the
+positive source-to-Cut route.
+
+\section{Current and stress seeds give a complete conditional example}
+
+Take the vacuum half-line algebra $M=\mathcal A(0,\infty)$ of the
+SU(2) level-one current net. Its ambient light ray, positive translations
+and stress tensor are given. The compact internal group $SO(3)$ acts
+minimally; its fixed algebra is $\Vir_1(0,\infty)$. In this setting
+the source, its seed and symmetry fix genuinely different hulls.
+
+For any nonzero smooth real compactly supported current smearing $g$
+and unit axis $n$, the single bounded spectral seed
+$O_{n,g}=(2/\pi)\arctan J_n(g)$ generates the U(1) current half-line
+algebra under modular flow alone (Lemma~\ref{lem:current}). The
+dilates' one-particle span is dense, and the vacuum-space criterion
+upgrades this to equality of algebras. An independently admitted
+forward-translation closure is unnecessary for this seed.
+
+A stress seed has a second explicit route. Let
+$f(x)=xg(\log x)$, where $g$ is a smooth compact log-coordinate
+bump, positive inside its support $[\log a,\log b]$, increasing
+near the left end and decreasing near the right. Then
+$O_f=(2/\pi)\arctan T(f)$ has full modular hull
+$\Vir_1(0,\infty)$. Its one-sided orbit
+\[
+ N^-_{O_f}=W^*(\sigma_s(O_f):s\le0)
+\]
+is a proper standard Cut on the Virasoro vacuum space and lies between
+$\Vir_1(b,\infty)$ and $\Vir_1(a,\infty)$
+(Lemma~\ref{lem:stressmod}, using Consciousness I's single-orbit theorem).
+Here is an admitted seed to internal standard Cut without adding
+forward translations as a closure operation. Arbitrary nonzero stress
+smearings retain the separate theorem using dilations and forward
+translations. None of these ideal closures supplies the physical gate
+for a bounded function of a field.
+
+The classification has equally explicit conditions. For a minimal
+compact action on a factor with separable predual, put
+$K=\Stab(S)$, the group fixing every seed element. If all closure maps
+preserve $M^K$ and the hull contains $M^{SO(3)}$, the Galois law gives
+$\Hull_\Gamma(S)=M^K$ (Theorem~\ref{thm:galois}). In the stated
+stress/current seed classes these conditions hold. The corresponding
+ambient-translation inclusion is standard on the $K$-invariant vacuum
+space and reconstructs the fixed-point subnet
+(Theorem~\ref{thm:su2}). Minimality and both inclusion conditions
+matter; distinct stabilizers can have identical fixed algebras in
+type I.
+
+Under dephasing about one axis, stable seeds in this class have exactly
+three hulls: the U(1) current algebra, its sign-even $\mathbb Z_2$
+orbifold, and the Virasoro algebra (Corollary~\ref{cor:oneaxis}).
+The whole conformal character distinguishes stabilizers up to conjugacy,
+and hence these ambient-translation Cut triples up to isomorphism
+(Theorem~\ref{thm:distinguish}). Finite energy resolution sees only
+character differences below its cutoff. The full character formula,
+table, group-angle argument and proofs remain in
+Appendices~\ref{sec:symmetry} and \ref{app:angles}.
+
+These are nonisomorphic nets on one inherited light ray, not proved
+different spacetime metrics. The one-sided stress orbit is also not the
+ambient translated-half-line inclusion used for the character
+classification. Its reconstructed translations need not be the
+ambient ones; its conjectured noncoincidence with an ordinary translated
+half-line remains open.
+
+\section{Different organization need not change the same response}
+
+Weak symmetry breaking gives the larger hull a passive lifetime.
+For axis noise of rate $\kappa$ followed by full-group noise of rate
+$s\kappa$, $0<s\ll1$, Proposition~\ref{prop:plateau} proves on a
+larger axis-stable hull $M^K$ that
+\[
+ \sup_{\|x\|\le1,x\in M^K}\|\mathcal E_t(x)-x\|
+ =c_K(1-e^{-s\kappa t}),\qquad1\le c_K\le2.
+\]
+At small tolerance $\epsilon$, the stability window is approximately
+$\epsilon/(c_Ks\kappa)$. This is a passive decay statement, not a
+maintenance controller or its work price. Extending a physical correcting
+actuator from Q-RAIF's finite models to this type-III hull remains a
+substantive task\cite{QRAIFB}.
+
+The hull also changes which excitations a reader can distinguish.
+For a unitary excitation inside a modular-invariant hull, relative
+entropy on that hull equals the ambient value. Every classified hull
+contains the stress algebra, so stress excitations have equal relative
+entropy across them. A current excitation has strictly less relative
+entropy on the Virasoro hull than on the current hull
+(Proposition~\ref{prop:response}, Corollary~\ref{cor:response};
+Appendix~\ref{sec:response}). The lost distinction can be witnessed
+by an odd bounded current observable whose group average vanishes.
+Equal stress response therefore does not make the selected structures
+identical, and unequal relative entropy does not alone imply an extra
+matter-sourced Einstein tensor.
+
+A finite processing budget belongs to another layer. The coding model
+in Appendix~\ref{app:budget} derives a foreground under an explicit
+rank charge, strict improvement and irreducible symmetry, with a
+Gaussian task optimizer imported from T-DOME II. No dictionary from
+those coordinate projections to stress/current field seeds is supplied.
+One ideal current seed generating an entire algebra is consequently
+not a claim that a one-coordinate processor can execute every operation
+in that algebra.
+
+\section{What the source-to-manifestation route now explains}
+
+The reader's finite channels determine which distinctions a task can
+use. Faithful stationarity determines the persistent algebra and its
+expectation. An admitted seed fixes a minimal hull carrying the source's
+modular data. Extra translation conditions give a proper Cut; explicit
+current and log-bump stress seeds complete standard constructions in
+a supplied chiral net. Symmetry then tells when changing the seed
+changes the ideal structure and which excitations reveal that change.
+These are links in a formation mechanism, not only alternative names
+for a chosen subalgebra.
+
+The remaining inputs locate the stronger problem. The ambient net and
+state, environment coupling, actual seed preparation and task are not
+produced by the hull theorem. Finite fixed blocks have not generated
+a type-III net. Physical history may change a reader's menu and retained
+seed; the theorem identifies what the resulting seed supports, rather
+than explaining its first coupling.
+
+Three developed conjectures in Appendix~\ref{sec:open} pursue more:
+generalized quantum symmetry classifying finite-index hulls, window
+selection in type III, and every nonscalar translation-stable hull in
+SU(2) level one containing the Virasoro algebra. The compact case and
+passive plateau supply concrete support. The unresolved steps are
+lifting a hull to an ambient local subnet, proving standardness where
+absent and obtaining a uniform instability bound outside the axis-fixed
+class. Those are stronger structural claims, not consequences of the
+finite permission bridge.
+
+Foundation II can now ask how several readers share one source without
+equating agreement with correctness. Consciousness I can use a standard
+internal Cut in its proper vacuum representation. Foundation III can ask
+how a learned selection changes the same system's later operation and
+returns physically. The source-to-manifestation route supplies the
+typed middle of these connections while leaving the common origin of
+source, coupling and reader as the full theory's larger question.
+
+\input{references.tex}
+\end{document}

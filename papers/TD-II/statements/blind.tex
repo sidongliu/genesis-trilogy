@@ -1,0 +1,10 @@
+\begin{theorem}[In-frame identifiability and its blind spot]
+\label{thm:blind}
+Fix a rank-$k$ foreground $P$, $1\le k<D$, and consider subsequent in-frame records $(Px_t,y_t)$ from a static coupling. If training history selected $P$, condition on that history; future inputs and noise follow the stated fresh Gaussian model.
+\begin{enumerate}
+\item[(i)] Their joint law depends on $(\rho,s,u)$ only through $b=\rho Pu\in\operatorname{ran}P$ and $V=\rho^2+s^2$.
+\item[(ii)] With $\rho$ and $s$ known, the likelihood is constant on each fibre $\{u:Pu=w\}$, a possibly degenerate sphere in the background. Conditional on $Pu$ and any fixed prior history defining the frame, the law of the background direction $(I-P)u/|(I-P)u|$, where defined, is unchanged by any number of in-frame records. For a uniform prior and a history-independent $P$, its unconditional law is unchanged as well.
+\item[(iii)] With $\rho$ and $s$ unknown, every triple $(\rho',s',u')$ with $\rho'>0$, $s'\ge0$, $\rho'Pu'=b$, $\rho'^2+s'^2=V$ and $|b|\le\rho'\le\sqrt V$ produces the same law. The risk reduction available by reorienting the frame, $\rho'^2-|b|^2$, ranges over $[0,V-|b|^2]$, with the zero endpoint omitted when $b=0$. The same unexplained variance can reflect different mixtures of world noise and misalignment.
+\item[(iv)] No rule using only in-frame records and the frame achieves risk below $V-|b|^2=s^2+\rho^2(1-|Pu|^2)$, and in-frame regression attains it asymptotically.
+\end{enumerate}
+\end{theorem}

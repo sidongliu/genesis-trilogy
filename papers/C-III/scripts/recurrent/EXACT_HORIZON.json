@@ -1,0 +1,50 @@
+{
+  "memoryless_stationary_failure": "1108709077982603412179/5695976136953781864200",
+  "failure_float": 0.1946477743805196,
+  "stationary_distribution": [
+    "4587267058971178452021/5695976136953781864200",
+    "2414634437914002711/299788217734409571800",
+    "2074231695428134279/299788217734409571800",
+    "574846800579625769989/5695976136953781864200",
+    "2234729028395333439/299788217734409571800",
+    "17805054515230408991/299788217734409571800",
+    "2112111068476823119/299788217734409571800",
+    "1457253854712015471/299788217734409571800"
+  ],
+  "first_three_expected_repairs": "142833940994783/320000000000000",
+  "first_three_total_cold_gain": 0.0250694373921675,
+  "gain_per_activated_contact": 0.05616466163169587,
+  "horizon_resources": [
+    {
+      "horizon": 3,
+      "reads": 9,
+      "fault_ancillas": 9,
+      "thermal_cells": 6,
+      "bare_reservoir_cutoff": 6,
+      "final_weight_bits_each": 60,
+      "weights_saved_bit_upper": 984,
+      "record_and_action_bits": 15
+    },
+    {
+      "horizon": 100,
+      "reads": 300,
+      "fault_ancillas": 300,
+      "thermal_cells": 200,
+      "bare_reservoir_cutoff": 200,
+      "final_weight_bits_each": 1962,
+      "weights_saved_bit_upper": 793432,
+      "record_and_action_bits": 500
+    },
+    {
+      "horizon": 700,
+      "reads": 2100,
+      "fault_ancillas": 2100,
+      "thermal_cells": 1400,
+      "bare_reservoir_cutoff": 1400,
+      "final_weight_bits_each": 13728,
+      "weights_saved_bit_upper": 38498208,
+      "record_and_action_bits": 3500
+    }
+  ],
+  "scope": "Exact rational stationary law for the numerically best enumerated deterministic map; finite-horizon implementation resources, not a cyclic or fixed-capacity infinite apparatus."
+}

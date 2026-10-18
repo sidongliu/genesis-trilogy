@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "maximum_record_probability_errors_n1_to7": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "enlarged_permission_X_plus_probabilities": [
+    1.0,
+    0.5
+  ],
+  "scope": "One adaptive qubit witness and outside-permission countercheck; general statement proved in text."
+}

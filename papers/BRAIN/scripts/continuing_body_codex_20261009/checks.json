@@ -1,0 +1,155 @@
+{
+  "finite_pointer_and_instruments": {
+    "cutoff": 24,
+    "meter_R": 0.0,
+    "meter_return": 0.0,
+    "generator": 0.0,
+    "echo": 3.3306690738754696e-16,
+    "vacuum_instrument": 1.1102230246251565e-16,
+    "partial_instrument": 3.3306690738754696e-16,
+    "correlated_input_body": 1.11047343358775e-16
+  },
+  "dispersive_control": {
+    "gate_residual": 9.799650315725178e-15,
+    "area_error": 0.002,
+    "occupation": 12.369412769255792,
+    "trace_error": 0.016591400804727752,
+    "bound": 0.2224357234731489,
+    "scope": "Retained oscillator, prescribed switching; capture/controller costs not derived."
+  },
+  "signed_readout": {
+    "mean": -0.5008792269599527,
+    "variance": 1.0000000000000002,
+    "expected_mean": -0.5008792269599529
+  },
+  "adaptive_tree_mass": 1.0,
+  "calibration_damage": {
+    "exponent_multiplier": 4268.032,
+    "maximum_uncollected_fraction_for_error_01": 4.733494809204679e-06,
+    "error_at_collection_99": 0.5
+  },
+  "priced_inquiry": {
+    "k": 0.2,
+    "apparatus_price_Ef": 0.001,
+    "prior": [
+      0.5,
+      0.5
+    ],
+    "gains": [
+      0.8,
+      1.2
+    ],
+    "best_command": 0.9615384615384615,
+    "baseline_source": 0.03846153846153855,
+    "table": [
+      {
+        "probe": 0.5,
+        "posterior_commands": [
+          0.9581973564600517,
+          1.0375727343709629
+        ],
+        "expected_future": 0.03819733842664082,
+        "delta": 0.0002642000348977297,
+        "extra_source_plus_price": 0.22253846153846146,
+        "threshold": 842.3104925955245,
+        "net_cost_M168": 0.17815285567564287
+      },
+      {
+        "probe": 1.0,
+        "posterior_commands": [
+          0.9615384615384615,
+          0.9615384615384615
+        ],
+        "expected_future": 0.03846153846153855,
+        "delta": 0.0,
+        "extra_source_plus_price": 0.002538461538461433,
+        "threshold": null,
+        "net_cost_M168": 0.002538461538461433
+      },
+      {
+        "probe": 1.3,
+        "posterior_commands": [
+          0.9669638680471384,
+          0.8343359137004801
+        ],
+        "expected_future": 0.03774380790933944,
+        "delta": 0.0007177305521991056,
+        "extra_source_plus_price": 0.12013846153846147,
+        "threshold": 167.3865786684999,
+        "net_cost_M168": -0.00044027123098827614
+      },
+      {
+        "probe": 1.5,
+        "posterior_commands": [
+          0.9716745454119272,
+          0.8459534566539783
+        ],
+        "expected_future": 0.03724309598535358,
+        "delta": 0.0012184424761849666,
+        "extra_source_plus_price": 0.3025384615384613,
+        "threshold": 248.29933907567928,
+        "net_cost_M168": 0.09784012553938692
+      },
+      {
+        "probe": 2.0,
+        "posterior_commands": [
+          0.9844951913505162,
+          0.8745180622852282
+        ],
+        "expected_future": 0.03638392651599334,
+        "delta": 0.0020776119455452047,
+        "extra_source_plus_price": 1.1225384615384613,
+        "threshold": 540.3022753817899,
+        "net_cost_M168": 0.7734996546868669
+      }
+    ]
+  },
+  "repair_decision": {
+    "M": 100,
+    "command": 1.3,
+    "xi_before": 0.9,
+    "xi_after": 0.99,
+    "value_held_history": 0.11753998598193313,
+    "value_incorrect_fresh_state": 0.15065037817012317,
+    "past_steps": 20
+  },
+  "joint_drift_estimator": {
+    "alpha": 1.1,
+    "collection": 0.97,
+    "random_lipschitz_max_ratio": 0.40888951724712225,
+    "scope": "Random derivative checks supplement the analytic rectangle bound; not a drift simulation."
+  },
+  "source_ambiguity": {
+    "common_noise": "5*a**2 - 2*a + 1",
+    "source_A": "2*a**2 - 2*a + 1",
+    "source_B": "17*a**2/4 - a/2 + 1/4",
+    "source_at_noise_optimum_A": "17/25",
+    "source_at_noise_optimum_B": "8/25",
+    "source_optimum_A": "1/2",
+    "source_optimum_B": "1/17",
+    "reference_reconstruction": "C=(D1+D2)/5"
+  },
+  "source_finite_record_bound_check": {
+    "random_max_ratio": 0.11077293619392999,
+    "note": "Random mean perturbations only; analytic bounds cover the full event."
+  },
+  "digitized_signed_source": {
+    "trials_per_command": 4096,
+    "repetitions": 200,
+    "settings": [
+      0,
+      0.5
+    ],
+    "quantum_model_variance_P": [
+      1,
+      4
+    ],
+    "bin_width": 0.01,
+    "clipping": 10.0,
+    "bias_bound": 0.0005415514964427322,
+    "mean_error_bound": 0.576853250147044,
+    "sample_vector_bound_max_ratio": 0.05739333237801287,
+    "bits_per_species": 11,
+    "scope": "Gaussian output law derived from the echo; finite digitized statistics, not a detector simulation."
+  }
+}

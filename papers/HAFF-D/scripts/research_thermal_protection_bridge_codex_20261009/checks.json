@@ -1,0 +1,121 @@
+{
+  "thermal_compact_variances": {
+    "0.5": 0.6293709631017812,
+    "1.0": 0.36077360827857924,
+    "2.0": 0.2506369165553393,
+    "4.0": 0.21387007884625736
+  },
+  "quadrature_convergence": {
+    "0.5": [
+      0.6293709611999262,
+      0.6293709631017812
+    ],
+    "1.0": [
+      0.36077360637577566,
+      0.36077360827857924
+    ],
+    "2.0": [
+      0.2506369146520539,
+      0.2506369165553393
+    ],
+    "4.0": [
+      0.21387007694272586,
+      0.21387007884625736
+    ]
+  },
+  "thermal_covariance_slope": {
+    "0.5": 1.1235059216789633,
+    "1.0": 0.2473654900446706,
+    "2.0": 0.04521163112322995,
+    "4.0": 0.006693001410285824
+  },
+  "thermal_slope_finite_difference_residual": 4.6142534237958444e-10,
+  "general_Gaussian_counterexample": {
+    "variances": [
+      0.4,
+      0.4
+    ],
+    "energies": [
+      1.0,
+      4.0
+    ]
+  },
+  "thermal_mode_channel_residual": 3.885780586188048e-16,
+  "unknown_gain_variance_reconstruction_residual": 1.3322676295501878e-15,
+  "incorrect_vacuum_formula_inferred_gains": [
+    1.32,
+    2.2,
+    3.3000000000000003
+  ],
+  "two_setting_shortcut_residual": 3.3306690738754696e-16,
+  "two_setting_ambiguous_branch_means": [
+    [
+      0.6703200460356393,
+      0.02732372244729256
+    ],
+    [
+      0.6703200460356393,
+      0.02732372244729256
+    ]
+  ],
+  "two_setting_certificate": {
+    "max_checked_gain_error": 0.0006456647542345539,
+    "conservative_error_bound": 0.20558987112963317,
+    "assumptions": "h alpha_max < 1; clipped positive means; same covariance"
+  },
+  "certificate": {
+    "K_interval": [
+      0.2,
+      0.8
+    ],
+    "N_per_setting": 1000000000,
+    "total_queries": 3000000000,
+    "rmin": 0.01663909886172361,
+    "eta": 0.00011310994346401334,
+    "alpha_error_bound": 0.07477624770691829,
+    "command_grid": 0.000244140625,
+    "mismatch_bound": 0.09361679400864786,
+    "error_100_bound": 0.376979446978493,
+    "scope": "Conservative uniform bound; not a practical or optimal budget claim."
+  },
+  "pilots": [
+    {
+      "K": 0.21387007884625736,
+      "N_per_setting": 4096,
+      "histories": 20000,
+      "estimated_alpha_mean": 1.0994200314257914,
+      "mean_squared_mismatch": 0.0032882575141191493,
+      "mean_error_100": 0.05835421404960399,
+      "mean_error_se": 0.00047724182513842736,
+      "frozen_error": 0.17400959750639294
+    },
+    {
+      "K": 0.36077360827857924,
+      "N_per_setting": 4096,
+      "histories": 20000,
+      "estimated_alpha_mean": 1.0984826808130723,
+      "mean_squared_mismatch": 0.003952930540412666,
+      "mean_error_100": 0.10278544713092529,
+      "mean_error_se": 0.0007228531879180743,
+      "frozen_error": 0.25700013643851194
+    },
+    {
+      "K": 0.6293709631017812,
+      "N_per_setting": 4096,
+      "histories": 20000,
+      "estimated_alpha_mean": 1.090760640720419,
+      "mean_squared_mismatch": 0.009502766241967683,
+      "mean_error_100": 0.23451052947915632,
+      "mean_error_se": 0.0010910479706207619,
+      "frozen_error": 0.3579944456157056
+    }
+  ],
+  "u_clock_KMS_backgrounds": {
+    "0.5": 1.047197551196598,
+    "1.0": 0.2617993877991495,
+    "2.0": 0.06544984694978738,
+    "4.0": 0.016362461737446845
+  },
+  "background_integral_residual": 4.440892098500626e-16,
+  "scope": "Centered Gaussian stationary calibration, fresh independent ports. Incoming thermal background is real stress; not a free rapidity reference or a complete thermal apparatus."
+}

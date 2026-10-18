@@ -1,9 +1,7 @@
-# 16 October 2026 revision
+# Main/Appendices edition
 
-The central question is how world structure, physical interfaces and historically organized subjects form. The revised papers put the mechanisms and remaining inputs first. Process-selected stable blocks and coherence-decay relations, identifiable event order, conditional control/propagation bridges and history-selected readings support that question. They do not establish a general derivation of space, time, world/control alignment, gravitation or first-person experience.
+The 29 main arguments have been reorganized along their questions; full technical evidence remains in 28 accompanying Appendices. Main papers total 226 pages and Appendices 777 pages. The overview has no artificial empty appendix. Seven collections follow the same two-volume layout.
 
-The finite same-history semiclassical mean-action result A is retained. Sustained fixed-capacity thermal renewal B and sharp complete export with effective return C remain strong conjectures.
+Substantive additions include the finite history-code comparison in T-DOME II and the exact three-read non-null task certificate in Q-RAIF Null Cluster. Local conditions, attribution and evidence pointers were corrected during review. Finite A is a same-history, finite-window existence result in a specified semiclassical mean-action scalar/JT realization, with a signal of order 10^-9, not a practical gain. B (sustained thermal renewal at fixed exhaust capacity over growing runs), C (joint sharp heat export and effective return), the general formation targets and the experience bridge remain open.
 
-HAFF-D and Q-RAIF C have separate technical supplements with the original proof, equation and citation numbering. Collections retain the main papers and link to the supplements. Repeated member source trees/PDFs have been removed from collection directories; papers/ is the canonical location. July and earlier historical archives remain unchanged.
-
-The matching Zenodo versions are published. All 36 current records, their attachment checksums and the preserved prior versions have been checked; the main PDFs, technical supplements and Genesis supplement archive were downloaded for verification. See ZENODO_RECORDS.csv and cite the exact version consulted.
+Stable concept DOIs and the existing 36 record identities are preserved. A new published version DOI and publication date will be recorded only after author-authorized publication.

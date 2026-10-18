@@ -1,0 +1,11 @@
+trials 40000
+excess over ideal lower bound (paired with the ||U||_inf control variate; risk = 1.18943 + excess):
+   signed code excess 0.00043 +- 0.00002   => risk 1.18986
+   Bayes 4-action excess 0.00021 +- 0.00006   => risk 1.18964
+signed code    mean risk 1.19010 +- 0.00080   (certified bound 1.414155)
+Bayes 4-action mean risk 1.18988 +- 0.00079   (ideal lower bound 1.18943)
+unsigned bin (axis 0, conf 0): n= 5940  mean U_J = -0.0220 +- 0.0102
+unsigned bin (axis 0, conf 1): n=14084  mean U_J = +0.0085 +- 0.0080
+unsigned bin (axis 1, conf 0): n= 5898  mean U_J = +0.0031 +- 0.0102
+unsigned bin (axis 1, conf 1): n=14078  mean U_J = -0.0029 +- 0.0080
+E[U_J^2] overall = 0.8178;  residual after best bin-mean response = 0.8177  (E y^2 baseline 2, unsigned optimum 2 - rho^2*E[(E[U_J|M])^2]*E[x_J^2] ~ 2)

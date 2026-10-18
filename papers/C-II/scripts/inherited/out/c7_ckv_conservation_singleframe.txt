@@ -1,0 +1,8 @@
+(a) CKV equation holds: True ; div zeta = -4*t/R
+(a) zeta^t at t=0: (R**2 - x1**2 - x2**2 - x3**2)/(2*R) ; d_r zeta^t at r=R, t=0 (x1 axis): -1
+(b) divergence identity: True
+(c) rank of {(zeta(x), div zeta(x))} over 12 diamonds: 5 (need 5 )
+(d) sign +1: conservation [0, 0, 0, 0], trace 0
+(d) sign -1: conservation [0, 0, 0, 0], trace 0
+(d) T_00 equal: True ; boosted T_uu difference: 2*x2*exp(-x1**2)*exp(-x2**2)*exp(-x3**2)*sinh(2*beta)/5
+(d) DEC-type check at max |j|: rho - max|j| > 0 : True

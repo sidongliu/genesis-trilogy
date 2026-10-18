@@ -1,0 +1,32 @@
+{
+  "kind": "exact finite algebra and scalar arithmetic, not field simulation",
+  "epsilon": 0.1,
+  "q": 0.1,
+  "postnoise_spectrum": [
+    0.8826661530556787,
+    0.09000000000000001,
+    0.017333846944321274,
+    0.010000000000000002
+  ],
+  "rank": 4,
+  "block_determinant": 0.015300000000000001,
+  "within_code_min_R_probability": 0.027333846944321276,
+  "within_code_pair_redundancy_nats": 0.12534854898372447,
+  "joint_A_R_noise_entropy_nats": 0.4432211915919641,
+  "bare_A_noise_entropy_nats": 0.14631051341864598,
+  "illustrative_d_ring": 0.026503,
+  "illustrative_eta": 1.1253517471925912e-07,
+  "illustrative_e_H": 0.001,
+  "certified_t_if_inputs_hold": 0.028503225070349435,
+  "direct_pair_deficit_nats_per_cycle": 0.06608277194852308,
+  "positive_deficit_t_threshold": 0.03831184661401267,
+  "illustrative_T_star_for_joint_debit": 0.3707774736667186,
+  "illustrative_Q_floor_excess_per_cycle": 0.024502003235967285,
+  "illustrative_horizon_excess_per_cycle": 0.15395062672869633,
+  "gibbs_identity_residual": 0.0,
+  "warnings": [
+    "eta=e^-16 is an illustrative near-flat \u0393=32 value, not a certified actual pulse",
+    "the referenced d_ring is a source example; no I_H or actual t was computed here",
+    "all gates, species, full task entropy and physical transport remain charged"
+  ]
+}

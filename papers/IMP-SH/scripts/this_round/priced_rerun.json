@@ -1,0 +1,60 @@
+{
+  "scope": "finite iid edge experiment, known exact leaf anchors, explicit fair-world feedback",
+  "gamma_exact": "9/25",
+  "charge_exact": "1/20",
+  "uniform_full_value_floor_exact": "647/12800",
+  "uniform_full_value_floor": 0.050546875,
+  "first_depth_certified_by_value_bounds": 20,
+  "sign_value_upper_at_depth_20": 0.04900066083661516,
+  "raw_record_compression": {
+    "full_value_exact": "15934363/62500000",
+    "sign_value_exact": "4879/25000",
+    "full_value": 0.254949808,
+    "sign_value": 0.19516,
+    "strict_value_gain": 0.059789808
+  },
+  "small_tree_exact_recursion": [
+    {
+      "depth": 1,
+      "full_states": 5,
+      "sign_states": 3,
+      "full_risk": 0.085536,
+      "sign_risk": 0.18,
+      "full_action_value": 0.254949808,
+      "sign_action_value": 0.19516
+    },
+    {
+      "depth": 2,
+      "full_states": 13,
+      "sign_states": 5,
+      "full_risk": 0.1282885218597077,
+      "sign_risk": 0.23474304,
+      "full_action_value": 0.2262885097088701,
+      "sign_action_value": 0.1535664352
+    },
+    {
+      "depth": 3,
+      "full_states": 85,
+      "sign_states": 13,
+      "full_risk": 0.15481837653356756,
+      "sign_risk": 0.2747892832079708,
+      "full_action_value": 0.207985868382826,
+      "sign_action_value": 0.12095396791148001
+    }
+  ],
+  "physical_actuation": {
+    "posterior_control_world_residual_exact": "0",
+    "requested_pulse_probability_exact": "1/2"
+  },
+  "joint_feedback": {
+    "joint_laws_and_actions_checked": 64,
+    "net_value_and_filter_residual_exact": "0",
+    "priced_action_example": {
+      "mean_u": 0.2,
+      "mean_w": -0.4,
+      "cross": -0.8,
+      "optimal_action": -1,
+      "value_exact": "13/500"
+    }
+  }
+}

@@ -1,13 +1,19 @@
-# TD-II
+# Building TD-II
 
-Reference Frames Selected by History: The Capability and Cost of a Bounded Agent's Self-Frame
+Keep Main and Appendices PDFs in the same directory for their bidirectional links. Extract the Sources_and_Supplements ZIP next to the downloaded PDFs.
 
-Project-local inputs are supplied here. A current TeX Live distribution and the fonts/packages named by the source are required.
-
-Build in a working copy:
+The source files require pdfLaTeX (TeX Live with the packages named in the source). Compile from this directory; auxiliary files must remain here between passes.
 
 ```sh
-latexmk -norc -use-make- -pdf -interaction=nonstopmode -halt-on-error -no-shell-escape TDOME_II_manuscript.tex
+pdflatex -interaction=nonstopmode -halt-on-error TDOME_II_Main.tex
+pdflatex -interaction=nonstopmode -halt-on-error TDOME_II_Appendices.tex
+pdflatex -interaction=nonstopmode -halt-on-error TDOME_II_Main.tex
+pdflatex -interaction=nonstopmode -halt-on-error TDOME_II_Appendices.tex
+pdflatex -interaction=nonstopmode -halt-on-error TDOME_II_Main.tex
+pdflatex -interaction=nonstopmode -halt-on-error TDOME_II_Appendices.tex
+pdflatex -interaction=nonstopmode -halt-on-error TDOME_II_Main.tex
 ```
 
-The reference PDF is supplied; regenerated IDs, dates or font embedding may differ. Scientific scripts have their own stated assumptions and dependencies.
+Scientific scripts and their retained outputs are included where applicable. Python requirements depend on the entry point (commonly numpy, scipy, sympy, mpmath). Historical checks preserve their original parameter scope; their presence does not mean every long simulation was rerun for this edition. Run scripts in a working copy. No editorial generator, build cache or internal review report is required.
+
+The uncertified Monte Carlo diagnostic is `scripts/finite_code_risk_mc.py`; `finite_code_risk_40000.txt` is its retained output, not an analytic certificate.

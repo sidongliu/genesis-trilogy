@@ -1,0 +1,160 @@
+{
+  "symbolic": {
+    "invariant_derivative": "L*R*dz**2*k/2",
+    "clock_source_energy": "512*A**2/(385*T)",
+    "residuals_zero": true
+  },
+  "matrix": [
+    {
+      "cutoff": 16,
+      "r": 0.5,
+      "conditioned": [
+        {
+          "bit": 0,
+          "probability": 0.6825196281188773,
+          "quadrature_mean": 0.0,
+          "quadrature_variance": 0.46101411010493387,
+          "next_population": 0.9
+        },
+        {
+          "bit": 1,
+          "probability": 0.3174803718811225,
+          "quadrature_mean": 0.0,
+          "quadrature_variance": 2.1587124172522,
+          "next_population": 0.5
+        }
+      ],
+      "probability_residual": 0.0,
+      "same_mode_source_energy_increment": 0.030920314049901698,
+      "predicted_increment": 0.030920314049902045,
+      "energy_residual": 3.469446951953614e-16,
+      "same_mode_reset": false
+    },
+    {
+      "cutoff": 16,
+      "r": 0.9,
+      "conditioned": [
+        {
+          "bit": 0,
+          "probability": 0.6822831238191132,
+          "quadrature_mean": 0.0,
+          "quadrature_variance": 0.46083310035820924,
+          "next_population": 0.9
+        },
+        {
+          "bit": 1,
+          "probability": 0.317716876180887,
+          "quadrature_mean": 0.0,
+          "quadrature_variance": 2.1578373832998086,
+          "next_population": 0.5
+        }
+      ],
+      "probability_residual": 0.0,
+      "same_mode_source_energy_increment": 0.03091652998110561,
+      "predicted_increment": 0.030916529981105813,
+      "energy_residual": 2.0122792321330962e-16,
+      "same_mode_reset": false
+    },
+    {
+      "cutoff": 24,
+      "r": 0.5,
+      "conditioned": [
+        {
+          "bit": 0,
+          "probability": 0.6825196281188773,
+          "quadrature_mean": 0.0,
+          "quadrature_variance": 0.4610141101049326,
+          "next_population": 0.9
+        },
+        {
+          "bit": 1,
+          "probability": 0.3174803718811225,
+          "quadrature_mean": 0.0,
+          "quadrature_variance": 2.1587124172522025,
+          "next_population": 0.5
+        }
+      ],
+      "probability_residual": 0.0,
+      "same_mode_source_energy_increment": 0.030920314049902142,
+      "predicted_increment": 0.030920314049902045,
+      "energy_residual": 9.71445146547012e-17,
+      "same_mode_reset": false
+    },
+    {
+      "cutoff": 24,
+      "r": 0.9,
+      "conditioned": [
+        {
+          "bit": 0,
+          "probability": 0.6822831238191133,
+          "quadrature_mean": 0.0,
+          "quadrature_variance": 0.46083310035820796,
+          "next_population": 0.9
+        },
+        {
+          "bit": 1,
+          "probability": 0.31771687618088684,
+          "quadrature_mean": 0.0,
+          "quadrature_variance": 2.1578373832998112,
+          "next_population": 0.5
+        }
+      ],
+      "probability_residual": 1.6653345369377348e-16,
+      "same_mode_source_energy_increment": 0.030916529981105834,
+      "predicted_increment": 0.030916529981105816,
+      "energy_residual": 1.734723475976807e-17,
+      "same_mode_reset": false
+    },
+    {
+      "cutoff": 32,
+      "r": 0.5,
+      "conditioned": [
+        {
+          "bit": 0,
+          "probability": 0.6825196281188773,
+          "quadrature_mean": 0.0,
+          "quadrature_variance": 0.46101411010493265,
+          "next_population": 0.9
+        },
+        {
+          "bit": 1,
+          "probability": 0.3174803718811225,
+          "quadrature_mean": 0.0,
+          "quadrature_variance": 2.1587124172522025,
+          "next_population": 0.5
+        }
+      ],
+      "probability_residual": 0.0,
+      "same_mode_source_energy_increment": 0.03092031404990203,
+      "predicted_increment": 0.030920314049902045,
+      "energy_residual": 1.3877787807814457e-17,
+      "same_mode_reset": false
+    },
+    {
+      "cutoff": 32,
+      "r": 0.9,
+      "conditioned": [
+        {
+          "bit": 0,
+          "probability": 0.6822831238191132,
+          "quadrature_mean": 0.0,
+          "quadrature_variance": 0.46083310035820796,
+          "next_population": 0.9
+        },
+        {
+          "bit": 1,
+          "probability": 0.317716876180887,
+          "quadrature_mean": 0.0,
+          "quadrature_variance": 2.157837383299811,
+          "next_population": 0.5
+        }
+      ],
+      "probability_residual": 0.0,
+      "same_mode_source_energy_increment": 0.030916529981105834,
+      "predicted_increment": 0.030916529981105813,
+      "energy_residual": 2.0816681711721685e-17,
+      "same_mode_reset": false
+    }
+  ],
+  "independence": "Same root informed checks; no independent-model audit."
+}

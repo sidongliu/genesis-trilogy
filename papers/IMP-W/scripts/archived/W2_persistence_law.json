@@ -1,0 +1,354 @@
+{
+ "rates": [
+  {
+   "nu": 0.05,
+   "d": 0.2,
+   "achievable": 1.752897228257666e-06,
+   "low_snr_formula": 1.7578125000000004e-06,
+   "reference_grade": 0.0012505213548653048,
+   "bound_open": 1.7710622874105386e-06,
+   "bound_closed": 7.016669389927082e-06,
+   "ratio_achievable_to_bound": 0.9897434103351432,
+   "snr_ratio": 0.0014062500000000002
+  },
+  {
+   "nu": 0.05,
+   "d": 0.05,
+   "achievable": 1.3048583860197915e-05,
+   "low_snr_formula": 1.3322368421052638e-05,
+   "reference_grade": 0.0012505213548653048,
+   "bound_open": 1.3422787862479875e-05,
+   "bound_closed": 0.0002228738111056428,
+   "ratio_achievable_to_bound": 0.9721217375916403,
+   "snr_ratio": 0.01065789473684211
+  },
+  {
+   "nu": 0.05,
+   "d": 0.01,
+   "achievable": 6.809908966476375e-05,
+   "low_snr_formula": 7.578914141414126e-05,
+   "reference_grade": 0.0012505213548653048,
+   "bound_open": 7.636041395416734e-05,
+   "bound_closed": 0.0012149378564917585,
+   "ratio_achievable_to_bound": 0.8918114260831251,
+   "snr_ratio": 0.060631313131313015
+  },
+  {
+   "nu": 0.05,
+   "d": 0.001,
+   "achievable": 0.00040411792486805265,
+   "low_snr_formula": 0.0007789070320320323,
+   "reference_grade": 0.0012505213548653048,
+   "bound_open": 0.0007847781659481909,
+   "bound_closed": 0.0012515651090592385,
+   "ratio_achievable_to_bound": 0.5149454233092559,
+   "snr_ratio": 0.6231256256256258
+  },
+  {
+   "nu": 0.1,
+   "d": 0.2,
+   "achievable": 2.7815877663095456e-05,
+   "low_snr_formula": 2.8125000000000006e-05,
+   "reference_grade": 0.005008366846356839,
+   "bound_open": 2.898591052861026e-05,
+   "bound_closed": 0.000111579692551523,
+   "ratio_achievable_to_bound": 0.9596344277555147,
+   "snr_ratio": 0.005625000000000001
+  },
+  {
+   "nu": 0.1,
+   "d": 0.05,
+   "achievable": 0.00019725714381702009,
+   "low_snr_formula": 0.0002131578947368422,
+   "reference_grade": 0.005008366846356839,
+   "bound_open": 0.00021968269032209887,
+   "bound_closed": 0.002582586056174699,
+   "ratio_achievable_to_bound": 0.8979184637979514,
+   "snr_ratio": 0.04263157894736844
+  },
+  {
+   "nu": 0.1,
+   "d": 0.01,
+   "achievable": 0.0008651256657121742,
+   "low_snr_formula": 0.0012126262626262602,
+   "reference_grade": 0.005008366846356839,
+   "bound_open": 0.0012497449370001002,
+   "bound_closed": 0.0050240840270063215,
+   "ratio_achievable_to_bound": 0.6922417847827654,
+   "snr_ratio": 0.24252525252525206
+  },
+  {
+   "nu": 0.1,
+   "d": 0.001,
+   "achievable": 0.0030244843973038504,
+   "low_snr_formula": 0.012462512512512517,
+   "reference_grade": 0.005008366846356839,
+   "bound_open": 0.005025167926750725,
+   "bound_closed": 0.005025167926750725,
+   "ratio_achievable_to_bound": 0.6018673288913318,
+   "snr_ratio": 2.492502502502503
+  },
+  {
+   "nu": 0.2,
+   "d": 0.2,
+   "achievable": 0.0004314677540714351,
+   "low_snr_formula": 0.0004500000000000001,
+   "reference_grade": 0.020135513550688863,
+   "bound_open": 0.0005086263020833335,
+   "bound_closed": 0.0017442363917116487,
+   "ratio_achievable_to_bound": 0.8483001219247669,
+   "snr_ratio": 0.022500000000000003
+  },
+  {
+   "nu": 0.2,
+   "d": 0.05,
+   "achievable": 0.002643722406459381,
+   "low_snr_formula": 0.0034105263157894754,
+   "reference_grade": 0.020135513550688863,
+   "bound_open": 0.0038548519736842134,
+   "bound_closed": 0.018356055410346635,
+   "ratio_achievable_to_bound": 0.6858168418676491,
+   "snr_ratio": 0.17052631578947375
+  },
+  {
+   "nu": 0.2,
+   "d": 0.01,
+   "achievable": 0.00826341752523041,
+   "low_snr_formula": 0.019402020202020163,
+   "reference_grade": 0.020135513550688863,
+   "bound_open": 0.020410997260127583,
+   "bound_closed": 0.020410997064086483,
+   "ratio_achievable_to_bound": 0.4048512387668978,
+   "snr_ratio": 0.9701010101010082
+  },
+  {
+   "nu": 0.2,
+   "d": 0.001,
+   "achievable": 0.01662859720219978,
+   "low_snr_formula": 0.19940020020020027,
+   "reference_grade": 0.020135513550688863,
+   "bound_open": 0.020410997260127583,
+   "bound_closed": 0.020410997260127583,
+   "ratio_achievable_to_bound": 0.8146881306325666,
+   "snr_ratio": 9.970010010010013
+  },
+  {
+   "nu": 0.4,
+   "d": 0.2,
+   "achievable": 0.0062432238973818555,
+   "low_snr_formula": 0.0072000000000000015,
+   "reference_grade": 0.08228287850505184,
+   "bound_open": 0.012147716229348886,
+   "bound_closed": 0.02591029405380528,
+   "ratio_achievable_to_bound": 0.5139421912324742,
+   "snr_ratio": 0.09000000000000001
+  },
+  {
+   "nu": 0.4,
+   "d": 0.05,
+   "achievable": 0.027880221254601656,
+   "low_snr_formula": 0.054568421052631606,
+   "reference_grade": 0.08228287850505184,
+   "bound_open": 0.0871766935723889,
+   "bound_closed": 0.08699109464792376,
+   "ratio_achievable_to_bound": 0.3198127861026383,
+   "snr_ratio": 0.682105263157895
+  },
+  {
+   "nu": 0.4,
+   "d": 0.01,
+   "achievable": 0.05653814291963999,
+   "low_snr_formula": 0.3104323232323226,
+   "reference_grade": 0.08228287850505184,
+   "bound_open": 0.0871766935723889,
+   "bound_closed": 0.0871766935723889,
+   "ratio_achievable_to_bound": 0.6485465392501084,
+   "snr_ratio": 3.880404040404033
+  },
+  {
+   "nu": 0.4,
+   "d": 0.001,
+   "achievable": 0.07715119621579791,
+   "low_snr_formula": 3.1904032032032044,
+   "reference_grade": 0.08228287850505184,
+   "bound_open": 0.0871766935723889,
+   "bound_closed": 0.0871766935723889,
+   "ratio_achievable_to_bound": 0.8849979628068124,
+   "snr_ratio": 39.88004004004005
+  },
+  {
+   "nu": 0.8,
+   "d": 0.2,
+   "achievable": 0.08077839789962804,
+   "low_snr_formula": 0.11520000000000002,
+   "reference_grade": 0.36806420716849714,
+   "bound_open": 0.5108256237659908,
+   "bound_closed": 0.40129884073464844,
+   "ratio_achievable_to_bound": 0.1581330186690725,
+   "snr_ratio": 0.36000000000000004
+  },
+  {
+   "nu": 0.8,
+   "d": 0.05,
+   "achievable": 0.22964072181786815,
+   "low_snr_formula": 0.8730947368421057,
+   "reference_grade": 0.36806420716849714,
+   "bound_open": 0.5108256237659908,
+   "bound_closed": 0.5108256145884806,
+   "ratio_achievable_to_bound": 0.44954816503697265,
+   "snr_ratio": 2.72842105263158
+  },
+  {
+   "nu": 0.8,
+   "d": 0.01,
+   "achievable": 0.3228312051094467,
+   "low_snr_formula": 4.966917171717162,
+   "reference_grade": 0.36806420716849714,
+   "bound_open": 0.5108256237659908,
+   "bound_closed": 0.5108256237659908,
+   "ratio_achievable_to_bound": 0.6319792705961352,
+   "snr_ratio": 15.521616161616132
+  },
+  {
+   "nu": 0.8,
+   "d": 0.001,
+   "achievable": 0.3610978144388427,
+   "low_snr_formula": 51.04645125125127,
+   "reference_grade": 0.36806420716849714,
+   "bound_open": 0.5108256237659908,
+   "bound_closed": 0.5108256237659908,
+   "ratio_achievable_to_bound": 0.7068905662497885,
+   "snr_ratio": 159.5201601601602
+  }
+ ],
+ "finite_T": [
+  {
+   "nu": 0.3,
+   "d": 0.02,
+   "setting": "open",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.6960081885521751,
+   "max_KL_over_closedloop_bound": 0.38774437390356997
+  },
+  {
+   "nu": 0.3,
+   "d": 0.02,
+   "setting": "disturb",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.6960081885521751,
+   "max_KL_over_closedloop_bound": 0.38774437390356997
+  },
+  {
+   "nu": 0.3,
+   "d": 0.02,
+   "setting": "feedback",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.6357578334549765,
+   "max_KL_over_closedloop_bound": 0.35417905585289056
+  },
+  {
+   "nu": 0.3,
+   "d": 0.02,
+   "setting": "feedback+disturb",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.42228609156979346,
+   "max_KL_over_closedloop_bound": 0.2352544968249907
+  },
+  {
+   "nu": 0.3,
+   "d": 0.15,
+   "setting": "open",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.7778119819433827,
+   "max_KL_over_closedloop_bound": 0.32200115711431576
+  },
+  {
+   "nu": 0.3,
+   "d": 0.15,
+   "setting": "disturb",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.7778119819433827,
+   "max_KL_over_closedloop_bound": 0.32200115711431576
+  },
+  {
+   "nu": 0.3,
+   "d": 0.15,
+   "setting": "feedback",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.7452311180228748,
+   "max_KL_over_closedloop_bound": 0.3085132241359944
+  },
+  {
+   "nu": 0.3,
+   "d": 0.15,
+   "setting": "feedback+disturb",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.550122555453722,
+   "max_KL_over_closedloop_bound": 0.2277415410446543
+  },
+  {
+   "nu": 0.7,
+   "d": 0.02,
+   "setting": "open",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.5170571042516295,
+   "max_KL_over_closedloop_bound": 0.6031135293553488
+  },
+  {
+   "nu": 0.7,
+   "d": 0.02,
+   "setting": "disturb",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.5170571042516295,
+   "max_KL_over_closedloop_bound": 0.6031135293553488
+  },
+  {
+   "nu": 0.7,
+   "d": 0.02,
+   "setting": "feedback",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.49078667312998847,
+   "max_KL_over_closedloop_bound": 0.5724707777111341
+  },
+  {
+   "nu": 0.7,
+   "d": 0.02,
+   "setting": "feedback+disturb",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.37498957798511173,
+   "max_KL_over_closedloop_bound": 0.43740098722250714
+  },
+  {
+   "nu": 0.7,
+   "d": 0.15,
+   "setting": "open",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.2386636230257348,
+   "max_KL_over_closedloop_bound": 0.31820141305800664
+  },
+  {
+   "nu": 0.7,
+   "d": 0.15,
+   "setting": "disturb",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.2386636230257348,
+   "max_KL_over_closedloop_bound": 0.31820141305800664
+  },
+  {
+   "nu": 0.7,
+   "d": 0.15,
+   "setting": "feedback",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.23079680643899733,
+   "max_KL_over_closedloop_bound": 0.3077128764204056
+  },
+  {
+   "nu": 0.7,
+   "d": 0.15,
+   "setting": "feedback+disturb",
+   "T": 7,
+   "max_KL_over_openloop_bound": 0.17712770982989337,
+   "max_KL_over_closedloop_bound": 0.236157847790332
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "gates": 6,
+  "clock_dimension": 7,
+  "data_dimension": 16,
+  "coupling_scale": 0.7,
+  "arrival_time": 2.243994752564138,
+  "spectrum_min": -4.4525411838130114e-15,
+  "spectrum_max": 8.400000000000015,
+  "initial_clock_energy": 4.199999999999999,
+  "endpoint_operator_residual": 1.6879510488092988e-15,
+  "roundtrip_undo_residual": 6.647795439203291e-15,
+  "timing": [
+    {
+      "timing_error": 0.001,
+      "arrival_probability": 0.9999970600040806,
+      "exact_probability": 0.9999970600040821,
+      "operator_error": 0.001714642259831462,
+      "operator_bound": 0.0042
+    },
+    {
+      "timing_error": 0.02,
+      "arrival_probability": 0.9988246528441609,
+      "exact_probability": 0.9988246528441624,
+      "operator_error": 0.03428837586092993,
+      "operator_bound": 0.08399999999999999
+    },
+    {
+      "timing_error": 0.1,
+      "arrival_probability": 0.9710046309731889,
+      "exact_probability": 0.971004630973188,
+      "operator_error": 0.17090539902119745,
+      "operator_bound": 0.41999999999999993
+    }
+  ],
+  "halt_commutator": 1.7146428199482244,
+  "meaning": "One autonomous finite unitary circuit at an arrival; roundtrip undoes all gates.",
+  "missing": "No stable halt, continuum switch, energy-intertwining battery, physical local wall or Gibbs-port transport. The positive energy shift is retained in the resource account."
+}

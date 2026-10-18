@@ -1,0 +1,37 @@
+{
+  "record_pairs": 120,
+  "max_trace_distance_saturation_residual": 5.551115123125783e-16,
+  "max_random_effect_excess": 0.0,
+  "bloch_parameter_cases": 45,
+  "window_steps_per_history": 101,
+  "max_window_excess": 0.0,
+  "max_robust_window_excess": 0.0,
+  "sources": {
+    "1000": [
+      0.33844346649944423,
+      0.660895362480808
+    ],
+    "100000": [
+      0.4937014953528995,
+      0.5057925089623732
+    ]
+  },
+  "sharp_costs": [
+    {
+      "delta": 0.01,
+      "L": 4.153470743990447,
+      "N": 16
+    },
+    {
+      "delta": 0.0001,
+      "L": 43.088662463534654,
+      "N": 158
+    },
+    {
+      "delta": 1e-06,
+      "L": 432.79654451165374,
+      "N": 1571
+    }
+  ],
+  "status": "passed"
+}

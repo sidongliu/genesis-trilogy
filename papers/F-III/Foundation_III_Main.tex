@@ -1,0 +1,405 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{Foundation_III_Appendices}[Foundation_III_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+A record completes a physical return only when it changes an operation,
+the operation changes the source, and a later acquisition encounters
+the response. We distinguish persistent observables, moved states,
+finite retained-history returns and sustained renewal. A finite family
+of compact subgroup noises selects its common fixed algebra under
+divergent cumulative exposure; countable recurrence alone can fail.
+Legal reset feedback instead moves a state, with a bounded-risk result
+under persistent estimation error. Finite returns compose on complete
+histories, while imported quantum receiver-renewal results keep their
+own source and clock conditions. The central physical example uses an
+acquired record to select a protective encoding for already-held
+entangled content. In the same finite scalar/JT mean-action run, that
+record actuates a material source whose geometric response enters an
+X-basis acquisition from the old probe into a spent cell. Initial mass,
+geometry, content, references and cursor are matched. Learning beats
+both fixed encodings under the unknown-sign prior; the numerical
+geometry-mediated reading is about $-5\times10^{-9}$. This establishes
+a finite semiclassical return, not a quantum JT model, practical gravity
+advantage or indefinitely renewed apparatus.
+\end{abstract}
+
+\section{What must return to the source?}
+\label{read:question}
+
+A record may change a description without changing the described
+process. Even a changed operation may merely discard more observables
+while leaving the source state unchanged. The return question is more
+demanding: can an acquired history alter this same system's access,
+change an actual source and enter what it reads next, without replacing
+its old content or starting from a different world?
+
+Foundation I constructs a selected hull from an admitted seed and
+source; Foundation II derives common structure and public-reference
+conditions\cite{FoundationI,FoundationII}. Foundation III studies the
+return arrow in Genesis Trilogy's world--interface--subject route.
+The process that learns is itself part of what later acts. Its source,
+support, spent systems and retained memories cannot be removed from
+the comparison at each step.
+
+Four claims require different mechanisms. Persistence selects which
+observables survive changing noise. Moving-state feedback changes an
+actual source state. A finite physical return makes the changed source
+matter to a subsequent reading. Sustained thermal renewal would restore
+the body, controls and ports over growing runs while preserving
+independently held unknown content, with a complete resource ledger.
+One body is reused within each run; installed resources may grow across
+the family. We establish results for the first three, keeping
+the fourth and its stronger joint-sharpness target separate. The finite
+example forms an installed protective frame, not its microscopic laws,
+primitive channels or initial body.
+
+\section{Persistence can be selected by a noise history}
+
+First consider content rather than a moving source. Let one compact
+group act continuously by normal automorphisms on a von Neumann
+algebra $M$, preserving a faithful normal state $\omega$. For a finite
+family of closed subgroups $H_i$, let $Q_i$ be Haar expectations.
+Apply the partial dephasings
+\[
+ D_n=(1-\theta_n)\mathrm{id}+\theta_nQ_{i_n},\qquad
+ 0<\theta_n\le1.
+\]
+If every subgroup receives divergent cumulative weight,
+$\sum_{n:i_n=i}\theta_n=\infty$, Theorem~\ref{thm:compactnoise}
+proves
+\[
+ D_n\cdots D_1(x)\longrightarrow Q_K(x)\quad\text{strong*},\qquad
+ K=\overline{\langle H_1,\ldots,H_m\rangle},\quad
+ M^K=\bigcap_iM^{H_i}.
+\]
+Order, gaps and individual exposure strengths need not be fixed.
+Finite-dimensional weighted projection convergence and compact-group
+representation theory supply the proof, retained in
+Appendix~\ref{sec:persistence}. An adaptive choice of noise can be
+used pathwise if its realized sequence meets this exposure condition;
+intervening measurement and control maps need their own treatment.
+
+For two nonparallel axis groups in the SU(2) level-one net, persistent
+exposure selects the common Virasoro algebra. Thus the same fixed
+intersection can describe sharing across readers and persistence
+across a sequence, rather than being assumed anew in each problem.
+Its compact action, vacuum net and any translations for a Cut remain
+inputs.
+
+Finiteness is material. A countable family of qubit-axis projections
+can visit every dyadic axis indefinitely while carrying the Bloch
+vector through alternating nonzero stage endpoints. The finite-duration
+version still fails to converge. Summable implementation perturbations
+have another boundary: they preserve convergence into $M^K$, but can
+change the retained content inside that algebra unless the common
+expectation is separately conserved
+(Corollary~\ref{cor:noiseperturb}). A persistent algebra is not a
+guarantee that every old record survives unchanged.
+
+There is also an exact feedback lift on the source algebra, including
+type III. If $H\subseteq G$, the two semigroups built from $Q_G$ and
+$Q_H$, with feedback rate proportional to a bounded calibration
+signal's squared norm, commute and give a nontrivial normal UCP source
+map (Proposition~\ref{prop:compactlift}). This retains the source-datum
+format, not automatically its chosen hull, translations or standardness
+(Theorem~\ref{thm:preserve}). The compact coupling and calibration-to-rate
+law are supplied physical controls. Appendices~\ref{sec:feedback},
+\ref{sec:preservation} and \ref{app:feedback_background} keep the
+regularity package and exact generator proof. A first-order tangent
+is not assumed to be a positive channel by itself.
+
+\section{Moving a source state is a different return}
+
+For GNS-symmetric semigroups preserving one faithful state, the fixed
+observables of a finite positive-time product are precisely their common
+fixed observables, even without commutation
+(Proposition~\ref{prop:fixedproduct}). Drop symmetry and opposite
+unitary rotations can cancel, restoring more fixed observables in the
+product. A source uniformly mixing to one state instead has only
+scalar fixed observables; a channel commuting with it preserves that
+stationary state. It cannot simultaneously provide a nontrivial fixed
+algebra and move the unique equilibrium through commuting feedback.
+
+A finite diagonal bank supplies a distinct legal mechanism. Write
+$x=M^{-1}\sum_jz_j$ for the mean of $M$ qubits with pointer values
+$z_j=\pm1$. A command $u$ and bath bias $d$ apply
+\[
+ \Lambda_{u,d}=a\,\mathrm{id}+cR_u+rR_d,\qquad
+ R_v(\rho)=\tfrac12(I+vZ)\operatorname{tr}\rho,
+ \quad a+c+r=1.
+\]
+For $a,c,r\ge0$ and $|u|,|d|\le1$, this is a CPTP map, implemented by the declared
+mixture of retention and exchanges with prepared qubits. A clipped
+estimate $\hat x$ drives $u=-h\hat x$, $0<h\le1$, so every epoch
+remains legal even when the model is wrong. The configuration, command
+and estimate are fixed before a step; conditional on them, apply
+$\Lambda_{u,d}^{\otimes M}$ independently to the qubits. The resulting sequence
+need not commute or form an autonomous semigroup.
+
+For $0<a<1$, $c>0$, bounded bath $|d_k|\le D$ and estimation error
+$\|\hat x_k-x_k\|_{L^2}\le\varepsilon_k$, put
+$k_c=ch$ and $q=|a-k_c|<1$. Proposition~\ref{prop:bank_ball} proves
+\[
+ \|x_{k+1}\|_{L^2}\le
+ \sqrt{(q\|x_k\|_{L^2}+k_c\varepsilon_k+rD)^2+M^{-1}}.
+\]
+Persistent error therefore gives an attracting risk ball rather than
+zero-error convergence. No independence between the model error and
+the bank state is assumed. Appendix~\ref{sec:bank} gives the radius,
+legality proof and exact open-loop comparison.
+
+A smaller upper certificate is not a proof of smaller actual loss.
+A biased controller can move an otherwise zero state away from zero
+even while its worst-case radius improves. In the stated drifting-bank
+example, the certified feedback radius is actually worse than the
+open-loop radius, while an exact open-loop moment calculation and
+simulation support lower actual feedback loss. These are different
+evidence types, not competing versions of one theorem.
+
+The preparation charge of commanded qubits, sensor reads and output
+resources must enter separately. A CPTP command does not price itself.
+Appendix~\ref{sec:pricedreturn} gives the conditional thermal
+preparation charge without calling it net heat from a complete cycle.
+This bank changes a source, but has not yet made a source-dependent
+geometry enter another acquisition.
+
+\section{A return must preserve the history on which the next one acts}
+
+A round includes acquisition, retained record, decision, interaction
+and response. Its input keeps old content, preparation purifiers,
+spent ports, clock and geometric data. A new port enlarges that state;
+it does not restore an old port to its blank input.
+
+For ideal round $\Phi_n$ and implemented round $\widetilde\Phi_n$
+on specified admissible metric-state domains, suppose the ideal round
+has continuity modulus $\omega_n$, and the implementation defect is
+at most $\epsilon_n$. Theorem~\ref{thm:retainedcomposition} proves
+the finite recursion
+\[
+ b_{n+1}=\omega_n(b_n)+\epsilon_n.
+\]
+If each $\omega_n$ is nondecreasing, continuous at zero and vanishes
+there, finite-round error vanishes with the input and defects.
+Linear and H\"older budgets are Corollary~\ref{cor:returnbudgets}.
+The latter can require rapidly increasing precision; finite
+composability does not imply economical indefinite use.
+
+The physical domain matters. A state can approach the vacuum in trace
+distance while carrying growing mean energy: population $1/m$ at
+number level $m^2$ does so. Unbounded stress requires an energy-aware
+source bound, not just bounded-task fidelity. Rare-branch conditioning
+also cannot replace a complete-instrument estimate: dividing out a
+small probability can leave orthogonal conditional states.
+Appendix~\ref{sec:retainedreturn} retains both obstructions.
+
+In the complete quantum interface of Q-RAIF C, a fixed controller on
+retained records is a CPTP history map even at posterior decision
+thresholds. Instrument errors then add with identity on old
+references. Its imported receiver-renewal and source-continuation
+results are compiled in Appendix~\ref{quantum:app:quantum_imports},
+including the positive Hamiltonian, both inputs' rms bounds and
+smooth-source form condition. Receiver--bank swaps keep spent cells,
+their old correlations and the untrimmed cursor; another round needs
+an actual later installed program. Finite successive returns are
+available under those conditions, with clock dimension/energy and
+finite banks charged. They do not renew every material degree of
+freedom or supply a quantum JT equation. The semiclassical example
+next uses its own Gibbs cells, not that quantum renewal apparatus.
+
+\section{A record selects protection for content already held}
+
+Take two body qubits with unknown plant sign $s=\pm1$ and occupation
+coupling $A_s=n_1+s n_2$. The odd encoding
+$|0\rangle\mapsto|01\rangle$, $|1\rangle\mapsto|10\rangle$
+is protected at $s=+1$; its even partner, obtained by flipping the
+second qubit, is protected at $s=-1$. In the matching code, $A_s$
+is scalar, so a phase contact $\exp(-i\varphi A_s Z_E)$ cannot
+reveal or dephase the logical qubit. Each code corner supports a
+full logical $M_2$, but using it needs the installed frame and decoder.
+
+Initially hold one logical qubit entangled with an old reference in
+the odd code. It is never re-prepared. Two supplied Gibbs cells
+$E_0,E_1$ have excitation probability $.1$ and retain their
+purifications. A probe $P$ starts in $|+X\rangle$, and record $R$
+is blank. The same plant sign rotates the probe through
+$\exp[-is\arcsin(.8)Z_P/2]$. An actual $Y_P$ acquisition into $R$
+estimates the sign with probability $.9$. Its relation to storage
+is a supplied plant property, not a hidden sign label given to
+the controller.
+
+The program performs an early contact with $E_0$ before diagnosis,
+acquires the record, installs its chosen odd/even encoding, performs
+a late contact with $E_1$ and physically decodes. Fixed comparisons
+use the same primitive slots, probe and ports but always choose odd
+or even. The early contact can damage the old content before the
+frame is learned. Under the uniform unknown-sign prior,
+Proposition~\ref{prop:framevalue} gives mean entanglement infidelity
+\[
+\begin{array}{lccc}
+ &\text{learned}&\text{fixed odd}&\text{fixed even}\\
+\text{completed gate program}&.0527214&.2659733&.2512490 .
+\end{array}
+\]
+These are exact gate-formula values rounded here, with no record
+postselection. Appendix~\ref{sec:retainedreturn} gives every gate
+and the derivation.
+
+Learning beats these two permitted fixed encodings, not all quantum
+recoveries or a reader allowed to inspect spent cells. An uninformative
+diagnostic loses the advantage; reversing its relation to the body
+gives loss $.4645009$. Symmetric diagnostic success must exceed
+$.514303\ldots$ to beat the better fixed encoding in this gate
+budget. A correctly learned static frame can remain useful when
+frozen. The formation claim is the acquired frame's relation to this
+body, not a universal need to keep updating every static task.
+
+\section{The same record changes a source and enters a later reading}
+
+Install the gates on a finite nearest-neighbour cursor. Its positive
+gate-dressed hopping Hamiltonian is bounded between zero and $4J$.
+After decoding, acquire the old probe's $X$ component into the already
+used cell $E_0$:
+\[
+ C_X(P,E_0)=(I-X_P)/2+(I+X_P)X_{E_0}/2.
+\]
+The cell has not been reset or made independent of its purification
+or contact history. After the first $Y$ acquisition the probe retains
+$\langle Y_P\rangle=.8s$, so a subsequent $Z_P$ rotation changes
+its $X$ component to first order. This makes the second acquisition
+sensitive to a later sensor phase. Its zero-order completed-gate
+cell occupation is $1/2$ for both signs: it is sign-blind at that
+order, rather than simply reading out the known diagnostic again.
+
+Couple the supported core to scalar/JT geometry through one mean
+action. Its Hamiltonian contains the cursor and bare cell energy,
+a sensor $\lambda(\Phi-\Phi_0)Z_P$, and positive springs
+\[
+ H_c=H_b+\lambda(\Phi-\Phi_0)Z_P+
+ \frac\chi2[A_s^2(y-d_1)^2+(R+n_{E_0})(y-d_2)^2].
+\]
+$\Phi$ is the geometric field at the support, $y$ its mechanical
+coordinate, $d_1,d_2$ spring centres, and $R,n_{E_0}$ occupied-state
+projections. The first spring responds to the installed body's
+actual occupation coupling; the second responds to the acquired
+record and used cell. A positive offset keeps the core positive on
+the chosen domain. Expectation in the entire purified state supplies
+the force; classical geometry is not independently assigned to each
+record branch.
+
+Let $E_c=\langle H_c\rangle$, mechanical energy $e_m$, support
+potential $U(\Phi)$ and mass
+$M=m_{\rm rest}+U+e_m+E_c$. The same action gives outgoing powers
+$P_\pm$, both JT junctions, support and sensor, with
+\[
+ \dot e_m=-P_+-P_--F_y\dot y,\quad
+ \dot E_c=F_y\dot y+F_\Phi\dot\Phi,\quad
+ \dot M=(U'+F_\Phi)\dot\Phi-P_+-P_-.
+\]
+Here $F_y=\langle\partial_yH_c\rangle$ and
+$F_\Phi=\langle\partial_\Phi H_c\rangle$.
+The second acquisition need not commute with bare cell energy;
+its work is inside this core ledger. Cell energy gain is not added
+again as exported heat. Equation~\ref{eq:retainedward} and
+Appendix~\ref{app:physicalreturn} retain the full model and protocol.
+
+To isolate the acquired record's mechanical use, replace its spring
+coefficient by $\alpha R+n_{E_0}$, $0\le\alpha\le1$. All actual
+runs have the same quantum, mechanical and geometric input and mass
+junction. At $\alpha=0$ the record and its encoding decision remain,
+but its mechanical actuation is removed. This is an intervention on
+the same retained process, not a comparison of different initial
+geometries.
+
+The total second-cell contrast also contains direct mechanical effects.
+The geometric diagnostic propagates the same gate/spring core with
+its actual mechanical history and subtracts a paired propagation
+using the same-input $\alpha=0$ geometric history. It is not an
+extra free source or a control record available to the apparatus.
+Removing sensor coupling makes this geometry-edge diagnostic vanish
+identically even when the total cell contrast remains nonzero.
+
+Proposition~\ref{prop:learned-self-return} proves joint finite
+existence: some positive finite clock/cell/coupling choices retain
+the strict learned-frame task advantage and a nonzero geometry-mediated
+second reading on one completion window. A wholly idle finite input
+packet arrives at fixed hopping energy
+(Lemma~\ref{lem:idlearrival}, Appendix~\ref{app:arrival}).
+Duhamel bounds control the restored gaps and forces. Finite-time
+continuity keeps mass positive and exterior boundaries regular.
+The complete-prefix insertion calculation gives a nonzero $t^{56}$
+response coefficient entirely after the actuating record is acquired;
+analytic scaling and an open arrival/task margin make the actual
+$\alpha=1$ return nonzero at a common finite time. An infinitesimal
+intervention is not substituted for the finite actual run.
+The complete proof, operating tube and perturbative orders remain
+with that proposition.
+
+For the separate stated 101-site, $J=.8$, $T=30$ numerical member,
+the results are:
+\[
+\begin{array}{lccc}
+ &\text{learned}&\text{fixed odd}&\text{fixed even}\\
+\text{full-run mean infidelity}&.05883044&.26585700&.31215165 .
+\end{array}
+\]
+They include the entire cursor, not selected completed trajectories,
+and are not the exact gate-program values above. Initial supported
+mass is ten; initial core energy $1.655$ includes the active body
+spring. The sign-prior-averaged geometry-mediated occupation signal is
+$-4.97594\times10^{-9}$, averaging the two values
+$-3.18616\times10^{-9}$ and $-6.76572\times10^{-9}$.
+The analytic coefficient proves nonzero response, not its sign or
+magnitude at this $T$.
+
+The retained numerical checks use two integrators and tighter
+tolerances; their agreement is floating-point consistency, not an
+interval certificate. Scripts, inputs and outputs in
+\texttt{supplemental/finite\_return/} reproduce the complete
+protocol, paired controls and prefix audit. This is a small existence
+signal in a finite semiclassical scalar/JT mean-action model, not a
+practical gravitational improvement or quantum-material matching.
+The Gibbs cells are consumed, not renewed thermal outlets.
+
+\section{The return forms an installed relation, not a new law}
+
+One history has now done more than improve a description. It diagnoses
+a property of the same body, installs a protection rule for old quantum
+content, actuates the apparatus's own source and enters a later reading
+of the old probe through geometry. The complete initial content,
+purifications, cursor and mass/geometry account stay in place. This
+is the finite-A result's explanatory gain.
+
+The diagnostic/body relation, code menu, primitive gates, scalar/JT
+action, initial support and prepared resources remain inputs. The
+larger formation hypothesis is that episodes select durable operating
+relations, retained records install them, and the resulting source
+changes later episodes. Compact-noise selection and learned protection
+are complementary realizations, not one proof: a convergent algebra
+need not keep learning, while active moving-target feedback need not
+obey passive convergence.
+
+Failure tests are concrete. Break the diagnostic/body relation while
+holding record quality fixed; remove actuation while retaining
+information; exhaust the reference/output bank while leaving an exact
+protected sector. The first two have controls here; the third requires
+a maintained resource protocol rather than a decree that all memory
+must decay. T-DOME III studies continuing calibration, and Brain Anchor
+studies formation and restoration of several bodily access
+channels\cite{TDOMEIII,BrainAnchor}.
+
+Finite A does not settle sustained thermal updating B
+(at fixed exhaust capacity over growing runs)
+or the joint sharp-exhaust/effective-return target C. Matching the
+full spatial quantum source, clock and support stress to the geometric
+model, and renewing all relevant material resources, remain distinct
+physical requirements. Q-RAIF C's finite quantum returns do not close
+them by association. The initial body's formation and a bridge to
+experience also remain questions of the wider theory. What is now
+established is one finite same-history route by which an acquired
+relation partly remakes the conditions of its owner's next access.
+
+\input{references.tex}
+\end{document}

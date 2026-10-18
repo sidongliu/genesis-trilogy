@@ -1,0 +1,180 @@
+{
+  "schur_channel_max_residual": 0.0,
+  "fixed_algebra_dimensions": {
+    "generic_alpha_a_0.9": 4,
+    "aligned_alpha_a_1": 6,
+    "decoupled_second_alpha_a_0": 8
+  },
+  "finite_fock_cutoff": 32,
+  "finite_fock_channel_residual": 2.220446049250313e-16,
+  "finite_fock_added_occupation_residual": 6.938893903907228e-18,
+  "blind_branch_parity_residual": 3.3306690738754696e-16,
+  "blind_branch_working_channel_difference": 0.0,
+  "off_frame_log_contrasts": [
+    0.033792,
+    -0.043008000000000046
+  ],
+  "environment_assisted_parity_recovery": {
+    "cutoff": 32,
+    "tested_residuals": [
+      -1.6,
+      -0.7,
+      0.0,
+      0.7,
+      1.6
+    ],
+    "full_channel_residual": 4.440892098500626e-16,
+    "entangled_reference_residual": 1.1102230246251565e-16,
+    "parity_probability_residual": 2.220446049250313e-16,
+    "field_energy_change": 0.0,
+    "partial_channel_residual": 3.3306690738754696e-16,
+    "partial_total_occupation_residual": 3.3306690738754696e-16,
+    "scope": "Vacuum field; full or specified partial collection; conditional logical Z. Gain-sign blindness survives. Passive acquisition bound is not an unconditional protection bound."
+  },
+  "mixed_mode_preparation_record": {
+    "tested_mean_occupations": [
+      0.2,
+      1.0
+    ],
+    "cutoff": 32,
+    "output_only_channel_residual": 2.220446049250313e-16,
+    "retained_input_parity_recovery_residual": 2.220446049250313e-16,
+    "thermal_factor_truncation_residual": 3.3306690738754696e-16,
+    "scope": "Finite thermal oscillator: output parity alone can damage an uncoupled code; input/output parity difference restores it. Not a continuous KMS detector or reset cost result."
+  },
+  "necessary_acquisition": {
+    "isometry_overlap_residual": 2.220446049250313e-16,
+    "requested_M": 100,
+    "requested_error": 0.01,
+    "failure_allowance": 0.01,
+    "calibration_command_cap": 0.5,
+    "decision_command_lower": 0.8333333333333334,
+    "minimum_gain_separation": 0.053936906230546824,
+    "physical_query_lower_bound": 22198.112347942817,
+    "scope": "code-supported Weyl interaction; classical adaptive settings; independent vacuum queries; passive operating storage discards field without recovery; no free gain label; not a heat/total apparatus bound"
+  },
+  "gram_reconstruction_residual": 9.547918011776346e-15,
+  "nonparallel_noise_example": {
+    "g1": [
+      1.0,
+      0.0
+    ],
+    "g2": [
+      1.0,
+      0.3
+    ],
+    "best_a": 0.9174311926605504,
+    "unavoidable_squared_mismatch": 0.0825688073394496
+  },
+  "finite_pair_selection_pilot": {
+    "N_per_setting": 65536,
+    "pairs": 2,
+    "independent_histories": 10000,
+    "grid_points": 193,
+    "parallel_pair_selection_fraction": 0.9589,
+    "selected_mean_squared_mismatch": 0.005853492675781096,
+    "selected_mean_error_100": 0.05565919442816346,
+    "oracle_grid_variance": 9.765624999880096e-06,
+    "conservative_oracle_variance_allowance": 10.744261316344257,
+    "note": "Pilot performance, not a proof that the conservative uniform variance bound is tight."
+  },
+  "finite_certificate": {
+    "N_per_setting": 1000000,
+    "independent_histories": 20000,
+    "M_ports": 100,
+    "failure_allowance": 0.01,
+    "eta": 0.0034616367652045704,
+    "alpha_error_bound": 0.048191345123317804,
+    "mismatch_bound": 0.06038566577914725,
+    "quantization_step": 0.000244140625,
+    "task_error_bound": 0.06785941948821624,
+    "observed_failure_fraction": 0.0,
+    "observed_mean_error": 0.00015549497735855514,
+    "observed_mean_error_se": 1.5616540353486375e-06,
+    "counter_bits": 40,
+    "trial_counter_bits": 21,
+    "command_grid_points": 1709
+  },
+  "finite_pilot_not_certificate": {
+    "N_per_setting": 4096,
+    "M_ports": 100,
+    "learned_mean_error": 0.032944327112790855,
+    "learned_mean_error_se": 0.00029288585672927547,
+    "frozen_error": 0.16483997698218059,
+    "ideal_donor_error": 0.4306407543570199,
+    "learned_mean_squared_mismatch": 0.0018203193926811224,
+    "frozen_squared_mismatch": 0.010000000000000018,
+    "ideal_donor_squared_mismatch": 0.04938271604938276
+  },
+  "one_reused_field": {
+    "spacing": 3.0,
+    "support_width": 2.0,
+    "covariance_first_lag": -0.008747265737210966,
+    "K_by_pulse_count": {
+      "2": 0.3825054685255781,
+      "3": 0.5610161383143736,
+      "10": 1.7859880548781908,
+      "100": 17.331961834432352
+    },
+    "Fourier_vs_real_space_residuals": [
+      2.0392576516314875e-11,
+      3.078248766996694e-11
+    ],
+    "opposite_sign_two_pulse_K": 0.41749453147442195,
+    "covariance_matrix_min_eigenvalue": 0.17750239443679605,
+    "added_energy_100_coefficient": 45.68521562468691,
+    "note": "Static logical storage, no interleaved noncommuting gates; one initial vacuum, not independent ports or a thermal exhaust."
+  },
+  "compact_pulse": {
+    "support": [
+      2.0,
+      4.0
+    ],
+    "K_target": 0.2,
+    "numerical_base_K_sequence": [
+      0.044827090255877965,
+      0.04482709068258123,
+      0.04482709068482996
+    ],
+    "amplitude": 2.1122470924879084,
+    "moments": [
+      0.45685215624686915,
+      1.370556468740607,
+      4.321540002769855
+    ],
+    "source_table": [
+      {
+        "setting": "frozen",
+        "m2": 0.010000000000000018,
+        "added_energy_one_port": 0.004568521562468699,
+        "invariant_mean_source": 1.0013705324987818
+      },
+      {
+        "setting": "ideal_donor",
+        "m2": 0.04938271604938276,
+        "added_energy_one_port": 0.022560600308487385,
+        "invariant_mean_source": 1.006767595548516
+      },
+      {
+        "setting": "pilot_mean_source",
+        "m2": 0.0018203193926811224,
+        "added_energy_one_port": 0.000831616839604362,
+        "invariant_mean_source": 1.000249484257622
+      },
+      {
+        "setting": "certificate_bound",
+        "m2": 0.0036464286315908753,
+        "added_energy_one_port": 0.0016658787829426118,
+        "invariant_mean_source": 1.0004997604477313
+      }
+    ],
+    "calibration_added_energy": 4874.649055326594,
+    "note": "Numerical quadrature convergence, not a rigorous integration error certificate. Population mean-source invariant is not mean branch invariant."
+  },
+  "symbolic_postpulse_JT_residuals": [
+    "0",
+    "0",
+    "0",
+    "0"
+  ]
+}

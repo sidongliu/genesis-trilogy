@@ -1,0 +1,18 @@
+\begin{proposition}[Finite public correctness after calibration]
+\label{prop:calibrated-public}
+Let $J$ readers each control $m$ fresh mixed-memory ports of the
+same target pointer. They measure the memory $Z$ values, take a
+majority with independent fair tie coins, and multiply their
+decision sign by $\widehat C$. The reference trials are independent
+of the target ports. With $e_m$ from \eqref{eq:mixed-majority},
+\begin{equation}\label{eq:calibrated-public}
+ A_J:=\Pr(\text{all readers agree})=(1-e_m)^J+e_m^J,\qquad
+ \Pr(\text{all agree wrongly})\le\delta_{\rm cal}+e_m^J .
+\end{equation}
+Consequently
+\[
+ \Pr(\text{wrong}\mid\text{all agree})
+ \le\min\{1,(\delta_{\rm cal}+e_m^J)/A_J\}.
+\]
+\end{proposition}
+

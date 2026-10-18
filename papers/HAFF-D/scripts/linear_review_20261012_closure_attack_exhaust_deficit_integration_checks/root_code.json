@@ -1,0 +1,42 @@
+{
+  "scope": "Exact finite algebra and retained-reference diagnostic only",
+  "diagonal_span": [
+    {
+      "m": 4,
+      "quadrilateral_rank": 2,
+      "missing_vertex_directions": 4
+    },
+    {
+      "m": 6,
+      "quadrilateral_rank": 9,
+      "missing_vertex_directions": 6
+    },
+    {
+      "m": 8,
+      "quadrilateral_rank": 20,
+      "missing_vertex_directions": 8
+    }
+  ],
+  "transition_frequencies": [
+    {
+      "m": 4,
+      "distinct_up_to_sign": 12
+    },
+    {
+      "m": 6,
+      "distinct_up_to_sign": 90
+    },
+    {
+      "m": 8,
+      "distinct_up_to_sign": 560
+    }
+  ],
+  "two_cycle_code": {
+    "full_neutral_dimension": 70,
+    "support_dimension": 16,
+    "active_modes": 6,
+    "fixed_mode_probability": 1.0,
+    "old_reference_residual": 6.283435673255384e-17
+  },
+  "assertions_passed": true
+}

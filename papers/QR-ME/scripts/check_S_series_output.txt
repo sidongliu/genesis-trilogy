@@ -1,0 +1,15 @@
+theta=0.4: c2 - theta cot theta = 7.7788e-62; b4/theta^2 = -0.0215152154265; b6/theta^2 = -0.00193371510038; b8/theta^2 = -0.000179443190374
+theta=0.2: c2 - theta cot theta = 0.0; b4/theta^2 = -0.0220510908391; b6/theta^2 = -0.00207111689093; b8/theta^2 = -0.000203468807611
+theta=0.1: c2 - theta cot theta = 7.7788e-62; b4/theta^2 = -0.0221797810996; b6/theta^2 = -0.00210510611051; b8/theta^2 = -0.000209590262377
+theta=0.05: c2 - theta cot theta = 0.0; b4/theta^2 = -0.0222116331538; b6/theta^2 = -0.00211357971283; b8/theta^2 = -0.000211127288883
+theta=0.01: c2 - theta cot theta = 7.7788e-62; b4/theta^2 = -0.0222217989305; b6/theta^2 = -0.00211628924077; b8/theta^2 = -0.000211619689184
+theta=0.001: c2 - theta cot theta = 0.0; b4/theta^2 = -0.0222222179894; b6/theta^2 = -0.00211640098765; b8/theta^2 = -0.000211640006413
+-1/45 = -0.0222222222222
+theta=0: omega(k)=|k| check at k=0.7: 0.7
+-2/945 = -0.0021164021164  -1/4725 = -0.00021164021164
+theta=0.01 k=0.3: exact mu_read^2/theta^2 = 0.9998184466, k cot k + k^2/3 = 0.9998184431
+theta=0.01 k=1.0: exact mu_read^2/theta^2 = 0.9754265097, k cot k + k^2/3 = 0.9754259493
+theta=0.01 k=2.0: exact mu_read^2/theta^2 = 0.4180447699, k cot k + k^2/3 = 0.4180182246
+theta=0.001 k=0.3: exact mu_read^2/theta^2 = 0.9998184432, k cot k + k^2/3 = 0.9998184431
+theta=0.001 k=1.0: exact mu_read^2/theta^2 = 0.9754259549, k cot k + k^2/3 = 0.9754259493
+theta=0.001 k=2.0: exact mu_read^2/theta^2 = 0.4180184901, k cot k + k^2/3 = 0.4180182246

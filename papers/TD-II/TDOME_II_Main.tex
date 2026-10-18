@@ -1,0 +1,209 @@
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array}
+\usepackage{xr-hyper}
+\usepackage[hidelinks]{hyperref}
+\externaldocument[][nocite]{TDOME_II_Appendices}[TDOME_II_Appendices.pdf]
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\tr}{\operatorname{tr}}
+\title{Reference Frames Selected by History:\\
+The Capability and Cost of a Bounded Agent's Self-Frame}
+\author{Sidong Liu, PhD \\
+\small iBioStratix Ltd \\
+\small \texttt{sidongliu@hotmail.com}}
+\date{October 2026}
+\hypersetup{pdftitle={Reference Frames Selected by History: The Capability and Cost of a Bounded Agent's Self-Frame},pdfauthor={Sidong Liu}}
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+How does a memory begin to organize the system that carries it? We study the step in which retained history selects what the system will read next. A finite two-channel task first exhibits the mechanism: training records form a two-bit signed-coordinate code whose one-read risk beats every history-independent direction, even with an exact coefficient supplied to that comparator. A new control allocates the same two retained bits to the same history-selected axis and an unsigned confidence flag. It has identical foreground alignment but no advantage over predicting zero. We characterize the optimal encoder for the fixed four-action decoder, without claiming optimality among all two-bit representations. General capability and information bounds then explain what such access requires. The frame's own records leave omitted directions unidentifiable; explicit drift and calibration models show when outside evidence pays. A finite quantum reference provides a separate physical realization. The subject-formation proposal is that learned relations organize the same system's future access, protection and revision. The models establish components of that proposal, not a statistical distinction from general learning or a derivation of experience.
+\end{abstract}
+
+\section{When memory starts choosing its own evidence}
+\label{sec:intro}
+
+Having a record is not yet knowing where to look. A system can retain many consequences of its past and still fail to identify which present channel matters. If it cannot read all channels at once, the choice of what to read becomes part of how it acts. When that choice is learned, memory begins to organize the system's own access to the world.
+
+This is the step addressed by T-DOME~II. Paper~I asks when records are useful resources; Paper~III asks how a self-model can detect and repair its own loss of reliability. Between them lies a formation question: how can a system's history establish a reference for its next operation, and why would that reference later need revision? We call the retained task--channel relation and the reading foreground it selects a \emph{self-frame}. The term specifies a functional role. It does not place a subjective witness inside an estimator.
+
+The problem is close to bounded rationality, rational inattention and learning with restricted attributes \cite{Simon1955,Sims2003,CesaBianchi2011}. Our emphasis is on the feedback in access itself: history selects a foreground, and that foreground determines which history can arrive next. A useful frame can thereby become a source of its own blind spot.
+
+We begin with a fully specified finite example rather than an information bound. It lets the reader see something form, at a cost that can be counted. We then ask what makes the retained code useful, how much information a frame needs, what it hides, and how it can be revised. A quantum example is treated separately, because changing measurement permissions with a physical reference is not the same construction as choosing a classical subspace.
+
+\section{A task with an unknown direction}
+\label{read:task}
+
+Suppose a system has $D$ channels. On each trial they receive a fresh vector $x_t\sim\mathcal N(0,I_D)$. The consequence it must anticipate is
+\begin{equation}\label{read:task-law}
+y_t=\rho U_t\cdot x_t+\xi_t,\qquad
+\xi_t\sim\mathcal N(0,s^2),\quad |U_t|=1,
+\end{equation}
+with independent input and noise, known signal and noise scales $\rho>0$ and $s\ge0$, and square prediction loss. The blind-spot theorem later considers unknown scales separately. We write $U_t$ for the random direction and $u_t$ for a value of it. The consequence is revealed after the response. Before that revelation the system may make at most $b$ orthonormal linear reads of the fresh input. The projection onto their span is its \emph{foreground} $P_t$.
+
+The task direction is unknown in the system's own coordinates. If $e$ is a world direction and $R_t$ maps the system's channels into those coordinates, then $U_t=R_t^\top e$. Learning $U_t$ is therefore learning a task-relevant relation of the system's own coupling. The records identify that relation, not $R_t$ and $e$ separately. A world change and a body change can have the same effect on it.
+
+Initially $U$ is uniform on the sphere. The task ensemble prefers no channel. The carrier, reading menu, Gaussian inputs, outcome feedback and computation hardware are inputs; they have not been derived from the world-formation models. Within these conditions we ask whether a preferred access can be produced by actual history.
+
+\input{statements/frame.tex}
+
+For the first construction take $D=2$ and a static $U$. Training uses $n$ full probes, each reading both coordinates and the revealed consequence. A separate test phase permits one coordinate read on each fresh input. The supplied codebook is
+\[
+\mathcal C=\{e_1,-e_1,e_2,-e_2\},\qquad
+\mu=\E\max(|U_1|,|U_2|)=\frac{2\sqrt2}{\pi}.
+\]
+A code $w\in\mathcal C$ directs one signed prediction $\widehat y=\rho\mu w\cdot x$. One retained bit chooses the coordinate and one its sign. The codebook and coefficient are fixed apparatus information, not learned bits.
+
+\section{A frame formed by finite observations}
+\label{read:formation}
+
+The revealed products $y_\ell x_\ell/\rho$ have conditional mean $U$. They are observable, unlike $U$ itself. Accumulating a clipped and quantized version therefore provides a finite way to choose which signed coordinate best follows the task.
+
+\input{statements/formation.tex}
+
+This is a finite training construction. Its guarantee comes from Gaussian moments, a clipping-bias bound and a bounded perturbation of the best coordinate action. The proof does not replace the observed products with the unknown direction. The limiting code that would know $U$ has risk $s^2+\rho^2(1-8/\pi^2)$; it is a comparison limit, not the resource granted to the learner.
+
+The learner need not retain a real vector. It accumulates two integers $A_i=\sum_\ell\operatorname{round}(v_{\ell,i}/q)$. At the stated parameters every partial sum has magnitude at most $2^{30}$, so two signed $32$-bit accumulators suffice. A $13$-bit sample counter gives $77$ declared working bits; a separate two-bit output makes $79$ during handoff. Only the output code enters the specified static test.
+
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Stage & Declared resource\\
+\midrule
+Training & $4096$ full probes: $8192$ coordinate reads and $4096$ outcomes\\
+Working registers & $64$ accumulator bits and $13$ counter bits\\
+Handoff & Working registers plus a separate two-bit code\\
+Static test & One read per input; two learned bits retained\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+This ledger is not a two-bit apparatus. Analog acquisition, multiplication, clipping, rounding, temporary processing, control and later clearing of registers require their own implementation. The fixed gain also needs enough finite precision to preserve the strict risk margin; the appendices bound the effect of coefficient error. The original comparison gives the history-independent direction an exact $U$-dependent regression coefficient for free. Thus it isolates the value of selecting the next reading; retained capacity and total cost are not matched.
+
+Two interventions clarify what was formed. A code replayed from an independent task loses its relation to the present $U$. With its stale signed response it has risk $s^2+\rho^2(1+8/\pi^2)$, or $2.810569469$ at $\rho=s=1$; this is different from the generously supplied oracle risk $1.5$. Freezing a code in its \emph{original static task}, however, preserves its value. It is the retained relation, not updating for its own sake, that matters.
+
+The result raises a useful question: is the gain due simply to a small memory choosing a foreground, or to the particular relation that memory keeps? We can compare two actual history-dependent codes without returning to a fixed-direction baseline.
+
+\section{Same axis, different retained information}
+\label{read:code-comparison}
+
+Keep the training observations and the clipped, quantized accumulator. Give rounding an odd tie rule, for example ties to the nearest even integer, and break equal coordinate magnitudes by coordinate index. One code retains the selected axis and sign. A second retains that same axis and a magnitude-based confidence flag, such as whether the selected magnitude exceeds $a=0.85$. Its alphabet has four states but no sign bit. At test time the two systems read the same coordinate on every coupled trial, with neither code retaining further test outcomes.
+
+\input{statements/new_code_comparison.tex}
+
+Why does the unsigned code fail despite selecting the very same evidence? Negating $U$ and every training consequence leaves its axis and confidence unchanged. It therefore cannot tell opposite prediction signs apart. The signed code spends its second bit on exactly that distinction. The new proof in Appendix~\ref{app:code-allocation} also covers nonlinear test responses, so the unsigned failure is not caused by choosing an unnecessarily weak linear decoder.
+
+This symmetry obstruction is not specific to two bits. In the same frozen-test task, any sign-invariant retained history has optimal risk $s^2+\rho^2$, regardless of capacity (Corollary~\ref{cor:even-memory}). What has been lost is the signed relation to the task.
+
+The optimal-encoder expression is a decision-theoretic characterization for the fixed action menu and gain. Its two endpoints are certified bounds, not a confidence interval for the actual optimum. The reproducible diagnostic described in Appendix~\ref{app:code-diagnostic} puts the signed-code risk near $1.1899$ and the fixed-decoder optimum near $1.1896$. Those Monte Carlo and angular-quadrature estimates are not certified endpoints or an optimization over arbitrary two-bit decoders.
+
+For comparison at $\rho=s=1$, predicting zero and the best unsigned-code response both have risk $2$; a history-independent direction with a free exact regression coefficient has risk $1.5$; the signed finite learner has the certified bound $1.414155$. These are different information and resource permissions, not a ranking of equally priced machines.
+
+Computing the posterior mean from a whole history can have costs beyond the finite accumulator construction. We have neither supplied that computation for free to a claimed finite machine nor optimized all possible two-bit codebooks. The example does establish that equal retained capacity and equal foreground alignment do not determine task capability. Capacity here counts available code states, not equal memory entropy or thermodynamic cost. If test outcomes were retained to relearn a sign, the unsigned policy would be a different continuing learner. The comparison still does not separate a self-frame from a general learned parameter: the term describes what the parameter organizes.
+
+\section{What capability requires the frame to retain}
+\label{read:capability}
+
+For any memory $M$ independent of the fresh input, let $m_M=\E[U\mid M]$. If the reading projection $P$ is selected before the input from that memory, the best response is
+\[
+\widehat y=\rho m_M\cdot Px,
+\]
+and its risk is
+\begin{equation}\label{read:capability-law}
+R^*(P,M)=s^2+\rho^2\bigl(1-\E|Pm_M|^2\bigr)
+\ge s^2+\rho^2\bigl(1-\E|PU|^2\bigr).
+\end{equation}
+The unmeasured Gaussian component has zero conditional mean. Conditional expectation supplies the first equality, and Jensen's inequality supplies the bound. Theorem~\ref{thm:capability} gives the corresponding vector-task result and optimal posterior subspace. The signed conditional mean, not alignment alone, governs prediction.
+
+If $P$ has rank $k$ and is independent of the uniform $U$, its average alignment is $k/D$. To improve on the resulting oracle level $s^2+\rho^2(1-k/D)$, a selected foreground must carry information about the coupling. Theorem~\ref{thm:rate} gives the sharp alignment price
+\[
+I(U;P)\ge\Lambda^*_{D,k}(c),\qquad c=\E|PU|^2,
+\]
+where $\Lambda^*_{D,k}$ is the upper Legendre transform of the log moment-generating function of $\mathrm{Beta}(k/2,(D-k)/2)$. This is an application of the Gibbs variational principle, not new mathematics. Its equality construction specifies a joint information law, not an online learning algorithm.
+
+The distinction is important. That equality law is symmetric under $U\mapsto-U$ conditional on $P$, so retaining $P$ alone leaves the predictive mean zero. Proposition~\ref{prop:signed-model} separately bounds the signed information in $M$: $I(U;M)\ge(D/2)\E|Pm_M|^2$ in nats. Corollary~\ref{cor:price} converts the necessary information into bit capacity and outcome-bearing sample lower bounds. None of these information quantities is automatically heat. Thermodynamic prices depend on the physical implementation and are connected to Paper~I separately.
+
+A frame is thus a task-shaped use of memory. Its next cost follows from the evidence it excludes.
+
+\section{The evidence selected by a frame can hide its failure}
+\label{read:blind}
+
+Fix the foreground $P$ and use it repeatedly. The observed pair $(Px,y)$ is Gaussian. Its covariance exposes the projected task and total variance, but not every direction that could explain them. In the following statement $b=\rho Pu$ is a vector coefficient, not the earlier scalar read budget.
+
+\input{statements/blind.tex}
+
+With signal and noise known, in-frame likelihoods do not distinguish background directions on the same fibre. A history-conditioned prior may correlate different fibres with different background directions, so learning $Pu$ can still update the marginal background belief. With signal and noise unknown, the same residual can have a different explanation altogether: noise in the world or misalignment of the system's access. These are different claims, rather than a blanket inability to distinguish every source of error.
+
+In two channels write $u=\cos\theta\,v+\sin\theta\,v_\perp$ for a frame reading along $v$. Its in-frame regression depends on $\cos\theta$ and its residual variance is $s^2+\rho^2\sin^2\theta$. The signs $\theta$ and $-\theta$ are indistinguishable. One outside read gives the odd covariance $\operatorname{Cov}(v_\perp\cdot x,y)=\rho\sin\theta$, breaking that ambiguity. Corollary~\ref{cor:even} gives the exact Fisher information and the quadratic small-mismatch signal for $s>0$. This is the structural bridge to Paper~III's detection problem, not an identification with its separate Gaussian mean example.
+
+The blind spot is relative to the allowed operations. It can be changed by a known reference or an off-frame probe. The physical reason to revise a frame is that its own continued success at selecting records does not guarantee that those records can reveal where its access has gone wrong.
+
+\section{Why a stale frame and a revisable frame differ}
+\label{read:revision}
+
+Let $U_t$ now drift by Brownian motion on $S^{D-1}$ with generator $\sigma\Delta$. A predictor frozen at $\rho U_0$ has risk
+\[
+R_{\rm frozen}(t)=s^2+2\rho^2(1-e^{-(D-1)\sigma t}).
+\]
+It eventually becomes worse than predicting zero, at $t=\ln2/((D-1)\sigma)$. A fixed foreground containing the original direction, but with exact current in-frame regression coefficients, instead has
+\[
+R_{\rm fixed}(t)=s^2+\rho^2(1-b/D)(1-e^{-2D\sigma t}).
+\]
+It loses its advantage without exceeding the fixed-direction oracle level. The two policies fail differently: retaining a large stale response is not the same as retaining an axis while relearning its coefficient. Theorem~\ref{thm:drift} includes initialization error. Directed planar drift has different harmonic factors and can return to alignment (Proposition~\ref{prop:planar-drift}); the Brownian crossing time is not universal.
+
+Revision needs an operation outside the current foreground. One explicit policy spends $b-1$ of its $b$ reads on randomly chosen coordinate probes and the remaining read on the part of its current estimate $g_t$ orthogonal to those probes. Together the orthonormal reads determine $g_t\cdot x_t$. After the consequence arrives, only probed coordinates are updated toward $y_tx_{t,i}$. This policy both responds and collects evidence needed to revise its next foreground.
+
+Proposition~\ref{prop:stationary} computes its exact stationary second moments under a specified nonnegative first-harmonic drift law and fresh Gaussian inputs. A reliability weight on $g_t\cdot x_t$ can reduce the damage from a poorly tracked estimate. For $D=8$, $b=3$, $\rho=1$, $s=0.5$, the stated static protocol has risk about $0.261$, compared with about $0.863$ for the fixed-coordinate learner; the full simulation protocol, uncertainty estimates and losing drift regimes are retained in the appendices. The static limit is
+\[
+R=s^2+\frac{\alpha D(\rho^2+s^2+\rho^2/D)}{2-\alpha}
+\]
+at unit response weight. It approaches $s^2$ as the update rate $\alpha$ tends to zero. Slow drift preserves a strict benefit; arbitrarily fast drift does not.
+
+This continuing policy stores real-valued estimates and assumes noiseless linear reads. It is not the earlier two-bit static machine. Precision, reference information about drift, arithmetic and storage must be charged before identifying either with a physical implementation. The stronger diffusion-rate lower bound remains Conjecture~\ref{conj:rate}; a sign-flip process with the same first harmonic provides a boundary example, not support for a universal drift law.
+
+The rate conjecture just invoked concerns spherical Brownian drift,
+$2\le b<D$ noiseless reads and policies using only their paid history.
+It proposes an unavoidable excess risk proportional to the square root
+of slow diffusion at fixed dimension, noise and read budget. Its full
+dimension and budget dependence, quantifiers and competing
+adaptive-probing explanation are in Conjecture~\ref{conj:rate}.
+
+\section{A physical reference can change what is readable}
+\label{read:quantum}
+
+The classical frame selects a measurement from an allowed menu. A quantum reference can instead change the effective measurements that a symmetry-respecting apparatus can perform. This is a separate finite realization of access through retained structure.
+
+Let $X,Y,Z$ be the Pauli operators. Two target states differ only by the sign of their $X$ polarization. A source-relative reference token carries the matching phase. Measurements must conserve the joint $Z$ charge; the finite passive-lifetime expression below assumes a dephasing rate $\kappa>0$:
+
+\input{statements/phase.tex}
+
+An invariant token ($r=0$) cannot expose that sign; $r>0$ permits a joint phase-sensitive reading. No absolute phase has been created. Source-relative preparation is a resource: covariant operations on a completely symmetric, uninformative input cannot generate the token. Its lifetime here concerns passive storage followed by one use, not indefinite reuse. The bounded-loss inequality of Proposition~\ref{prop:reference-value} gives a more general task bound in terms of asymmetry. Corollary~\ref{cor:record-frame} connects a particular noisy carrier's direct record loss and one-use frame value without identifying them with a classical subspace.
+
+Both implementations make the same functional point: a retained relation changes access. They do so with different physical inputs and resource accounts.
+
+\section{From a reading frame toward a formed subject}
+\label{read:subject}
+
+The finite construction shows memory becoming an operating reference: the system's past affects where it obtains its next evidence. The new two-bit control shows why this cannot be read off from memory size or foreground alignment. The blind-spot theorem then explains why selected access can require new evidence about itself. These are concrete links in the memory--self--introspection route.
+
+The positive subject-formation proposal is broader. Learned relations should organize the same system's future access, protection and revision, across the situations in which it has to continue. Foundation~III supplies a separate learned-protection example for held quantum content. T-DOME~III supplies body-gated maintenance in which a history determines which access is worth restoring. Together they give the proposal operations to test. They do not prove that every persistent system develops a self, distinguish self-frameworks from general learning as a statistical species, or infer experience from a control benefit.
+
+Within Genesis Trilogy, HAFF asks how world structure forms, T-DOME how memory, self-frameworks and self-reflection form, and Q-RAIF how those processes are physically connected. Foundation treats realization, sharing and return; Consciousness treats perspectives, self-description and experience bridges; Imprint treats reading and integration of traces; Brain Anchor studies embodied organization. The present paper supplies a history-selected reading mechanism and its limits. It takes its carrier, menu and task as inputs rather than deriving them from the global quantum state.
+
+The next interfaces have distinct roles. Paper~I supplies thermodynamic accounting, not a premise of the Gaussian learning proof. Paper~III receives the even residual structure and develops calibration and repair under its own conditions. Consciousness~III generalizes the self-shaped unobservable fibre. Imprint and Brain Anchor offer other learned-access mechanisms; they are not several independent demonstrations of experience. The new finite-code result strengthens the explanation of what task information must survive compression. It changes none of those interfaces into a theorem of general subject formation.
+
+All previous proofs, drift tables, protocols and quantum-reference results remain in the appendices, along with the proof of Proposition~\ref{prop:code-allocation}. The remaining research question is how a task-specific learned relation becomes an organization that continues across changing tasks and bodies. The current models identify mechanisms, costs and obstructions on that route.
+
+\input{main_references.tex}
+\end{document}

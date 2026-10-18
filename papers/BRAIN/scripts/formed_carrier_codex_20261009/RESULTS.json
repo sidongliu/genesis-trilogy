@@ -1,0 +1,1061 @@
+{
+  "model": "Fixed signed two-block diagnostic family and four-site effective Lindblad noise; root informed self-check.",
+  "parameters": {
+    "K": 4,
+    "eta": 0.1,
+    "gamma": 2e-05,
+    "amplitude": 3.141592653589793,
+    "horizon": 4096.0,
+    "groups": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "signs": [
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "hardware_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "diagnostic_trial_time": 1.0,
+    "initial_dual_rails": [
+      0,
+      1
+    ],
+    "record_price": 1e-05,
+    "metric_price": 1e-05
+  },
+  "baseline_risk": 0.13970321362093596,
+  "seed_variance": 2.0,
+  "frames": [
+    {
+      "index": 0,
+      "pair": [
+        0,
+        1
+      ],
+      "sign": 1,
+      "circuit": [],
+      "duration": 0,
+      "variance": 2.0,
+      "u": 0.5,
+      "v": 0.5,
+      "migration_choi_halftrace": 1.1102230246251565e-16,
+      "cp_defect": 0.0,
+      "tp_residual": 0.0
+    },
+    {
+      "index": 1,
+      "pair": [
+        0,
+        1
+      ],
+      "sign": -1,
+      "circuit": [
+        [
+          "flip",
+          1
+        ]
+      ],
+      "duration": 1,
+      "variance": 2.0,
+      "u": 0.4999950000499993,
+      "v": 0.49996500124997006,
+      "migration_choi_halftrace": 3.9998700030427606e-05,
+      "cp_defect": 6.079607881887877e-31,
+      "tp_residual": 4.440892098500626e-16
+    },
+    {
+      "index": 2,
+      "pair": [
+        0,
+        2
+      ],
+      "sign": 1,
+      "circuit": [
+        [
+          "swap",
+          1,
+          2
+        ]
+      ],
+      "duration": 1,
+      "variance": 2.0,
+      "u": 0.4999900003999862,
+      "v": 0.49996000159995746,
+      "migration_choi_halftrace": 5.122900707285685e-05,
+      "cp_defect": 5.187439356498846e-24,
+      "tp_residual": 2.220446049250313e-16
+    },
+    {
+      "index": 3,
+      "pair": [
+        0,
+        2
+      ],
+      "sign": -1,
+      "circuit": [
+        [
+          "swap",
+          1,
+          2
+        ],
+        [
+          "flip",
+          2
+        ]
+      ],
+      "duration": 2,
+      "variance": 2.0,
+      "u": 0.49998500054998074,
+      "v": 0.4999250056497154,
+      "migration_choi_halftrace": 9.06575135371349e-05,
+      "cp_defect": 5.2330843320125715e-24,
+      "tp_residual": 4.440892098500626e-16
+    },
+    {
+      "index": 4,
+      "pair": [
+        0,
+        3
+      ],
+      "sign": 1,
+      "circuit": [
+        [
+          "swap",
+          1,
+          2
+        ],
+        [
+          "swap",
+          2,
+          3
+        ]
+      ],
+      "duration": 2,
+      "variance": 4.0,
+      "u": 0.4999850006999724,
+      "v": 0.49990001016141494,
+      "migration_choi_halftrace": 0.00011665472635437472,
+      "cp_defect": 1.032720272268482e-52,
+      "tp_residual": 0.0
+    },
+    {
+      "index": 5,
+      "pair": [
+        0,
+        3
+      ],
+      "sign": -1,
+      "circuit": [
+        [
+          "swap",
+          1,
+          2
+        ],
+        [
+          "swap",
+          2,
+          3
+        ],
+        [
+          "flip",
+          3
+        ]
+      ],
+      "duration": 3,
+      "variance": 0.0,
+      "u": 0.4999800008999634,
+      "v": 0.4998650187345622,
+      "migration_choi_halftrace": 0.00015727284080350513,
+      "cp_defect": 2.5849394254805916e-26,
+      "tp_residual": 0.0
+    },
+    {
+      "index": 6,
+      "pair": [
+        1,
+        2
+      ],
+      "sign": 1,
+      "circuit": [
+        [
+          "swap",
+          1,
+          2
+        ],
+        [
+          "swap",
+          0,
+          1
+        ]
+      ],
+      "duration": 2,
+      "variance": 4.0,
+      "u": 0.49998500049998434,
+      "v": 0.49990001016141505,
+      "migration_choi_halftrace": 0.00011579263778437423,
+      "cp_defect": 5.1798609940604154e-21,
+      "tp_residual": 5.551115123125783e-16
+    },
+    {
+      "index": 7,
+      "pair": [
+        1,
+        2
+      ],
+      "sign": -1,
+      "circuit": [
+        [
+          "swap",
+          1,
+          2
+        ],
+        [
+          "swap",
+          0,
+          1
+        ],
+        [
+          "flip",
+          2
+        ]
+      ],
+      "duration": 3,
+      "variance": 0.0,
+      "u": 0.4999800006999774,
+      "v": 0.4998650187345624,
+      "migration_choi_halftrace": 0.00015661274313617975,
+      "cp_defect": 1.949416736503595e-21,
+      "tp_residual": 4.440892098500626e-16
+    },
+    {
+      "index": 8,
+      "pair": [
+        1,
+        3
+      ],
+      "sign": 1,
+      "circuit": [
+        [
+          "swap",
+          1,
+          2
+        ],
+        [
+          "swap",
+          0,
+          1
+        ],
+        [
+          "swap",
+          2,
+          3
+        ]
+      ],
+      "duration": 3,
+      "variance": 2.0,
+      "u": 0.4999800007999706,
+      "v": 0.4998400259213937,
+      "migration_choi_halftrace": 0.00018113312241102786,
+      "cp_defect": 2.888717780813305e-21,
+      "tp_residual": 6.661338147750939e-16
+    },
+    {
+      "index": 9,
+      "pair": [
+        1,
+        3
+      ],
+      "sign": -1,
+      "circuit": [
+        [
+          "swap",
+          1,
+          2
+        ],
+        [
+          "swap",
+          0,
+          1
+        ],
+        [
+          "swap",
+          2,
+          3
+        ],
+        [
+          "flip",
+          3
+        ]
+      ],
+      "duration": 4,
+      "variance": 2.0,
+      "u": 0.4999750010499602,
+      "v": 0.499805038369149,
+      "migration_choi_halftrace": 0.00022091826742706185,
+      "cp_defect": 2.392709188401237e-22,
+      "tp_residual": 6.661338147750939e-16
+    },
+    {
+      "index": 10,
+      "pair": [
+        2,
+        3
+      ],
+      "sign": 1,
+      "circuit": [
+        [
+          "swap",
+          1,
+          2
+        ],
+        [
+          "swap",
+          0,
+          1
+        ],
+        [
+          "swap",
+          2,
+          3
+        ],
+        [
+          "swap",
+          1,
+          2
+        ]
+      ],
+      "duration": 4,
+      "variance": 2.0,
+      "u": 0.49997000139994474,
+      "v": 0.49980004031876535,
+      "migration_choi_halftrace": 0.00023063136660739987,
+      "cp_defect": 2.7181796997060667e-21,
+      "tp_residual": 9.992007221626409e-16
+    },
+    {
+      "index": 11,
+      "pair": [
+        2,
+        3
+      ],
+      "sign": -1,
+      "circuit": [
+        [
+          "swap",
+          1,
+          2
+        ],
+        [
+          "swap",
+          0,
+          1
+        ],
+        [
+          "swap",
+          2,
+          3
+        ],
+        [
+          "swap",
+          1,
+          2
+        ],
+        [
+          "flip",
+          3
+        ]
+      ],
+      "duration": 5,
+      "variance": 2.0,
+      "u": 0.49996500174992714,
+      "v": 0.49976505556541323,
+      "migration_choi_halftrace": 0.00027051992189091505,
+      "cp_defect": 4.809726513794866e-22,
+      "tp_residual": 9.992007221626409e-16
+    }
+  ],
+  "table": [
+    {
+      "records": 8,
+      "reads": 32,
+      "risk": 0.04324321456510549,
+      "se": 0.0002622777101552554,
+      "graph_correct": 0.30615,
+      "selection_counts": [
+        458,
+        8652,
+        141,
+        8632,
+        1,
+        35794,
+        3,
+        5779,
+        101,
+        182,
+        87,
+        170
+      ],
+      "average_gate_count": 2.550216666666667,
+      "metric_charge": 25.16962963706477,
+      "finite_risk_certificate": 0.5019198976218419,
+      "priced_account": 0.04381491086147614
+    },
+    {
+      "records": 16,
+      "reads": 64,
+      "risk": 0.03032550347009899,
+      "se": 0.00023202873430326466,
+      "graph_correct": 0.46745,
+      "selection_counts": [
+        84,
+        6230,
+        8,
+        6381,
+        0,
+        44893,
+        0,
+        2352,
+        10,
+        13,
+        14,
+        15
+      ],
+      "average_gate_count": 2.6824666666666666,
+      "metric_charge": 26.474884819108834,
+      "finite_risk_certificate": 0.5022395905747068,
+      "priced_account": 0.031230252318290082
+    },
+    {
+      "records": 32,
+      "reads": 128,
+      "risk": 0.008508157324566529,
+      "se": 0.00012438327503011497,
+      "graph_correct": 0.8218833333333334,
+      "selection_counts": [
+        16,
+        1487,
+        0,
+        1566,
+        0,
+        55808,
+        0,
+        1122,
+        0,
+        0,
+        1,
+        0
+      ],
+      "average_gate_count": 2.92355,
+      "metric_charge": 28.854281946804793,
+      "finite_risk_certificate": 0.5028783629972071,
+      "priced_account": 0.010076700144034577
+    },
+    {
+      "records": 64,
+      "reads": 256,
+      "risk": 0.00383345097862799,
+      "se": 5.049036705577205e-05,
+      "graph_correct": 0.9708333333333332,
+      "selection_counts": [
+        0,
+        224,
+        0,
+        269,
+        0,
+        59434,
+        0,
+        73,
+        0,
+        0,
+        0,
+        0
+      ],
+      "average_gate_count": 2.98805,
+      "metric_charge": 29.490871430675053,
+      "finite_risk_certificate": 0.2306466181183025,
+      "priced_account": 0.0066883596929347405
+    },
+    {
+      "records": 128,
+      "reads": 512,
+      "risk": 0.005283336628088561,
+      "se": 8.962946724705693e-06,
+      "graph_correct": 0.9992166666666668,
+      "selection_counts": [
+        0,
+        8,
+        0,
+        8,
+        0,
+        59983,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "average_gate_count": 2.9995999999999996,
+      "metric_charge": 29.604865361507635,
+      "finite_risk_certificate": 0.015243733479043495,
+      "priced_account": 0.010699385281703638
+    },
+    {
+      "records": 256,
+      "reads": 1024,
+      "risk": 0.010288098642324772,
+      "se": 0.0,
+      "graph_correct": 0.9999833333333333,
+      "selection_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        60000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "average_gate_count": 3.0,
+      "metric_charge": 29.608813203268074,
+      "finite_risk_certificate": 0.011748037924901226,
+      "priced_account": 0.02082418677435745
+    },
+    {
+      "records": 512,
+      "reads": 2048,
+      "risk": 0.02021580129262751,
+      "se": 0.0,
+      "graph_correct": 1.0,
+      "selection_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        60000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "average_gate_count": 3.0,
+      "metric_charge": 29.608813203268074,
+      "finite_risk_certificate": 0.021666238084303804,
+      "priced_account": 0.04099188942466019
+    }
+  ],
+  "seed_blocks": [
+    {
+      "seed": 63101,
+      "rows": {
+        "8": {
+          "mean": 0.043589310118446946,
+          "second": 0.006044272056512111,
+          "graph_correct": 0.302,
+          "counts": [
+            156,
+            2855,
+            45,
+            2938,
+            0,
+            11873,
+            0,
+            1934,
+            34,
+            73,
+            25,
+            67
+          ],
+          "gate_count": 2.5513,
+          "runs": 20000
+        },
+        "16": {
+          "mean": 0.030383402533318803,
+          "second": 0.004158013686433893,
+          "graph_correct": 0.4681,
+          "counts": [
+            21,
+            2069,
+            3,
+            2147,
+            0,
+            14931,
+            0,
+            809,
+            2,
+            3,
+            6,
+            9
+          ],
+          "gate_count": 2.68365,
+          "runs": 20000
+        },
+        "32": {
+          "mean": 0.009031307849810643,
+          "second": 0.0010745000717845693,
+          "graph_correct": 0.8178,
+          "counts": [
+            7,
+            522,
+            0,
+            570,
+            0,
+            18527,
+            0,
+            374,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 2.91825,
+          "runs": 20000
+        },
+        "64": {
+          "mean": 0.003920222324214988,
+          "second": 0.00018001020169661517,
+          "graph_correct": 0.97125,
+          "counts": [
+            0,
+            74,
+            0,
+            103,
+            0,
+            19798,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 2.98745,
+          "runs": 20000
+        },
+        "128": {
+          "mean": 0.0052878186990937956,
+          "second": 3.338341873816063e-05,
+          "graph_correct": 0.99925,
+          "counts": [
+            0,
+            3,
+            0,
+            3,
+            0,
+            19994,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 2.99955,
+          "runs": 20000
+        },
+        "256": {
+          "mean": 0.010288098642324772,
+          "second": 0.00010584497367420485,
+          "graph_correct": 0.99995,
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 3.0,
+          "runs": 20000
+        },
+        "512": {
+          "mean": 0.02021580129262751,
+          "second": 0.0004086786219030001,
+          "graph_correct": 1.0,
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 3.0,
+          "runs": 20000
+        }
+      }
+    },
+    {
+      "seed": 63102,
+      "rows": {
+        "8": {
+          "mean": 0.042967635551945854,
+          "second": 0.005958307550869725,
+          "graph_correct": 0.305,
+          "counts": [
+            174,
+            2900,
+            43,
+            2824,
+            0,
+            11901,
+            1,
+            1996,
+            35,
+            59,
+            28,
+            39
+          ],
+          "gate_count": 2.5466,
+          "runs": 20000
+        },
+        "16": {
+          "mean": 0.030293078558763398,
+          "second": 0.004145318765025239,
+          "graph_correct": 0.46405,
+          "counts": [
+            30,
+            2104,
+            2,
+            2091,
+            0,
+            14945,
+            0,
+            808,
+            6,
+            5,
+            6,
+            3
+          ],
+          "gate_count": 2.6812,
+          "runs": 20000
+        },
+        "32": {
+          "mean": 0.008339912429797825,
+          "second": 0.00097691300947094,
+          "graph_correct": 0.8247,
+          "counts": [
+            5,
+            499,
+            0,
+            495,
+            0,
+            18628,
+            0,
+            373,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 2.9246,
+          "runs": 20000
+        },
+        "64": {
+          "mean": 0.0037900603060944805,
+          "second": 0.00016147146662220477,
+          "graph_correct": 0.9711,
+          "counts": [
+            0,
+            85,
+            0,
+            73,
+            0,
+            19817,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 2.98785,
+          "runs": 20000
+        },
+        "128": {
+          "mean": 0.0052676491295677395,
+          "second": 3.0459663007904126e-05,
+          "graph_correct": 0.99925,
+          "counts": [
+            0,
+            2,
+            0,
+            1,
+            0,
+            19997,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 2.99975,
+          "runs": 20000
+        },
+        "256": {
+          "mean": 0.010288098642324772,
+          "second": 0.00010584497367420485,
+          "graph_correct": 1.0,
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 3.0,
+          "runs": 20000
+        },
+        "512": {
+          "mean": 0.02021580129262751,
+          "second": 0.0004086786219030001,
+          "graph_correct": 1.0,
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 3.0,
+          "runs": 20000
+        }
+      }
+    },
+    {
+      "seed": 63103,
+      "rows": {
+        "8": {
+          "mean": 0.04317269802492367,
+          "second": 0.005989474714360572,
+          "graph_correct": 0.31145,
+          "counts": [
+            128,
+            2897,
+            53,
+            2870,
+            1,
+            12020,
+            2,
+            1849,
+            32,
+            50,
+            34,
+            64
+          ],
+          "gate_count": 2.55275,
+          "runs": 20000
+        },
+        "16": {
+          "mean": 0.030300029318214773,
+          "second": 0.004146296068313322,
+          "graph_correct": 0.4702,
+          "counts": [
+            33,
+            2057,
+            3,
+            2143,
+            0,
+            15017,
+            0,
+            735,
+            2,
+            5,
+            2,
+            3
+          ],
+          "gate_count": 2.68255,
+          "runs": 20000
+        },
+        "32": {
+          "mean": 0.008153251694091116,
+          "second": 0.000950568981222316,
+          "graph_correct": 0.82315,
+          "counts": [
+            4,
+            466,
+            0,
+            501,
+            0,
+            18653,
+            0,
+            375,
+            0,
+            0,
+            1,
+            0
+          ],
+          "gate_count": 2.9278,
+          "runs": 20000
+        },
+        "64": {
+          "mean": 0.0037900703055744997,
+          "second": 0.00016147426067459838,
+          "graph_correct": 0.97015,
+          "counts": [
+            0,
+            65,
+            0,
+            93,
+            0,
+            19819,
+            0,
+            23,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 2.98885,
+          "runs": 20000
+        },
+        "128": {
+          "mean": 0.005294542055604147,
+          "second": 3.435805054922611e-05,
+          "graph_correct": 0.99915,
+          "counts": [
+            0,
+            3,
+            0,
+            4,
+            0,
+            19992,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 2.9995,
+          "runs": 20000
+        },
+        "256": {
+          "mean": 0.010288098642324772,
+          "second": 0.00010584497367420485,
+          "graph_correct": 1.0,
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 3.0,
+          "runs": 20000
+        },
+        "512": {
+          "mean": 0.02021580129262751,
+          "second": 0.0004086786219030001,
+          "graph_correct": 1.0,
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gate_count": 3.0,
+          "runs": 20000
+        }
+      }
+    }
+  ],
+  "checks": {
+    "max_cp_defect": 5.1798609940604154e-21,
+    "max_tp_residual": 9.992007221626409e-16,
+    "independent_matrix_ode_residual": 1.9116586229538136e-11,
+    "dark_source": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "positive_source": [
+      [
+        4.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.0
+      ]
+    ],
+    "max_robustness_ratio": 0.8887660685322086
+  },
+  "limitations": [
+    "Diagnostic/storage shared parameter map and independence supplied.",
+    "Lindblad bath energy and continuous gate stress not specified.",
+    "Finite sampled histories on one fixed four-site noise arrangement, not universal performance.",
+    "No actual decoder, biological experiment, independent model review or experience certification."
+  ]
+}

@@ -1,30 +1,68 @@
 {
   "title": "Foundation Trilogy",
-  "official_pdf": "Foundation_Trilogy_Complete_Collection.pdf",
-  "intro_page": 3,
-  "metadata": {
-    "title": "Foundation Trilogy",
-    "author": "Sidong Liu",
-    "subject": "World, interface and subject: direction-restoration working edition"
-  },
   "members": [
-    {
-      "id": "F-I",
-      "title": "Foundation I: From Source to Manifestation. Accessible Algebras from a Source, Its Noise and a Readable Seed",
-      "pdf": "../../papers/F-I/Foundation_I_v2.pdf",
-      "sha256": "2c0545578089eee2481d70debe7f9fdc3dbd4c4625a60969d2602c974d43e19a"
+    "F-I",
+    "F-II",
+    "F-III"
+  ],
+  "volumes": {
+    "Main": {
+      "pdf": "Foundation_Trilogy_Complete_Collection_Main.pdf",
+      "front": "frontmatter_Main.pdf",
+      "front_pages": 3,
+      "members": [
+        {
+          "id": "F-I",
+          "pdf": "../../papers/F-I/Foundation_I_v2_Main.pdf",
+          "sha256": "6d97f7458d6adada5630b04a6989b195ecce399698e5e9a0fd00c263eddeab47",
+          "page_start": 4,
+          "pages": 8
+        },
+        {
+          "id": "F-II",
+          "pdf": "../../papers/F-II/Foundation_II_Main.pdf",
+          "sha256": "34695add4251a0554227a71b2bf1a2fc32ae4988e0797359803310061f30da4c",
+          "page_start": 12,
+          "pages": 8
+        },
+        {
+          "id": "F-III",
+          "pdf": "../../papers/F-III/Foundation_III_Main.pdf",
+          "sha256": "137d5f812bf5e7ff5d69599da0b6b8c29b64093871e55bf678da55b913eace96",
+          "page_start": 20,
+          "pages": 8
+        }
+      ],
+      "member_cross_volume_links": 71
     },
-    {
-      "id": "F-II",
-      "title": "Foundation II: Shared Manifestation. Shared Structure, Public Calibration and Different Histories",
-      "pdf": "../../papers/F-II/Foundation_II.pdf",
-      "sha256": "6e588adec7c086ef2ad6b548f8b5747159c80984b147cdd09dc0cbfcfb3d0b16"
-    },
-    {
-      "id": "F-III",
-      "title": "Foundation III: The Perfuming Loop. Held Content, Learned Frames and Physical Return",
-      "pdf": "../../papers/F-III/Foundation_III.pdf",
-      "sha256": "e03dfedd8093db01f12909ec93faa42827f63ec681fd7208a30057d96059c0b7"
+    "Appendices": {
+      "pdf": "Foundation_Trilogy_Complete_Collection_Appendices.pdf",
+      "front": "frontmatter_Appendices.pdf",
+      "front_pages": 3,
+      "members": [
+        {
+          "id": "F-I",
+          "pdf": "../../papers/F-I/Foundation_I_v2_Appendices.pdf",
+          "sha256": "8080f2f8aad667dfbb4c914d88f411468c489126f21658dfc3d8bc14bda221bb",
+          "page_start": 4,
+          "pages": 26
+        },
+        {
+          "id": "F-II",
+          "pdf": "../../papers/F-II/Foundation_II_Appendices.pdf",
+          "sha256": "8e6962262565a34e19108ffb263a79de8b7a500602443a190ba4ef1cede238fa",
+          "page_start": 30,
+          "pages": 20
+        },
+        {
+          "id": "F-III",
+          "pdf": "../../papers/F-III/Foundation_III_Appendices.pdf",
+          "sha256": "07228809f538e31297744da6f6d4dab64b543f825343d96106dcbd6b87b2976e",
+          "page_start": 50,
+          "pages": 28
+        }
+      ],
+      "member_cross_volume_links": 3
     }
-  ]
+  }
 }

@@ -1,0 +1,48 @@
+{
+  "ward_identity": "mass-junction derivative identically zero after beta_minus=beta_plus+kappa*M",
+  "representation": "tensor nearest-neighbour, no imported primary matrices",
+  "integrator": "RK45, primary uses DOP853",
+  "old_reference": "two columns retained",
+  "independent_platform_review": "not performed; informed root self-audit",
+  "runs": [
+    {
+      "delta_Cminus": -0.1,
+      "maximum_difference": 1.122080739435205e-08,
+      "differences": {
+        "pR": 5.933031843596837e-13,
+        "core": 2.848055125070914e-12,
+        "mechanical": 6.084022174945858e-14,
+        "mass": 1.122080739435205e-08,
+        "proper_power": 1.536964999715451e-15,
+        "Phi": 1.5975767375664418e-09,
+        "Cplus": 2.255973186038318e-13,
+        "Cminus": 2.1227464230832993e-13,
+        "Zprobe": 3.211875210240578e-13,
+        "clock": 2.6851854073584036e-12
+      },
+      "maximum_ledger_norm_junction_error": 1.4582697549503365e-10,
+      "record_flow_bound_maximum_violation": 0.0,
+      "final_export": 0.5188081113598186
+    },
+    {
+      "delta_Cminus": 0.1,
+      "maximum_difference": 8.668255446764306e-09,
+      "differences": {
+        "pR": 3.004818616147986e-13,
+        "core": 2.522093645040968e-12,
+        "mechanical": 4.618527782440651e-14,
+        "mass": 8.668255446764306e-09,
+        "proper_power": 1.9810542095655137e-15,
+        "Phi": 1.158487528130081e-09,
+        "Cplus": 1.5543122344752192e-13,
+        "Cminus": 1.2967404927621828e-13,
+        "Zprobe": 2.9228008902038027e-13,
+        "clock": 2.3920865288573623e-12
+      },
+      "maximum_ledger_norm_junction_error": 1.2607747484905119e-10,
+      "record_flow_bound_maximum_violation": 0.0,
+      "final_export": 0.5177638446591099
+    }
+  ],
+  "maximum_source_power_difference": 0.00010350613194137076
+}

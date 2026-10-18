@@ -1,0 +1,26 @@
+== (a)-(b) star graph: contraction bound along random trajectories ==
+60 random star systems (2-5 fermion species): max over trajectories of ln(D/D0) + (2/3) int min a = -1.044e-05 (must be <= 0)
+max speed non-increasing and min non-decreasing on all trajectories: True
+  l=       0: v = [0.8 1.  1.3], u = 1.600000, spread = 8.000e-01
+  l=      10: v = [0.815214 1.012238 1.29991 ], u = 1.143709, spread = 4.847e-01
+  l=     100: v = [0.828563 1.015411 1.291834], u = 1.015766, spread = 4.633e-01
+  l=    1000: v = [0.839658 1.014502 1.277542], u = 0.998006, spread = 4.379e-01
+  l=   10000: v = [0.849893 1.013419 1.260978], u = 1.001797, spread = 4.111e-01
+  l=  100000: v = [0.859706 1.012803 1.244161], u = 1.007157, spread = 3.845e-01
+  l= 1000000: v = [0.869125 1.012557 1.227968], u = 1.010952, spread = 3.588e-01
+
+== (c) a decoupled species keeps its own cone ==
+  g_3 = 0: final v = [0.86248  0.996375 1.3     ], u = 0.947389; species 3 stays at 1.300000 (initial 1.3)
+
+== (d) chain: f1 - s1 - f2 - s2 - f3 (f2 couples to both scalars) ==
+  l=        0: speeds (f1,f2,f3,s1,s2) = [0.7 1.  1.4 1.2 0.9], spread 7.000e-01
+  l=      100: speeds (f1,f2,f3,s1,s2) = [0.758889 0.97235  1.341805 0.831384 1.07638 ], spread 5.829e-01
+  l=    10000: speeds (f1,f2,f3,s1,s2) = [0.794422 0.951112 1.293679 0.852088 1.066585], spread 4.993e-01
+  l=  1000000: speeds (f1,f2,f3,s1,s2) = [0.821423 0.945346 1.248124 0.869723 1.050316], spread 4.267e-01
+  l=100000000: speeds (f1,f2,f3,s1,s2) = [0.842883 0.94618  1.206729 0.884513 1.040544], spread 3.638e-01
+
+== (e) composite read-out speed of a weakly bound pair (non-relativistic estimate) ==
+  m=(1.0,1.0), c=(1.0,0.8): c_comp (B=0) = 0.905539, inside [0.8, 1.0]: True
+  m=(1.0,10.0), c=(1.0,0.9): c_comp (B=0) = 0.909545, inside [0.9, 1.0]: True
+  m=(0.1,2.0), c=(1.2,1.0): c_comp (B=0) = 1.010422, inside [1.0, 1.2]: True
+  (exact lattice check of the composite cone: check_4_qca_cone.py)

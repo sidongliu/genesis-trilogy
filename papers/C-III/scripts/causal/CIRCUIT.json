@@ -1,0 +1,176 @@
+{
+  "representation": "Three pointer body qubits plus fresh pointer meter; matrix/Kraus evaluation of record-compiled policy.",
+  "kraus_residual": 1.1102230246251565e-16,
+  "policy_residual": 3.3306690738754696e-16,
+  "error": 0.16000000000000025,
+  "reads": 1.6333333333333333,
+  "risk": 0.24166666666666692,
+  "outcome_laws": [
+    {
+      "port": "sensor",
+      "state": [
+        -1,
+        1,
+        1
+      ],
+      "outcome": -1,
+      "prob": 0.1
+    },
+    {
+      "port": "sensor",
+      "state": [
+        -1,
+        1,
+        1
+      ],
+      "outcome": 1,
+      "prob": 0.8999999999999999
+    },
+    {
+      "port": "sensor",
+      "state": [
+        1,
+        -1,
+        1
+      ],
+      "outcome": -1,
+      "prob": 0.8999999999999999
+    },
+    {
+      "port": "sensor",
+      "state": [
+        1,
+        -1,
+        1
+      ],
+      "outcome": 1,
+      "prob": 0.1
+    },
+    {
+      "port": "sensor",
+      "state": [
+        1,
+        1,
+        -1
+      ],
+      "outcome": -1,
+      "prob": 0.1
+    },
+    {
+      "port": "sensor",
+      "state": [
+        1,
+        1,
+        -1
+      ],
+      "outcome": 1,
+      "prob": 0.8999999999999999
+    },
+    {
+      "port": "record_frame",
+      "state": [
+        -1,
+        1,
+        1
+      ],
+      "outcome": -1,
+      "prob": 0.1
+    },
+    {
+      "port": "record_frame",
+      "state": [
+        -1,
+        1,
+        1
+      ],
+      "outcome": 1,
+      "prob": 0.8999999999999999
+    },
+    {
+      "port": "record_frame",
+      "state": [
+        1,
+        -1,
+        1
+      ],
+      "outcome": -1,
+      "prob": 0.1
+    },
+    {
+      "port": "record_frame",
+      "state": [
+        1,
+        -1,
+        1
+      ],
+      "outcome": 1,
+      "prob": 0.8999999999999999
+    },
+    {
+      "port": "record_frame",
+      "state": [
+        1,
+        1,
+        -1
+      ],
+      "outcome": -1,
+      "prob": 0.8999999999999999
+    },
+    {
+      "port": "record_frame",
+      "state": [
+        1,
+        1,
+        -1
+      ],
+      "outcome": 1,
+      "prob": 0.1
+    }
+  ],
+  "passive": [
+    {
+      "state": [
+        -1,
+        1,
+        1
+      ],
+      "minus_report": 1.0
+    },
+    {
+      "state": [
+        1,
+        -1,
+        1
+      ],
+      "minus_report": 1.0
+    },
+    {
+      "state": [
+        1,
+        1,
+        -1
+      ],
+      "minus_report": 1.0
+    }
+  ],
+  "pulse_errors": [
+    {
+      "pulse_area_error": -0.0001,
+      "risk": 0.24166668026666654,
+      "error": 0.16000001346666654,
+      "reads": 1.6333333359999997,
+      "rigorous_risk_upper": 0.24232666666666666
+    },
+    {
+      "pulse_area_error": 0.0001,
+      "risk": 0.24166668026666688,
+      "error": 0.16000001346666687,
+      "reads": 1.6333333359999997,
+      "rigorous_risk_upper": 0.24232666666666666
+    }
+  ],
+  "control_charge_units": "Integral operator-norm squared at unit gate duration, hbar=1; not net heat.",
+  "one_gate_charge": 9.869604401089358,
+  "expected_query_plus_repair_charge": 25.989958256201977,
+  "limitations": "Commuting pointer family only; no copying of arbitrary unknown quantum content; reference preparation, independent noise, meter, storage and clock supplied."
+}

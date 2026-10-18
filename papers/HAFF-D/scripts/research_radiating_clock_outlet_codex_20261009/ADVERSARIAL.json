@@ -1,0 +1,55 @@
+{
+  "coordinate_geometry": {
+    "Evv": "Derivative(C(v), v)/(2*L**2)",
+    "K": "(Cv + 2*L**2*acc*b**2 - 4*L**2*acc*b*w + 2*L**2*acc*w**2 + 2*b**2*x - 4*b*w*x + 2*w**2*x)/(2*L**2*b*(-b + w)**2)"
+  },
+  "source_clock_barriers": {
+    "upper": "h*(-R**2 + 2*a*h)/(R**2*a)",
+    "lower": "h*(4*R**2 + a*h)/(8*R**2*a)"
+  },
+  "finite_spin_channel": [
+    {
+      "time": 1,
+      "channel_matrix_residual": 2.4763989927174026e-16
+    },
+    {
+      "time": 100,
+      "channel_matrix_residual": 7.131229846632466e-16
+    },
+    {
+      "time": 191.58529851,
+      "channel_matrix_residual": 8.852114162432663e-16
+    },
+    {
+      "time": 500,
+      "channel_matrix_residual": 4.280123355710305e-15
+    }
+  ],
+  "complete_small_clock_outlet": {
+    "clock_states": 17,
+    "battery_levels": 5,
+    "outlet_bound": 1e-05,
+    "actual_joint_purification_distance": 0.00015224822119908407,
+    "certificate": 0.0002506698887282741,
+    "total_energy_residual": 0.0
+  },
+  "proper_time_runs_and_quantum_probe": [
+    {
+      "q": 0.005,
+      "other_variables_integrator_residual": 2.2389570197844932e-09,
+      "probe_probability": 0.5030929069867971
+    },
+    {
+      "q": 0.01,
+      "other_variables_integrator_residual": 7.64341923087386e-10,
+      "probe_probability": 0.5061741696760121
+    },
+    {
+      "q": 0.02,
+      "other_variables_integrator_residual": 3.1691138602241153e-09,
+      "probe_probability": 0.5123021375589629
+    }
+  ],
+  "finite_lead_walk_vector_bound_256sites_until_gt20": 5.7581478870614087e-98,
+  "scope": "Root-informed self-review, other representations. No independent model audit and no microscopic null-CFT/thermal factory inferred."
+}

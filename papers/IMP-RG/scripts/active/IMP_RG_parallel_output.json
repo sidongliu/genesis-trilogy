@@ -1,0 +1,7 @@
+{
+  "conditional_response_exact_cases": 16,
+  "finite_quantizer_inequality_cases": 3609,
+  "unknown_noise": "centered independent finite second moments; not a Gaussian posterior",
+  "finite_record_certificate": "failure <= 2Q/(n eta^2)+2[step/2+M_Z/(4A)]/(U epsilon); use eta+epsilon in parameter bounds",
+  "scope": "finite acquisition and arithmetic; no physical analog readout factory or autonomous erasure claim"
+}

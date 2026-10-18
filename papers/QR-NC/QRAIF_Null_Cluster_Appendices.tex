@@ -1,0 +1,25 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{QRAIF_Null_Cluster_Main}[QRAIF_Null_Cluster_Main.pdf]
+\title{\textbf{The Null Cluster}\\
+\large A Closed Source Task and the Null-Boundary Programme\\[0.5ex]\large Appendices}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thetable}{S\arabic{table}}
+\let\retainedappendix\appendix
+\renewcommand{\appendix}{\retainedappendix\renewcommand{\thesection}{S\Alph{section}}}
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\hbadness=5000
+\vbadness=5000
+\maketitle
+\section*{Guide to the appendices}
+The \hyperref[read:question]{main paper} develops the argument and points to
+the results below where it uses them. These appendices retain the complete
+derivations, counterexamples, conditions and interpretive background, with
+their stable labels. An S prefix distinguishes their displayed numbers.
+The finite checks supplied in \texttt{scripts/} verify the specified models;
+they do not certify the wider formation targets.
+\input{appendix_body.tex}
+\input{references.tex}
+\end{document}

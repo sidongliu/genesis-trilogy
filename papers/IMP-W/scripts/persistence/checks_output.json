@@ -1,0 +1,274 @@
+{
+  "adaptive_KL": {
+    "cases": 40,
+    "depth": 8,
+    "largest_ratio": 0.5842920418549236,
+    "example": {
+      "increments": [
+        [
+          -3.697785493223493e-32,
+          0.0
+        ],
+        [
+          0.00011506382783440898,
+          0.013845477809894145
+        ],
+        [
+          0.0014127376840642274,
+          0.0250603148359084
+        ],
+        [
+          0.00100240458581284,
+          0.03414433282697995
+        ],
+        [
+          0.0008806737909428865,
+          0.0415023873997479
+        ],
+        [
+          0.0010762689970942809,
+          0.047462411603689955
+        ],
+        [
+          0.0014107540490344882,
+          0.052290031208883016
+        ],
+        [
+          0.0016533861445232841,
+          0.056200403089089385
+        ]
+      ],
+      "potential": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0290775125478503,
+          0.14537751700388848
+        ],
+        [
+          0.02732529524037617,
+          0.2631333057770382
+        ],
+        [
+          0.020550584026014087,
+          0.3585154946832894
+        ],
+        [
+          0.029372645926086963,
+          0.4357750676973529
+        ],
+        [
+          0.0351772645634675,
+          0.4983553218387444
+        ],
+        [
+          0.04113032639166598,
+          0.5490453276932715
+        ],
+        [
+          0.034876562086105505,
+          0.5901042324354384
+        ]
+      ]
+    }
+  },
+  "sign_gauge_max_residual": 0.0,
+  "fixed_command_rates": {
+    "nu=0.05,c=0.6": {
+      "rate": 1.7528978396245581e-06,
+      "iterations": 42,
+      "residual": 4.6360373510647606e-14,
+      "strong_bound": 1.7651607160586073e-06,
+      "leading": 1.7578125e-06
+    },
+    "nu=0.1,c=0.6": {
+      "rate": 2.781588732537031e-05,
+      "iterations": 42,
+      "residual": 3.596393304417921e-14,
+      "strong_bound": 2.8599948875897314e-05,
+      "leading": 2.8125e-05
+    },
+    "nu=0.1,c=0.9": {
+      "rate": 0.00019725762349890122,
+      "iterations": 122,
+      "residual": 8.282045840700987e-14,
+      "strong_bound": 0.00021675750726995874,
+      "leading": 0.0002131578947368422
+    },
+    "nu=0.4,c=0.6": {
+      "rate": 0.0062432260236706455,
+      "iterations": 33,
+      "residual": 9.346577179071168e-14,
+      "strong_bound": 0.009614915145759823,
+      "leading": 0.0072
+    }
+  },
+  "two_record_edge": {
+    "law": [
+      [
+        "800/881",
+        "881/1250"
+      ],
+      [
+        "0",
+        "369/1250"
+      ]
+    ],
+    "Q_exact": "512/881",
+    "full_threshold_factor": 1.1623155505107832,
+    "sign_threshold_factor": 0.8192
+  },
+  "full_exact_tree": [
+    {
+      "depth": 1,
+      "states": 5,
+      "risk": 0.085536,
+      "q": 0.792097757477364
+    },
+    {
+      "depth": 2,
+      "states": 13,
+      "risk": 0.1282885218597077,
+      "q": 0.680609623191376
+    },
+    {
+      "depth": 3,
+      "states": 85,
+      "risk": 0.15481837653356756,
+      "q": 0.6095768290227777
+    }
+  ],
+  "full_population_tree": [
+    {
+      "depth": 1,
+      "risk": 0.08556,
+      "posterior_second_moment": 0.7925296776788041
+    },
+    {
+      "depth": 2,
+      "risk": 0.128512,
+      "posterior_second_moment": 0.681024102881995
+    },
+    {
+      "depth": 3,
+      "risk": 0.154196,
+      "posterior_second_moment": 0.6106074114230601
+    },
+    {
+      "depth": 5,
+      "risk": 0.186048,
+      "posterior_second_moment": 0.5241079254471459
+    },
+    {
+      "depth": 10,
+      "risk": 0.222012,
+      "posterior_second_moment": 0.4324286601198215
+    },
+    {
+      "depth": 20,
+      "risk": 0.241458,
+      "posterior_second_moment": 0.3843389951163931
+    },
+    {
+      "depth": 40,
+      "risk": 0.245842,
+      "posterior_second_moment": 0.37680406999040034
+    }
+  ],
+  "sign_population_tree": [
+    {
+      "depth": 1,
+      "risk": 0.179946,
+      "posterior_second_moment": 0.580818051924794
+    },
+    {
+      "depth": 2,
+      "risk": 0.23551,
+      "posterior_second_moment": 0.39095088372748166
+    },
+    {
+      "depth": 3,
+      "risk": 0.27398,
+      "posterior_second_moment": 0.2799990758667597
+    },
+    {
+      "depth": 5,
+      "risk": 0.331392,
+      "posterior_second_moment": 0.15713546169979192
+    },
+    {
+      "depth": 10,
+      "risk": 0.414476,
+      "posterior_second_moment": 0.04803546292818899
+    },
+    {
+      "depth": 20,
+      "risk": 0.470104,
+      "posterior_second_moment": 0.005987724738943422
+    },
+    {
+      "depth": 40,
+      "risk": 0.493756,
+      "posterior_second_moment": 0.00010908551939729406
+    }
+  ],
+  "new_uniform_risk_bound": 0.3603515625,
+  "fixed_allocation": {
+    "3": {
+      "risk": 0.2952,
+      "reads": 3,
+      "anchor": 1,
+      "relation": 1
+    },
+    "6": {
+      "risk": 0.258336,
+      "reads": 5,
+      "anchor": 3,
+      "relation": 1
+    },
+    "9": {
+      "risk": 0.1869967872,
+      "reads": 9,
+      "anchor": 3,
+      "relation": 3
+    },
+    "12": {
+      "risk": 0.174105298944,
+      "reads": 11,
+      "anchor": 5,
+      "relation": 3
+    },
+    "18": {
+      "risk": 0.13695749883887617,
+      "reads": 17,
+      "anchor": 7,
+      "relation": 5
+    },
+    "24": {
+      "risk": 0.11667378632085029,
+      "reads": 23,
+      "anchor": 5,
+      "relation": 9
+    },
+    "32": {
+      "risk": 0.10618059790692463,
+      "reads": 31,
+      "anchor": 9,
+      "relation": 11
+    }
+  },
+  "nonergodic_imprint": {
+    "q": 0.2,
+    "good_branch_mean": 0.6260869565217393,
+    "bad_branch_mean": 0.0,
+    "sign_error_floor_with_known_good_mean": 0.1
+  },
+  "source_sha256": {
+    "papers/IMP-W/Imprint_World_as_Imprint.tex": "3e184e03ff70b93393ff22b307b1731bfbad966154504234a3bfe0aa3fcdfe24",
+    "papers/IMP-SH/Imprint_Stable_Hulls.tex": "18901024da81e0d7921e428c7cac6cdf1d8cec336015345313767ce9da0ebdf9",
+    "research/autonomous_claude_20261004/agentL_imprint/cand_W/Imprint_World_as_Imprint.tex": "9ca26a02e8867f7d86fc0b3e65b7dcd6dd062b845c18d8910e9d58fca32a85f7",
+    "research/autonomous_claude_20261004/agentL_imprint/cand_SH/Imprint_Stable_Hulls.tex": "e5ebaf34a4c54ad35504ccd11c0e10b56eb5148e205678c331bd121e814518f7"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "pushforward_difference_quotient": [
+    {
+      "time": 0.08,
+      "error": 1.3300668391961001,
+      "error_over_time": 16.62583548995125
+    },
+    {
+      "time": 0.04,
+      "error": 0.6965809641813396,
+      "error_over_time": 17.41452410453349
+    },
+    {
+      "time": 0.02,
+      "error": 0.35394071759337997,
+      "error_over_time": 17.697035879669
+    },
+    {
+      "time": 0.01,
+      "error": 0.1780949628537023,
+      "error_over_time": 17.80949628537023
+    }
+  ],
+  "positive_shift_kernels": [
+    {
+      "epsilon": 0.4,
+      "mass": 0.06252928836558475,
+      "inverse_mass": 15.992505690347599,
+      "C0_C1_C2_errors": [
+        0.7191763241018707,
+        5.723149315926639,
+        53.57084162592315
+      ],
+      "minimum_allowed_shift": 0.5
+    },
+    {
+      "epsilon": 0.2,
+      "mass": 5.403410730889454e-06,
+      "inverse_mass": 185068.29293641172,
+      "C0_C1_C2_errors": [
+        0.40822461540096355,
+        3.1260998629680623,
+        32.6553066074458
+      ],
+      "minimum_allowed_shift": 0.5
+    },
+    {
+      "epsilon": 0.1,
+      "mass": 1.756434104288252e-14,
+      "inverse_mass": 56933533547233.375,
+      "C0_C1_C2_errors": [
+        0.20995238729824156,
+        1.5913257539981043,
+        20.543578569013967
+      ],
+      "minimum_allowed_shift": 0.5
+    },
+    {
+      "epsilon": 0.05,
+      "mass": 1.106099999912137e-31,
+      "inverse_mass": 9.040773890963158e+30,
+      "C0_C1_C2_errors": [
+        0.10566637498172893,
+        0.8003743900831228,
+        11.12480425498629
+      ],
+      "minimum_allowed_shift": 0.5
+    }
+  ],
+  "log_pushforward_residual": 1.4432899320127035e-15,
+  "scope": "Finite C0/C1/C2/sign diagnostics; analytic proof supplies all smooth and operator closures."
+}

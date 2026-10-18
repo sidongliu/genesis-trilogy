@@ -1,0 +1,208 @@
+{
+  "two_chiral": {
+    "three_field_equation_residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "general_differentiable_source_residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "echo_residual_derivatives_checked": true
+  },
+  "rational_inverse": [
+    {
+      "noise": "0",
+      "exact_identity": true,
+      "squared_bound": true
+    },
+    {
+      "noise": "1/100000000",
+      "exact_identity": true,
+      "squared_bound": true
+    },
+    {
+      "noise": "-1/10000000",
+      "exact_identity": true,
+      "squared_bound": true
+    }
+  ],
+  "echo_example": {
+    "source_moments": [
+      0.25,
+      0.75,
+      2.257177875875793
+    ],
+    "source_support": [
+      2.75,
+      3.25
+    ],
+    "kappa": 0.05,
+    "phib": 3.0,
+    "observer_alpha": 0.25,
+    "emit_coordinates": [
+      4.0,
+      6.0,
+      9.0
+    ],
+    "branches": [
+      {
+        "population": 0.9,
+        "coefficients": [
+          1.03375,
+          -0.011250000000000001,
+          0.10157300441441071
+        ],
+        "invariant": 1.0674963662003378,
+        "echoes": [
+          -0.0625,
+          -0.041666666666666664,
+          -0.027777777777777776
+        ],
+        "receive_coordinates": [
+          8.189834058881457,
+          12.565014414988887,
+          19.534708371867566
+        ],
+        "proper_return_delays": [
+          0.9554657001453151,
+          0.9855424653337856,
+          1.0332909634203649
+        ],
+        "inverse_norm": 166.48540891023444,
+        "next_projection_angle": 0.9353856021146667
+      },
+      {
+        "population": 0.5,
+        "coefficients": [
+          1.01875,
+          -0.00625,
+          0.05642944689689483
+        ],
+        "invariant": 1.0374988784568944,
+        "echoes": [
+          -0.0625,
+          -0.041666666666666664,
+          -0.027777777777777776
+        ],
+        "receive_coordinates": [
+          8.103714053434615,
+          12.305377563010508,
+          18.81553329736986
+        ],
+        "proper_return_delays": [
+          0.9413708274444926,
+          0.9577025304678579,
+          0.9832775874316793
+        ],
+        "inverse_norm": 171.5051377221039,
+        "next_projection_angle": 0.6354107246802321
+      }
+    ],
+    "maximum_delay_difference": 0.050013375988685604,
+    "delay_only_input_energy_lower_at_error_point_1": 11.037448381820942,
+    "compensated": [
+      {
+        "population": 0.9,
+        "source_compensation_residual": 4.193867475521529e-14,
+        "naive_coefficient_bias": 5.742900465940897e-06,
+        "measured_coefficient_error": 4.050442934488343e-07,
+        "error_bound": 4.67141712144929e-07,
+        "invariant_error": 3.944179360892974e-08,
+        "invariant_bound": 9.669948332433392e-07
+      },
+      {
+        "population": 0.5,
+        "source_compensation_residual": 6.258188411933929e-14,
+        "naive_coefficient_bias": 5.742900557337797e-06,
+        "measured_coefficient_error": 4.261554011735259e-07,
+        "error_bound": 4.912892903278557e-07,
+        "invariant_error": 4.367256978277112e-08,
+        "invariant_bound": 1.0013907072404112e-06
+      }
+    ],
+    "scope": "Bulk mean-source inverse; wall/clock/probe stress calibration and timing POVM remain supplied."
+  },
+  "delay_bound": {
+    "random_mixed_ancilla_cases": 80,
+    "maximum_violation": 0.0,
+    "examples": [
+      {
+        "energy": 2.7355076321566125,
+        "delay": 1.3518452536886034,
+        "trace_distance": 0.4563786531622268,
+        "bound": 1.0
+      },
+      {
+        "energy": 1.3755189194648778,
+        "delay": 0.09538179114388332,
+        "trace_distance": 0.03686867353490684,
+        "bound": 0.4255575075345314
+      },
+      {
+        "energy": 2.7569005256581054,
+        "delay": 0.7533830580651867,
+        "trace_distance": 0.5764722717507202,
+        "bound": 1.0
+      }
+    ],
+    "sharp_signed_delay_family": [
+      {
+        "error": 0.0,
+        "mean_energy": 1.380050139689301,
+        "helstrom_error": -2.220446049250313e-16,
+        "excited_probability": 0.5920110231896403
+      },
+      {
+        "error": 0.01,
+        "mean_energy": 1.1054236293756827,
+        "helstrom_error": 0.009999999999999898,
+        "excited_probability": 0.4742023170491746
+      },
+      {
+        "error": 0.1,
+        "mean_energy": 0.5520200558757202,
+        "helstrom_error": 0.10000000000000003,
+        "excited_probability": 0.23680440927585605
+      },
+      {
+        "error": 0.3,
+        "mean_energy": 0.11521329409718048,
+        "helstrom_error": 0.3,
+        "excited_probability": 0.04942395798668354
+      },
+      {
+        "error": 0.49,
+        "mean_energy": 0.00027603763446221966,
+        "helstrom_error": 0.49000000000000027,
+        "excited_probability": 0.00011841404722702154
+      }
+    ],
+    "scalar_constant": 0.7246113537767085,
+    "scalar_maximizer": 2.331122370414421,
+    "qualification": "Only a branch-dependent translation of independently initialized probe inputs; a separate readable marker is not covered."
+  },
+  "sources": [
+    {
+      "paper": "HAFF-D",
+      "labels": 91,
+      "cited": 47,
+      "invisible_characters": [],
+      "statistical_watermark": "not tested; no removal guarantee"
+    },
+    {
+      "paper": "QR-B",
+      "labels": 54,
+      "cited": 31,
+      "invisible_characters": [],
+      "statistical_watermark": "not tested; no removal guarantee"
+    }
+  ],
+  "inventory": {
+    "papers": 29,
+    "registered": 29,
+    "unchanged_from_july": []
+  }
+}

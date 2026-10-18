@@ -1,0 +1,236 @@
+{
+  "status": "PASS",
+  "prefix_cases": [
+    {
+      "E": 1,
+      "f": "1/5",
+      "epochs_checked": 21,
+      "joint_projection_residual": "0",
+      "samples": [
+        {
+          "t": 0,
+          "loss": 0.375,
+          "activation": 0.108,
+          "delta": 1.5009881610102604,
+          "health_error": 1.2533333333333334,
+          "convolution_bound": 1.5009881610102604,
+          "wrong_polarization_norm": 1.0
+        },
+        {
+          "t": 1,
+          "loss": 0.29516,
+          "activation": 0.07092096,
+          "delta": 1.0403090765588003,
+          "health_error": 0.9333333333333333,
+          "convolution_bound": 1.6938013449092344,
+          "wrong_polarization_norm": 0.9
+        },
+        {
+          "t": 20,
+          "loss": 0.2570742548290043,
+          "activation": 0.07700154047797544,
+          "delta": 1.5445211329023185e-05,
+          "health_error": 0.0,
+          "convolution_bound": 0.26713561168618805,
+          "wrong_polarization_norm": 0.0003454925901772434
+        }
+      ]
+    },
+    {
+      "E": 1,
+      "f": "1/2",
+      "epochs_checked": 21,
+      "joint_projection_residual": "0",
+      "samples": [
+        {
+          "t": 0,
+          "loss": 0.375,
+          "activation": 0.108,
+          "delta": 1.1938675599072404,
+          "health_error": 1.0,
+          "convolution_bound": 1.1938675599072404,
+          "wrong_polarization_norm": 1.0
+        },
+        {
+          "t": 1,
+          "loss": 0.29516,
+          "activation": 0.0443256,
+          "delta": 0.7300486472558619,
+          "health_error": 0.3333333333333333,
+          "convolution_bound": 1.3480808039165164,
+          "wrong_polarization_norm": 0.9
+        },
+        {
+          "t": 20,
+          "loss": 0.3396831381117563,
+          "activation": 0.03588642944726959,
+          "delta": 0.004756354318881467,
+          "health_error": 0.0,
+          "convolution_bound": 0.19579435769234774,
+          "wrong_polarization_norm": 0.008848204132630232
+        }
+      ]
+    },
+    {
+      "E": 1,
+      "f": "7/10",
+      "epochs_checked": 21,
+      "joint_projection_residual": "0",
+      "samples": [
+        {
+          "t": 0,
+          "loss": 0.375,
+          "activation": 0.108,
+          "delta": 1.0210611037822008,
+          "health_error": 0.84,
+          "convolution_bound": 1.0210611037822008,
+          "wrong_polarization_norm": 1.0
+        },
+        {
+          "t": 1,
+          "loss": 0.29516,
+          "activation": 0.02659536,
+          "delta": 0.6483941781070149,
+          "health_error": 0.06666666666666667,
+          "convolution_bound": 1.1487789934039807,
+          "wrong_polarization_norm": 0.9
+        },
+        {
+          "t": 20,
+          "loss": 0.4093272131935155,
+          "activation": 0.014833480999413971,
+          "delta": 0.026194156554587095,
+          "health_error": 0.0,
+          "convolution_bound": 0.1579207337944591,
+          "wrong_polarization_norm": 0.028647046080306535
+        }
+      ]
+    },
+    {
+      "E": 3,
+      "f": "1/5",
+      "epochs_checked": 21,
+      "joint_projection_residual": "0",
+      "samples": [
+        {
+          "t": 0,
+          "loss": 0.375,
+          "activation": 0.108,
+          "delta": 1.520322858865025,
+          "health_error": 1.3286274509803921,
+          "convolution_bound": 1.520322858865025,
+          "wrong_polarization_norm": 1.0
+        },
+        {
+          "t": 1,
+          "loss": 0.29516,
+          "activation": 0.05892096,
+          "delta": 1.2085481096268174,
+          "health_error": 1.3098039215686275,
+          "convolution_bound": 1.7318030435667577,
+          "wrong_polarization_norm": 0.9
+        },
+        {
+          "t": 20,
+          "loss": 0.2653973977498126,
+          "activation": 0.07308410095060008,
+          "delta": 0.00039233903306457545,
+          "health_error": 4.27731582256389e-05,
+          "convolution_bound": 0.46089165976802593,
+          "wrong_polarization_norm": 0.0021158192698623344
+        }
+      ]
+    },
+    {
+      "E": 3,
+      "f": "1/2",
+      "epochs_checked": 21,
+      "joint_projection_residual": "0",
+      "samples": [
+        {
+          "t": 0,
+          "loss": 0.375,
+          "activation": 0.108,
+          "delta": 1.1725368232795466,
+          "health_error": 1.5,
+          "convolution_bound": 1.1725368232795466,
+          "wrong_polarization_norm": 1.0
+        },
+        {
+          "t": 1,
+          "loss": 0.29516,
+          "activation": 0.0368256,
+          "delta": 0.8361338105852302,
+          "health_error": 1.0,
+          "convolution_bound": 1.4656831409515918,
+          "wrong_polarization_norm": 0.9
+        },
+        {
+          "t": 20,
+          "loss": 0.39803973903032036,
+          "activation": 0.018815044525771613,
+          "delta": 0.026844769084612294,
+          "health_error": 0.0006510416666666666,
+          "convolution_bound": 0.3000731382779163,
+          "wrong_polarization_norm": 0.03605622613268484
+        }
+      ]
+    },
+    {
+      "E": 3,
+      "f": "7/10",
+      "epochs_checked": 21,
+      "joint_projection_residual": "0",
+      "samples": [
+        {
+          "t": 0,
+          "loss": 0.375,
+          "activation": 0.108,
+          "delta": 1.0147875565585642,
+          "health_error": 1.1441379310344828,
+          "convolution_bound": 1.0147875565585642,
+          "wrong_polarization_norm": 1.0
+        },
+        {
+          "t": 1,
+          "loss": 0.29516,
+          "activation": 0.02209536,
+          "delta": 0.7024248005797941,
+          "health_error": 0.7241379310344828,
+          "convolution_bound": 1.2263449388337422,
+          "wrong_polarization_norm": 0.9
+        },
+        {
+          "t": 20,
+          "loss": 0.45828487555703973,
+          "activation": 0.002399049223636419,
+          "delta": 0.06758499795018379,
+          "health_error": 0.00014490589539463945,
+          "convolution_bound": 0.2552672196950304,
+          "wrong_polarization_norm": 0.05746837727369795
+        }
+      ]
+    }
+  ],
+  "transcript_cases": [
+    {
+      "policy": 0,
+      "record_count": 16,
+      "covariant_TV": "0",
+      "untransformed_initial_TV": "4287/10000"
+    },
+    {
+      "policy": 1,
+      "record_count": 256,
+      "covariant_TV": "0",
+      "untransformed_initial_TV": "4287/10000"
+    }
+  ],
+  "trusted_reference_TV": "13959/15625",
+  "finite_twirl_example": {
+    "delta_q": "0",
+    "initial_world_mean_change": "1/50",
+    "initial_loss_change": "1/100"
+  },
+  "scope": "Exact health x world event kernels, 126 epoch cases, correlated old states, exact finite losses and commanded coupling rates; four-reading transcript enumeration. No MC or thermal-renewal derivation."
+}

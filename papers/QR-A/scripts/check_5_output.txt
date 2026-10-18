@@ -1,0 +1,19 @@
+normalisation check max|F(k,0) - t/E| = 4.44e-16
+outer-part convergence (m=1e-3): c0 n=64 -0.018406493180, n=96 -0.018406582614; cs n=64 -0.034519237369, n=96 -0.034519374100
+inner-part convergence (m=1e-3): c0 nrad=300 -0.260533651325, nrad=500 -0.260533651328
+  m=1e-03: c0 = -0.2789402339, cs = -0.2225265332, cs/c0 = 0.79775703
+  m=3e-04: c0 = -0.3391219621, cs = -0.2608717474, cs/c0 = 0.76925642
+  m=1e-04: c0 = -0.3936964173, cs = -0.2957346068, cs/c0 = 0.75117424
+  m=3e-05: c0 = -0.4533541753, cs = -0.3338876060, cs/c0 = 0.73648292
+  m=1e-05: c0 = -0.5077372827, cs = -0.3686832529, cs/c0 = 0.72612996
+fit c0 = A0 ln(1/m) + B0: A0 = -0.04966898 (expected -1/(4 pi^2 v^3) = -0.04947323), B0 = 0.063945
+fit cs = As ln(1/m) + Bs: As = -0.03173239, Bs = -0.003406
+As/A0 = 0.638877   (node read-out speed squared v^2 = 0.640000)
+Bs/B0 = -0.053265   (differs from v^2: finite lattice Lorentz violation)
+finite mismatch in units of the log: (Bs - v^2 B0)/(v^2 A0) = 1.3946
+with the exact log coefficients: B0(m) = 0.062809 0.062191 0.061969 0.061876 0.061844 ; Bs(m) = -0.003807 -0.004031 -0.004109 -0.004141 -0.004151
+limit estimates (smallest m): B0 = 0.06184, Bs = -0.00415, Bs - v^2 B0 = -0.04373, in units of v^2 |A0|: -1.381
+successive slopes c0: -0.0499860 -0.0496758 -0.0495508 -0.0495016
+successive slopes ratio cs/c0: 0.637157 0.638813 0.639531 0.639825
+largest group speed of the lattice band (grid 241^3): 2.2637; node read-out speed v = 0.8
+=> the logarithm that drives the speed flow carries the node read-out speed, not the largest group speed

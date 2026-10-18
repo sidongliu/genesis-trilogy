@@ -1,0 +1,18 @@
+A1_shell_dev_clifford: 1.067893742893049e-14
+A3_charpoly_dev: 4.689359830004499e-15
+A4_generic_symbol_min_relative_shell_split: 1.0388276748556269
+A1_Q_from_HS: [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+A2_lorentz_clifford_dev: 0.0
+A2_gamma0_hermitian: True
+A2_gammai_antihermitian: True
+A8_july_equals_beta_alpha: True
+A4_max_imag_root_hermitian_symbol: 8.494282874665134e-16
+A5_hyperbolic_iff_one_positive_eig_agreement: 3999/3999
+A6_s2_m3_minloss: 1.4995820540279798e-15
+A6_s2_m4_minloss: 2.000000000000002
+A6_s3_m2_minloss: 1.0000000000000013
+A6_s4_m5_minloss: 7.757151741967818e-14
+A6_s4_m6_minloss: 4.000000000000069
+A7_det_form_dev: 7.112898541896545e-14
+A7_psd_cone_equals_future_cone: True
+A9_congruence_of_positive_form_never_indefinite: True

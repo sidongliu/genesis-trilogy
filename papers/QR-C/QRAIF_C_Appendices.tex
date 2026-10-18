@@ -1,0 +1,27 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{QRAIF_C_Main}[QRAIF_C_Main.pdf]
+\title{Representing Control in the World:\\
+Retained History, Physical Sources and Renewal in Q-RAIF\\[0.5ex]\large Appendices}
+\hypersetup{pdftitle={Representing Control in the World: Appendices}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetheorem}{S\arabic{theorem}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\noindent Companion to \href{QRAIF_C_Main.pdf}{Q-RAIF C main paper}. The retained technical argument and all implementation certificates follow. Four unchanged statements are in the main paper; their proofs remain here. Appendix sections, results and equations carry an S prefix, with a stable-label migration table supplied separately. All old references and distinct implementation conditions are retained.
+\setcounter{section}{0}
+\input{main_body.tex}
+\clearpage
+\setcounter{theorem}{21}
+\setcounter{equation}{34}
+\setcounter{figure}{0}
+\setcounter{table}{1}
+\setcounter{footnote}{0}
+\appendix
+\renewcommand{\thesection}{S\Alph{section}}
+\input{supplement_body.tex}
+\input{references.tex}
+\end{document}
+

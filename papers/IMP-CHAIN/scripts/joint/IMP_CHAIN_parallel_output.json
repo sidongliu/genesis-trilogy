@@ -1,0 +1,7 @@
+{
+  "full_event_prefix_cases": 126,
+  "stationary_world_and_commanded_rate_residual": 6.522560269672795e-16,
+  "joint_prefix_projection_residual": 7.771561172376096e-16,
+  "retarded_prefix_coefficient_exact_cases": 12.0,
+  "scope": "same maintained body, actual command not success count; conditional prescribed outgoing source, not complete JT apparatus"
+}

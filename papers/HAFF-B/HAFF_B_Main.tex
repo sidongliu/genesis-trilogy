@@ -1,0 +1,146 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{HAFF_B_Appendices}[HAFF_B_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+A relation can survive a process without being formed by it. What must an interaction do to create persistent parts and make their relations usable? We separate three steps: selecting a stable organization, forming correlations and acquiring operations on protected content. Commuting noise selects direct-sum sectors on a supplied carrier, with a finite-window certificate when decay rates separate. A collective recording port forms a flagged protected Bell branch from a product input; a real link forms a deterministic protected Bell pair. Independent fragments can record a sector label while leaving its quantum content intact, but leakage about that content accumulates. A GHZ example connects these mechanisms to the lifetime of a finite correlation geometry. Perturbations can destroy an exact fixed algebra without abruptly destroying a finite record. The results support a process-based formation proposal in which reproducible operations matter as much as stable states. Complete proofs and protocols accompany the argument.
+\end{abstract}
+
+\section{A relation that survives is not yet a relation that formed}
+\label{sec:intro}
+
+Starting from a global quantum state, a theory of world formation must explain more than why some pattern lasts. A process might simply protect a correlation already present. Even if it creates one, the resulting structure may offer no way to prepare, read or manipulate its content. Persistence, formation and usable organization are different achievements.
+
+HAFF studies this world-side problem within Genesis Trilogy. T-DOME asks how memory forms self-frameworks and self-reflection, and Q-RAIF how their operations connect physically. Foundation studies realization and return; Consciousness studies perspectives and self-description; Imprint and Brain Anchor study readable traces and embodied organization. The present paper asks what an interaction contributes before those later permissions are taken for granted.
+
+We begin with supplied couplings on a carrier, not a spatial partition derived from the global state. The first result selects persistent direct-sum sectors without assuming where they sit. We then introduce site factors for actual formation experiments, ask what records reveal or damage, and return to the lifetime of relations used in a geometric reconstruction. The distinction between inherited and formed structure guides each step. The appendices retain the full proofs, constants and protocols.
+
+\section{What an interaction preserves}
+\label{read:selection}
+
+Let a finite carrier interact through commuting Hermitian operators $A_k$ at rates $\gamma_k>0$. In the appropriate interaction picture, its reduced Markovian evolution is
+\[
+ \mathcal L(\rho)=-\tfrac12\sum_k\gamma_k[A_k,[A_k,\rho]],
+ \qquad \Phi_t=e^{t\mathcal L}.
+\]
+The carrier, its environment split, these couplings and the time parameter are inputs. Their common eigenspaces, however, are determined once they are supplied.
+
+For joint eigenvectors $|x\rangle$, define
+\[
+ D(x,y)=\tfrac12\sum_k\gamma_k(a_k(x)-a_k(y))^2 .
+\]
+The coherence $\rho_{xy}$ acquires the multiplier $e^{-tD(x,y)}$. Eigenvectors with identical coupling signatures therefore form sectors $\mathcal H_a$, and the fixed observable algebra is
+\[
+ \bigoplus_a\mathcal B(\mathcal H_a)=\{A_1,\ldots,A_K\}' .
+\]
+Proposition~\ref{prop:selected} proves the channel and fixed-algebra statements; Corollary~\ref{cor:intrinsic-sectors} identifies its unique minimal central projections. This is the commuting case of established information-preserving structures \cite{Frigerio1978,BlumeKohout2010}. Its role here is that the dynamics selects sectors instead of requiring a second independent grouping.
+
+A sector can hold quantum content. The direct sum does not itself give a tensor product of spatial parts. At any finite time the channel still has full operator range, since every multiplier is nonzero. Exact range alone misses finite resolution, the distinction developed in HAFF-A \cite{Liu2026PaperA}.
+
+For a task lasting $T$, call an algebra $\varepsilon$-stable if every unit-norm observable changes by at most $\varepsilon$ throughout $[0,T]$. For a joint-eigenbasis partition $\pi$, let $\Gamma_{\rm in}$ be the maximum, over its classes, of half the sum of rate-weighted squared spectral widths, and $\Gamma_{\rm out}$ the smallest between-class $D(x,y)$. Theorem~\ref{thm:window} supplies the certificate
+\[
+ T\Gamma_{\rm in}\le\varepsilon<1-e^{-T\Gamma_{\rm out}},
+ \qquad 0<\varepsilon<1 .
+\]
+It selects at most one such partition; no strict algebra extension is stable under its stated gap. Its uniqueness is within the specified block class, not among all rotated descriptions. The full definition, widths and proof are in Appendix~\ref{sec:window}. A failed sufficient certificate need not mean that no useful stable organization exists.
+
+The process has selected what it can protect. We next ask what brought the protected relations into existence.
+
+\section{What history is needed to form a relation?}
+\label{read:formation}
+
+An initially shared logical Bell pair can survive even when two collective-noise components are disconnected. Protecting the pair does not explain its origin. The counterexample in equation~\eqref{eq:disconnected-bell} makes the distinction exact.
+
+A genuine obstruction concerns the complete preparation and interaction process, not just its noise graph. We use mutual information $I(A:B)=S(A)+S(B)-S(AB)$ in nats, where $S(\rho)=-\operatorname{Tr}(\rho\ln\rho)$.
+
+\input{statements/prop_provenance.tex}
+
+The premise includes local memories and control resources. A shared random command, common recording port, communication or selection on a joint event can break it. The short proof in Appendix~\ref{sec:formation} uses product preservation and mutual-information data processing.
+
+Two preparations show what supplies the missing resource. First take two qubits in $|+_X\rangle|+_X\rangle$, with $|+_X\rangle=(|0\rangle+|1\rangle)/\sqrt2$. A three-level memory records the collective magnetization $M=Z_1+Z_2$. Denote its eigenprojections by $P_+,P_0,P_-$ and its cyclic shift by $S_3$. The controlled interaction
+\[
+ U_{\rm rec}=P_+\otimes I+P_0\otimes S_3+P_-\otimes S_3^2
+\]
+takes the product preparation to
+\[
+ \tfrac12|00\rangle|0\rangle+
+ \tfrac1{\sqrt2}|\Psi^+\rangle|1\rangle+
+ \tfrac12|11\rangle|2\rangle,\qquad
+ |\Psi^+\rangle=(|01\rangle+|10\rangle)/\sqrt2 .
+\]
+Flag $1$, with probability $1/2$, certifies a Bell pair in the protected $M=0$ sector. Flags $0,2$ are retained too. Discarding the flag instead gives a separable source with mutual information $\frac12\ln2$. The source--memory pure state, the measured flagged ensemble and the unconditioned source are different outputs. Appendix~\ref{sec:formation} gives the unitary, its finite Hamiltonian realization and all branch accounts; equations~\eqref{eq:formation-pure} and~\eqref{eq:formation-unconditional} display the distinction.
+
+The shared port matters. This recorder is not a pair of independent local readers. It creates the conditional relation by one collective physical interaction.
+
+For a deterministic example, give each pair $12$ and $34$ the logical basis $|0_L\rangle=|01\rangle$, $|1_L\rangle=|10\rangle$. These lie in the zero sectors of $Z_1+Z_2$ and $Z_3+Z_4$. Let $L^x_{ab}=(X_aX_b+Y_aY_b)/2$ and install the real cross-pair link $H_{\rm link}=\hbar J L^x_{12}L^x_{34}$, $J>0$. Starting from the physical product $|01\rangle|01\rangle$, it produces
+\[
+ \cos(Jt)|0_L0_L\rangle-i\sin(Jt)|1_L1_L\rangle .
+\]
+At $t=\pi/(4J)$ this is a logical Bell pair. The noise vanishes along the whole trajectory because the link respects both protected sectors. The derivation and gate resources accompany equation~\eqref{eq:formed-logical-bell}. The noise graph stays disconnected, but the full interaction does not.
+
+These constructions form protected relational content. To use it repeatedly, a reader must also learn or possess the required operations. Foundation~III supplies a different mechanism: actual diagnostic records select an encoder and decoder for old unknown quantum content \cite{PaperFIII}. Its diagnostic must share the plant's coupling relation. Learning that relation, producing the content and protecting it remain separate steps.
+
+\section{What can a record reveal without destroying?}
+\label{read:records}
+
+A recorder can learn which sector the system occupies while leaving quantum information inside that sector alone. For fresh independent fragments initially in states $\omega_k$, take a unitary
+\[
+ U=\sum_x|x\rangle\langle x|\otimes\bigotimes_k V_k(x).
+\]
+If $V_k(x)$ depends only on the sector containing $x$, the fragments depend only on its label. Proposition~\ref{prop:centre} proves that block states are unchanged and, conditional on the label, block observables and fragments are uncorrelated. The complete source--fragment state need not be classical.
+
+Real records may distinguish states within a supposedly protected block. Set
+$c_k(x,y)=\operatorname{Tr}[\omega_k V_k(y)^\dagger V_k(x)]$; independence gives $c(x,y)=\prod_kc_k(x,y)$. The fragment's readable distinction and the coherence it leaves obey the following budget.
+
+\input{statements/thm_leak.tex}
+
+The proof in Appendix~\ref{sec:records} applies visibility--distinguishability duality \cite{Englert1996} to independent fragments. Its direction matters: a mixed port can erase coherence while revealing nothing. For $R$ independent fragments each with within-block trace distance at least $\beta$, retaining coherence $1-\varepsilon$ requires
+\[
+ \beta\le \sqrt{\frac{2\ln[1/(1-\varepsilon)]}{R}} .
+\]
+Corollary~\ref{cor:threshold} gives the sharp scaling exponent for pure fragments: errors $\lambda R^{-\alpha}$ destroy coherence for $\alpha<1/2$, preserve it asymptotically for $\alpha>1/2$, and leave $e^{-\lambda^2/2}$ at equality when no other leakage is present. The proof and equality conditions remain beside that corollary.
+
+The centre and the blocks can thus carry different useful relations. Even one-dimensional sectors can retain classical correlations. Proposition~\ref{prop:sector-mi} gives the exact entropy identity separating within-sector mutual information from the effect of mixing sector labels; the correction can have either sign. A noncommutative surviving block alone does not determine a geometry.
+
+\section{How long can these relations support a geometry?}
+\label{read:geometry}
+
+Now supply three tensor sites, their GHZ state $(|000\rangle+|111\rangle)/\sqrt2$ and one dictionary: positive pair mutual information $I_{ij}$ receives edge length $1/I_{ij}$, and distances are shortest paths. A zero-information edge has infinite length. The factorization and this rule are inputs. Within them, different couplings give testably different geometries.
+
+Proposition~\ref{prop:three} evaluates the exact long-time outputs. Collective $X_1+X_2+X_3$ noise leaves a triangle of side $2/\ln2$; pair-collective $X_1+X_2$ with local $X_3$ leaves one edge and an isolated site; independent local $X_i$ noise leaves no edges. The source and rule are unchanged. The protected states and pair-marginal calculations are in Appendix~\ref{sec:ghz}.
+
+Weak local symmetry breaking turns the triangle into a temporary plateau. Lemma~\ref{lem:plateau} bounds the full trace norm by a decaying between-block term plus a growing within-block term. For the stated rates $\gamma_c=1$ and $(\gamma_1,\gamma_2,\gamma_3)=10^{-4}(1,2,4)$, Proposition~\ref{prop:plateau} certifies all distances within $25\%$ of $2/\ln2$ on $0.716\le t\le3.58$. The entropy bound uses trace distance, half the trace norm. Its certificate, numerical wider-window diagnostics and rate scaling are all retained in that proposition and Table~\ref{tab:plateau}.
+
+A recorder can end this lifetime too. A tiny site-specific asymmetry, repeated over many fragments, progressively destroys the edges supported by that site's coherence. Table~\ref{tab:records} and Corollary~\ref{cor:threshold} connect the finite geometry to the leakage budget. Nearly perfect sector records can coexist with that loss: better copying of a label is not what pays for the extra damage.
+
+\section{When exact algebra changes before finite capability does}
+\label{read:perturbation}
+
+Finite readers do not operate at infinite time. If two Lindblad generators differ in diamond norm by $v$, Proposition~\ref{prop:operational-stability} bounds the total variation between complete adaptive record laws by $\min(1,Tv/2)$ for identical instruments and prescribed total duration $T$. Their optimal bounded-loss risks change continuously under the same permissions.
+
+A transverse qubit makes this concrete. With dephasing $\kappa(Z\rho Z-\rho)$ and Hamiltonian $\hbar\epsilon X$, every $\epsilon\ne0$ reduces the exact fixed algebra to scalars. Yet a readable $Z$ record decays at the slow rate
+\[
+ r=\kappa-\sqrt{\kappa^2-4\epsilon^2}
+   =2\epsilon^2/\kappa+O(\epsilon^4/\kappa^3),
+ \qquad 0<2|\epsilon|<\kappa .
+\]
+The exact trajectory and measurement errors are given by equations~\eqref{eq:transverse-record}--\eqref{eq:transverse-rate}. Lifetime diverges as the perturbation vanishes. The result concerns finite capability with unchanged instruments; changing the permissions discontinuously is another experiment.
+
+\section{From protected relations to operational parts}
+\label{read:formation-target}
+
+We can now state the formation target in terms of what the examples actually produce.
+
+\input{statements/conj_mereology.tex}
+
+A successful component should admit an encoder, decoder and reproducible internal operations with controlled errors. The collective recorder and the real link show how content forms; learned diagnostic use shows how history can select its protection. These mechanisms motivate the conjecture without equating a correlated state with an operational subsystem.
+
+Beyond commuting noise, even a completely positive idempotent need not have an algebra as its range under the original multiplication. Equation~\eqref{eq:cp-range} gives an explicit counterexample; Appendix~\ref{sec:conj} explains why an abstract Choi--Effros product does not supply a physical gate. A general formation theory must account for operational closure, not merely slow eigenmodes.
+
+This is the contribution back to world formation: distinguish a coupling's protected organization, the history that builds relations, and the access that turns them into usable parts. HAFF-A studies their reconstruction; HAFF-E studies actual measurement permissions; T-DOME and Foundation study learned access and maintenance. Their carriers, sources and standards must still match before they describe one continuing apparatus. The next step is to form repeatable operations through the same histories that form and protect the content.
+
+All proofs, formation protocols, leakage bounds, continuity estimates and geometric lifetime tables are in the corresponding labelled results of the companion appendices, with the section and equation links given where they enter above.
+\input{main_references.tex}
+\end{document}

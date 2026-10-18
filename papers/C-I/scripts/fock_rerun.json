@@ -1,0 +1,8 @@
+{
+  "fock_level4": {
+    "gram": "Matrix([[5, 3], [3, 9/2]])",
+    "determinant": "27/2",
+    "extra_even_norm": "27/2"
+  },
+  "scope": "Only exact level-4 check rerun; older spin and continuum quadratures retained, not replayed."
+}

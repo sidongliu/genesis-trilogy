@@ -1,0 +1,68 @@
+{
+  "full_instrument_old_reference_residual": 0.0,
+  "pair_full_permutation": 8,
+  "action_full_permutation": 16,
+  "exact_boundary": {
+    "full": {
+      "risk": {
+        "exact": "2673/31250",
+        "float": 0.085536
+      },
+      "value": {
+        "exact": "15934363/62500000",
+        "float": 0.254949808
+      },
+      "states": 1024
+    },
+    "sign": {
+      "risk": {
+        "exact": "9/50",
+        "float": 0.18
+      },
+      "value": {
+        "exact": "4879/25000",
+        "float": 0.19516
+      },
+      "states": 16
+    }
+  },
+  "one_noisy_anchor_per_leaf": {
+    "full": {
+      "risk": {
+        "exact": "26317/156250",
+        "float": 0.1684288
+      },
+      "value": {
+        "exact": "12434587/62500000",
+        "float": 0.198953392
+      },
+      "states": 1024
+    },
+    "sign": {
+      "risk": {
+        "exact": "61/250",
+        "float": 0.244
+      },
+      "value": {
+        "exact": "95479/625000",
+        "float": 0.1527664
+      },
+      "states": 16
+    }
+  },
+  "edge_second_moment": {
+    "exact": "512/881",
+    "float": 0.5811577752553916
+  },
+  "alpha": {
+    "exact": "143/512",
+    "float": 0.279296875
+  },
+  "all_depth_value_floor": {
+    "exact": "647/12800",
+    "float": 0.050546875
+  },
+  "general_joint_settings": 18,
+  "fresh_port_purity_nats": 0.3680642071684971,
+  "scope": "Same edge reads; sign memory excludes tie coins/raw counts. Exact boundaries are additional input. Noisy anchors use actual fresh ports. No replay of historic grids."
+}

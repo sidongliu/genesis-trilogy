@@ -1,0 +1,55 @@
+{
+  "continuum": [
+    {
+      "dt": 0.02,
+      "time": 80,
+      "A": 1.3,
+      "final_theta": -0.6173771522221211,
+      "final_y": 0.24136983269760393,
+      "final_mechanical_energy": 0.41910862194247617,
+      "spatial_field_excess": 0.5103989492898524,
+      "far_side_x_greater_2": 0.5074445924084718,
+      "energy_residual": 7.571232328529298e-06,
+      "profile_integral": 1.0,
+      "time8_theta": 1.593436095563646,
+      "max_velocity": 0.355985222731078
+    },
+    {
+      "dt": 0.01,
+      "time": 80,
+      "A": 1.3,
+      "final_theta": -0.6173905486726172,
+      "final_y": 0.24137929114120366,
+      "final_mechanical_energy": 0.4191058757153291,
+      "spatial_field_excess": 0.5103960171139638,
+      "far_side_x_greater_2": 0.5074794583800359,
+      "energy_residual": 1.892829292748921e-06,
+      "profile_integral": 1.0000000000000002,
+      "time8_theta": 1.5934364511341044,
+      "max_velocity": 0.3559852200983678
+    },
+    {
+      "dt": 0.005,
+      "time": 80,
+      "A": 1.3,
+      "final_theta": -0.6173938962553704,
+      "final_y": 0.24138165492800354,
+      "final_mechanical_energy": 0.4191051891789557,
+      "spatial_field_excess": 0.5103952840311452,
+      "far_side_x_greater_2": 0.5074972171939852,
+      "energy_residual": 4.7321010077094883e-07,
+      "profile_integral": 1.0,
+      "time8_theta": 1.5934365399730108,
+      "max_velocity": 0.3559852656137582
+    }
+  ],
+  "quantum_covariance": {
+    "positive_H_minimum_eigenvalue": 0.03765731309766831,
+    "symplectic_residual": 1.0436096431476471e-14,
+    "covariance_energy_residual": -1.0880185641326534e-14,
+    "uncertainty_minimum": -4.574750530620542e-15,
+    "evolved_theta_field_covariance": 0.057239810000496424,
+    "reference_assumption": "closed symplectic map; no independent-platform review"
+  },
+  "interpretation": "independent numerical representations by the same informed root; not a continuum channel certificate"
+}

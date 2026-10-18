@@ -1,0 +1,63 @@
+{
+  "rows": [
+    {
+      "seed": 77901,
+      "runs": 20000,
+      "records": 64,
+      "values": {
+        "own": {
+          "risk": 0.003824315021311722,
+          "se": 8.710129625397776e-05
+        },
+        "independent_donor": {
+          "risk": 0.11346871236325415,
+          "se": 0.0004866830167718698
+        },
+        "unpaired_diagnostic": {
+          "risk": 0.13943269525724317,
+          "se": 0.00010464766913043193
+        }
+      }
+    },
+    {
+      "seed": 77902,
+      "runs": 20000,
+      "records": 64,
+      "values": {
+        "own": {
+          "risk": 0.003666758130542438,
+          "se": 8.076894092088032e-05
+        },
+        "independent_donor": {
+          "risk": 0.11369924114350546,
+          "se": 0.0004942406003865005
+        },
+        "unpaired_diagnostic": {
+          "risk": 0.13917889771335873,
+          "se": 0.00010781115223868844
+        }
+      }
+    },
+    {
+      "seed": 77903,
+      "runs": 20000,
+      "records": 64,
+      "values": {
+        "own": {
+          "risk": 0.003947615696848768,
+          "se": 9.174292386912086e-05
+        },
+        "independent_donor": {
+          "risk": 0.11399218720474355,
+          "se": 0.0004899911757067534
+        },
+        "unpaired_diagnostic": {
+          "risk": 0.13942777139888507,
+          "se": 0.00010452912437120154
+        }
+      }
+    }
+  ],
+  "scope": "Same read counts/local primitive family; independent donor and erased-pairing source are diagnostic controls, not equal total apparatus preparation costs.",
+  "exact_two_code_memory_blind_risk": 0.19952587050133616
+}

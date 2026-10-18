@@ -1,0 +1,99 @@
+{
+  "local_potential": {
+    "posterior_pairs_and_controls": 64800,
+    "max_recurrence_residual": 0.0
+  },
+  "pointer": {
+    "quantum_classical_max_residual": 1.1102230246251565e-16,
+    "pointer_lueders_ratios": [
+      0.9999818311058537,
+      0.9981842712961962,
+      0.9553112339998647,
+      0.8300581930476842,
+      0.4538227575433011,
+      0.029804955676589324
+    ]
+  },
+  "raw_history_tree": {
+    "histories": 64,
+    "risk_exact": "2673/31250",
+    "weighted_second_moment": "1393/1024",
+    "root_cross_moment": "1"
+  },
+  "weighted_moments": [
+    {
+      "depth": 1,
+      "normalized_second_moment": 1.3603515625
+    },
+    {
+      "depth": 2,
+      "normalized_second_moment": 1.6703805923461914
+    },
+    {
+      "depth": 3,
+      "normalized_second_moment": 1.9371145525947213
+    },
+    {
+      "depth": 10,
+      "normalized_second_moment": 3.0070299343929547
+    },
+    {
+      "depth": 20,
+      "normalized_second_moment": 3.4530078646407536
+    }
+  ],
+  "branch_mixture": {
+    "good_branch_mean": 0.6260869565217392,
+    "ensemble_mean": 0.6007373217391304,
+    "activation_rate": 0.10388202852173913,
+    "q_over_two_error_floor": 0.0202445
+  },
+  "reference_protocol": {
+    "fixed": [
+      {
+        "n": 0,
+        "q": 0.5,
+        "risk": 0.3
+      },
+      {
+        "n": 2,
+        "q": 0.22,
+        "risk": 0.188
+      },
+      {
+        "n": 4,
+        "q": 0.1824,
+        "risk": 0.17296
+      },
+      {
+        "n": 8,
+        "q": 0.09131152,
+        "risk": 0.136524608
+      },
+      {
+        "n": 16,
+        "q": 0.027705185174096,
+        "risk": 0.1110820740696384
+      },
+      {
+        "n": 32,
+        "q": 0.003397782094727066,
+        "risk": 0.10135911283789083
+      }
+    ],
+    "sequential": [
+      {
+        "delta": 0.05,
+        "mean_reads": 7.552528374841819,
+        "risk": 0.11289950922658946,
+        "cap_without_target": 0.0012920766621799834
+      },
+      {
+        "delta": 0.02,
+        "mean_reads": 9.84956761483789,
+        "risk": 0.10566014287883324,
+        "cap_without_target": 0.008272482091441298
+      }
+    ]
+  }
+}

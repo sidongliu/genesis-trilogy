@@ -1,0 +1,38 @@
+B1_dispersion_dev: 9.519335565039099e-16
+B2_omega2_k2_coeff: cos(theta)*acos(cos(theta))/Abs(sin(theta))
+B2_omega2_k2_coeff_minus_theta_cot: -theta/tan(theta) + cos(theta)*acos(cos(theta))/Abs(sin(theta))
+B2_omega2_k4_coeff: (-20*cos(theta)*Abs(sin(theta))*acos(cos(theta)) - 4*cos(3*theta)*Abs(sin(theta))*acos(cos(theta)) - 3*cos(4*theta) + 3)/(24*(1 - cos(2*theta))**2)
+B2_k4_coeff_sign_on_grid: min -1.8722e-02, max -2.2224e-06
+B2_k4_coeff_small_theta_series: -theta**2/45 + O(theta**4)
+B3_vmax_minus_cos_theta_maxdev: 6.930767071366972e-11
+B4_ordering_holds_on_grid: True
+B4_examples: {'0.10': (0.995004, 0.998331), '0.30': (0.955336, 0.984794), '0.60': (0.825336, 0.936492), '1.00': (0.540302, 0.801307)}
+B5_rest_energy_inertial_mass_identity: True
+B5_mismatch_factors_theta0.3: {'theta/(m* vmax^2) = 2theta/sin2theta': 1.062619318012635, 'theta/(m* * 1^2) = theta/tan theta': 0.9698184431297483}
+B6_support_extent: (-400, 400, 400)
+B6_edge_amplitude_vs_cos^n: (1.1549053280166737e-08, 1.1549053280166745e-08)
+B6_packet_velocity_vs_group_velocity: (0.9180426843350966, 0.9182631030260706)
+B7_mu_read_over_theta_theta0.1: {0.05: 0.99999993, 0.1: 0.99999889, 0.3: 0.99990939, 0.6: 0.99851071, 1.0: 0.98766498}
+B7_mu_read_over_theta_theta0.3: {0.05: 0.99999993, 0.1: 0.99999891, 0.3: 0.99991084, 0.6: 0.99853555, 1.0: 0.98789675}
+C1_support_vectors: [(-1, -1, -1), (-1, -1, 1), (-1, 1, -1), (-1, 1, 1), (1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1)]
+C1_support_is_cube_vertices: True
+C1_sum_A_h_is_identity: True
+C2_dispersion_dev: 0.0
+C3_omega_over_k_range: (0.5767074728270447, 0.5779747139454907, 0.5773502691896258)
+C3_anisotropy_scaling_exponent_median: 2.0029444078382075
+C3_symbol_dev: 1.73108981889821e-05
+C4_max_component_of_group_velocity: (0.5773289920574243, 0.5773502691896258)
+C4_sup_v.u_diag_vs_support_fn_1: 0.7055147505812411
+C4_sup_v.u_axis_vs_support_fn_1/sqrt3: 0.5773167500722209
+C5_gap_closing_points_kappa: [((np.float64(0.0), np.float64(-3.141593), np.float64(-3.141593)), (1, 1)), ((np.float64(-1.570796), np.float64(1.570796), np.float64(-1.570796)), (-1, -1)), ((np.float64(-0.0), np.float64(-0.0), np.float64(3.141593)), (-1, 1)), ((np.float64(3.141593), np.float64(-3.141593), np.float64(0.0)), (1, 1)), ((np.float64(3.141593), np.float64(-3.141593), np.float64(-3.141593)), (-1, 1)), ((np.float64(-1.570796), np.float64(-1.570796), np.float64(-1.570796)), (1, -1)), ((np.float64(1.570796), np.float64(-1.570796), np.float64(1.570796)), (1, -1)), ((np.float64(3.141593), np.float64(0.0), np.float64(-0.0)), (-1, 1)), ((np.float64(1.570796), np.float64(-1.570796), np.float64(-1.570796)), (-1, -1)), ((np.float64(0.0), np.float64(-0.0), np.float64(0.0)), (1, 1)), ((np.float64(0.0), np.float64(-3.141593), np.float64(0.0)), (-1, 1)), ((np.float64(1.570796), np.float64(1.570796), np.float64(-1.570796)), (1, -1)), ((np.float64(-1.570796), np.float64(-1.570796), np.float64(1.570796)), (-1, -1)), ((np.float64(3.141593), np.float64(-0.0), np.float64(3.141593)), (1, 1)), ((np.float64(1.570796), np.float64(1.570796), np.float64(1.570796)), (-1, -1)), ((np.float64(-1.570796), np.float64(1.570796), np.float64(1.570796)), (1, -1))]
+C6_total_prob: 1.0
+C6_prob_outside_support_cube: 2.7385359736776197e-30
+C6_prob_outside_inscribed_round_cone_delta_state: 0.4974560378625768
+C4b_sup_v.u_optimised: {'diag': 0.7071067815169015, 'axis': 0.5773502695927135, 'face_diag': 0.5773502724809687}
+C4b_cube_support_function: {'diag': 1.0, 'axis': 0.5773502691896258, 'face_diag': 0.8164965809277261}
+C4b_max_group_speed_vs_c: (0.7071067815810002, 0.5773502691896258, 1.2247448720748009)
+C3b_omega_minus_(|kap|+kxkykz/|kap|)_over_r^3_max: 0.07337194740664188
+C6b_delta_state_R0_and_outside_round_cone: (0.0, 0.470950867836958)
+C6b_gauss_sigma0.15_R0_and_outside_round_cone: (6.48074069840786, 0.008296723938705676)
+C6b_gauss_sigma0.25_R0_and_outside_round_cone: (3.8729833462074175, 0.023066931916157087)
+C6b_gauss_sigma0.4_R0_and_outside_round_cone: (2.449489742783178, 0.08401207619731177)

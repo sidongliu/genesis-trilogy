@@ -1,0 +1,367 @@
+{
+  "spectrum": {
+    "gamma": 0.15915494309189535,
+    "kernel_integral": 0.15915494309189537,
+    "noise": [
+      {
+        "T1": 0.2,
+        "T2": 0.2,
+        "omega": 0,
+        "Splus": 0.06366197723675814,
+        "Sminus": 0.06366197723675814,
+        "commutator_residual": 0.0,
+        "equal_temperature_residual": 0.0
+      },
+      {
+        "T1": 0.2,
+        "T2": 0.2,
+        "omega": 0.03,
+        "Splus": 0.06855347902880429,
+        "Sminus": 0.059004526211779776,
+        "commutator_residual": 6.938893903907228e-18,
+        "equal_temperature_residual": 1.3877787807814457e-17
+      },
+      {
+        "T1": 0.2,
+        "T2": 0.2,
+        "omega": 0.4,
+        "Splus": 0.14631299364111056,
+        "Sminus": 0.019801310435616414,
+        "commutator_residual": 0.0,
+        "equal_temperature_residual": 0.0
+      },
+      {
+        "T1": 0.2,
+        "T2": 0.2,
+        "omega": 1.7,
+        "Splus": 0.4821508988779147,
+        "Sminus": 9.810245701170542e-05,
+        "commutator_residual": 0.0,
+        "equal_temperature_residual": 0.0
+      },
+      {
+        "T1": 0.2,
+        "T2": 0.7,
+        "omega": 0,
+        "Splus": 0.16161920307597305,
+        "Sminus": 0.16161920307597305,
+        "commutator_residual": 0.0,
+        "equal_temperature_residual": null
+      },
+      {
+        "T1": 0.2,
+        "T2": 0.7,
+        "omega": 0.03,
+        "Splus": 0.16643607038765143,
+        "Sminus": 0.15688711757062695,
+        "commutator_residual": -3.469446951953614e-17,
+        "equal_temperature_residual": null
+      },
+      {
+        "T1": 0.2,
+        "T2": 0.7,
+        "omega": 0.4,
+        "Splus": 0.2322638372841821,
+        "Sminus": 0.10575215407868795,
+        "commutator_residual": 2.7755575615628914e-17,
+        "equal_temperature_residual": null
+      },
+      {
+        "T1": 0.2,
+        "T2": 0.7,
+        "omega": 1.7,
+        "Splus": 0.5009015873323346,
+        "Sminus": 0.01884879091143171,
+        "commutator_residual": -1.1102230246251565e-16,
+        "equal_temperature_residual": null
+      },
+      {
+        "T1": 0.7,
+        "T2": 1.3,
+        "omega": 0,
+        "Splus": 0.330506923673312,
+        "Sminus": 0.330506923673312,
+        "commutator_residual": 0.0,
+        "equal_temperature_residual": null
+      },
+      {
+        "T1": 0.7,
+        "T2": 1.3,
+        "omega": 0.03,
+        "Splus": 0.3352927080040747,
+        "Sminus": 0.3257437551870503,
+        "commutator_residual": -1.1796119636642288e-16,
+        "equal_temperature_residual": null
+      },
+      {
+        "T1": 0.7,
+        "T2": 1.3,
+        "omega": 0.4,
+        "Splus": 0.3957431559409767,
+        "Sminus": 0.26923147273548265,
+        "commutator_residual": -8.326672684688674e-17,
+        "equal_temperature_residual": null
+      },
+      {
+        "T1": 0.7,
+        "T2": 1.3,
+        "omega": 1.7,
+        "Splus": 0.5989464912557395,
+        "Sminus": 0.11689369483483643,
+        "commutator_residual": 1.1102230246251565e-16,
+        "equal_temperature_residual": null
+      }
+    ],
+    "kernel_fourier": [
+      {
+        "omega": 0,
+        "real_kernel": 0.15915494309189535,
+        "formula": 0.15915494309189535
+      },
+      {
+        "omega": 0.5,
+        "real_kernel": 0.15757132494848933,
+        "formula": 0.1575713249484893
+      },
+      {
+        "omega": 2,
+        "real_kernel": 0.13562289623902943,
+        "formula": 0.13562289623902946
+      },
+      {
+        "omega": 5,
+        "real_kernel": 0.058549831524319175,
+        "formula": 0.05854983152431915
+      }
+    ]
+  },
+  "regulator": {
+    "modes": 192,
+    "width": 0.2,
+    "upper_frequency": 14,
+    "positive_smallest_frequency": 0.03432509264185799,
+    "finite_bath_not_continuum_certificate": true
+  },
+  "branches": [
+    {
+      "A": 0.5,
+      "initial_displacement_energy": 0.1375,
+      "max_total_energy_residual": 1.715294573045867e-14,
+      "canonical_force_residual": 8.343274596532059e-14,
+      "ward_residual": 7.36216643204557e-15,
+      "torque_identity_residual": 2.635261800443267e-15,
+      "energy_rows_are_displacement_energy": true,
+      "rows": [
+        {
+          "time": 0.0,
+          "theta": -5.05952619466515e-16,
+          "y": 0.5000000000000002,
+          "mechanical_energy": 0.1375000000000004,
+          "shifted_bath_energy": 1.8375670336463668e-28,
+          "theta_velocity": 0.0,
+          "chi_mean_path": 2.559880531450281e-31
+        },
+        {
+          "time": 2.0,
+          "theta": 0.09421107996097765,
+          "y": 0.44761536673312136,
+          "mechanical_energy": 0.13672432894184913,
+          "shifted_bath_energy": 0.0007756710581520263,
+          "theta_velocity": 0.08880569467352237,
+          "chi_mean_path": 0.008849499130622732
+        },
+        {
+          "time": 8.0,
+          "theta": 0.6128602219172093,
+          "y": 0.11205420487599113,
+          "mechanical_energy": 0.12812528577104346,
+          "shifted_bath_energy": 0.009374714228959576,
+          "theta_velocity": -0.00883107750667158,
+          "chi_mean_path": 0.3308659560673032
+        },
+        {
+          "time": 20.0,
+          "theta": 0.10027001505735804,
+          "y": 0.12726647560086382,
+          "mechanical_energy": 0.11278966426334601,
+          "shifted_bath_energy": 0.02471033573665389,
+          "theta_velocity": 0.10114559401440548,
+          "chi_mean_path": 0.010020426242342626
+        },
+        {
+          "time": 40.0,
+          "theta": 0.06183154137682467,
+          "y": -0.3447345851765692,
+          "mechanical_energy": 0.09228498940295082,
+          "shifted_bath_energy": 0.04521501059704385,
+          "theta_velocity": -0.0011056010552223604,
+          "chi_mean_path": 0.0038182698600326944
+        },
+        {
+          "time": 80.0,
+          "theta": -0.23745962393958897,
+          "y": 0.0928394069276702,
+          "mechanical_energy": 0.06199777445215938,
+          "shifted_bath_energy": 0.07550222554784221,
+          "theta_velocity": -0.00301812767820734,
+          "chi_mean_path": 0.055335175113412724
+        }
+      ],
+      "max_abs_theta": 0.6136240487345334,
+      "final_bath_energy": 0.07550222554784221
+    },
+    {
+      "A": 1.3,
+      "initial_displacement_energy": 0.9295000000000001,
+      "max_total_energy_residual": 1.1590728377086634e-13,
+      "canonical_force_residual": 2.169266572842376e-13,
+      "ward_residual": 4.96044177955568e-14,
+      "torque_identity_residual": 1.7975204658071675e-14,
+      "energy_rows_are_displacement_energy": true,
+      "rows": [
+        {
+          "time": 0.0,
+          "theta": -1.304618763354815e-15,
+          "y": 1.300000000000001,
+          "mechanical_energy": 0.9295000000000031,
+          "shifted_bath_energy": 1.2425816957669761e-27,
+          "theta_velocity": 0.0,
+          "chi_mean_path": 1.7020301176974466e-30
+        },
+        {
+          "time": 2.0,
+          "theta": 0.24494880789854212,
+          "y": 1.1637999535061168,
+          "mechanical_energy": 0.924256463646901,
+          "shifted_bath_energy": 0.005243536353107702,
+          "theta_velocity": 0.23089480615115798,
+          "chi_mean_path": 0.058809480679034444
+        },
+        {
+          "time": 8.0,
+          "theta": 1.5934365769847447,
+          "y": 0.2913409326775768,
+          "mechanical_energy": 0.8661269318122543,
+          "shifted_bath_energy": 0.06337306818776674,
+          "theta_velocity": -0.022960801517346092,
+          "chi_mean_path": 0.9994875066450918
+        },
+        {
+          "time": 20.0,
+          "theta": 0.26070203914913115,
+          "y": 0.3308928365622462,
+          "mechanical_energy": 0.7624581304202199,
+          "shifted_bath_energy": 0.16704186957978018,
+          "theta_velocity": 0.26297854443745433,
+          "chi_mean_path": 0.06643966706814539
+        },
+        {
+          "time": 40.0,
+          "theta": 0.16076200757974438,
+          "y": -0.8963099214590816,
+          "mechanical_energy": 0.6238465283639497,
+          "shifted_bath_energy": 0.30565347163601647,
+          "theta_velocity": -0.0028745627435781368,
+          "chi_mean_path": 0.025622544148222202
+        },
+        {
+          "time": 80.0,
+          "theta": -0.6173950222429319,
+          "y": 0.24138245801194258,
+          "mechanical_energy": 0.419104955296598,
+          "shifted_bath_energy": 0.5103950447034133,
+          "theta_velocity": -0.007847131963339079,
+          "chi_mean_path": 0.33514032667796023
+        }
+      ],
+      "max_abs_theta": 1.5954225267097877,
+      "final_bath_energy": 0.5103950447034133
+    }
+  ],
+  "equilibrium": {
+    "T": 0.7,
+    "covariance_stationarity_residual": 1.1368683772161603e-13,
+    "theta_velocity_variance": 0.07161241626619029,
+    "theta_variance": 7.711851342312135,
+    "isolated_positive_pump_term": 0.011397470035518636,
+    "net_equilibrium_energy_change": 0.0,
+    "full_gibbs_correlations_retained": true
+  },
+  "ode": {
+    "time": 25.0,
+    "residual": 2.2905894141487344e-09,
+    "calls": 2477
+  },
+  "record_observable": {
+    "T": 0.02,
+    "time": 8.0,
+    "rows": [
+      {
+        "record_battery_displacement": 0.5,
+        "theta_mean": 0.6128602219172093,
+        "theta_variance": 0.41768244812740696,
+        "expectation_sin_theta_squared": 0.42664382667320566,
+        "displacement_cost": 0.1375
+      },
+      {
+        "record_battery_displacement": 1.3,
+        "theta_mean": 1.5934365769847447,
+        "theta_variance": 0.41768244812740696,
+        "expectation_sin_theta_squared": 0.7166358189047143,
+        "displacement_cost": 0.9295000000000001
+      }
+    ],
+    "observable_difference": 0.2899919922315086,
+    "not_an_output_transmission_certificate": true,
+    "initial_common_state": "displaced full interacting Gibbs, with all correlations"
+  },
+  "memory": {
+    "rows": [
+      {
+        "time": 0,
+        "discrete_kernel": 0.44893413669871557,
+        "continuum_kernel": 0.44896780531291647,
+        "difference": -3.366861420089906e-05
+      },
+      {
+        "time": 0.1,
+        "discrete_kernel": 0.4217631889602935,
+        "continuum_kernel": 0.4217662210936512,
+        "difference": -3.032133357672162e-06
+      },
+      {
+        "time": 0.3,
+        "discrete_kernel": 0.25582303524273553,
+        "continuum_kernel": 0.2558141443244367,
+        "difference": 8.890918298809503e-06
+      },
+      {
+        "time": 1,
+        "discrete_kernel": 0.0008806830484075678,
+        "continuum_kernel": 0.0008667117567993973,
+        "difference": 1.3971291608170545e-05
+      },
+      {
+        "time": 5,
+        "discrete_kernel": 4.846901892796096e-06,
+        "continuum_kernel": 6.218740036105778e-69,
+        "difference": 4.846901892796096e-06
+      },
+      {
+        "time": 20,
+        "discrete_kernel": -7.524629294068533e-07,
+        "continuum_kernel": 0.0,
+        "difference": -7.524629294068533e-07
+      },
+      {
+        "time": 80,
+        "discrete_kernel": 6.298257499571429e-06,
+        "continuum_kernel": 0.0,
+        "difference": 6.298257499571429e-06
+      }
+    ],
+    "first_moment": 0.03591742442503319,
+    "formula": 0.03591742442503332,
+    "continuum_error_not_certified_by_sampled_times": true
+  }
+}

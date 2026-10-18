@@ -1,0 +1,16 @@
+{
+  "prefix_symbolic_residuals": [
+    "0",
+    "0",
+    "0"
+  ],
+  "prefix_invariant_residual": "0",
+  "retained_state_bound_ratio_maxima": {
+    "force": 0.23107081710127664,
+    "energy": 0.08482857151512599,
+    "hamiltonian": 0.798656410349249
+  },
+  "coupled_ODE_actual_final_error": 0.00019878772295712618,
+  "coupled_ODE_envelope": 0.0007733723075788491,
+  "scope": "Finite symbolic response; finite retained-state inequalities; coupled ODE structure. Not a continuum source, full JT numerical rerun or independent audit."
+}

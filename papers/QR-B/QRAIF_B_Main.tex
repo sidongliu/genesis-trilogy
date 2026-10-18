@@ -1,0 +1,379 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{QRAIF_B_Appendices}[QRAIF_B_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+Why should physical control have any structural relation to propagation?
+Persistence and positive feedback cost alone do not select a Clifford
+algebra. A specified field coupling gives a stronger criterion: with a
+centered field initially independent of the controlled carrier, switching
+work is independent of every unknown carrier state exactly when a linear
+control family squares to a scalar quadratic form. This gives Clifford
+relations. A calibrated use of those same generators for propagation then
+relates measured work to the positive spatial shell. We follow the same
+interaction into an imperfect actuator, its drive occupation, calibration
+and feedback stability. Scheduled fresh independent drives make the
+finite task exact; shared drives can correlate its errors. A separate
+content-preserving inquiry uses coherent correction and a finite thermal
+bank, with all spent outputs retained. These mechanisms price an actual
+interface while preserving the stronger question of how aligned
+couplings, permissions and a sustainable apparatus form.
+\end{abstract}
+
+\section{A control law must have a physical way into the world}
+\label{read:question}
+
+A controller can ask for a correction in an internal model. A physical
+coupling must still execute it. If we want to connect the organization of
+a continuing subsystem with the world through which it propagates, the
+cost and algebra of that coupling should be calculated together. A
+positive penalty attached to a formal command does not establish the
+connection.
+
+Within Genesis Trilogy, HAFF studies world structure and records, T-DOME
+studies the historical formation of self-frameworks and their calibration,
+and Q-RAIF studies the physical interfaces between them. Here the aim is
+to find a testable condition under which control and propagation share
+structure, then determine what an actual finite actuator can maintain.
+The inquiry is broader than designing a cheap gate: its outcome should
+identify which relation has been explained and which still enters as a
+calibration or formation input.
+
+Persistence alone is insufficient. A gradient controller has descent
+$\dot\lambda=-\Gamma G^{-1}\nabla V$ only with an appropriate positive
+metric $G$. It controls the parameter contribution to $\dot V$; state
+drift and dissipation need their own stability argument. Standard
+dissipative and coherent controllers can stabilize without a Clifford
+presentation. Appendix~\ref{sec:algebra} gives the full equation and
+Proposition~\ref{prop:descent}; associativity is a scope condition on
+ordinary composed operators, rather than a prohibition on other models.
+
+We therefore turn to a coupling whose operation and physical response
+are both known. The same coupling will first be used as a calibration
+test, then with a driven input as an actuator. Those are different input
+conditions and must not be silently identified.
+
+\section{The work of one encounter constrains its generators}
+
+Take a free right-moving scalar field with current $j(u)$ and normal-ordered
+stress $T_{uu}=:j^2:$. In units $\hbar=1$,
+$[j(u),j(v)]=i\delta'(u-v)/2$. A real smooth compact switch $g$
+couples a finite carrier through a fixed Hermitian command
+$A(a)=\sum_i a_iA_i$. During the encounter its free Hamiltonian is
+zero or commutes with $A(a)$. The input field is independent of the
+carrier, has finite energy, and is centered:
+$\langle j(u)\rangle=0$.
+
+The exact field shift is
+\[
+ U^\dagger j(u)U=j(u)+\tfrac12 A(a)g'(u).
+\]
+The Magnus expansion may include an additional carrier phase proportional
+to $A(a)^2$, but it commutes with field observables. Independence and
+centering remove the stress cross term for every carrier state $\rho$.
+With the interaction off at both endpoints, switching work is
+\[
+ W_\rho(a)=\kappa_g\operatorname{tr}[\rho A(a)^2],
+ \qquad \kappa_g=\tfrac14\int g'(u)^2du>0.
+\]
+Proposition~\ref{prop:content-independent-work} in
+Appendix~\ref{sec:forms} proves these statements and the equivalence
+\[
+ \begin{split}
+ &W_\rho(a)\ \hbox{independent of every }\rho\hbox{ for every }a\\
+ &\quad\Longleftrightarrow\quad A(a)^2=Q_{\rm ctrl}(a)I
+ \quad\Longleftrightarrow\quad
+ \{A_i,A_j\}=2(Q_{\rm ctrl})_{ij}I .
+ \end{split}
+\]
+The last step is polarization. The resulting form is positive
+semidefinite, and positive definite for an injective command map. It then
+defines the control family's Euclidean Clifford algebra. The physical
+condition is all-state charging under these field inputs, not positivity
+of an average charge or persistence of one state.
+
+For example, $A=a_1Z+a_2I$ has maximally mixed work
+$\kappa_g(a_1^2+a_2^2)$, while its two $Z$ eigenstates cost
+$\kappa_g(a_1\pm a_2)^2$. Its square is not scalar. Correlated inputs
+or a noncentered field restore the cross term and require their own
+account. The criterion also does not promise a useful gate: the centered
+calibration test and a coherent rotating drive are different experiments.
+
+\section{The missing link to propagation is a physical calibration}
+
+Let a supplied propagation carrier have spatial symbol
+$J(p)=\sum_i p_i\alpha_i$ with independent Hermitian coefficients and
+$J(p)^2=Q_{\rm prop}(p)I$. Suppose the actual coupling uses
+\[
+ A(a)=J(Ca)/E_* ,
+\]
+where $C$ is a calibrated map from commands to momenta and $E_*>0$ fixes
+the energy units of the dimensionless control. Then
+\[
+ K_{\rm op}=\frac{\kappa_g}{E_*^2}C^TQ_{\rm prop}C,
+ \qquad W(a)=a^TK_{\rm op}a.
+\]
+Conversely, invertible $C$ and all-state charging impose a scalar square
+on $J$. Corollary~\ref{cor:aligned-cost-shell} proves this bridge.
+
+Two positive forms cannot supply their own calibration. For
+$J(p)=p_1X+p_2Z$ and $C=\operatorname{diag}(1,2)$, the spatial shell is
+$p_1^2+p_2^2$ but $K_{\rm op}/\kappa_g=\operatorname{diag}(1,4)$ in
+units $E_*=1$. The actual response relating those generators must be
+known. A massive free propagation Hamiltonian also generally fails to
+commute with a chosen control; pausing or compensating it is an additional
+operation with its own cost.
+
+If a mass coefficient $\beta$ separately obeys $\beta^2=I$ and
+$\{\beta,\alpha_i\}=0$, then
+$[\omega\beta-\beta J(p)]^2=[\omega^2-Q_{\rm prop}(p)]I$.
+Here $\omega$ is conjugate to the supplied time. This is where the
+Lorentzian relative sign enters, as developed in Q-RAIF A
+\cite{Liu2026QRAIF_A}; the positive work form remains a spatial pullback.
+Choosing a descent metric equal to that work form can be a sensible
+design, but it adds no theorem that a stable body automatically acquires
+the aligned propagation generators.
+
+\section{Make one correction, and keep its outgoing field in the account}
+
+The same coupling that priced a centered control encounter can execute
+a correction when its input is driven. We now track both the operation
+on the bit and the field left by that operation.
+
+For a concrete actuator let the controlled bit be degenerate and couple
+through its Pauli $X$. The switch defines a normalized field mode $b$,
+quadratures $Q=b+b^\dagger$ and $P=i(b^\dagger-b)$ with $[Q,P]=2i$,
+and pulse strength $\lambda>0$, so that
+\[
+ U=e^{-i\lambda XQ}.
+\]
+The bit and field initially factor. In the $X$ basis the reduced channel
+multiplies coherence by the field's characteristic function
+$\chi_\sigma(2\lambda)=\operatorname{tr}(\sigma e^{-2i\lambda Q})$.
+For a real coherent amplitude $\alpha=\sqrt N$ with
+$2\lambda\alpha=\pi/2$, it is the exact random-flip channel
+\[
+ \mathcal F_N(\rho)=s_NX\rho X+(1-s_N)\rho,
+ \quad s_N=\tfrac12(1+e^{-\pi^2/(8N)}).
+\]
+Its failure $\epsilon_N=1-s_N$ is the half diamond distance from the ideal
+flip; average gate infidelity is $2\epsilon_N/3$.
+Proposition~\ref{prop:channel} in Appendix~\ref{sec:actuator} gives the
+general channel, phase and error conventions.
+
+For independent $Z$-diagonal bit input the stress cross term vanishes
+despite the noncentered drive. One encounter adds $g'^2/4$, and mean
+field energy goes from $\bar\omega N$ to
+$\bar\omega(N+\lambda^2)$, where $\bar\omega$ is the mode's mean
+frequency. The external switch supplies $\bar\omega\lambda^2$.
+Proposition~\ref{prop:stress} states the joint-state condition: a
+$Z$-diagonal marginal by itself is insufficient when bit and field are
+correlated. The profile cost in Proposition~\ref{prop:K} and the
+operator-amplitude cost above are two different ways to vary a coupling.
+
+Accuracy has a resource price. For every finite-occupation mode input
+that flips $Z$ statistics with error $0<\epsilon<1/2$,
+Theorem~\ref{thm:energy} in Appendix~\ref{sec:energy} gives
+\[
+ N\ge
+ \frac{\arccos(2\epsilon-1)(1-2\epsilon)}
+ {4\sqrt{\epsilon(1-\epsilon)}}-\frac12.
+\]
+It excludes an exact flip at finite occupation. Displaced squeezed
+Gaussian inputs attain order $\epsilon^{-1/2}$, within half a quantum
+of the bound asymptotically; positive coherent-state mixtures need order
+$\epsilon^{-1}$ (Propositions~\ref{prop:gauss} and~\ref{prop:classical}).
+At error $.01$, the coherent half-turn needs $N\simeq61.07$ and the
+Gaussian half-turn $7.330$. The separately optimized input-plus-one-
+activation value is about $7.487$. Grid variational estimates are useful
+diagnostics, not certified global minima; the full grid and analytic
+bounds remain in Table~\ref{tab:energy}.
+
+Occupation is the drive present at an encounter, not energy absorbed by
+the degenerate bit. Recovering the drive changes later correlations.
+Proposition~\ref{prop:reuse} shows that a shared packet preserves each
+bit's marginal channel while correlating their failures. We cannot use
+an independent-noise feedback proof after silently reusing that packet.
+
+\section{Calibration and actuation must meet the same task}
+
+The world bit represents a physical fact maintained at a target value,
+as in Imprint Chain's continuing feedback task\cite{Liu2026Chain}.
+This lets one compare calibration error and actuator error in the same
+loss, rather than treating gate quality as the task itself.
+
+Let a continuing $Z$-diagonal world bit $W=\pm1$ have target $+1$.
+Each bath interval flips it with probability $0<d<1/2$, so $c=1-2d$.
+A reader chooses setting $a\in\{0,1\}$, while the fixed sensor label
+$S$ is hidden. At $a=S$, a fresh reading $Y=\pm1$ has mean $\nu W$,
+with $0<\nu\le1$;
+at the wrong setting it is fair. Calibration leaves a fixed trajectory
+mismatch probability $q=\Pr(a\ne S)$.
+
+At each opportunity the controller accepts feedback with independent
+probability $0<h\le1$, activates the flip when accepted and $Y=-1$, then lets
+the bath act. Every opportunity has a scheduled fresh drive independent
+of the bit and old records; outgoing drives never return to the allowed
+readout. A switch decides whether to activate the already arriving beam.
+On-demand routing and emitter timing are not supplied by this model.
+
+For any real-characteristic-function drive giving flip success $s$, put
+$\Lambda=c(1-hs)$ and $B=chs\nu$. On the calibrated branch the mean
+evolves as $m\mapsto\Lambda m+B$; on the wrong branch it evolves as
+$m\mapsto\Lambda m$. Theorem~\ref{thm:persist}, Appendix~\ref{sec:persist},
+proves contraction, relative-entropy stability and
+\[
+ L_\infty(q)=\frac12-\frac{(1-q)B}{2(1-\Lambda)},\qquad
+ p(q)=\frac h2\left[1-\frac{(1-q)\nu B}{1-\Lambda}\right].
+\]
+Here $L$ is the failure occupation and $p$ the rate of actual activations,
+including gates that fail. A complex $\chi$ can rotate $Z$ into $Y$ and
+falls outside this composed classical channel proof.
+
+Calibration uses the same imperfect gate. Triggering it with probability
+$1/(2s)$ realizes an exact randomization when $s\ge1/2$ is known.
+Passive two-read blocks then retain the likelihood of the Imprint Chain
+\cite{Liu2026Chain}. Appendix~\ref{sec:calib} gives the optimal block
+decision, finite coin rounding error and active-block comparison. Their
+records determine certain gains and gate parameters, but not an unknown
+common sign without a labelled reference.
+
+At $\nu=.8$, $c=.9$, $h=.4$, $N=16$ and 32 passive blocks,
+$q=.0404888$, the stationary loss is $.202127$, compared with
+$.199631$ for an exact flip. Its activation rate is $.104680$.
+The joint feasibility condition in Proposition~\ref{prop:joint} shows
+why records cannot compensate for an arbitrarily weak actuator: with
+$N=1$, even a known interface cannot reach loss $.2$.
+
+The task's costs remain a vector:
+\begin{center}
+\small
+\begin{tabular}{P{3cm}P{8.8cm}}
+\toprule
+Resource & What is counted\\
+\midrule
+Incoming occupation & $N\bar\omega$ at every scheduled opportunity, whether activated or not\\
+Switching work & $\lambda^2\bar\omega$ per actual independent encounter, not per successful flip\\
+Reading and reference & Fresh probe, measurement, calibration randomization, orientation, clock and stored history\\
+Collection and renewal & Actual transfer of outgoing state and correlations, receiver preparation and later replenishment\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the example, calibration uses 64 readings and 33 randomization
+opportunities with incoming energy $528\bar\omega$; expected activation
+work is only $.6606\bar\omega$. The small latter number does not erase
+the former. Appendix~\ref{sec:persist} retains the full finite-window
+counts. Restoring $\hbar$ multiplies each field energy by $\hbar$.
+
+\section{Inquiry can preserve content, if its ports are really available}
+
+A body may need to calibrate while it is carrying unknown quantum content.
+On the supplied code $\operatorname{span}\{|01\rangle,|10\rangle\}$,
+let $Z_L$ have eigenvalues $+1,-1$ in that order. An unknown gain $\alpha>0$
+and command $a$ give residual $m=1-\alpha a$ and field interaction
+$U_m=e^{-imZ_L\sqrt{k}Q}$ with strength $k>0$. With independent vacuum input, collect
+fraction $\xi$ of the mode, measure its parity and apply $Z_L$ on the
+odd branch. The corrected instrument is
+\[
+ \mathcal I_\pm(\rho)=
+ \frac{1\pm e^{-2k\xi m^2}}2\,\mathcal D_{\xi,m}(\rho),
+\]
+where $\mathcal D$ multiplies logical coherence by
+$e^{-2k(1-\xi)m^2}$. This includes an arbitrary retained reference
+(Proposition~\ref{prop:held-instrument}, Appendix~\ref{sec:held-content}).
+At full collection every outcome preserves the content; at partial
+collection the calibration itself causes cumulative damage. For the
+displayed 8192-query example, $.99$ collection loses almost all coherence.
+The finite-band waveform certificate in Appendix~\ref{app:collection}
+instead bounds that loss below $.000946$, with specified control errors,
+8192 fresh field preparations and exhausts, source energy and duration.
+The appendix also gives resonant and finite-packet constructions. A
+retained mode, a packet of local collision ports and a band-smeared field
+have different access assumptions.
+
+A coherent alternative uses controlled parity
+$R=|0_L\rangle\langle0_L|\otimes I+
+|1_L\rangle\langle1_L|\otimes(-1)^{b^\dagger b}$.
+The exact echo satisfies
+$R U_m R=I_L\otimes e^{-im\sqrt{k}Q}$
+(Proposition~\ref{prop:coherent-parity-echo}). It protects the body even
+for initially correlated body--mode input. A retained oscillator permits
+a finite dispersive realization. Its zero net prescribed-switch work
+does not eliminate stored energy, nonzero duration or controller cost.
+An available whole mode and its parity control remain physical
+permissions, not consequences of the algebraic identity.
+
+For thermal inquiry, start that oscillator in an independent Gibbs state
+of $\hbar\omega b^\dagger b$ with mean occupation $n_T$, and use both
+parity gates. The echo displaces only the mode. A fresh mixed qubit port
+of polarization $0<v\le1$ coupled by $e^{-i\kappa P\otimes Y_C}$, $\kappa>0$, saves a
+binary record with mean
+\[
+ \mu_T(m)=-v e^{-2\kappa^2(2n_T+1)}
+                 \sin(4\kappa m\sqrt{k}).
+\]
+Proposition~\ref{prop:thermal-read} gives the exact content-preserving
+instrument, added read energy $\hbar\omega\kappa^2$ and finite-trial
+sign bound. A fixed setting is periodic in $m$ and is not arbitrary
+continuous identification; port orientation is an extra reference.
+
+After reading, a resonant swap with the next independent Gibbs oscillator
+restores the active oscillator while transferring its complete old
+state and correlations into the spent bank. Proposition~\ref{prop:thermal-renewal}
+proves the adaptive old-history account and finite-duration realization.
+The mean spent excess energy is
+$\hbar\omega(km^2+\kappa^2)$. Summing over the new outcome preserves
+the full old body/reference/history state; conditioning only on a new
+outcome may reweight its old blocks. A bank of $J$ inputs supplies $J$
+inquiries. It does not replenish itself or establish a fixed-capacity
+infinite thermal cycle.
+
+\section{The return path and the remaining formation question}
+
+An outgoing source must still become a readable consequence. In a
+translation-only return experiment, all branch dependence is in delays
+applied to independent-of-branch probes with nonnegative Hamiltonians.
+Theorem~\ref{thm:delayed-readout}, Appendix~\ref{sec:readback}, includes
+joint decoding and retained ancillas and gives the sharp family bound
+\[
+ E\ge\frac{\hbar}{\zeta\Delta\tau}
+ [1-2\sqrt{\epsilon(1-\epsilon)}],\qquad
+ \zeta=\max_{x>0}\frac{1-\cos x}{x}=.724611\ldots .
+\]
+$E$ is total input probe energy and $\Delta\tau$ the largest absolute
+delay difference. The sharp family permits oppositely signed delays;
+the bound need not be attained by a specified probe Hamiltonian or a
+same-sign layout. Other branch markers, frequency signals or preparation
+changes alter the readout problem. HAFF-D uses a conditional geometric
+inverse\cite{Liu2026HAFFD}; that inverse does not build these probes,
+their clock or reflecting boundary.
+
+Likewise, the long-window chiral entropy-export bound retained in
+Appendix~\ref{sec:persist} concerns a specified thermal input, total
+removed entropy and exhaust capacity. Drive occupation, outgoing energy
+and heat cannot be added as though they were three independent bills
+for the same energy. The finite bank realizes inquiry and transfer;
+it does not establish sharp continuous exhaust or its joint attainment
+with a nonvanishing return.
+
+The central connection is now concrete. All-state work under centered,
+independent calibration input imposes a scalar-square control algebra.
+Actual alignment with propagation gives the spatial work bridge. The
+same interaction can implement a finite correction whose error and
+source are accounted for, and acquired records can improve a stable
+feedback task. Held-content inquiry shows how the interface itself can
+be examined without replacing its unknown content under explicit access
+conditions.
+
+The stronger aim is to explain which histories form those aligned
+couplings, encodings and permissions. T-DOME, Imprint and Brain Anchor
+study historical organization that can use such operations, with their
+own bodies and budgets\cite{Liu2026TDOME_III,Liu2026Chain,Liu2026Brain}.
+A priced device supports that formation question by making its inputs
+and consequences testable. It does not remove the question by supplying
+the correct executor at the start.
+
+\input{references.tex}
+\end{document}

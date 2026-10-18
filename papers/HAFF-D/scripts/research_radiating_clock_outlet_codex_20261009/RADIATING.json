@@ -1,0 +1,139 @@
+{
+  "symbolic": {
+    "inner_charge": "0",
+    "normal_force": "0",
+    "projective_coordinate": "0",
+    "source_clock": "0"
+  },
+  "two_stream": {
+    "junction_residual": 7.53563877964325e-15,
+    "final": [
+      3.0016914318446872,
+      1.7731680175598112e-06,
+      2.133126999797135,
+      5.199060898697098,
+      4.8076218210707,
+      39.02428210361098
+    ],
+    "scope": "Two classical prescribed positive streams; consistency test, not microscopic source construction."
+  },
+  "thermal_runs": [
+    {
+      "q_charged_eta": 0.005,
+      "Tout": 0.21078161466696255,
+      "Tref": 0.15915494309189535,
+      "entropy_current": 0.027031662024920685,
+      "channel_floor_residual": 1.474514954580286e-17,
+      "eta_end": 85.53861729182118,
+      "proper_end": 80.0,
+      "Phi_end": 3.0038576644801647,
+      "Phi_min": 3.0,
+      "Phi_max": 3.0038604641473285,
+      "mass_end": 9.514489975605269,
+      "core_energy_end": 1.8826964745554984,
+      "R_end": 2.194596542248367,
+      "z_range": [
+        0.9344709147755902,
+        0.9360151288328724
+      ],
+      "mass_junction_residual": 6.901146321069973e-13,
+      "horizon_entropy_growth": 2.6872749185970957,
+      "charged_heat_horizon": 2.687274916822143,
+      "clock_reference_correction": 1.8536532805450312e-09,
+      "reference_flux_range": [
+        -0.0,
+        3.455676906736691e-12
+      ],
+      "total_source_power_range": [
+        0.005706952633666051,
+        0.005725829707053243
+      ],
+      "delta_square_integral": 4.4487710167091226e-08,
+      "global_bound": 0.00018262174977642115,
+      "sensor_integral": 0.1546463357396917,
+      "sensor_probability_Yplus": 0.5030929069898035,
+      "probe_lambda": 0.02,
+      "probe_positive_offset": 0.02,
+      "scope": "Mean material action, supplied actual outgoing KMS state, finite mass reserve; no local preparation or complete terminal read apparatus inferred."
+    },
+    {
+      "q_charged_eta": 0.01,
+      "Tout": 0.2520465874647767,
+      "Tref": 0.15915494309189535,
+      "entropy_current": 0.048637951256953284,
+      "channel_floor_residual": 3.469446951953614e-18,
+      "eta_end": 85.60189881336014,
+      "proper_end": 80.0,
+      "Phi_end": 3.0076067450492308,
+      "Phi_min": 3.0,
+      "Phi_max": 3.007681464351787,
+      "mass_end": 9.02984553919054,
+      "core_energy_end": 1.424038677464312,
+      "R_end": 2.1988798012740505,
+      "z_range": [
+        0.932984812731702,
+        0.9360939127481592
+      ],
+      "mass_junction_residual": 3.206324095117452e-13,
+      "horizon_entropy_growth": 5.378525936299053,
+      "charged_heat_horizon": 5.378525928907782,
+      "clock_reference_correction": 7.40564466624609e-09,
+      "reference_flux_range": [
+        -0.0,
+        1.3822677811387014e-11
+      ],
+      "total_source_power_range": [
+        0.011411984112624245,
+        0.011488169958954079
+      ],
+      "delta_square_integral": 1.777355972285498e-07,
+      "global_bound": 0.0003652434995528423,
+      "sensor_integral": 0.3087163301726921,
+      "sensor_probability_Yplus": 0.5061741696849258,
+      "probe_lambda": 0.02,
+      "probe_positive_offset": 0.02,
+      "scope": "Mean material action, supplied actual outgoing KMS state, finite mass reserve; no local preparation or complete terminal read apparatus inferred."
+    },
+    {
+      "q_charged_eta": 0.02,
+      "Tout": 0.31894304913995886,
+      "Tref": 0.15915494309189535,
+      "entropy_current": 0.08366485668193718,
+      "channel_floor_residual": 1.3877787807814457e-17,
+      "eta_end": 85.730396796659,
+      "proper_end": 80.0,
+      "Phi_end": 3.015344622935244,
+      "Phi_min": 3.0,
+      "Phi_max": 3.015344622935244,
+      "mass_end": 8.059185307030964,
+      "core_energy_end": 0.502569079297129,
+      "R_end": 2.2074656907871524,
+      "z_range": [
+        0.9298849278524141,
+        0.9362518291861704
+      ],
+      "mass_junction_residual": 1.127986593019159e-12,
+      "horizon_entropy_growth": 10.773199420077974,
+      "charged_heat_horizon": 10.773199390628873,
+      "clock_reference_correction": 2.955165632170714e-08,
+      "reference_flux_range": [
+        -0.0,
+        5.529049982612442e-11
+      ],
+      "total_source_power_range": [
+        0.022816269525121193,
+        0.023129784151788922
+      ],
+      "delta_square_integral": 7.092402488187161e-07,
+      "global_bound": 0.0007304869991056846,
+      "sensor_integral": 0.6151689558032046,
+      "sensor_probability_Yplus": 0.5123021375529186,
+      "probe_lambda": 0.02,
+      "probe_positive_offset": 0.02,
+      "scope": "Mean material action, supplied actual outgoing KMS state, finite mass reserve; no local preparation or complete terminal read apparatus inferred."
+    }
+  ],
+  "sensor_distinguishing_TV": 0.006127967867992856,
+  "exact_reference_budget": "DeltaS = 2pi*q*Deltaeta - c*Deltadelta/12 - c*integral(delta\u00b2)/24",
+  "scope": "State-clock-source consistency and a positive finite moving mean support; not the microscopic clock/battery/local CFT apparatus conjecture."
+}

@@ -1,0 +1,395 @@
+{
+  "direct_covariance": {
+    "absolute_spectral_residual": 3.552713678800501e-15,
+    "offdiagonal_residual": 8.881784197001252e-16
+  },
+  "monte_carlo": {
+    "samples": 6000,
+    "absolute_ratio_mean": 0.9957619648720732,
+    "absolute_ratio_min": 0.9520808144485178,
+    "absolute_ratio_max": 1.0268938652164834
+  },
+  "spatial_scales": [
+    {
+      "ell": 1,
+      "records_per_snapshot": 65536,
+      "fisher_total_diagonal": [
+        262731.99723142385,
+        652748.3089367767,
+        248831.11883648712
+      ],
+      "fisher_per_record_diagonal": [
+        4.008972125723631,
+        9.96014875696986,
+        3.7968615545118274
+      ],
+      "minimum_information_loss_eigenvalue": null,
+      "contrasts": {
+        "mass": {
+          "chernoff_full_snapshot": 0.18303039994880546,
+          "optimizing_s": 0.5092206335229489,
+          "snapshots_for_5pct_bound": 13,
+          "scalar_records_for_bound": 851968
+        },
+        "anisotropic_uv": {
+          "chernoff_full_snapshot": 170.00975782351202,
+          "optimizing_s": 0.5193918734422034,
+          "snapshots_for_5pct_bound": 1,
+          "scalar_records_for_bound": 65536
+        },
+        "isotropic_uv": {
+          "chernoff_full_snapshot": 518.8438905948684,
+          "optimizing_s": 0.5354558153444574,
+          "snapshots_for_5pct_bound": 1,
+          "scalar_records_for_bound": 65536
+        }
+      }
+    },
+    {
+      "ell": 2,
+      "records_per_snapshot": 16384,
+      "fisher_total_diagonal": [
+        260663.31374418188,
+        32721.059465614344,
+        14222.430428779102
+      ],
+      "fisher_per_record_diagonal": [
+        15.909626083018914,
+        1.997134977149313,
+        0.868068263475287
+      ],
+      "minimum_information_loss_eigenvalue": 944.5675649712983,
+      "contrasts": {
+        "mass": {
+          "chernoff_full_snapshot": 0.18141731389796806,
+          "optimizing_s": 0.5093004649353368,
+          "snapshots_for_5pct_bound": 13,
+          "scalar_records_for_bound": 212992
+        },
+        "anisotropic_uv": {
+          "chernoff_full_snapshot": 10.635531123086896,
+          "optimizing_s": 0.5103409369923895,
+          "snapshots_for_5pct_bound": 1,
+          "scalar_records_for_bound": 16384
+        },
+        "isotropic_uv": {
+          "chernoff_full_snapshot": 31.26530214876813,
+          "optimizing_s": 0.5190065910046928,
+          "snapshots_for_5pct_bound": 1,
+          "scalar_records_for_bound": 16384
+        }
+      }
+    },
+    {
+      "ell": 4,
+      "records_per_snapshot": 4096,
+      "fisher_total_diagonal": [
+        256284.81796036288,
+        894.7982520950802,
+        433.96277572631993
+      ],
+      "fisher_per_record_diagonal": [
+        62.56953563485422,
+        0.21845660451540044,
+        0.10594794329255858
+      ],
+      "minimum_information_loss_eigenvalue": 458.62053132720064,
+      "contrasts": {
+        "mass": {
+          "chernoff_full_snapshot": 0.17801438761297445,
+          "optimizing_s": 0.5094642269077118,
+          "snapshots_for_5pct_bound": 13,
+          "scalar_records_for_bound": 53248
+        },
+        "anisotropic_uv": {
+          "chernoff_full_snapshot": 0.33308351365606437,
+          "optimizing_s": 0.5038465725771898,
+          "snapshots_for_5pct_bound": 7,
+          "scalar_records_for_bound": 28672
+        },
+        "isotropic_uv": {
+          "chernoff_full_snapshot": 0.9426162281091991,
+          "optimizing_s": 0.5070756520634261,
+          "snapshots_for_5pct_bound": 3,
+          "scalar_records_for_bound": 12288
+        }
+      }
+    },
+    {
+      "ell": 8,
+      "records_per_snapshot": 1024,
+      "fisher_total_diagonal": [
+        242440.46548529156,
+        16.47405683695608,
+        8.50596687962242
+      ],
+      "fisher_per_record_diagonal": [
+        236.75826707548003,
+        0.016087946129839922,
+        0.00830660828088127
+      ],
+      "minimum_information_loss_eigenvalue": 9.117309835952012,
+      "contrasts": {
+        "mass": {
+          "chernoff_full_snapshot": 0.1673609669440877,
+          "optimizing_s": 0.5099441636679117,
+          "snapshots_for_5pct_bound": 14,
+          "scalar_records_for_bound": 14336
+        },
+        "anisotropic_uv": {
+          "chernoff_full_snapshot": 0.006712610596147633,
+          "optimizing_s": 0.5011323257375264,
+          "snapshots_for_5pct_bound": 344,
+          "scalar_records_for_bound": 352256
+        },
+        "isotropic_uv": {
+          "chernoff_full_snapshot": 0.0184640329821756,
+          "optimizing_s": 0.50206623584871,
+          "snapshots_for_5pct_bound": 125,
+          "scalar_records_for_bound": 128000
+        }
+      }
+    },
+    {
+      "ell": 16,
+      "records_per_snapshot": 256,
+      "fisher_total_diagonal": [
+        202231.1449993737,
+        0.24556558207942192,
+        0.1332278709947481
+      ],
+      "fisher_per_record_diagonal": [
+        789.9654101538035,
+        0.0009592405549977419,
+        0.0005204213710732347
+      ],
+      "minimum_information_loss_eigenvalue": 0.12490606128064924,
+      "contrasts": {
+        "mass": {
+          "chernoff_full_snapshot": 0.13723247396413973,
+          "optimizing_s": 0.5111615613312807,
+          "snapshots_for_5pct_bound": 17,
+          "scalar_records_for_bound": 4352
+        },
+        "anisotropic_uv": {
+          "chernoff_full_snapshot": 0.0001077544019390501,
+          "optimizing_s": 0.5002952602264308,
+          "snapshots_for_5pct_bound": 21369,
+          "scalar_records_for_bound": 5470464
+        },
+        "isotropic_uv": {
+          "chernoff_full_snapshot": 0.0002854671036604526,
+          "optimizing_s": 0.5005311671178845,
+          "snapshots_for_5pct_bound": 8067,
+          "scalar_records_for_bound": 2065152
+        }
+      }
+    },
+    {
+      "ell": 32,
+      "records_per_snapshot": 64,
+      "fisher_total_diagonal": [
+        126311.33619600609,
+        0.003378722500907823,
+        0.0020627185919416527
+      ],
+      "fisher_per_record_diagonal": [
+        1973.614628062595,
+        5.279253907668473e-05,
+        3.222997799908832e-05
+      ],
+      "minimum_information_loss_eigenvalue": 0.0013479202901453989,
+      "contrasts": {
+        "mass": {
+          "chernoff_full_snapshot": 0.08313542930292184,
+          "optimizing_s": 0.5132898391319702,
+          "snapshots_for_5pct_bound": 28,
+          "scalar_records_for_bound": 1792
+        },
+        "anisotropic_uv": {
+          "chernoff_full_snapshot": 1.685342511038105e-06,
+          "optimizing_s": 0.5000745292301855,
+          "snapshots_for_5pct_bound": 1366242,
+          "scalar_records_for_bound": 87439488
+        },
+        "isotropic_uv": {
+          "chernoff_full_snapshot": 3.975796480862467e-06,
+          "optimizing_s": 0.5001259430918202,
+          "snapshots_for_5pct_bound": 579151,
+          "scalar_records_for_bound": 37065664
+        }
+      }
+    }
+  ],
+  "history": [
+    {
+      "time": 0.0,
+      "fisher_full": [
+        262731.99723142385,
+        652748.3089367767,
+        248831.11883648712
+      ],
+      "fisher_ell8": [
+        242440.46548529156,
+        16.47405683695608,
+        8.50596687962242
+      ]
+    },
+    {
+      "time": 0.1,
+      "fisher_full": [
+        256022.1220590321,
+        84880.27789817497,
+        40316.21557879582
+      ],
+      "fisher_ell8": [
+        239463.90083993744,
+        12.456917019747682,
+        6.260970162188767
+      ]
+    },
+    {
+      "time": 1.0,
+      "fisher_full": [
+        223174.57872503734,
+        83.96090952320417,
+        49.93069824354711
+      ],
+      "fisher_ell8": [
+        215908.42097076328,
+        3.804061631471523,
+        1.887653993501108
+      ]
+    },
+    {
+      "time": 10.0,
+      "fisher_full": [
+        101633.75333081858,
+        0.039983840476699326,
+        0.02374066764722857
+      ],
+      "fisher_ell8": [
+        101193.04542849757,
+        0.032327082275093844,
+        0.019032713610551723
+      ]
+    },
+    {
+      "time": 100.0,
+      "fisher_full": [
+        834.1580918781592,
+        2.6228484924494875e-07,
+        1.557317814235778e-07
+      ],
+      "fisher_ell8": [
+        833.876830808159,
+        2.614103998183694e-07,
+        1.552048537020838e-07
+      ]
+    }
+  ],
+  "spectral_readers": {
+    "low": {
+      "mode": [
+        1,
+        0
+      ],
+      "variances": [
+        94.31860020369184,
+        94.31833121859525
+      ],
+      "continuous_chernoff_per_real_mode": 5.08326790224312e-13,
+      "quantized": {
+        "bits": 8,
+        "chernoff_per_read": 5.081490783710633e-13,
+        "reads_for_5pct_bound": 4531318054095
+      }
+    },
+    "high": {
+      "mode": [
+        128,
+        0
+      ],
+      "variances": [
+        0.24937655860349128,
+        0.1871490954460387
+      ],
+      "continuous_chernoff_per_real_mode": 0.005144275646551982,
+      "quantized": {
+        "bits": 8,
+        "chernoff_per_read": 0.005140342220285865,
+        "reads_for_5pct_bound": 448
+      }
+    }
+  },
+  "coarse_memory": {
+    "L": 64,
+    "ell": 4,
+    "Q": [
+      3,
+      5
+    ],
+    "dt": 0.2,
+    "variance": 0.1086830627170197,
+    "r1": 0.8959220731086761,
+    "r2": 0.8086700660320978,
+    "markov_defect": 0.005993704948749845,
+    "risk_current_only": 0.021445737423929044,
+    "risk_two_records": 0.021425950719200157,
+    "risk_gain": 1.9786704728877065e-05,
+    "gain_residual": 1.009663273127126e-17,
+    "relative_gain": 0.0009226404454061422,
+    "linear_predictor": [
+      0.8687084427865944,
+      0.030374997043722363
+    ],
+    "finite_memory": {
+      "bits_per_record": 10,
+      "range": [
+        -2.637369146306459,
+        2.637369146306459
+      ],
+      "quantization_rms_bound": 0.0025781679065927,
+      "prediction_risk_upper_bound": 0.021431323787892444,
+      "coefficient_fractional_bits": 20,
+      "rounded_coefficient_risk_upper_bound": 0.021431335454585105,
+      "strict_advantage_over_exact_current_only": true
+    },
+    "finite_rational_arithmetic": {
+      "range": [
+        -3.0,
+        3.0
+      ],
+      "bits_per_record": 10,
+      "coefficient_and_output_fractional_bits": 16,
+      "arithmetic_absolute_error_bound": 5.340576171875e-05,
+      "prediction_risk_upper_bound": 0.02143318689941638,
+      "strict_advantage": true
+    }
+  },
+  "source_and_gain": {
+    "mu": 0.1,
+    "eigenvalues": [
+      0.2361574713032899,
+      2.0
+    ],
+    "counts": [
+      64,
+      64
+    ],
+    "fisher": [
+      [
+        290.4374516274751,
+        -220.8631533239017
+      ],
+      [
+        -220.8631533239017,
+        256.0
+      ]
+    ],
+    "single_mode_determinant": -1.0356119686650523e-11,
+    "two_mode_determinant": 25571.45512045631,
+    "efficient_mu_information": 99.88849656428249,
+    "closed_residual": 2.842170943040401e-14
+  }
+}

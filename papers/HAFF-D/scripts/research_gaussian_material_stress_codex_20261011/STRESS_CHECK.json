@@ -1,0 +1,139 @@
+{
+  "scope": "Same informed root; full finite-grid mode tower and truncated Fock diagnostics, not real-line or independent-platform certification.",
+  "temporal_test": "compact quartic C1 in W^{2,1}, H2=10/(sqrt(3)T\u00b2); integration-by-parts estimate valid; smooth C-infinity is a sufficient theorem subclass.",
+  "constants": {
+    "cminus": 0.07264796867416985,
+    "cplus": 1.7023296028594703,
+    "H2": 4.009376869372402,
+    "kappa_upper": 131.4341074611402,
+    "nu_upper": 233.21066401815906,
+    "L": 10.0,
+    "T": 1.2
+  },
+  "full_grid_modes": [
+    {
+      "grid": 14,
+      "modes": 42,
+      "min_frequency": 0.31357311963195156,
+      "number_relative_norm": 0.9494516979331206,
+      "kappa": 0.14345221440724487,
+      "nu": 0.10492199505300172,
+      "actual_exterior_null": {
+        "number_relative_norm": 0.6524526460984357,
+        "kappa": 0.11661004428901725,
+        "nu": 0.09597206766486903,
+        "contact_support": "|x|<2; readout 2.5<x<4.5; same full K"
+      },
+      "full_mode_Gibbs": {
+        "beta": 0.7,
+        "mean_energy": 26.5575456386385,
+        "variance": 69.50984594041921,
+        "mean_bound": 13273.377069821578,
+        "variance_bound": 17926749.34391683
+      },
+      "diagnostic_spectral_lower_ratio": 1.1080305100831136
+    },
+    {
+      "grid": 24,
+      "modes": 72,
+      "min_frequency": 0.3139399622127423,
+      "number_relative_norm": 0.9627060965625022,
+      "kappa": 0.14321412935035635,
+      "nu": 0.10498325775037232,
+      "actual_exterior_null": {
+        "number_relative_norm": 0.7625555312611662,
+        "kappa": 0.11438396524735363,
+        "nu": 0.09236881949225002,
+        "contact_support": "|x|<2; readout 2.5<x<4.5; same full K"
+      },
+      "full_mode_Gibbs": {
+        "beta": 0.7,
+        "mean_energy": 30.061383066755,
+        "variance": 92.58806573627498,
+        "mean_bound": 13273.377069821578,
+        "variance_bound": 17926749.34391683
+      },
+      "diagnostic_spectral_lower_ratio": 1.0019992379769185
+    },
+    {
+      "grid": 36,
+      "modes": 108,
+      "min_frequency": 0.31405206861415136,
+      "number_relative_norm": 0.9736033922592103,
+      "kappa": 0.14314022456195732,
+      "nu": 0.10499907937671893,
+      "actual_exterior_null": {
+        "number_relative_norm": 0.8099089953640425,
+        "kappa": 0.11329461134559649,
+        "nu": 0.09279247793782185,
+        "contact_support": "|x|<2; readout 2.5<x<4.5; same full K"
+      },
+      "full_mode_Gibbs": {
+        "beta": 0.7,
+        "mean_energy": 29.64044116703412,
+        "variance": 98.34812086913153,
+        "mean_bound": 13273.377069821578,
+        "variance_bound": 17926749.34391683
+      },
+      "diagnostic_spectral_lower_ratio": 0.9641872808639784
+    }
+  ],
+  "fock": {
+    "modes": 3,
+    "levels_per_mode": 6,
+    "dimension": 216,
+    "time_integral_vs_mode_kernel_residual": 8.805206145992635e-15,
+    "actual_relative_form_norm": 0.37125406488049173,
+    "source_certificate": 0.7114818211619864,
+    "graph_error_trials": 100,
+    "worst_source_error_to_bound_ratio": 0.048316368407350214
+  },
+  "two_particle_counterexample": [
+    {
+      "amplitude": 0.01,
+      "source": 0.000778537703599184,
+      "mean_energy": 6.27083530910812e-05,
+      "source_over_energy": 12.415215281900183
+    },
+    {
+      "amplitude": 0.001,
+      "source": 7.646064016829284e-05,
+      "mean_energy": 6.27145612118291e-07,
+      "source_over_energy": 121.91848063806749
+    },
+    {
+      "amplitude": 0.0001,
+      "source": 7.632063195492455e-06,
+      "mean_energy": 6.271462329924408e-09,
+      "source_over_energy": 1216.9511341997404
+    }
+  ],
+  "trace_only_counterexample": [
+    {
+      "n": 100,
+      "trace_distance": 0.1,
+      "energy_change": 10.0
+    },
+    {
+      "n": 10000,
+      "trace_distance": 0.01,
+      "energy_change": 100.0
+    },
+    {
+      "n": 1000000,
+      "trace_distance": 0.001,
+      "energy_change": 1000.0
+    }
+  ],
+  "coherent_identity": {
+    "direct": 0.007645181976770134,
+    "closed": 0.007645181976770218,
+    "residual": 8.326672684688674e-17
+  },
+  "retained_reference": {
+    "state": "Explicit entangled field/old-qubit purification; no reset or product substitution.",
+    "source_difference": 5.145512817953529e-05,
+    "bound": 0.05270944133356472
+  },
+  "constraints": "Same finite Dirichlet K, vacuum subtraction and output readout evolution; no uniform infinite-volume/JT/full nonlinear material or complete autonomous apparatus stress guarantee."
+}

@@ -1,0 +1,310 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{QRAIF_Mass_Energy_Appendices}[QRAIF_Mass_Energy_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+An instrument can report a mass without reading the invariant mass of a
+relativistic spectrum. We distinguish the required positive-energy
+translation representation from a finite device's dictionary. In a
+continuum forward-cone representation, the mass of mean four-momentum
+is at least mean spectral mass; equality means support on a single causal
+ray, which need not be sharp for massless states. A coined lattice walk
+adds dispersion bias and a complete domain beyond which its inferred
+mass square is negative and the reading must be rejected. A fresh Gaussian
+field pulse then realizes the coin setting and fixes its resonance
+lifetime. Actual mixed-memory records at two time scales resolve phase
+aliasing and certify the setting at finite confidence. This connects
+setting, persistence and reading in a supplied apparatus, while preserving
+the separate problems of physical clock formation, accessible sectors and
+fundamental particle masses.
+\end{abstract}
+
+\section{Which mass has the instrument measured?}
+\label{read:question}
+
+Mass and energy can be readings of the same four-momentum. That geometric
+statement does not guarantee that a finite instrument has accessed the
+relevant four-momentum, chosen its positive branch or stayed within the
+window where its conversion formula applies. A device can instead report
+packet spread, lattice dispersion or an aliased phase as a change of mass.
+
+Q-RAIF studies how a process inside the world reads and acts on it. In
+Genesis Trilogy this interface connects HAFF's world structure with
+T-DOME's historical organization of readers. Q-RAIF A identifies a
+Lorentzian characteristic form for a supplied local unitary propagation
+with a single shell; B attaches physical work and accuracy to an actual
+field actuator\cite{Liu2026QRAIFA,Liu2026QRAIFB}. Here we ask when a mass
+reading is warranted and how the conditions enter an actual record.
+
+We will first specify what makes relativistic mass meaningful. We then
+compare it with the mass computed from mean readings, identify the
+lattice dictionary's rejection region, and make its mass-setting coin
+both physical and readable. The Lorentzian arena, carrier, time and
+initial permissions remain supplied. The result concerns how a finite
+reader gains a justified mass-setting certificate, rather than why the
+Standard Model has its particular masses.
+
+\section{A relativistic spectrum requires more than a discrete step}
+
+Use local orthonormal coordinates with signature $(-,+,\ldots,+)$ and
+$P=(E/c,\mathbf p)$. An observer is a future unit timelike vector $u$.
+For a future causal momentum, define
+\[
+ m(P)=\frac{\sqrt{-g(P,P)}}c,\qquad E_u=-c\,g(P,u).
+\]
+Projection orthogonal to $u$ then gives
+$E_u^2=m^2c^4+|\mathbf p_u|^2c^2$, and a timelike momentum has a rest
+frame with $E=mc^2$. Theorem~\ref{thm:mass-energy} in
+Appendix~\ref{sec:theorem} proves this conditional identity and fixes
+units and signs. The physical content lies in its inputs.
+
+Those inputs are a strongly continuous translation representation with
+strongly commuting self-adjoint Stone generators, Lorentz covariance,
+adequate common domains and joint spectrum in the closed forward cone.
+Strong commutation supplies a joint spectral measure; formal commutators
+on a core do not by themselves supply one. The extension from a local
+effective chart to the tangent-space translation group is part of the
+admissibility assumptions (Appendix~\ref{sec:momentum}). A general
+Type III source algebra need not have a global density operator or such
+a translation action; these are represented-sector objects.
+
+There is a nonempty continuum example. For the Dirac-type symbol
+$H=\sum_i\alpha_i p_i+\mu\beta$ with
+$H^2=(|p|^2+\mu^2)I$ in units $\hbar=c=1$, select
+\[
+ P_+=\tfrac12(I+H/E),\qquad E=\sqrt{|p|^2+\mu^2}.
+\]
+On its positive-energy bundle, the momentum-space boost includes the
+Jacobian half-density and unitary spin transport. Its generators are
+the appropriate self-adjoint closures of $\{x_i,H\}/2$.
+Proposition~\ref{prop:positive-sector} constructs this covariance,
+including the punctured massless sector. Selection of the positive
+bundle is still an input, and an occupied one-dimensional chiral ray
+is not a complete two-sided cone.
+
+A lattice step supplies less. If $T=e^{-iaK}$, then any selected
+self-adjoint logarithm defines continuous motion $e^{-itK}$ agreeing
+with $T^n$ at integer steps. Several branches can agree at every integer
+time while differing at half a step. Thus continuous extensions exist;
+the missing question is which generator is physical energy and whether
+it has the required spectrum and covariance. Appendix~\ref{sec:lattice}
+gives the explicit two-level counterexample. A branch convention and a
+scaling limit can recover a relativistic sector without turning a full
+finite-spacing band into an exact boost-invariant shell.
+
+\section{A mean reading can be heavier than its spectral components}
+
+Let $\mu_\rho$ be the joint momentum distribution in a represented state.
+Write $N(P)=\sqrt{-g(P,P)}$ on the forward cone. Spectral mass is the
+distribution of $N(P)/c$; an instrument that instead combines mean
+energy and momentum produces
+\[
+ p=\int P\,d\mu_\rho,
+ \qquad m_{\rm eff}=N(p)/c.
+\]
+With finite first moments,
+\[
+ m_{\rm eff}\ge\langle\hat M\rangle_\rho,
+ \qquad \hat M=N(\hat P)/c.
+\]
+Equality holds exactly when the distribution is supported on one causal
+ray. This is Theorem~\ref{thm:readout} in Appendix~\ref{sec:readout}:
+the Lorentzian norm is concave on the forward cone by the reverse
+Minkowski inequality.
+
+On a fixed massive shell, a ray intersects the shell only once, so equality
+requires sharp momentum. On a null ray, distinct positive energies in one
+direction still give zero mass. The effect measures non-collinearity,
+not any spread whatsoever. An equal mixture of opposite momenta on a
+mass-$m_0$ shell has zero mean spatial momentum and
+$m_{\rm eff}=E_0/c^2>m_0$.
+
+With finite second moments on that shell, Corollary~\ref{cor:ledger}
+gives the exact account
+\[
+ m_{\rm eff}^2c^2=m_0^2c^2+
+ \sum_i\operatorname{Var}(p_i)-\operatorname{Var}(E)/c^2,
+\]
+whose variance correction is nonnegative. Applied to free constituent
+momenta, the same inequality accounts for relative motion. In an
+interacting composite, the total momentum also includes interaction and
+binding energy; its value requires the dynamics. The inequality for
+free positive momenta cannot substitute for that account.
+
+\section{Before estimating a bias, check that the reading is real}
+
+For a supplied one-dimensional walk, coin rotation by
+$0<\theta<\pi/2$ precedes conditional translation by $\pm a$ in time
+$\tau$. Its dispersion is
+$\cos(\omega\tau)=\cos\theta\cos(ka)$.
+Rest energy and inertial curvature give
+\[
+ E_0=\hbar\theta/\tau,\quad
+ m_*=\hbar\tau\tan\theta/a^2,\quad
+ c_{\rm eff}^2=(a/\tau)^2\theta\cot\theta.
+\]
+The last speed lies above the largest group speed and below the support
+speed. Proposition~\ref{prop:walk} retains the three-speed and
+fourth-order dispersion calculations.
+
+Set $\hbar=a=\tau=1$. Applying this rest-and-curvature dictionary at
+momentum $k$ gives
+\[
+ \mu_{\rm read}^2(k)=
+ [\arccos(\cos\theta\cos k)]^2-(\theta\cot\theta)k^2.
+\]
+A negative square is a rejected Lorentzian reading, not a smaller real
+mass. Theorem~\ref{thm:window}, Appendix~\ref{sec:window}, determines
+the complete half-zone $0<k\le\pi$. There is a unique
+$\theta_c=1.32251144477855\ldots$. For $\theta<\theta_c$ a unique
+$k_\theta$ separates positive from negative mass square. For
+$\theta\ge\theta_c$ the open half-zone stays positive; at equality
+only the endpoint vanishes. This is a real-valuedness criterion, not
+Lorentz invariance of the full band.
+
+For example $k_{.3}=2.2252950460\ldots$. As $\theta\to0$,
+$k_\theta\to k_*=2.2045253944\ldots$, and within compact subsets
+of $0<k<k_*$,
+\[
+ \mu_{\rm read}^2(k)=\theta^2[k\cot k+k^2/3]+O(\theta^4).
+\]
+The bracket is between zero and one there. Narrow nonzero-momentum
+readings can therefore underestimate the rest parameter even at small
+angle. Proposition~\ref{prop:sharp} proves the expansion and breakdown.
+
+The two sources of bias are experimentally different:
+\begin{center}
+\small
+\begin{tabular}{P{3cm}P{4.6cm}P{5.1cm}}
+\toprule
+Effect & What is varied & Consequence\\
+\midrule
+Finite lattice dispersion & Packet center at fixed narrow width & A momentum-dependent dictionary bias, followed by a rejection boundary\\
+Packet averaging & Width at fixed center & Near rest an upward correction; beyond $k=\pi/2$ its local sign can reverse\\
+\bottomrule
+\end{tabular}
+\end{center}
+For small variance $s^2$ about $k_0$, the leading mean-reading correction
+to the square is $\omega(k_0)\omega''(k_0)s^2$. The complete packet
+integrals in Table~\ref{tab:biases} separate the effects. The continuum
+mean-mass inequality does not apply to this non-Lorentzian whole band.
+For a finite experimental interval, an entirely negative square rejects
+the dictionary; an interval crossing zero does not certify a positive
+real mass.
+
+\section{A physical coin setting has a finite resonance lifetime}
+
+In the continuum symbol, a mass term anticommutes with the propagation
+coefficients. In three spatial dimensions a massive single-shell carrier
+needs at least four internal dimensions: two Weyl components coupled by
+the mass term. Appendix~\ref{sec:control} explains that algebraic slot
+and its relation to chirality. A supplied walk realizes its mass parameter
+as the coin angle; this is where we can put an actual actuator.
+
+Each step uses a fresh independent Gaussian oscillator with
+$Q=b+b^\dagger$, $P=i(b^\dagger-b)$, mean $m_Q>0$, variance $v_Q$,
+and unitary $e^{-i\lambda YQ}$ with $\lambda m_Q=\theta$.
+On a supplied periodic ring the same oscillator couples uniformly to
+the coin, and the normalized zero spatial mode is fixed by the shift.
+It is not a set of independent noisy actuators at different sites.
+
+Tracing out the field leaves rotation by $\theta$ and contraction
+$\chi=e^{-2\lambda^2v_Q}$ in the coin's $XZ$ plane. From an initial
+$+Z$ coin,
+\[
+ \langle Z\rangle_n=e^{-\Gamma n\tau}\cos(2n\theta),
+ \quad \langle X\rangle_n=e^{-\Gamma n\tau}\sin(2n\theta),
+ \quad \Gamma=\frac{2\theta^2v_Q}{\tau m_Q^2}.
+\]
+Proposition~\ref{prop:field-resonance}, Appendix~\ref{sec:field-coin},
+derives the full channel. The measured phase is a gap modulo $2\pi$;
+the supplied symmetric band convention and branch resolution give
+$E_0=\hbar\theta/\tau$. An additive energy offset is not measured.
+
+At fixed mean occupation $N>0$, every Gaussian drive obeys
+\[
+ \Gamma\ge\frac{\theta^2}{2\tau N(N+1)}.
+\]
+Proposition~\ref{prop:gaussian-linewidth} constructs a displaced pure
+squeezed input attaining equality. An unsqueezed coherent input gives
+$\theta^2/(2N\tau)$. At $\theta=.3$, $N=16$, $\tau=1$, the rates
+are $.0001654412$ and $.0028125$. These are channel decay rates, not
+new masses or uncertainties of a self-adjoint mass operator. At nonzero
+momentum the shift and dephasing do not commute; full spatial transport
+requires the actual channel and inter-momentum coherences.
+
+Each step pays for a new input of energy $N\hbar\bar\omega$ and, at
+zero mean conjugate quadrature, switching work
+$\lambda^2\hbar\bar\omega$. Preparation, uniform support, shift,
+clock and renewal are additional. The sharp Gaussian bound does not
+extend to every non-Gaussian characteristic function, and repeated
+trials cannot share one unpriced noise history.
+
+\section{Records must resolve the phase branch they use}
+
+To read the resonance, prepare independent zero-mode coins. After $j$
+pulses choose a calibrated $J=X$ or $Z$ axis, couple to a fresh memory
+of polarization $0<v\le1$ and read a binary outcome. The actual
+controlled-memory effects are $F_y^{(J)}=(I+yvJ)/2$, $y=\pm1$.
+The quadratures are measured in separate trials. Their basis, gain and
+clock are physical references, as in HAFF-E\cite{PaperE}.
+
+Read at $j=1$ and $j=n>1$, using $M$ trials for each of the four
+blocks. The two empirical vectors estimate
+$\mathbf m_j=A_j(\sin2j\theta,\cos2j\theta)$,
+$A_j=e^{-\Gamma j\tau}$. Proposition~\ref{prop:records} in
+Appendix~\ref{sec:finite-read} gives, jointly with probability
+$1-\zeta$, vector error at most
+\[
+ r=\frac2v\sqrt{\frac{\ln(8/\zeta)}M}.
+\]
+If actuator calibration ensures $A_1,A_n\ge V$, $r<V/2$,
+the coarse-angle radius $\beta_1=\arcsin(r/V)$ and fine radius
+$\beta_n=\arcsin[r/(V-r)]/(2n)$ select a unique phase lift when
+$\beta_1+\beta_n<\pi/(2n)$.
+
+The extra time scale matters. At true $\theta=.3$, a principal phase
+at ten steps alone, divided by twenty, gives $-.014159\ldots$.
+We must pay for branch identification rather than silently repair that
+answer. Reject a run whose vector disk contains the origin or whose
+fine lifts do not intersect the coarse interval uniquely. The proposition
+proves that its one confidence event covers branch choice and precision.
+
+For optimal Gaussian drives with $N=16$, visibility at ten steps exceeds
+$.95$ over the whole allowed angle interval. With $n=10$, $v=.6$,
+$M=10^4$ and $\zeta=.05$, the radius is below $.004297$ radians at
+$95\%$ confidence. This needs $40000$ prepared zero-mode coins,
+$40000$ mixed read memories and saved bits, and $220000$ fresh Gaussian
+field pulses. The apparatus does not spend occupation sixteen once
+for the whole experiment. Source setting, pulse precision, reference,
+clock, archive and spent ports all remain in the ledger.
+
+\section{What mass--energy read-out has explained}
+
+The conditional invariant relation and the finite measurement task now
+have a concrete connection. A represented positive continuum sector
+defines spectral mass; mean readings have a precise non-collinearity
+bias; a lattice dictionary has its own real window; an actual field
+actuator supplies a coin setting and lifetime; independent recorded
+quadratures certify that setting with paid phase unwrapping.
+
+The Standard Model fills the chirality-coupling slot through Higgs and
+Yukawa dynamics, while composite hadron masses require QCD field and
+interaction energy\cite{PeskinSchroeder1995,Ji1995,Durr2008}.
+The norm identity does not derive these values or mechanisms.
+Appendix~\ref{sec:readings} keeps that physical anchoring and the
+distinction between changing an effective sector and changing the fixed
+source-state notation. In curved geometry, a conserved global energy
+also needs a suitable time symmetry\cite{Wald1984}.
+
+Returning to the formation problem, the unresolved objects are specific:
+the usable translation sector, carrier, spatial support and clock,
+non-rest transport under the real channel, and a sustainable source-and-
+return apparatus. A finite resonance certificate removes one ideal
+read-out assumption. It does not create those remaining physical
+conditions, and its meaning depends on keeping them visible.
+
+\input{references.tex}
+\end{document}

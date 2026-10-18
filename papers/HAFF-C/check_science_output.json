@@ -1,0 +1,61 @@
+{
+  "model": "one actual diagonal-state twelve-bit unitary permutation",
+  "permutation_dimension": 4096,
+  "rows": [
+    {
+      "input_damage": "0",
+      "repair": 0.1,
+      "post_damage": 0.0,
+      "next_damage": 0.1,
+      "risk": 0.1544
+    },
+    {
+      "input_damage": "1/5",
+      "repair": 0.26,
+      "post_damage": 0.02,
+      "next_damage": 0.118,
+      "risk": 0.161312
+    },
+    {
+      "input_damage": "10/91",
+      "repair": 0.1879120879120879,
+      "post_damage": 0.01098901098901099,
+      "next_damage": 0.10989010989010989,
+      "risk": 0.1581978021978022
+    },
+    {
+      "input_damage": "1",
+      "repair": 0.9,
+      "post_damage": 0.1,
+      "next_damage": 0.19,
+      "risk": 0.18896
+    }
+  ],
+  "healthy_risk": 0.1544,
+  "xstar": 0.10989010989010989,
+  "zstar": 0.01098901098901099,
+  "repair_rate": 0.1879120879120879,
+  "guided_risk": 0.1581978021978022,
+  "blind_optimal_gap_lengths": [
+    5,
+    6
+  ],
+  "fraction_of_long_gaps": 0.3216374269005848,
+  "blind_damaged_occupancy_lower_bound": 0.19479225274725276,
+  "blind_risk_lower_bound": 0.22172020254945055,
+  "original_majority_risk": 0.10822784,
+  "present_influence": 0.138816,
+  "older_disagree": 0.1928,
+  "finite_stock_max_per_round": {
+    "calibration_ports": 1,
+    "blank_repair_ports": 1,
+    "world_sensor_ports": 1,
+    "fair_sensor_damage_ports": 1,
+    "actuator_error_ports": 1,
+    "world_flip_ports": 1,
+    "damage_coin_ports": 1,
+    "damage_dilation_blank_ports": 1,
+    "actuator_blank_ports": 1
+  },
+  "scope": "exact rational arithmetic; diagonal inputs; independent fresh ports; no finite bath reset/no perpetual renewal claim"
+}

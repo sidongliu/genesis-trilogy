@@ -1,0 +1,5 @@
+partial-source delta 0.25 same-output energy diameter 0.5
+full-instrument residual 0.0 decoded operator residual 8.881784197001252e-16
+one-port width 3.3333333333333335 full conservative width 4.722222222222222 full actual width 4.722222222222223
+confidence .95 error .5: n_single 328 n_full 165
+PASS: blind-pair, bounded source, physical completion and copy bounds

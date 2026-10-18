@@ -1,0 +1,4 @@
+fitted Phi_1 coefficients: {mu0: 4*pi/15, mu1: 4*pi/105, mu2: pi/630}
+fitted Psi coefficients: {nu0: 0, nu1: 2*pi/45, nu2: pi/315}
+fresh h #3: Phi_1 - prediction = 0,  Psi - prediction = 0
+fresh h #4: Phi_1 - prediction = 0,  Psi - prediction = 0

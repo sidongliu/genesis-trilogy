@@ -1,0 +1,10 @@
+{
+  "horizon": 3,
+  "records": 8,
+  "logical_gates": "H, exp(-i*pi*X/5), Z",
+  "explicit_hidden_and_phase_paths_per_record": 512,
+  "max_map_residual": 3.8888511133272606e-16,
+  "total_record_probability": 0.9999999999999998,
+  "minimum_conditional_choi_eigenvalue": 0.003936782706681581,
+  "scope": "Root second representation, not independent-model certification."
+}

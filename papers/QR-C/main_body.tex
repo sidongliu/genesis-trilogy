@@ -1,123 +1,11 @@
-
-\emergencystretch=2em
-\raggedbottom
-\maketitle
-
-% ============================================================
-\begin{abstract}
-What does a physical coupling actually represent? For a system coupled to a discarded port, the reduced map is completely positive but need not be multiplicative. We determine its exact algebra for finite-spectrum dephasing: a non-atomic port leaves precisely the coupling operator's commutant, which can be noncommutative. Retaining an oscillator permits exact closed-loop gates; retaining translational degrees of freedom gives a faithful representation in the closed propagation carrier. A single quadratic shell supplies the spatial Clifford relations, while evolution time and the mass anticommutator enter separately in the Lorentzian symbol.
-
-A centered-input charging condition connects these structures without identifying their quadratic forms. Under an actual calibrated alignment of control and propagation generators, the work form is a positive pullback of the spatial shell. The same encounter can satisfy that all-state charge condition while its reduced exact algebra remains only a commutant. Neither persistence nor a positive cost alone selects a spacetime representation.
-
-The physical realization retains the records and resources that the algebraic statement omits. A positive Gaussian material Hamiltonian supports acquisition, record-controlled force, sensing and another action, with bounds on physical energy moments and smooth interacting sources. A paid Gibbs bank renews a specified receiver, and one finite cursor approximates a sequence while retaining the complete old history. Full-field ring renewal, neutral compression and thermal sorting, local massive-body gates and a spatial work clock provide further finite implementations in their stated layouts. A common action includes clock and support reaction. Matching these quantum layouts to one covariant supported apparatus, sustained thermal renewal and jointly sharp exhaust remains a separate construction.
-
-\medskip
-\noindent\textbf{Keywords}: Q-RAIF, physical representation, multiplicative domain,
-propagation symbol, quantum records, material response, thermal renewal
-\end{abstract}
-% ============================================================
-\section{Introduction}
-\label{sec:intro}
-
-A control algebra specifies how operations compose. A physical interface must
-also say which operations its coupling transports exactly, what happens to the
-degrees of freedom carrying its records, and what resources allow another
-operation. An assumed homomorphism answers the first algebraic question by
-definition; it does not construct the interface.
-
-Q-RAIF~A identifies a Lorentzian read-out under propagation-symbol conditions,
-Q-RAIF~B derives actuation and work from a field coupling, and the mass--energy
-paper relates spectral mass to finite read-outs
-\cite{Liu2026QRAIF_A,Liu2026QRAIF_B,Liu2026QRAIF_ME}.
-Here we put the representation question between these structures and their
-physical implementation. The distinction is whether the relevant degrees of
-freedom are discarded or retained, not whether the environment has a large
-Hilbert space.
-
-\paragraph{Exact transport.}
-Sections~\ref{sec:algebra}--\ref{sec:flip} begin with the algebra supplied by a
-coupling. Its reduced Heisenberg map has an exact algebra, the multiplicative
-domain \cite{Stinespring1955,Choi1974,Paulsen2002}.
-Theorem~\ref{thm:md} computes it for a dephasing interaction.
-With a non-atomic discarded port it is the commutant of the coupling
-observable, including its full degeneracy blocks. The field-coupled flip then
-relates its remaining defect to drive energy and escaped information.
-These are architecture-specific statements, not a universal
-conservation-law prohibition on control
-\cite{Wigner1952,ArakiYanase1960,Ozawa2002}.
-
-\paragraph{Propagation and charging.}
-When translations remain in the closed carrier, the internal algebra embeds
-faithfully. Section~\ref{sec:propagation} distinguishes that exact embedding
-from the quadratic-space structure of a first-order propagation symbol.
-The latter requires a single shell, and its Lorentzian extension uses the
-supplied time and a mass anticommutator.
-Section~\ref{sec:charge-shell} brings in Q-RAIF~B's conditional work bridge:
-one centered independent field input charges every unknown carrier state
-equally precisely when each control generator combination has a scalar square.
-An actual calibration between these generators and the propagation symbol
-then relates the positive work form to the spatial shell. It does not turn
-that form into an indefinite spacetime metric. We show why the same
-calibrated encounter still need not represent the full control algebra after
-the port is discarded.
-
-\paragraph{Retention and physical return.}
-Section~\ref{sec:return} gives the two decisive controls on the discarded-port
-argument: a genuinely fresh lost port leaves an irreversible defect, whereas
-a retained oscillator closes exact Weyl loops. The continuum loop and its
-finite adaptive error budget are developed in Appendix~\ref{sec:thermal-return}.
-The retained case requires coherent routing, quadratures and a clock; an
-abstract embedding supplies none of those permissions.
-These are two realizations, not an exhaustive classification of physical
-interfaces.
-
-The material construction in Sections~\ref{sec:material-roadmap}--\ref{sec:finite-renewal}
-then follows one complete Gaussian Hamiltonian through acquisition, force,
-sensing, receiver replacement and another action. Records remain operators
-in their old joint history. Physical energy moments and smooth-source forms
-control unbounded field readings, rather than inferring stress convergence
-from trace distance alone. Receiver replacement uses a prepared Gibbs bank
-and transfers the spent correlations into its ledger.
-
-The longer certificates are grouped by the physical interface they establish.
-Appendix~\ref{sec:charged-material} constructs the charged regulator, a finite
-mode with its remainder and the same-Hamiltonian source bounds.
-Appendix~\ref{sec:ring-renewal} treats the complete ring body, neutral gates,
-packet loading and thermal sorting. Appendix~\ref{sec:physical-window-clock}
-treats the spatial work field and the separate massive-body gate.
-The remaining appendices retain the battery, outlets, thermal preparations,
-contact recoil, actual diagnostic return and current-stress compiler.
-Their distinct carriers are not identified by a common vocabulary.
-Section~\ref{sec:common-covariant-ledger} gives a common action with
-clock/support reaction and states the matching still required.
-
-Three resource limits matter. Bounded-energy receiver renewal takes longer
-and uses more clock states; fixed-duration finite rounds use growing clock
-energy; a spatial work clock uses horizon-dependent inertia and a supplied
-material frame. The ring converter's complete-output thermal deficit can
-approach zero in a prescribed finite layout. These results do not yet form
-one indefinitely renewed, fixed-capacity, covariant apparatus.
-
-Unless stated otherwise, $\hbar=c=k_B=1$. Energies expressed as
-frequencies acquire a factor $\hbar$ when units are restored, times and
-pulse areas use the corresponding frequency units, and entropy is in
-nats. The combinations $b+b^\dagger$, $i(b^\dagger-b)$ and occupation
-numbers are dimensionless; material smearings use the normalizations
-specified with their Hamiltonians below.
-All joint-state assertions include the stated old references; a preserved
-nonselective marginal need not remain unchanged after conditioning on a
-new record.
-
-% ============================================================
 \section{The algebraic statement}
 \label{sec:algebra}
 
 Let $(V,q)$ be a finite-dimensional real vector space with a non-degenerate quadratic form and $Cl(V,q)$ the real Clifford algebra generated by $V$ with $v^2=q(v)\mathbf 1$. When generators are to act as operators, those with $q(e)>0$ are taken Hermitian and those with $q(e)<0$ anti-Hermitian; this fixes an involution with $e^*=\operatorname{sign}(q(e))\,e$ on an orthogonal basis.
 
-\begin{definition}[Representation input]
-\label{def:rep}
-A \emph{representation} of a control algebra $\mathcal O_{\rm int}\cong Cl(V,q)$ in an environmental $C^*$-algebra $\mathcal A_{\rm ext}$ is a unital $*$-homomorphism $\phi:\mathcal O_{\rm int}\to\mathcal A_{\rm ext}$.
-\end{definition}
+\stepcounter{theorem}
+\paragraph{Statement of definition~\ref{def:rep}.}
+The statement is given in the accompanying main paper; the following argument retains its proof.
 
 \begin{lemma}[Semisimplicity]
 \label{lem:semisimple}
@@ -158,19 +46,10 @@ is a $C^*$-subalgebra on which $\Phi^*$ is a $*$-homomorphism, and $\Phi^*(AB)=\
 \label{eq:defect}
 \end{equation}
 
-\begin{theorem}[Exactly represented algebra of a dephasing coupling]
-\label{thm:md}
-Let $X=\sum_xxP_x$ have finite spectrum, let $E$ be self-adjoint on $\mathcal H_{\mathcal E}$, and $U=\exp(-iX\otimes E)$. Write $\chi(t)=\tr(\sigma e^{-itE})$ and $A_{xx'}=P_xAP_{x'}$. Then
-\begin{equation}
-\Phi^*(A)=\sum_{x,x'}\chi(x'-x)\,A_{xx'} ,
-\label{eq:schur}
-\end{equation}
-the relation $x\sim x'$ defined by $|\chi(x'-x)|=1$ is an equivalence relation on the spectrum of $X$, and
-\begin{equation}
-\mathcal M_\Phi=\{A:\ A_{xx'}=0\ \text{whenever}\ |\chi(x'-x)|<1\}.
-\end{equation}
-On $\mathcal M_\Phi$, $\Phi^*$ is an inner automorphism $A\mapsto W^*AW$ with $W=\sum_xu_xP_x$ for phases $u_x$. If $|\chi(t)|<1$ for every nonzero difference $t$ of eigenvalues of $X$, then $\mathcal M_\Phi=\{X\}'$ and $\Phi^*$ is the identity on it.
-\end{theorem}
+\stepcounter{theorem}
+\addtocounter{equation}{2}
+\paragraph{Statement of theorem~\ref{thm:md}.}
+The statement is given in the accompanying main paper; the following argument retains its proof.
 
 \begin{proof}
 $U=\sum_xP_x\otimes e^{-ixE}$, so $U^*(A\otimes\mathbf 1)U=\sum_{x,x'}A_{xx'}\otimes e^{ixE}e^{-ix'E}$, and taking the expectation in $\sigma$ gives Eq.~\eqref{eq:schur}.
@@ -289,14 +168,10 @@ a faithful unital $*$-homomorphism, and $[\phi(A),W]=\sum_hT_h\otimes[A,A_h]$ is
 
 The propagation also supplies the quadratic-space morphism that Section~\ref{sec:algebra} found missing. Near a band point the step has a first-order symbol $H(q)=\sum_iq_i\alpha_i+\mu\beta$ with Hermitian coefficients~\cite{Liu2026QRAIF_A}.
 
-\begin{proposition}[The propagation symbol as a quadratic-space morphism]
-\label{prop:symbol}
-Let $j(q)=\sum_iq_i\alpha_i$ with $\alpha_1,\dots,\alpha_d$ linearly independent. Then $j(q)^2=Q(q)\mathbf 1$ for a quadratic form $Q$ if and only if, for $\mu=0$, every eigenvalue of $H(q)$ lies on one shell $\omega^2=Q(q)$. In that case $Q$ is positive definite, $j$ is an isometry from $(\mathbb R^d,Q)$ into $\Herm(s)$ with the normalized Hilbert--Schmidt form, and $j$ extends to a unital $*$-homomorphism $Cl(\mathbb R^d,Q)\to M_s(\mathbb C)$. If moreover $\mu\ne0$, $\beta^2=\mathbf 1$ and $\{\alpha_i,\beta\}=0$, then
-\begin{equation}
-J(\omega,q)=\omega\beta-\sum_iq_i\beta\alpha_i
-\end{equation}
-satisfies $J(\omega,q)^2=(\omega^2-Q(q))\mathbf 1$ and extends to a unital homomorphism $Cl(\mathbb R^{1+d},\eta)\to M_s(\mathbb C)$ with $\eta(\omega,q)=\omega^2-Q(q)$, which preserves the involution in which $\beta$ is Hermitian and the $\beta\alpha_i$ are anti-Hermitian.
-\end{proposition}
+\stepcounter{theorem}
+\addtocounter{equation}{1}
+\paragraph{Statement of proposition~\ref{prop:symbol}.}
+The statement is given in the accompanying main paper; the following argument retains its proof.
 
 \begin{proof}
 The first statement is the single-shell theorem of Paper~A~\cite{Liu2026QRAIF_A} with $\mu=0$; isometry follows from $\tfrac1s\tr\,j(q)^2=Q(q)$, and the extension from the universal property of Clifford algebras. For $J$, expand $J^2$ using $\beta^2=\mathbf 1$ and $\beta\alpha_i\beta=-\alpha_i$: the cross terms $\omega q_i\{\beta,\beta\alpha_i\}$ vanish and $\sum q_iq_j\tfrac12\{\beta\alpha_i,\beta\alpha_j\}=-Q(q)$. Hermiticity of $\beta$ and anti-Hermiticity of $\beta\alpha_i=-\alpha_i\beta$ follow from $(\beta\alpha_i)^*=\alpha_i\beta$.
@@ -990,26 +865,9 @@ specified finite port; local thermal restriction on a free-carrier
 window; and preparation of the whole interacting Gibbs state.
 Only the first two have the stated finite operating protocols.
 
-\begin{proposition}[Universal held-content preservation forces a product extension]
-\label{prop:thermal-product-obstruction}
-Let a channel $\mathcal E$ append a finite-dimensional port $B$ to a
-held $d$-dimensional system $A$, whose marginal is the identity channel
-on every input, including all reference extensions. Then
-$\mathcal E(\rho)=\rho\otimes\tau$ for one fixed port state $\tau$.
-Thus such a universal nondisturbing preparation cannot reproduce a
-correlated interacting Gibbs state.
-For $H=JZ_AZ_B$, $x=\beta J$, its Gibbs state is
-$\gamma=(I-\tanh(x)Z_AZ_B)/4$. At held input $I/2$ every such
-extension has half trace distance from $\gamma$ at least
-$|\tanh x|/2$, attained by $\tau=I/2$.
-
-If instead only the classical $Z_A$ label is conserved while conditional
-port Gibbs states $\tau_\pm=(I\mp\tanh(x)Z_B)/2$ are installed, the
-largest retained coherence factor is $\operatorname{sech}x$.
-After the best held-system phase correction, an input $|+\rangle$
-therefore suffers half trace distance at least
-$(1-\operatorname{sech}x)/2$.
-\end{proposition}
+\stepcounter{theorem}
+\paragraph{Statement of proposition~\ref{prop:thermal-product-obstruction}.}
+The statement is given in the accompanying main paper; the following argument retains its proof.
 \begin{proof}
 Dilate the channel and purify its fixed ancilla. A pure held input
 must have a pure unchanged held marginal; hence the isometry sends

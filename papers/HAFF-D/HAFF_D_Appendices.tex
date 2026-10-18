@@ -1,0 +1,36 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{HAFF_D_Main}[HAFF_D_Main.pdf]
+\title{Selection, Maintenance and Gravitational Response:\\
+Modular Constraints and a Physical Return\\[.5ex]\large Appendices}
+\hypersetup{hidelinks,pdftitle={Selection, Maintenance and Gravitational Response: Appendices}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thetable}{S\arabic{table}}
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\hbadness=5000
+\vbadness=5000
+\maketitle
+\section*{Guide to the complete evidence}
+The \hyperref[read:question]{main paper} gives the reader-facing argument.
+The two original scientific bodies are retained below, including their complete
+proofs, scope ledger, counterexamples, apparatus accounts and bibliography.
+The original main body comes first; the original technical supplement follows.
+Their stable labels are unchanged. An S prefix distinguishes displayed numbers;
+the original supplement's equation, theorem, table and other counter offsets
+are applied explicitly. The original certificate guide, with its PDF filename
+updated to this companion, follows this note.
+\input{certificate_navigation.tex}
+{\let\maketitle\relax\input{appendix_body.tex}}
+\clearpage
+\setcounter{theorem}{0}
+\setcounter{equation}{31}
+\setcounter{figure}{0}
+\setcounter{table}{1}
+\setcounter{footnote}{0}
+\appendix
+\renewcommand{\thesection}{S\Alph{section}}
+\input{supplement_body.tex}
+\input{references.tex}
+\end{document}

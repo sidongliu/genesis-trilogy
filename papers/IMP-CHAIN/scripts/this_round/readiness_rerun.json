@@ -1,0 +1,109 @@
+{
+  "age_trap": {
+    "trap_branch_checks": 672,
+    "recovery": [
+      {
+        "E": 2,
+        "worst_mean_time": 3.050812172330385,
+        "run_bound": 4.061015212836455
+      },
+      {
+        "E": 3,
+        "worst_mean_time": 4.0712203249730345,
+        "run_bound": 5.102035568521672
+      },
+      {
+        "E": 4,
+        "worst_mean_time": 5.0916284881310405,
+        "run_bound": 6.153571281335022
+      },
+      {
+        "E": 5,
+        "worst_mean_time": 6.112036651395264,
+        "run_bound": 7.2157285670050735
+      },
+      {
+        "E": 6,
+        "worst_mean_time": 7.132444814660558,
+        "run_bound": 8.288614714146538
+      },
+      {
+        "E": 7,
+        "worst_mean_time": 8.152852977925866,
+        "run_bound": 9.372338095097513
+      },
+      {
+        "E": 8,
+        "worst_mean_time": 9.17326114119117,
+        "run_bound": 10.467008176866175
+      }
+    ],
+    "invariant": "Counter c=1 and age of requested port < E; readiness is tested before updating age."
+  },
+  "exact_readiness": {
+    "exact_fraction_bellman_equalities": 672,
+    "examples": [
+      {
+        "E": 2,
+        "h": 0.01,
+        "worst_time": 3.0508121723303847
+      },
+      {
+        "E": 2,
+        "h": 0.1,
+        "worst_time": 3.5939643347050754
+      },
+      {
+        "E": 2,
+        "h": 0.5,
+        "worst_time": 12.0
+      },
+      {
+        "E": 2,
+        "h": 0.75,
+        "worst_time": 72.0
+      },
+      {
+        "E": 5,
+        "h": 0.01,
+        "worst_time": 6.112036651395263
+      },
+      {
+        "E": 5,
+        "h": 0.1,
+        "worst_time": 7.343750294011941
+      },
+      {
+        "E": 5,
+        "h": 0.5,
+        "worst_time": 42.0
+      },
+      {
+        "E": 5,
+        "h": 0.75,
+        "worst_time": 2172.0
+      },
+      {
+        "E": 12,
+        "h": 0.01,
+        "worst_time": 13.254893794252395
+      },
+      {
+        "E": 12,
+        "h": 0.1,
+        "worst_time": 16.09375000000006
+      },
+      {
+        "E": 12,
+        "h": 0.5,
+        "worst_time": 182.0
+      },
+      {
+        "E": 12,
+        "h": 0.75,
+        "worst_time": 4782940.0
+      }
+    ]
+  },
+  "scope": "Finite invariant and exact rational Bellman recovery checks; no apparatus thermal-renewal or experience claim."
+}

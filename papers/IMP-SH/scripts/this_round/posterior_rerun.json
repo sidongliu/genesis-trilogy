@@ -1,0 +1,31 @@
+{
+  "raw_depth_one": {
+    "histories": 64,
+    "risk_exact": "2673/31250",
+    "weighted_second_moment": "1393/1024",
+    "root_cross_moment": "1"
+  },
+  "weighted_moments": [
+    {
+      "depth": 1,
+      "normalized_second_moment": 1.3603515625
+    },
+    {
+      "depth": 2,
+      "normalized_second_moment": 1.6703805923461914
+    },
+    {
+      "depth": 3,
+      "normalized_second_moment": 1.9371145525947213
+    },
+    {
+      "depth": 10,
+      "normalized_second_moment": 3.0070299343929547
+    },
+    {
+      "depth": 20,
+      "normalized_second_moment": 3.4530078646407536
+    }
+  ],
+  "scope": "Exact raw-history, depth-three posterior/value, mixed-port old-reference and held-world feedback checks; old long tree density/population evolution not rerun."
+}

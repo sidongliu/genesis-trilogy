@@ -1,0 +1,9 @@
+d=2, poly degree 4: LHS-RHS = 0
+d=3, poly degree 4: LHS-RHS = 0
+d=4, poly degree 3: LHS-RHS = 0
+displacement coefficient in dA-(d-1)/R dV : 0
+d=2: -(1/2)c0 = -Omega/16  GV0 = -Omega/16;  -(1/2)c1 = -Omega/192  GV1 = -Omega/192
+d=3: -(1/2)c0 = -Omega/30  GV0 = -Omega/30;  -(1/2)c1 = -Omega/420  GV1 = -Omega/420
+d=4: -(1/2)c0 = -Omega/48  GV0 = -Omega/48;  -(1/2)c1 = -Omega/768  GV1 = -Omega/768
+d=5: -(1/2)c0 = -Omega/70  GV0 = -Omega/70;  -(1/2)c1 = -Omega/1260  GV1 = -Omega/1260
+ALL c1 CHECKS PASSED

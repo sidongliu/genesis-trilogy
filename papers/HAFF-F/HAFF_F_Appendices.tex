@@ -1,0 +1,29 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{HAFF_F_Main}[HAFF_F_Main.pdf]
+\title{Records, Order and Intervention:\\Conditions for a Temporal Direction\\[0.5ex]\large Appendices}
+\hypersetup{pdftitle={Records, Order and Intervention: Conditions for a Temporal Direction -- Appendices}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thetable}{S\arabic{table}}
+\let\HAFFappendix\appendix
+\renewcommand{\appendix}{\HAFFappendix\renewcommand{\thesection}{S\Alph{section}}}
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\hbadness=5000
+\vbadness=5000
+\maketitle
+\section*{Guide to the appendices}
+The complete retained argument, proofs, preparation and error accounts follow. Two unchanged statements appear in the main paper; their proofs remain at their original positions here. Section and equation references link between the two documents. Appendix numbers carry an S prefix; stable labels are unchanged. The main paper explains where each calculation enters its argument.
+
+The accompanying scripts are in \texttt{scripts/}:
+\begin{itemize}
+\item \texttt{check\_examples.py}: deterministic rechecks of the displayed order and bank-entropy examples.
+\item \texttt{check\_order.py}: the complete original order checker.
+\item \texttt{check\_records\_renewal.py}: the original joint-state checker; requires NumPy.
+\end{itemize}
+The original checkers' retained outputs are supplied separately. These checks concern the declared finite circuits, not a clock-origin theorem or a physical chiral exhaust.
+\setcounter{section}{0}
+\input{appendix_body.tex}
+\input{references.tex}
+\end{document}

@@ -1,0 +1,57 @@
+{
+  "Dirac_checks": {
+    "scope": "static smooth-profile energy scattering; no UV cutoff or nonlinear apparatus simulation",
+    "A": 1.2,
+    "v": 0.7,
+    "width": 1,
+    "exact_force_identity_error": 3.6277826616984973e-11,
+    "ground_low_frequency_coefficient": 0.07524455983239117,
+    "vacuum_spectrum": [
+      {
+        "nu": 0.001,
+        "chi_I": 7.524456460908367e-11,
+        "chi_I_over_nu3": 0.07524456460908366
+      },
+      {
+        "nu": 0.003,
+        "chi_I": 2.0316042708592377e-9,
+        "chi_I_over_nu3": 0.07524460262441621
+      },
+      {
+        "nu": 0.01,
+        "chi_I": 7.524503516551865e-8,
+        "chi_I_over_nu3": 0.07524503516551863
+      },
+      {
+        "nu": 0.1,
+        "chi_I": 0.00007529208127184198,
+        "chi_I_over_nu3": 0.07529208127184196
+      },
+      {
+        "nu": 1,
+        "chi_I": 0.07980769655103731,
+        "chi_I_over_nu3": 0.07980769655103731
+      },
+      {
+        "nu": 6,
+        "chi_I": 3.866314700307939,
+        "chi_I_over_nu3": 0.017899605094018237
+      }
+    ],
+    "onshell_momentum_flux_norm_error": 3.582365654120068e-11,
+    "T": 0.12,
+    "thermal_friction_quadrature": 0.04164755502020563
+  },
+  "paid_finite_parameters": {
+    "A": 8,
+    "width": 1e-18,
+    "v": 0.5,
+    "N": 4,
+    "declared_band_Estar": 1000000000000,
+    "scattering_amplitude_bound": 0.004057551081814048,
+    "single_layer_mu_upper_bound": 1.2613387471794307e+35,
+    "two_layer_mu_operator_upper_bound": 1.9919808254080355e+49,
+    "explicit_paid_bare_mass_per_wall": 3.983961650816071e+49,
+    "warning": "paid extremely loose finite mass; no prepared packet-tail or full task certificate"
+  }
+}

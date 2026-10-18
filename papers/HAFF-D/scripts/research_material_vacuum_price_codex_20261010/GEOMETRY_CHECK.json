@@ -1,0 +1,44 @@
+{
+  "target_metric_determinant": "I*m**2",
+  "target_Ricci_at_theta_zero": "Matrix([[lambda**2*f(Z)**2/(2*I*m**2), 0, lambda*Derivative(f(Z), Z)/(2*m**2)], [0, -lambda**2*f(Z)**2/(2*I), 0], [lambda*Derivative(f(Z), Z)/(2*m**2), 0, -lambda**2*f(Z)**2/(2*m**2)]])",
+  "target_scalar_curvature": "-lambda**2*f(Z)**2/(2*I*m**2)",
+  "target_R_ZZ_at_theta_zero": "-lambda**2*f(Z)**2/(2*I)",
+  "coupling_independent_target_potential_laplacian": "Derivative(V(Z, theta), (Z, 2))/m**2 + Derivative(V(Z, theta), (theta, 2))/I",
+  "Gaussian_trace_endomorphism_shift": "a(x)^2/2",
+  "constant_profile_fourier_determinant": "k**2*(k**2 + mass**2)",
+  "independent_uniform_profile_UV_check": [
+    {
+      "cutoff_shell": [
+        4.0,
+        8.0
+      ],
+      "vacuum_log_slope_per_length": 0.003550629189647396,
+      "predicted": 0.003580986219567645
+    },
+    {
+      "cutoff_shell": [
+        16.0,
+        32.0
+      ],
+      "vacuum_log_slope_per_length": 0.0035790540903532318,
+      "predicted": 0.003580986219567645
+    },
+    {
+      "cutoff_shell": [
+        64.0,
+        128.0
+      ],
+      "vacuum_log_slope_per_length": 0.0035808653217890424,
+      "predicted": 0.003580986219567645
+    },
+    {
+      "cutoff_shell": [
+        256.0,
+        512.0
+      ],
+      "vacuum_log_slope_per_length": 0.0035809786629098336,
+      "predicted": 0.003580986219567645
+    }
+  ],
+  "scope": "Own symbolic target curvature and independent Fourier UV diagnostic; no all-order renormalization, full charged sectors or finite universal cost."
+}

@@ -1,0 +1,122 @@
+{
+  "routine_contraction": {
+    "alpha_even": "90/91",
+    "alpha_odd": "90/271",
+    "maximum": 0.989010989010989,
+    "asymptotic_success": 0.25
+  },
+  "exact_current": [
+    {
+      "h": "1/20",
+      "eps": "0",
+      "restoration_failure": "2195/23884",
+      "failure": 0.09190252888963323,
+      "repair_rate": "15447/119420",
+      "rate": 0.12935019259755484
+    },
+    {
+      "h": "1/20",
+      "eps": "1/10",
+      "restoration_failure": "9691576795393/35551564057592",
+      "failure": 0.2726062003824378,
+      "repair_rate": "1116232721301/8887891014398",
+      "rate": 0.12559028002174544
+    },
+    {
+      "h": "1/10",
+      "eps": "1/10",
+      "restoration_failure": "1965262457/5870011808",
+      "failure": 0.33479701937253753,
+      "repair_rate": "315483399/1467502952",
+      "rate": 0.21497973722645022
+    }
+  ],
+  "simulation": {
+    "seed": 91001,
+    "trajectories": 16000,
+    "steps": 600,
+    "burn": 200,
+    "h": 0.05,
+    "eps": 0.1,
+    "rows": [
+      {
+        "policy": "routine only",
+        "failure": 0.75060328125,
+        "se": 0.0006737115024737482,
+        "repair_rate": 0.13538796875,
+        "reads_per_round": 1,
+        "scope": "explicit policy; no all-policy optimum claim; full body retained"
+      },
+      {
+        "policy": "two current pilots",
+        "failure": 0.2730325,
+        "se": 0.0007621796721759854,
+        "repair_rate": 0.12547265625,
+        "reads_per_round": 3,
+        "scope": "explicit policy; no all-policy optimum claim; full body retained"
+      },
+      {
+        "policy": "persistent greedy filter",
+        "failure": 0.26142390625,
+        "se": 0.000701299533796558,
+        "repair_rate": 0.13538796875,
+        "reads_per_round": 3,
+        "scope": "explicit policy; no all-policy optimum claim; full body retained"
+      }
+    ],
+    "history_changes_actions": [
+      {
+        "t": 201,
+        "parity": 1,
+        "sg": 1,
+        "sm": 1,
+        "prior_body": [
+          0.14481622867174268,
+          0.0,
+          0.0,
+          0.7070884233714011,
+          0.0,
+          0.008729486703512342,
+          0.13936586125334388,
+          0.0
+        ],
+        "action": 4
+      },
+      {
+        "t": 202,
+        "parity": 1,
+        "sg": 1,
+        "sm": 1,
+        "prior_body": [
+          0.15324533367203078,
+          0.0,
+          0.0,
+          0.7599123326349008,
+          0.0,
+          0.017051718740500408,
+          0.0697906149525681,
+          0.0
+        ],
+        "action": 4
+      },
+      {
+        "t": 203,
+        "parity": 1,
+        "sg": 1,
+        "sm": 1,
+        "prior_body": [
+          0.09889461460311465,
+          0.0,
+          0.0,
+          0.8897748411436485,
+          0.0,
+          0.010984876750298878,
+          0.00034566750293814943,
+          0.0
+        ],
+        "action": 4
+      }
+    ],
+    "processor": "8 binary64 posterior masses in simulation, not a proved finite precision implementation"
+  }
+}

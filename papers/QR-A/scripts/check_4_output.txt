@@ -1,0 +1,18 @@
+== (a) strict causal cone with interaction ==
+  after 12 steps: weight outside the product cone = 0.000e+00; total norm = 1.000000000000000
+  centre-of-mass support: max |X - X0| = 12.0 (<= n = 12)
+
+== (b) bound-state band in total-momentum fibres ==
+  K=0: bound-state quasi-energy 0.7614121422, localisation weight (|r|<=6) 0.8041; (+,+) continuum starts at 0.8000; binding B = 0.038588
+  bound band found on 27/121 K points, K in [-0.681, 0.681] (merges with continuum outside); max |group velocity| = 0.5635 (support speed 1)
+
+== (c) composite read-out cone ==
+  constituents: c_A^2 = 0.969818, c_B^2 = 0.915244; composite c_comp^2 = omega0 omega0'' = 0.843773
+  composite rest energy omega0 = 0.761412, inertial mass 1/omega0'' = 0.902390; sum of constituent masses tan(thA)+tan(thB) = 0.855639
+  mass-weighted estimate (theta_A+theta_B-B)/(tan theta_A + tan theta_B) = 0.889876
+  unbound reference (B=0): (theta_A+theta_B)/(tan theta_A+tan theta_B) = 0.934974
+  composite inside the constituents' hull [0.915244, 0.969818]: False
+  phi=0.1: binding nan, c_comp^2 = nan, inertial mass nan, est (fixed mass) nan
+  phi=0.2: binding 0.01186, c_comp^2 = 0.899732, inertial mass 0.875973, est (fixed mass) 0.921113
+  phi=0.4: binding 0.03859, c_comp^2 = 0.843773, inertial mass 0.902390, est (fixed mass) 0.889876
+  phi=0.8: binding 0.11467, c_comp^2 = 0.755880, inertial mass 0.906666, est (fixed mass) 0.800959

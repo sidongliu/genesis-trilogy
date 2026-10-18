@@ -1,0 +1,96 @@
+{
+  "runs": [
+    {
+      "q": 0.01,
+      "method": "DOP853",
+      "clock_states": 129,
+      "clock_mean": 2.5132741228718345,
+      "internal_initial": 2.5532741228718345,
+      "rest_mass": 4.825123984763448,
+      "Phi_final": 3.0076067450552775,
+      "Phi_range": [
+        3.0,
+        3.007680594052067
+      ],
+      "source_reserve_final": 1.424038677465058,
+      "mass_final": 9.029845539149072,
+      "eta_final": 85.60189881336362,
+      "record_one": 0.5052976582383257,
+      "reduced_probe_reset_distance": 0.0005900613989189878,
+      "full_internal_reference_reset_distance": 0.0007542841064741389,
+      "clock_final_probability": 0.9999996073695006,
+      "norm_residual": 1.2900236434632006e-11,
+      "junction_residual": 7.283063041541027e-14,
+      "internal_work_residual": 2.1644907468234405e-12,
+      "additional_force_range": [
+        -2.745500766871558e-16,
+        3.1780134080286924e-17
+      ],
+      "scope": "Same finite quantum meter clock and mean support; source contact state supplied in eta, microscopic reservoir/both-port stress not solved."
+    },
+    {
+      "q": 0.02,
+      "method": "DOP853",
+      "clock_states": 129,
+      "clock_mean": 2.5132741228718345,
+      "internal_initial": 2.5532741228718345,
+      "rest_mass": 4.825123984763448,
+      "Phi_final": 3.0153446229258987,
+      "Phi_range": [
+        3.0,
+        3.0153446229258987
+      ],
+      "source_reserve_final": 0.5025690793187872,
+      "mass_final": 8.059185307106983,
+      "eta_final": 85.730396796662,
+      "record_one": 0.5105589414061622,
+      "reduced_probe_reset_distance": 0.0011734775037902751,
+      "full_internal_reference_reset_distance": 0.001500411968686836,
+      "clock_final_probability": 0.9999984451559475,
+      "norm_residual": 1.2898460077792606e-11,
+      "junction_residual": 1.5019097077129118e-12,
+      "internal_work_residual": 2.1644908498508065e-12,
+      "additional_force_range": [
+        -5.674096175624001e-16,
+        8.215650382328026e-17
+      ],
+      "scope": "Same finite quantum meter clock and mean support; source contact state supplied in eta, microscopic reservoir/both-port stress not solved."
+    }
+  ],
+  "secondary": {
+    "q": 0.02,
+    "method": "RK45",
+    "clock_states": 129,
+    "clock_mean": 2.5132741228718345,
+    "internal_initial": 2.5532741228718345,
+    "rest_mass": 4.825123984763448,
+    "Phi_final": 3.0153446227037533,
+    "Phi_range": [
+      3.0,
+      3.0153446227037533
+    ],
+    "source_reserve_final": 0.502569079329928,
+    "mass_final": 8.059185305897403,
+    "eta_final": 85.73039679640905,
+    "record_one": 0.5105589414203937,
+    "reduced_probe_reset_distance": 0.0011734775062129184,
+    "full_internal_reference_reset_distance": 0.0015004119687608303,
+    "clock_final_probability": 0.9999984451559437,
+    "norm_residual": 2.2810308086818054e-08,
+    "junction_residual": 1.0383693904714164e-10,
+    "internal_work_residual": 2.5484127668823617e-09,
+    "additional_force_range": [
+      -1.4574938593958422e-13,
+      6.690086657937088e-17
+    ],
+    "scope": "Same finite quantum meter clock and mean support; source contact state supplied in eta, microscopic reservoir/both-port stress not solved."
+  },
+  "secondary_max_difference": 1.2095799917233307e-09,
+  "symmetry": {
+    "clock_residual": 0.0,
+    "force_residual": 0.0,
+    "initial_residual": 0.0
+  },
+  "actual_record_TV": 0.005261283167836472,
+  "scope": "Root informed mean-field realization; not a complete local microscopic apparatus or independent audit."
+}

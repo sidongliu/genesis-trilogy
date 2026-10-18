@@ -1,13 +1,19 @@
-# F-II
+# Building F-II
 
-Foundation II: Shared Manifestation. Shared Structure, Public Calibration and Different Histories
+Keep Main and Appendices PDFs in the same directory for their bidirectional links. Extract the Sources_and_Supplements ZIP next to the downloaded PDFs.
 
-Project-local inputs are supplied here. A current TeX Live distribution and the fonts/packages named by the source are required.
-
-Build in a working copy:
+The source files require pdfLaTeX (TeX Live with the packages named in the source). Compile from this directory; auxiliary files must remain here between passes.
 
 ```sh
-latexmk -norc -use-make- -xelatex -interaction=nonstopmode -halt-on-error -no-shell-escape Foundation_II.tex
+pdflatex -interaction=nonstopmode -halt-on-error Foundation_II_Main.tex
+pdflatex -interaction=nonstopmode -halt-on-error Foundation_II_Appendices.tex
+pdflatex -interaction=nonstopmode -halt-on-error Foundation_II_Main.tex
+pdflatex -interaction=nonstopmode -halt-on-error Foundation_II_Appendices.tex
+pdflatex -interaction=nonstopmode -halt-on-error Foundation_II_Main.tex
+pdflatex -interaction=nonstopmode -halt-on-error Foundation_II_Appendices.tex
+pdflatex -interaction=nonstopmode -halt-on-error Foundation_II_Main.tex
 ```
 
-The reference PDF is supplied; regenerated IDs, dates or font embedding may differ. Scientific scripts have their own stated assumptions and dependencies.
+Scientific scripts and their retained outputs are included where applicable. Python requirements depend on the entry point (commonly numpy, scipy, sympy, mpmath). Historical checks preserve their original parameter scope; their presence does not mean every long simulation was rerun for this edition. Run scripts in a working copy. No editorial generator, build cache or internal review report is required.
+
+For the section numbers, use `supplemental/reproducibility/run_check.py calculate_f2_numbers.py --output-dir /path/to/a/new/run`. This numeric-only script replaces the old manuscript-writing generator.

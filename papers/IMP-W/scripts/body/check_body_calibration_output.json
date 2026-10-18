@@ -1,0 +1,76 @@
+{
+  "calibration_full_permutation": 256,
+  "continuation_full_permutation": 8192,
+  "delta": {
+    "exact": "7/250",
+    "float": 0.028
+  },
+  "healthy_risk": {
+    "exact": "193/1250",
+    "float": 0.1544
+  },
+  "branches": [
+    {
+      "a": {
+        "exact": "1/10",
+        "float": 0.1
+      },
+      "x": {
+        "exact": "10/91",
+        "float": 0.10989010989010989
+      },
+      "z": {
+        "exact": "1/91",
+        "float": 0.01098901098901099
+      },
+      "r": {
+        "exact": "171/910",
+        "float": 0.1879120879120879
+      },
+      "risk": {
+        "exact": "3599/22750",
+        "float": 0.1581978021978022
+      }
+    },
+    {
+      "a": {
+        "exact": "9/10",
+        "float": 0.9
+      },
+      "x": {
+        "exact": "10/19",
+        "float": 0.5263157894736842
+      },
+      "z": {
+        "exact": "9/19",
+        "float": 0.47368421052631576
+      },
+      "r": {
+        "exact": "91/190",
+        "float": 0.4789473684210526
+      },
+      "risk": {
+        "exact": "1511/4750",
+        "float": 0.3181052631578947
+      }
+    }
+  ],
+  "ensemble_risk": {
+    "exact": "1757909/10806250",
+    "float": 0.1626752111046848
+  },
+  "ensemble_repair_rate": {
+    "exact": "423737/2161250",
+    "float": 0.19606107576633894
+  },
+  "calendar_gaps": [
+    5,
+    6
+  ],
+  "calendar_risk": {
+    "exact": "737871580903/3376953125000",
+    "float": 0.21850216854964488
+  },
+  "named_calibration_purity": 3.8767813437452725,
+  "scope": "Independent calibration runs; same long-run average repair rate, not pathwise use; finite banks and all outputs retained."
+}

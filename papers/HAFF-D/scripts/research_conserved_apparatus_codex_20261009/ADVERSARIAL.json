@@ -1,0 +1,95 @@
+{
+  "general_lift": {
+    "composition": 0.0,
+    "unitarity": 2.0509097977584786e-15,
+    "energy_commutator": 0.0,
+    "entangled_joint_distance": 0.23164237440427807,
+    "bound": 1.045868912971898
+  },
+  "all_reference_Gibbs_swap": 5.0651739410154516e-17,
+  "actual_read": {
+    "first_conditional_probabilities": [
+      0.1,
+      0.7
+    ],
+    "output_exact": [
+      "2/5",
+      "13/50"
+    ],
+    "body_final_exact": [
+      "9/10",
+      "1/10"
+    ],
+    "net_heat_exact": "23/500",
+    "rejected_prototype": "X_S Z_Q followed by Z_S read gave the same probabilities for Q=0 and Q=1; replaced by X_S P_Q before freeze."
+  },
+  "clock_direct": [
+    {
+      "time": 39.269908169872416,
+      "distribution_residual": 2.7755575615628914e-16,
+      "incomplete": 0.0012884140014648596,
+      "conditioned_tail_distance": 0.03589448427634616,
+      "sqrt_incomplete": 0.03589448427634613
+    },
+    {
+      "time": 65.18804756198821,
+      "distribution_residual": 5.551115123125783e-16,
+      "incomplete": 1.9757435245299274e-17,
+      "conditioned_tail_distance": 4.44493366039351e-09,
+      "sqrt_incomplete": 4.4449336603935134e-09
+    },
+    {
+      "time": 78.53981633974483,
+      "distribution_residual": 1.3322676295501878e-15,
+      "incomplete": 1.0091766597761452e-30,
+      "conditioned_tail_distance": 1.2053675451757292e-15,
+      "sqrt_incomplete": 1.0045778515257765e-15
+    },
+    {
+      "time": 117.80972450961724,
+      "distribution_residual": 3.885780586188048e-16,
+      "incomplete": 0.0012884140014648537,
+      "conditioned_tail_distance": 0.035894484276346124,
+      "sqrt_incomplete": 0.03589448427634605
+    }
+  ],
+  "regulated_recoil_unitary": {
+    "initial_rest_mass": 10.0,
+    "final_rest_mass": 9.9,
+    "internal_gap": 0.1,
+    "photon_energy": 0.0995,
+    "kinetic_energy": 0.0005000000000000004,
+    "energy_commutator": 2.5121479338940403e-15,
+    "final_photon_probability": 1.000000000000008,
+    "final_wall_momentum": -0.0995,
+    "total_energy": 10.0,
+    "scope": "Finite resonant momentum-sector unitary plus autonomous edge; no local outgoing packet, entropy transport, gravity-state solution or scattering limit inferred."
+  },
+  "mean_support_core_fit": [
+    {
+      "L": 15,
+      "closed_core_mean_mass": 1.5400000000000005,
+      "material_rest_mass": 8.178398107635282,
+      "positive_potential": "stiffness*(Phi-Phistar)^2/2",
+      "reference_total_mass": 10.0,
+      "scope": "Mean semiclassical support with all retained output cells and clock-gate block still inside."
+    },
+    {
+      "L": 31,
+      "closed_core_mean_mass": 2.3400000000000003,
+      "material_rest_mass": 7.378398107635283,
+      "positive_potential": "stiffness*(Phi-Phistar)^2/2",
+      "reference_total_mass": 10.0,
+      "scope": "Mean semiclassical support with all retained output cells and clock-gate block still inside."
+    },
+    {
+      "L": 127,
+      "closed_core_mean_mass": 7.1400000000000015,
+      "material_rest_mass": 2.578398107635281,
+      "positive_potential": "stiffness*(Phi-Phistar)^2/2",
+      "reference_total_mass": 10.0,
+      "scope": "Mean semiclassical support with all retained output cells and clock-gate block still inside."
+    }
+  ],
+  "provenance": "Different finite representations written by root; informed self-review, not independent-model certification."
+}

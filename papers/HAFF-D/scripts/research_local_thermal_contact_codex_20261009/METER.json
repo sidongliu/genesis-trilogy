@@ -1,0 +1,48 @@
+{
+  "record": [
+    {
+      "phase": 0.01,
+      "record_plus": 0.5099993333466663,
+      "target": 0.5099993333466666
+    },
+    {
+      "phase": 0.2,
+      "record_plus": 0.6947091711543251,
+      "target": 0.6947091711543253
+    },
+    {
+      "phase": 0.6,
+      "record_plus": 0.9660195429836128,
+      "target": 0.9660195429836131
+    }
+  ],
+  "all_reference_product_residual": 6.661338147750939e-16,
+  "positive_gate_generator_error": 0.001005309606814842,
+  "gate_detuning_bound": 0.001005309649148734,
+  "terminal_clock_large": {
+    "m": 100000,
+    "r": 2,
+    "T": 80,
+    "t0": 78,
+    "J": 0.019634954084936207,
+    "log_tail": -144.8537017229988,
+    "A": 14.99009217472164,
+    "bound": 0.00064,
+    "clock_mean": 1963.4954084936207,
+    "clock_states": 100001
+  },
+  "terminal_clock_small": {
+    "m": 16,
+    "r": 2,
+    "T": 20.0,
+    "t0": 5.0,
+    "J": 0.07853981633974483,
+    "log_tail": -22.401665197228713,
+    "A": 0.7443395560748901,
+    "bound": 0.00462902337300864,
+    "clock_mean": 1.2566370614359172,
+    "clock_states": 17,
+    "actual_joint_distance": 0.0034887036829871956
+  },
+  "scope": "Finite paid coherent blank and record; clock/body trajectory not reset or claimed free."
+}

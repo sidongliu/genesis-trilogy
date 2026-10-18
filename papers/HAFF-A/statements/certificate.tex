@@ -1,0 +1,35 @@
+\begin{theorem}[Record-to-metric confidence certificate]
+\label{thm:record-metric}
+Suppose the calibration event has failure probability at most
+$\delta_{\rm cal}$, and the record law is \eqref{eq:joint-record} with
+the stipulated local measurements. For every $\tau>0$, with
+probability at least
+$1-\delta_{\rm cal}-6K e^{-n\tau^2/2}$, all $3K$ correlations satisfy
+\begin{equation}
+|\widehat c_{ij}-c_{ij}|
+ \le e_c:=\frac{\tau+2\xi}{\nu^2}.
+\label{eq:ec}
+\end{equation}
+Intersect each interval $[\widehat c_{ij}-e_c,\widehat c_{ij}+e_c]$
+with $[-1,1]$ and minimize and maximize $f$ on it, obtaining
+$I^-_{ij},I^+_{ij}$. If every $I^-_{ij}>0$, form shortest-path metrics
+$d^-$ and $d^+$ from edge lengths $1/I^+_{ij}$ and $1/I^-_{ij}$.
+The true metric obeys $d^-\le d\le d^+$ entrywise, and its diameter
+lies in $[\operatorname{diam}d^-,\operatorname{diam}d^+]$.
+Disjoint diameter intervals for two configurations certify
+non-isometry on the same confidence event.
+
+For a sample-size guarantee, if true and estimated correlations obey
+$|c_{ij}|,|\widehat c_{ij}|\le b<1$, set
+$e_I=\operatorname{artanh}(b)e_c$. When $I_{ij}\ge\mu>e_I$,
+\begin{equation}
+\|\widehat d-d\|_\infty
+ \le R:=\frac{2e_I}{\mu(\mu-e_I)} .
+\label{eq:diam-radius}
+\end{equation}
+For two configurations with true diameter gap $\Delta>4R$, the
+intervals
+$[\operatorname{diam}\widehat d-R,\operatorname{diam}\widehat d+R]$
+are disjoint on that event.
+\end{theorem}
+

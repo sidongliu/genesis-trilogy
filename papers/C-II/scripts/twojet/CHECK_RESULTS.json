@@ -1,0 +1,57 @@
+{
+  "exact_polynomial_source_tests": {
+    "3": {
+      "wave_residual": 0,
+      "conformal_source_residual": 0,
+      "trace_residual": 0,
+      "Ward_residual": 0,
+      "omitted_xi_G_term_fails_Ward": true
+    },
+    "4": {
+      "wave_residual": 0,
+      "conformal_source_residual": 0,
+      "trace_residual": 0,
+      "Ward_residual": 0,
+      "omitted_xi_G_term_fails_Ward": true
+    },
+    "5": {
+      "wave_residual": 0,
+      "conformal_source_residual": 0,
+      "trace_residual": 0,
+      "Ward_residual": 0,
+      "omitted_xi_G_term_fails_Ward": true
+    }
+  },
+  "flat_bent_slice_radial_test": {
+    "2": {
+      "two_jet_coefficient": 0.0313599999940406,
+      "exact_coefficient": 0.031360000000000006,
+      "relative_error": 1.900320975550251e-10
+    },
+    "3": {
+      "two_jet_coefficient": 0.040140799988745236,
+      "exact_coefficient": 0.040140800000000004,
+      "relative_error": 2.803822532421167e-10
+    },
+    "4": {
+      "two_jet_coefficient": 0.04014079998661731,
+      "exact_coefficient": 0.040140800000000004,
+      "relative_error": 3.3339372381409367e-10
+    }
+  },
+  "boosted_two_jet_tensor_design": {
+    "2": {
+      "rank": 6,
+      "symmetric_tensor_dimension": 6
+    },
+    "3": {
+      "rank": 10,
+      "symmetric_tensor_dimension": 10
+    },
+    "4": {
+      "rank": 15,
+      "symmetric_tensor_dimension": 15
+    }
+  },
+  "scope": "Exact finite two-jet classical identities on a conformal metric, NOT an Einstein-coupled quantum apparatus. Bent-slice radial quadrature and finite tensor designs. Original numerical tables, continuum BKM, renormalized quantum Ward, curved modular response NOT rerun/proved."
+}

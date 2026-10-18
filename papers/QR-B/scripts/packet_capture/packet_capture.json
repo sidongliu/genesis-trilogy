@@ -1,0 +1,104 @@
+{
+  "rows": [
+    {
+      "ports": 8,
+      "cap": 0.5,
+      "xi": 0.8157591399248769,
+      "deficit": 1.4739268806009846,
+      "pulse_area_sum": 3.830943632407857,
+      "checks": {
+        "xi": 0.8157591399248771,
+        "remainder": 0.18424086007512272,
+        "norm_error": 2.220446049250313e-16,
+        "unitarity_error": 2.9634845277824204e-16
+      }
+    },
+    {
+      "ports": 16,
+      "cap": 0.5,
+      "xi": 0.9078795699624387,
+      "deficit": 1.473926880600981,
+      "pulse_area_sum": 6.323170918893954,
+      "checks": {
+        "xi": 0.907879569962438,
+        "remainder": 0.09212043003756139,
+        "norm_error": 6.661338147750939e-16,
+        "unitarity_error": 6.911180564150787e-16
+      }
+    },
+    {
+      "ports": 32,
+      "cap": 0.5,
+      "xi": 0.9539397849812188,
+      "deficit": 1.4739268806009989,
+      "pulse_area_sum": 9.737173347247483,
+      "checks": {
+        "xi": 0.9539397849812186,
+        "remainder": 0.046060215018780666,
+        "norm_error": 8.881784197001252e-16,
+        "unitarity_error": 6.970289811696066e-16
+      }
+    },
+    {
+      "ports": 64,
+      "cap": 0.5,
+      "xi": 0.9769698924906105,
+      "deficit": 1.4739268806009278,
+      "pulse_area_sum": 14.492722722452916,
+      "checks": {
+        "xi": 0.9769698924906085,
+        "remainder": 0.023030107509390347,
+        "norm_error": 1.1102230246251565e-15,
+        "unitarity_error": 1.2770037097440738e-15
+      }
+    },
+    {
+      "ports": 128,
+      "cap": 0.5,
+      "xi": 0.9884849462453044,
+      "deficit": 1.4739268806010415,
+      "pulse_area_sum": 21.168549093228314,
+      "checks": {
+        "xi": 0.9884849462453037,
+        "remainder": 0.011515053754695167,
+        "norm_error": 1.1102230246251565e-15,
+        "unitarity_error": 3.567942090413335e-15
+      }
+    },
+    {
+      "ports": 148,
+      "cap": 0.5,
+      "xi": 0.9900410345905329,
+      "deficit": 1.4739268806011245,
+      "pulse_area_sum": 22.880331050045456,
+      "checks": {
+        "xi": 0.9900410345905329,
+        "remainder": 0.009958965409466093,
+        "norm_error": 1.1102230246251565e-15,
+        "unitarity_error": 2.7160547592953247e-15
+      }
+    },
+    {
+      "ports": 256,
+      "cap": 0.5,
+      "xi": 0.9942424731226512,
+      "deficit": 1.473926880601283,
+      "pulse_area_sum": 30.575167506763663,
+      "checks": {
+        "xi": 0.994242473122651,
+        "remainder": 0.005757526877347587,
+        "norm_error": 1.5543122344752192e-15,
+        "unitarity_error": 3.90434545866041e-15
+      }
+    }
+  ],
+  "unrestricted_16_port_capture": {
+    "xi": 0.9999999999999998,
+    "remainder": 3.4130704487256263e-32,
+    "norm_error": 2.220446049250313e-16,
+    "unitarity_error": 5.306268254778273e-16
+  },
+  "two_port_grid_exhaustive": 0.4051449408728288,
+  "min_uniform_ports_for_99_percent": 148,
+  "caveat": "Exact finite collision ports and supplied pulse clock; not a full continuous-field trap or thermal apparatus."
+}

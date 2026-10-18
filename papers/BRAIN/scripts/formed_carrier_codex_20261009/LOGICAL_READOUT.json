@@ -1,0 +1,149 @@
+{
+  "rows": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "sign": 1,
+      "operator_residual": 1.1102230246251565e-16,
+      "observable_commutator": 2.0,
+      "effect_commutator": 0.32000000000000006,
+      "decoding_gates": 0,
+      "extra_rotation_time": 0.5
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "sign": -1,
+      "operator_residual": 1.1102230246251565e-16,
+      "observable_commutator": 2.0,
+      "effect_commutator": 0.32000000000000006,
+      "decoding_gates": 1,
+      "extra_rotation_time": 0.5
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "sign": 1,
+      "operator_residual": 1.1102230246251565e-16,
+      "observable_commutator": 2.0,
+      "effect_commutator": 0.32000000000000006,
+      "decoding_gates": 1,
+      "extra_rotation_time": 0.5
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "sign": -1,
+      "operator_residual": 1.1102230246251565e-16,
+      "observable_commutator": 2.0,
+      "effect_commutator": 0.32000000000000006,
+      "decoding_gates": 2,
+      "extra_rotation_time": 0.5
+    },
+    {
+      "pair": [
+        0,
+        3
+      ],
+      "sign": 1,
+      "operator_residual": 1.1102230246251565e-16,
+      "observable_commutator": 2.0,
+      "effect_commutator": 0.32000000000000006,
+      "decoding_gates": 2,
+      "extra_rotation_time": 0.5
+    },
+    {
+      "pair": [
+        0,
+        3
+      ],
+      "sign": -1,
+      "operator_residual": 1.1102230246251565e-16,
+      "observable_commutator": 2.0,
+      "effect_commutator": 0.32000000000000006,
+      "decoding_gates": 3,
+      "extra_rotation_time": 0.5
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "sign": 1,
+      "operator_residual": 1.1102230246251565e-16,
+      "observable_commutator": 2.0,
+      "effect_commutator": 0.32000000000000006,
+      "decoding_gates": 2,
+      "extra_rotation_time": 0.5
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "sign": -1,
+      "operator_residual": 1.1102230246251565e-16,
+      "observable_commutator": 2.0,
+      "effect_commutator": 0.32000000000000006,
+      "decoding_gates": 3,
+      "extra_rotation_time": 0.5
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "sign": 1,
+      "operator_residual": 1.1102230246251565e-16,
+      "observable_commutator": 2.0,
+      "effect_commutator": 0.32000000000000006,
+      "decoding_gates": 3,
+      "extra_rotation_time": 0.5
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "sign": -1,
+      "operator_residual": 1.1102230246251565e-16,
+      "observable_commutator": 2.0,
+      "effect_commutator": 0.32000000000000006,
+      "decoding_gates": 4,
+      "extra_rotation_time": 0.5
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "sign": 1,
+      "operator_residual": 1.1102230246251565e-16,
+      "observable_commutator": 2.0,
+      "effect_commutator": 0.32000000000000006,
+      "decoding_gates": 4,
+      "extra_rotation_time": 0.5
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "sign": -1,
+      "operator_residual": 1.1102230246251565e-16,
+      "observable_commutator": 2.0,
+      "effect_commutator": 0.32000000000000006,
+      "decoding_gates": 5,
+      "extra_rotation_time": 0.5
+    }
+  ],
+  "scope": "Ideal physical pulse/readout operators; access noise and tolerances are analytically bounded, not free readout or simultaneous measurement."
+}

@@ -1,0 +1,8 @@
+{
+  "exact_fisher_schur_cases": 36,
+  "exact_bent_slice_gauss_cases": 8,
+  "finite_positive_vacuum_diagnostic_cases": 27,
+  "minimum_forward_diagonal_algebra_leak": 0.04997916927067832,
+  "zero_first_residual_normal_coefficient_cases": 9,
+  "scope": "finite diagnostics plus root proof; not curved modular or total quantum Ward realization"
+}

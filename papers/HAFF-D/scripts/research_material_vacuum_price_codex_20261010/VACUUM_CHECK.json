@@ -1,0 +1,99 @@
+{
+  "minimal_operator_potential": "Matrix([[-a**2/4, -ap/2], [-ap/2, 3*a**2/4 + m**2]])",
+  "trace_shift": "a(x)^2/2",
+  "integral_a_squared": 0.13556040953219956,
+  "predicted_logarithmic_coefficient": 0.005393777316152812,
+  "regulator_results": [
+    {
+      "sites": 48,
+      "dx": 0.24489795918367346,
+      "cutoff_proxy": 4.083333333333333,
+      "matched_vacuum_energy_shift": 0.016156604525690454,
+      "log_subtracted_shift_mu_one": 0.008568025603582077
+    },
+    {
+      "sites": 96,
+      "dx": 0.12371134020618557,
+      "cutoff_proxy": 8.083333333333332,
+      "matched_vacuum_energy_shift": 0.01982438359891603,
+      "log_subtracted_shift_mu_one": 0.008552444415493044
+    },
+    {
+      "sites": 192,
+      "dx": 0.06217616580310881,
+      "cutoff_proxy": 16.083333333333332,
+      "matched_vacuum_energy_shift": 0.0235316684584177,
+      "log_subtracted_shift_mu_one": 0.008548922615946366
+    },
+    {
+      "sites": 384,
+      "dx": 0.03116883116883117,
+      "cutoff_proxy": 32.083333333333336,
+      "matched_vacuum_energy_shift": 0.02725551723051467,
+      "log_subtracted_shift_mu_one": 0.008548081496879082
+    },
+    {
+      "sites": 768,
+      "dx": 0.015604681404421327,
+      "cutoff_proxy": 64.08333333333333,
+      "matched_vacuum_energy_shift": 0.030986990284873173,
+      "log_subtracted_shift_mu_one": 0.008547882470165528
+    },
+    {
+      "sites": 1536,
+      "dx": 0.007807417046193884,
+      "cutoff_proxy": 128.08333333333334,
+      "matched_vacuum_energy_shift": 0.03472212265478447,
+      "log_subtracted_shift_mu_one": 0.008547841448788892
+    }
+  ],
+  "logarithmic_slopes": [
+    {
+      "sites": [
+        48,
+        96
+      ],
+      "log_slope": 0.00537096079729203,
+      "relative_difference_from_predicted": -0.004230155885830311
+    },
+    {
+      "sites": [
+        96,
+        192
+      ],
+      "log_slope": 0.005388658266778306,
+      "relative_difference_from_predicted": -0.0009490657612385434
+    },
+    {
+      "sites": [
+        192,
+        384
+      ],
+      "log_slope": 0.0053925592794630845,
+      "relative_difference_from_predicted": -0.000225822576338075
+    },
+    {
+      "sites": [
+        384,
+        768
+      ],
+      "log_slope": 0.005393489641954878,
+      "relative_difference_from_predicted": -5.333445952115934e-05
+    },
+    {
+      "sites": [
+        768,
+        1536
+      ],
+      "log_slope": 0.005393718079231896,
+      "relative_difference_from_predicted": -1.0982455790120582e-05
+    }
+  ],
+  "dense_versus_banded_check": {
+    "sites": 48,
+    "dense_shift": 0.016156604525576768,
+    "band_shift": 0.016156604525690454,
+    "difference": 1.1368683772161603e-13
+  },
+  "scope": "Matched finite Gaussian vacuum spectrum and exact operator reduction; not a nonlinear/full-CAR quantum stress or regulator-independent finite cost."
+}

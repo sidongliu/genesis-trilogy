@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "amplitude": 0.5,
+      "record_gap": 7.872766722676061e-05,
+      "scaled_gap": 0.00031491066890704245,
+      "leading_variance_gap": 0.0003625059450784729,
+      "clock_source_energy": 0.04155844155844156
+    },
+    {
+      "amplitude": 0.25,
+      "record_gap": 2.1873389251910597e-05,
+      "scaled_gap": 0.00034997422803056955,
+      "leading_variance_gap": 0.0003625059450784729,
+      "clock_source_energy": 0.01038961038961039
+    },
+    {
+      "amplitude": 0.125,
+      "record_gap": 5.614557985376793e-06,
+      "scaled_gap": 0.00035933171106411477,
+      "leading_variance_gap": 0.0003625059450784729,
+      "clock_source_energy": 0.0025974025974025974
+    },
+    {
+      "amplitude": 0.0625,
+      "record_gap": 1.412928815477119e-06,
+      "scaled_gap": 0.00036170977676214244,
+      "leading_variance_gap": 0.0003625059450784729,
+      "clock_source_energy": 0.0006493506493506494
+    },
+    {
+      "amplitude": 0.03125,
+      "record_gap": 3.538151752357187e-07,
+      "scaled_gap": 0.0003623067394413759,
+      "leading_variance_gap": 0.0003625059450784729,
+      "clock_source_energy": 0.00016233766233766234
+    }
+  ],
+  "scope": "Numerical asymptotic check, not a uniform interval certificate."
+}

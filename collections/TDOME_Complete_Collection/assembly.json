@@ -1,30 +1,68 @@
 {
   "title": "Thermodynamic Dynamics of Observer-Memory Entanglement",
-  "official_pdf": "TDOME_Complete_Collection.pdf",
-  "intro_page": 3,
-  "metadata": {
-    "title": "Thermodynamic Dynamics of Observer-Memory Entanglement",
-    "author": "Sidong Liu",
-    "subject": "World, interface and subject: direction-restoration working edition"
-  },
   "members": [
-    {
-      "id": "TD-I",
-      "title": "Memory as a Usable Resource: Correlations, Records and Complete Endpoint Accounting",
-      "pdf": "../../papers/TD-I/TDOME_I_manuscript.pdf",
-      "sha256": "ef56d2588fde7dd9d5d6717d295e07c603997384c9885426650ef4a02be040aa"
+    "TD-I",
+    "TD-II",
+    "TD-III"
+  ],
+  "volumes": {
+    "Main": {
+      "pdf": "TDOME_Complete_Collection_Main.pdf",
+      "front": "frontmatter_Main.pdf",
+      "front_pages": 3,
+      "members": [
+        {
+          "id": "TD-I",
+          "pdf": "../../papers/TD-I/TDOME_I_Main.pdf",
+          "sha256": "644cd4e9b8172535aa8478bb4524ad87075525c2eda27c543df69368c7b84515",
+          "page_start": 4,
+          "pages": 7
+        },
+        {
+          "id": "TD-II",
+          "pdf": "../../papers/TD-II/TDOME_II_Main.pdf",
+          "sha256": "0068058ba7c81697e838b0ad877b07117fe0e81e8c48294236f4b5e2d9206c4b",
+          "page_start": 11,
+          "pages": 10
+        },
+        {
+          "id": "TD-III",
+          "pdf": "../../papers/TD-III/TDOME_III_Main.pdf",
+          "sha256": "e69c52cea914471754853e36f1c526c4e173d20c23398fbf9f17456e7c68c74f",
+          "page_start": 21,
+          "pages": 9
+        }
+      ],
+      "member_cross_volume_links": 78
     },
-    {
-      "id": "TD-II",
-      "title": "Reference Frames Selected by History: The Capability and Cost of a Bounded Agent's Self-Frame",
-      "pdf": "../../papers/TD-II/TDOME_II_manuscript.pdf",
-      "sha256": "fb5c4a85723a24541a4b0ea55be647c65ccc74c3ff989ed35ad26123a2536d92"
-    },
-    {
-      "id": "TD-III",
-      "title": "Keeping a Self-Model Calibrated: Drift Detection, the Price of Keeping Up, and Reliability in a Closed Loop",
-      "pdf": "../../papers/TD-III/TDOME_III_manuscript.pdf",
-      "sha256": "d4297a0c1878b9292d9236168179f7af1200eb202c9e91155b0fd54908fcf586"
+    "Appendices": {
+      "pdf": "TDOME_Complete_Collection_Appendices.pdf",
+      "front": "frontmatter_Appendices.pdf",
+      "front_pages": 3,
+      "members": [
+        {
+          "id": "TD-I",
+          "pdf": "../../papers/TD-I/TDOME_I_Appendices.pdf",
+          "sha256": "cab9f428e2cd4e89c175a248ea22b6df6981cd07f01383ad76d04c990fb3d35e",
+          "page_start": 4,
+          "pages": 23
+        },
+        {
+          "id": "TD-II",
+          "pdf": "../../papers/TD-II/TDOME_II_Appendices.pdf",
+          "sha256": "f38a406b4ce35bd1b1e5187f425766968a3ee308c92df716bc144d512b614f8a",
+          "page_start": 27,
+          "pages": 24
+        },
+        {
+          "id": "TD-III",
+          "pdf": "../../papers/TD-III/TDOME_III_Appendices.pdf",
+          "sha256": "69a1e5268c94ef03513c00a3eba2039d536a03840563d82f01900e9e5dd79cc9",
+          "page_start": 51,
+          "pages": 52
+        }
+      ],
+      "member_cross_volume_links": 24
     }
-  ]
+  }
 }

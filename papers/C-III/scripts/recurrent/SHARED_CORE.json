@@ -1,0 +1,36 @@
+{
+  "physical_registers": 8,
+  "clock_states": 9,
+  "total_dimension": 2304,
+  "purification_columns": 128,
+  "endpoint_purification_error": 2.6823191111028227e-14,
+  "clock_mean_energy": 0.48,
+  "clock_interaction_cutoff": 0.96,
+  "apparatus_energy_cutoff": 2.96,
+  "initial_mean_energy": 1.001973916319578,
+  "bare_energy_residual": 4.440892098500626e-16,
+  "body_restoration_failure": 0.028910000000000102,
+  "repair_probability": 0.13549999999999995,
+  "actual_cold_energy_gain": 0.00761031165109477,
+  "source_formula": 0.007610311651094787,
+  "noise": "body h=.05; two paid noisy pilot preparations epsilon=.1; routine blank pure",
+  "program": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    4,
+    2,
+    2
+  ],
+  "controller_entropy_change": 0.0,
+  "reservoir_relative_entropies": [
+    0.0001838781652926079,
+    0.00013177337670152063
+  ],
+  "joint_output_total_correlation": 0.005120285351645215,
+  "full_controller_ledger_residual": -2.220446049250313e-16,
+  "ledger_scope": "Physical mixed reservoirs initially independent of six-bit controller; bath purification columns are retained in vector certificate but are NOT folded into the initially independent ledger controller.",
+  "scope": "exact first two-step decision with actual CNOT records, held body, repair and contact in one positive conserved H; finite supplied hardware, not cyclic or moving relativistic apparatus"
+}

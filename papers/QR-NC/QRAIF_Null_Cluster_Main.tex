@@ -1,0 +1,219 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{QRAIF_Null_Cluster_Appendices}[QRAIF_Null_Cluster_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+Light cones, horizons, asymptotic memory and geometric modular flow repeatedly
+bring null boundaries into physical descriptions. We ask whether a common
+reading advantage can help explain that recurrence. In a supplied Lorentzian
+laboratory, all readers receive the same scalar-source family, Gaussian
+pointer, finite digitizer and task. A null contraction removes an unknown
+trace contribution and reaches the target with one nine-bit record. Every
+adaptive reader restricted to either specified non-null causal menu needs
+exactly three records. The lower bound allows biased
+estimation, analogue outcomes and arbitrary computation. Mixed causal menus
+or sufficiently near-null directions can remove the advantage. The same
+null records miss a genuine source contribution completely. The result
+supports a task-dependent mechanism for economical null reading and a
+broader, falsifiable proposal joining it to characteristic transport. It
+does not make null data sufficient for every source or response.
+\end{abstract}
+
+\section{Why do so many physical interfaces meet a null boundary?}
+\label{read:question}
+
+Light cones bound influence, horizons restrict access, and radiation leaves
+memory at null infinity. These facts make a striking family, but their
+shared vocabulary is not yet a shared mechanism. A surface can be thin
+and still require expensive preparation, bandwidth, supplementary data
+or reconstruction. If null reading is economical, we should be able to
+state the task it performs and the alternatives against which it wins.
+
+Genesis Trilogy asks how world structure, readers and physical interfaces
+form together. Q-RAIF A supplies a null cone under a common-shell
+propagation condition\cite{Liu2026QRAIFA}; the present paper asks what a
+detector can gain by using such a direction. The Lorentzian laboratory
+and its direction calibration are inputs here. A null cone in a
+propagation symbol does not itself supply a stress-to-pointer instrument.
+
+We begin with the same source, detector and target for all competitors.
+The comparison isolates a positive mechanism: a null contraction can
+reject an unwanted source component before it contaminates the record.
+We then ask what the rejection costs us when the physical question
+changes. That return to the source is essential if the mechanism is to
+inform the broader null-boundary programme.
+
+\section{Fix one source, meter and price before comparing directions}
+
+In a fixed $1+1$ laboratory, let $g=\operatorname{diag}(-1,1)$ and
+\[
+ S=\theta I+\alpha g,
+ \qquad (\theta,\alpha)\in[0,20]\times[-30,0].
+\]
+The target is $\theta=(S_{00}+S_{11})/2$; the trace coefficient $\alpha$
+is unknown to every reader. A canonical scalar with homogeneous gradient
+$\phi=\sqrt{2\theta}\,t$ and constant potential $V=-\alpha\ge0$
+realizes this source on the supplied observation patch. The potential
+is real energy: $S_{00}=\theta+V$.
+Appendix~\ref{sec:interface} retains the field equation, stress and
+common preparation assumptions.
+
+An elementary direction $w$ has fixed laboratory-Euclidean gain,
+$w_0^2+w_1^2=1$. Write $q=g(w,w)$. Its signal is
+\[
+ s_q=w^TSw=\theta+q\alpha.
+\]
+The null menu permits $q=0$; the competitors permit either
+$q\in[-1,-1/3]$ (timelike) or $q\in[1/3,1]$ (spacelike).
+After gain normalization, their rapidity is bounded by
+$|\eta|\le\operatorname{arcosh}(3)/2$. This is a supplied direction
+permission, not a Lorentz-invariant normalization. Arbitrary rescaling
+or increasing boosts would change the comparison.
+
+Each read translates a fresh unit-variance Gaussian pointer by $s_q$,
+using $e^{-is_qP/\hbar}$ with $[Q,P]=i\hbar$ and a supplied unit-area
+interaction pulse. Position readout has law
+\[
+ Y_j=\theta+q_j\alpha+Z_j,
+ \qquad Z_j\text{ independent }N(0,1).
+\]
+The common digitizer clips to $[-64,64]$ and rounds in steps of $1/2$,
+leaving 257 labels stored in nine bits. This can be a finite position-bin
+POVM; no infinite-precision intermediate record is required.
+
+The price is the maximum pathwise number of reads, with one pointer and
+nine saved bits per read. Every reader may adapt directions to old
+records, use independent private randomness and perform arbitrary
+computation. Neither its initial registers nor fresh noise encode
+additional source information. The supplied classical source or
+commuting source register controls the translation; arbitrary quantum
+stress is not measured nondestructively by assumption. Detector
+transduction, direction, pulse, clock and a common bounded per-read
+energy allowance are the same inputs for all menus. This read count
+does not claim equal realized work at every direction and source.
+
+\section{One null record meets a task that needs more non-null records}
+
+Require worst-case mean-square error at most $1.6$ over the entire source
+rectangle. At $q=0$ the nuisance disappears exactly. A single digitized
+null reading, clipped back to $[0,20]$, has risk below $1.563$.
+Without a record the best constant is ten and worst-case risk is 100.
+One null record is consequently optimal in read count.
+
+The non-null comparison covers every strategy in either supplied causal
+menu. Theorem~\ref{thm:lower}, Appendix~\ref{sec:comparison}, proves
+\[
+ \sup_{\theta,\alpha}\E(\widehat\theta-\theta)^2
+ \ge\frac{1}{4\pi^2/20^2+N/4}
+\]
+for at most $N$ reads. It grants full analogue outputs, biased estimators,
+randomization and adaptive choices, so our finite digitizer cannot evade
+the bound. The proof restricts to a least-favorable source line on which
+every allowed directional signal has parameter derivative of magnitude
+at most $1/2$. Conditional scores remain orthogonal under adaptive
+selection. The van Trees argument then bounds the whole transcript's
+information, rather than one chosen linear estimator.
+
+At $N=2$ this lower bound is $1.6702967>1.6$. Three reads suffice:
+two at $q=1/3$ and one at $q=1$ for the spacelike menu, or their
+negative counterparts for the timelike menu. The estimate
+$\tfrac34(Y_1+Y_2)-\tfrac12Y_3$ cancels $\alpha$ and has analogue
+variance $11/8$. Apply the common digitizer first, then clip the estimate
+to $[0,20]$. Proposition~\ref{prop:finite} proves a uniform risk bound
+below $1.404$, including rounding and clipping, and gives
+\[
+ C_{\rm N}=1,
+ \qquad C_{\rm T}=C_{\rm S}=3.
+\]
+Nine bits have not been proved minimal. With four reads null risk is
+below $.563$ while either non-null risk is at least $.9101698$.
+
+The advantage comes from rejecting nuisance at the physical coupling.
+The competitor knows the same source law and may cancel the nuisance
+by combining records. Its restricted single-type directions make that
+separation noisier at the fixed gain. In the growing-range analogue
+benchmark the exact optimal risks are $1/N$ and $4/N$ when the required
+allocation is integral. Appendix~\ref{sec:boundaries} gives its distinct
+unbounded-range assumptions; it is not another bounded-energy laboratory
+claim.
+
+\section{Change the permissions, and the advantage can disappear}
+
+Allow both $q=+1$ and $q=-1$. Equal allocation and the mean of their two
+group averages cancel $\alpha$ with analogue variance $1/N$, matching
+null averaging for even $N$. A front end that measures their sum directly
+is another changed instrument. Neither belongs to a single-type menu.
+
+Alternatively allow non-null directions arbitrarily close to null. On
+the compact source rectangle, one read with $|q|\le.0004$ has a
+digitized risk bound below $1.6$. Thus causal sign alone does not
+produce a discontinuous universal saving. The finite boost and gain
+permissions matter. Appendix~\ref{sec:boundaries} retains both
+counterexamples and the near-null error budget.
+
+Change the target instead. At fixed $\theta$, the sources $\alpha=0$
+and $\alpha=-30$ have exactly the same null record law at every sample
+size, yet their energy densities differ by thirty. Any estimate of
+$S_{00}$ from those records has worst-case absolute error at least fifteen,
+or squared error at least 225, on that pair. No computation or finer
+null digitizer removes the blind direction.
+
+This missed potential term remains in the matter action. Its invisibility
+does not switch off its gravitational effect. A complete source task must
+add trace-sensitive data, supply an independently calibrated trace or
+retain its residual uncertainty. The companion No View analysis
+\cite{Liu2026NoView} quantifies source incompleteness and implements a
+priced additional record. Economical task information and complete source
+information need not be the same data.
+
+\section{What the wider null cluster adds}
+
+The finite experiment isolates one mechanism, nuisance rejection.
+Other null phenomena have different physical reasons. Appendix~\ref{sec:cluster}
+retains their sources and distinctions.
+
+Causal propagation permits characteristic reconstruction only with the
+field equation, constraints and suitable supplementary data. Massive
+fields and curved backgrounds can have tails. Such reconstruction
+reduces redundant acquisition by using a propagation law; our detector
+instead removes a nuisance at acquisition. Combining them requires one
+actual field experiment with a common reconstruction target.
+
+Hawking and Unruh thermality depend on geometry, state and observation
+regime\cite{Hawking1975,Unruh1976}. Geometric modular flow is exact for
+special configurations such as the vacuum wedge, rather than an
+arbitrary restriction\cite{BisognanoWichmann1975,BisognanoWichmann1976}.
+Entropy bounds and null energy inequalities constrain particular causal
+boundaries; they do not identify detector cost with area. Global,
+restricted and actually acquired information are different quantities.
+
+At null infinity, radiation, asymptotic charges and persistent detector
+changes can make a source's passage readable\cite{Strominger2018}.
+Radiative data may still need constraint or Coulombic data for source
+completion. A retained displacement is an imprint, not by itself a
+self-model. Likewise, null momentum specifies a massless kinematic class;
+gauge structure and other dynamics determine which excitations occupy it.
+Finite mass--energy reading has its own window and averaging conditions
+\cite{Liu2026MassEnergy}.
+
+The recurrence therefore suggests a substantive hypothesis: important
+radiation and response tasks may have implementable null interfaces whose
+characteristic transport and nuisance rejection jointly lower total
+registered resource cost. The conjecture in Appendix~\ref{sec:programme}
+includes detector preparation, alignment, bandwidth, clocks, computation
+and source-completion data. Tails, missing constraints, a mixed-type
+competitor or expensive direction setting can defeat it.
+
+The next test is one prepared field, one causal-response target, common
+finite surface detectors and the same propagation knowledge for every
+reconstruction. It should attribute any saving separately to transport
+redundancy and coupling conditioning, then ask whether source completion
+and renewal consume it. The finite result already explains why a null
+interface can be economical. Preserving the missing-source counterexample
+allows that explanation to inform world formation without equating the
+world with what the economical reader happened to retain.
+
+\input{references.tex}
+\end{document}

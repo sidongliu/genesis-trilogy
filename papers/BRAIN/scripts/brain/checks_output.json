@@ -1,0 +1,77 @@
+{
+  "exact_held_out_task": [
+    {
+      "q": 0.0,
+      "available_peer_risk": 0.5,
+      "formula": 0.5,
+      "explicit_enumeration": 0.5,
+      "residual": 0.0
+    },
+    {
+      "q": 0.25,
+      "available_peer_risk": 0.267625,
+      "formula": 0.447715625,
+      "explicit_enumeration": 0.4477156250000015,
+      "residual": 1.4988010832439613e-15
+    },
+    {
+      "q": 0.5,
+      "available_peer_risk": 0.14100000000000001,
+      "formula": 0.33845000000000003,
+      "explicit_enumeration": 0.33844999999999925,
+      "residual": -7.771561172376096e-16
+    },
+    {
+      "q": 0.8,
+      "available_peer_risk": 0.066336,
+      "formula": 0.18776191999999997,
+      "explicit_enumeration": 0.1877619199999998,
+      "residual": -1.6653345369377348e-16
+    },
+    {
+      "q": 1.0,
+      "available_peer_risk": 0.028000000000000008,
+      "formula": 0.07520000000000002,
+      "explicit_enumeration": 0.07520000000000002,
+      "residual": 0.0
+    }
+  ],
+  "availability_runs": [
+    {
+      "r": 0.2,
+      "h": 0.05,
+      "q": 0.8,
+      "steps": 2400,
+      "histories": 800,
+      "seed": 710071,
+      "minimum_certifying_count": 346,
+      "mean_pair_count": 1536.0583333333334,
+      "asymptotic_pair_throughput": 0.6400000000000001,
+      "mean_reads_per_round": 3.2004630208333333,
+      "mean_repair_attempts_per_round": 0.7995369791666667,
+      "uniform_certificate_violations": 0,
+      "certified_fraction": 1.0,
+      "graph_correct_fraction": 1.0,
+      "operating_at_end": 0.7978125
+    },
+    {
+      "r": 0.0,
+      "h": 0.05,
+      "q": 0.0,
+      "steps": 2400,
+      "histories": 800,
+      "seed": 710072,
+      "minimum_certifying_count": 346,
+      "mean_pair_count": 9.8775,
+      "asymptotic_pair_throughput": 0.0,
+      "mean_reads_per_round": 0.03291197916666667,
+      "mean_repair_attempts_per_round": 0.0,
+      "uniform_certificate_violations": 0,
+      "certified_fraction": 0.0,
+      "graph_correct_fraction": 0.1375,
+      "operating_at_end": 0.0
+    }
+  ],
+  "postselected_independent_correlation": 1,
+  "scope": "Fresh root implementation. The proof supplies confidence, not zero empirical violations. Hardware law and repair port are inputs."
+}

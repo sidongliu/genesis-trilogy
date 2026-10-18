@@ -1,0 +1,99 @@
+{
+  "thermal_instrument": [
+    {
+      "nT": 0.2,
+      "dimension": 30,
+      "thermal_tail": 4.523373907077012e-24,
+      "echo_operator_residual": 9.66288010515162e-16,
+      "body_oldreference_error": 2.29298109011942e-16,
+      "P_mean": 0.6260990336999412,
+      "P_variance": 1.3999999999999997,
+      "source_added": 0.09800000000000003,
+      "binary_mean": 0.1837060058538643,
+      "binary_mean_formula": 0.18370600585386426,
+      "read_added": 0.1785714285714286,
+      "read_added_formula": 0.17857142857142858,
+      "sufficient_trials": 178,
+      "exact_binomial_error_ties_fail": 0.008189593383008904
+    },
+    {
+      "nT": 0.5,
+      "dimension": 44,
+      "thermal_tail": 1.015464609872832e-21,
+      "echo_operator_residual": 1.2290265066499065e-15,
+      "body_oldreference_error": 1.1483574532904617e-16,
+      "P_mean": 0.626099033699941,
+      "P_variance": 2.0000000000000004,
+      "source_added": 0.09799999999999998,
+      "binary_mean": 0.1559018372605106,
+      "binary_mean_formula": 0.15590183726051055,
+      "read_added": 0.12500000000000033,
+      "read_added_formula": 0.12499999999999997,
+      "sufficient_trials": 247,
+      "exact_binomial_error_ties_fail": 0.006797715878046079
+    },
+    {
+      "nT": 2.0,
+      "dimension": 90,
+      "thermal_tail": 1.4183606858897618e-16,
+      "echo_operator_residual": 1.4676292268331915e-15,
+      "body_oldreference_error": 7.775186510717098e-17,
+      "P_mean": 0.6260990336999314,
+      "P_variance": 4.999999999999916,
+      "source_added": 0.0979999999999861,
+      "binary_mean": 0.10057090430334256,
+      "binary_mean_formula": 0.10057090430334274,
+      "read_added": 0.04999999999999849,
+      "read_added_formula": 0.049999999999999996,
+      "sufficient_trials": 593,
+      "exact_binomial_error_ties_fail": 0.007018313485324982
+    }
+  ],
+  "lab_profile_operator_error": 7.530839505209131e-10,
+  "correlated_finite_swap": [
+    {
+      "dimension": 12,
+      "thermal_tail": 2.281050125819983e-08,
+      "correlated_swap_half_trace_error": 7.063206201131618e-07,
+      "record_marginal_error": 4.996003610813204e-16
+    },
+    {
+      "dimension": 18,
+      "thermal_tail": 3.445103259156861e-12,
+      "correlated_swap_half_trace_error": 3.299131646566189e-10,
+      "record_marginal_error": 4.440892098500626e-16
+    }
+  ],
+  "analytic_price_families": [
+    {
+      "eps": 0.1,
+      "lower": 1.1653943631976724,
+      "gaussian": 1.9038990129845463,
+      "coherent": 5.528730464628075
+    },
+    {
+      "eps": 0.05,
+      "lower": 2.277661617049579,
+      "gaussian": 2.9582257424842697,
+      "coherent": 11.709325285980878
+    },
+    {
+      "eps": 0.01,
+      "lower": 6.742384545636395,
+      "gaussian": 7.3304597718317135,
+      "coherent": 61.066100238274764
+    },
+    {
+      "eps": 0.001,
+      "lower": 23.799867491796338,
+      "gaussian": 24.329080107212608,
+      "coherent": 616.2332189703808
+    }
+  ],
+  "signed_delay": {
+    "xstar": 2.3311223704144224,
+    "zeta": 0.7246113537767085,
+    "saturated_error": 0.10000000000000003
+  },
+  "scope": "Informed self-check, not a blind or cross-model audit; finite Fock diagnostics do not certify truncation or total apparatus stress/heat."
+}

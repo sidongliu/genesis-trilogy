@@ -1,0 +1,40 @@
+{
+  "papers": [
+    {
+      "paper": "BRAIN",
+      "sha256": "b86665b036a01444432a9c3d1b90b7bc26e80bfecb2ae8ec04530e247c619e29",
+      "lines": 2362,
+      "added_lines": 106,
+      "bibliography": 17,
+      "unresolved_citation_keys": [],
+      "duplicate_labels": [],
+      "invisible_chars": [],
+      "new_process_markers": []
+    },
+    {
+      "paper": "QR-C",
+      "sha256": "f68c0a7be1506be6dc9c1d3d2820867471b6b31c04b94fe85a68633da3ff32c6",
+      "lines": 1536,
+      "added_lines": 273,
+      "bibliography": 30,
+      "unresolved_citation_keys": [],
+      "duplicate_labels": [],
+      "invisible_chars": [],
+      "new_process_markers": []
+    },
+    {
+      "paper": "C-III",
+      "sha256": "0fab47c6cdf74f3d1d4eb80249a7371d8936f28d0e8313a5989ee3fd64a8e742",
+      "lines": 1062,
+      "added_lines": 167,
+      "bibliography": 21,
+      "unresolved_citation_keys": [],
+      "duplicate_labels": [],
+      "invisible_chars": [],
+      "new_process_markers": []
+    }
+  ],
+  "other_sources_unchanged": 26,
+  "actual_read_scope": "Complete three before-sources read; new/adjacent/entry/conclusion read back. Not all29 proofs or new/old prose finally accepted.",
+  "mechanical_scope": "Citation keys, labels, selected character and process-marker checks only; no statistical watermark test or detector guarantee."
+}

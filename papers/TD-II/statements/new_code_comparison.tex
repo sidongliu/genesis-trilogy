@@ -1,0 +1,20 @@
+\begin{proposition}[Two retained bits: a signed action or an unsigned confidence code]
+\label{prop:code-allocation}
+Use the static two-channel training task of Proposition~\ref{prop:finite-formation}, an odd nearest-integer rounding rule, and coordinate-first ties. Let $J(g)\in\arg\max_{i=1,2}|g_i|$, and define $\operatorname{sgn}_+(z)=1$ for $z\ge0$ and $-1$ otherwise. Compare the signed code $M_s=(J(g),\operatorname{sgn}_+g_{J(g)})$ with
+\[
+M_e=(J(g),\mathbf1_{\{|g_{J(g)}|\ge a\}}),\qquad a>0.
+\]
+Both codes use at most two learned bits, and both read exactly the same coordinate $x_{J(g)}$ on every test trial. The codes remain fixed during this test, with no additional test-outcome history retained. Their foreground alignment is therefore identical, for every finite training length.
+\begin{enumerate}
+\item The signed code, with response $\rho\mu\operatorname{sgn}_+(g_J)x_J$, obeys the finite risk bound of Proposition~\ref{prop:finite-formation}. For the unsigned code, the optimal response among all measurable functions of $(M_e,x_J)$ is zero and has risk exactly $s^2+\rho^2$. At the stated $4096$-probe parameters the signed risk is at most $1.414155$, while the unsigned optimum is $2$.
+\item Let $H$ denote the random training history and set $m_H=\E[U\mid H]$. Among all encoders using only $H$ to choose $w\in\mathcal C$ and the fixed decoder $\widehat y=\rho\mu w\cdot x$, let $R^*_{\mathcal C}$ denote the minimum risk averaged over the history and the test. Then
+\begin{equation}\label{eq:four-code-optimum}
+ R^*_{\mathcal C}=s^2+\rho^2\bigl[1+\mu^2-2\mu\E\|m_H\|_\infty\bigr].
+\end{equation}
+It is attained by $w\in\arg\max_{a\in\mathcal C}a\cdot m_H$. For the actual finite training records at the stated parameters,
+\[
+2-8/\pi^2\ \le R^*_{\mathcal C}<1.414155 .
+\]
+\end{enumerate}
+The second statement optimizes the encoder for this fixed four-action decoder, not all two-bit codes, gains or reading directions. The comparisons fix the training observations, retained test capacity and test-read count; they do not equate total implementation cost.
+\end{proposition}

@@ -1,0 +1,9 @@
+{
+  "exact_local_Ward_identity": true,
+  "exact_Schwarzian_connection_transport": true,
+  "actual_backward_characteristic_connection": true,
+  "actual_state_transport_formula": true,
+  "appended_state_transport_principal_symmetric": true,
+  "reconstructed_stress": "A - partial_x Z + Z^2/(2 gamma), Z=gamma w",
+  "scope": "Bulk local algebra/principal audit. Moving walls, full gates, thermal accuracy and physical quantum local-state DOD not proved by this script."
+}

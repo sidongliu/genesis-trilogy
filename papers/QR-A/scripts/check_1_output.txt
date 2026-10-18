@@ -1,0 +1,42 @@
+== (a) single-shell distance bound under arbitrary mixing ==
+random V (400 trials, |V| from 1e-2 to 1e2): min residual/bound = 1.0009 (must be >= 1)
+optimised V (30 problems x 4 starts): min residual/bound = 1.000000 (>= 1; ~1 means bound is attained)
+
+== (b) interlacing: extreme characteristic speeds move outward ==
+2000 trials: violations of lambda_max >= max(c1,c2), lambda_min <= -max(c1,c2): 0
+
+== (c) chiral species: eigen-speeds majorise bare speeds (variance never decreases) ==
+2000 trials: variance decreases: 0; min var(eig)/var(bare) = 1.000002
+  chiral pair c=(1,0.8), mixing g=0: speeds 1.000000, 0.800000, spread 0.200000
+  chiral pair c=(1,0.8), mixing g=0.05: speeds 1.011803, 0.788197, spread 0.223607
+  chiral pair c=(1,0.8), mixing g=0.1: speeds 1.041421, 0.758579, spread 0.282843
+  chiral pair c=(1,0.8), mixing g=0.3: speeds 1.216228, 0.583772, spread 0.632456
+
+== (d) two-species Luttinger liquid, density-density coupling ==
+  v=(1.0,1.0) g=0: eigen-speeds 1.000000 1.000000 spread 0.000000
+  v=(1.0,1.0) g=0.05: eigen-speeds 1.024695 0.974679 spread 0.050016
+  v=(1.0,1.0) g=0.2: eigen-speeds 1.095445 0.894427 spread 0.201018
+  v=(1.0,1.0) g=0.5: eigen-speeds 1.224745 0.707107 spread 0.517638
+  v=(1.0,0.8) g=0: eigen-speeds 1.000000 0.800000 spread 0.200000
+  v=(1.0,0.8) g=0.05: eigen-speeds 1.002732 0.796572 spread 0.206160
+  v=(1.0,0.8) g=0.2: eigen-speeds 1.036229 0.752482 spread 0.283748
+  v=(1.0,0.8) g=0.5: eigen-speeds 1.141087 0.581310 spread 0.559777
+  5000 random stable couplings: violations of repulsion: 0
+
+== (e) lattice: two coupled walks, characteristic speeds and support ==
+species A speed 2, species B speed 2cos(phi) = 1.650671
+  on-site mixing eps=0.0: speeds of k-linear part of i log W at k=0: [-2.       -1.650671  1.650671  2.      ]
+  on-site mixing eps=0.02: speeds of k-linear part of i log W at k=0: [-2.000021 -1.650671  1.650671  2.000021]
+  on-site mixing eps=0.1: speeds of k-linear part of i log W at k=0: [-2.000532 -1.650671  1.650671  2.000532]
+  on-site mixing eps=0.3: speeds of k-linear part of i log W at k=0: [-2.004845 -1.650693  1.650693  2.004845]
+  hopping mixing eps=0.0: speeds [-2.       -1.650671  1.650671  2.      ]
+  hopping mixing eps=0.1: speeds [-2.024653 -1.626498  1.626498  2.024653]
+  hopping mixing eps=0.3: speeds [-2.162874 -1.49221   1.49221   2.162874]
+  hopping mixing eps=0.6: speeds [-2.431214 -1.238513  1.238513  2.431214]
+  support (shifts present in W(k)) on-site eps=0.3: [-2, 0, 2]
+  support (shifts present in W(k)) hopping eps=0.3 (generator not finite range, check decay):
+    max |coefficient| at shifts 0..7: 4.50e-01 1.48e-01 9.78e-01 1.48e-01 1.12e-02 5.59e-04 2.10e-05 6.30e-07
+  finite-range hopping mixing eps=0.0: speeds [-2.       -1.650671  1.650671  2.      ]; support [-2, 0, 2]
+  finite-range hopping mixing eps=0.1: speeds [-2.016204 -1.635476  1.617938  2.033742]; support [-3, -2, -1, 0, 1, 2, 3]
+  finite-range hopping mixing eps=0.3: speeds [-2.116942 -1.542734  1.448848  2.210827]; support [-3, -2, -1, 0, 1, 2, 3]
+  finite-range hopping mixing eps=0.6: speeds [-2.335682 -1.350013  1.141412  2.544284]; support [-3, -2, -1, 0, 1, 2, 3]

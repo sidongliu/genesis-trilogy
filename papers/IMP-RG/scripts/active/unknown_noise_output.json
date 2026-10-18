@@ -1,0 +1,135 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "noise_second_moment": "1/25",
+      "duration_multiple": 1,
+      "old_state": "-3",
+      "exact_response": "78/125",
+      "exact_variance": "3569/180",
+      "cap_bound": "3569/180"
+    },
+    {
+      "noise_second_moment": "1/25",
+      "duration_multiple": 1,
+      "old_state": "0",
+      "exact_response": "78/125",
+      "exact_variance": "1039/225",
+      "cap_bound": "1039/225"
+    },
+    {
+      "noise_second_moment": "1/25",
+      "duration_multiple": 1,
+      "old_state": "2",
+      "exact_response": "78/125",
+      "exact_variance": "512/45",
+      "cap_bound": "512/45"
+    },
+    {
+      "noise_second_moment": "1/25",
+      "duration_multiple": 1,
+      "old_state": "7",
+      "exact_response": "78/125",
+      "exact_variance": "15737/180",
+      "cap_bound": "15737/180"
+    },
+    {
+      "noise_second_moment": "1/25",
+      "duration_multiple": 2,
+      "old_state": "-3",
+      "exact_response": "624/625",
+      "exact_variance": "52721/4500",
+      "cap_bound": "52721/4500"
+    },
+    {
+      "noise_second_moment": "1/25",
+      "duration_multiple": 2,
+      "old_state": "0",
+      "exact_response": "624/625",
+      "exact_variance": "35101/5625",
+      "cap_bound": "35101/5625"
+    },
+    {
+      "noise_second_moment": "1/25",
+      "duration_multiple": 2,
+      "old_state": "2",
+      "exact_response": "624/625",
+      "exact_variance": "9758/1125",
+      "cap_bound": "9758/1125"
+    },
+    {
+      "noise_second_moment": "1/25",
+      "duration_multiple": 2,
+      "old_state": "7",
+      "exact_response": "624/625",
+      "exact_variance": "162233/4500",
+      "cap_bound": "162233/4500"
+    },
+    {
+      "noise_second_moment": "3/100",
+      "duration_multiple": 1,
+      "old_state": "-3",
+      "exact_response": "78/125",
+      "exact_variance": "99/5",
+      "cap_bound": "3569/180"
+    },
+    {
+      "noise_second_moment": "3/100",
+      "duration_multiple": 1,
+      "old_state": "0",
+      "exact_response": "78/125",
+      "exact_variance": "459/100",
+      "cap_bound": "1039/225"
+    },
+    {
+      "noise_second_moment": "3/100",
+      "duration_multiple": 1,
+      "old_state": "2",
+      "exact_response": "78/125",
+      "exact_variance": "227/20",
+      "cap_bound": "512/45"
+    },
+    {
+      "noise_second_moment": "3/100",
+      "duration_multiple": 1,
+      "old_state": "7",
+      "exact_response": "78/125",
+      "exact_variance": "437/5",
+      "cap_bound": "15737/180"
+    },
+    {
+      "noise_second_moment": "3/100",
+      "duration_multiple": 2,
+      "old_state": "-3",
+      "exact_response": "624/625",
+      "exact_variance": "1461/125",
+      "cap_bound": "52721/4500"
+    },
+    {
+      "noise_second_moment": "3/100",
+      "duration_multiple": 2,
+      "old_state": "0",
+      "exact_response": "624/625",
+      "exact_variance": "15531/2500",
+      "cap_bound": "35101/5625"
+    },
+    {
+      "noise_second_moment": "3/100",
+      "duration_multiple": 2,
+      "old_state": "2",
+      "exact_response": "624/625",
+      "exact_variance": "4323/500",
+      "cap_bound": "9758/1125"
+    },
+    {
+      "noise_second_moment": "3/100",
+      "duration_multiple": 2,
+      "old_state": "7",
+      "exact_response": "624/625",
+      "exact_variance": "4503/125",
+      "cap_bound": "162233/4500"
+    }
+  ],
+  "independence_failure_bias": "1/6",
+  "scope": "Exact coin/read-noise enumeration plus exact OU innovation variance; unknown centered non-Gaussian read noise only. No likelihood/filter extension or large trajectory simulation."
+}

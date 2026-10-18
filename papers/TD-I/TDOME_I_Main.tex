@@ -1,0 +1,297 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{TDOME_I_Appendices}[TDOME_I_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+When does a stored past become a usable resource? We follow a record into
+feedback work, the model needed to interpret it and the reset needed for
+another use. In a declared diagonal-pointer task, the maximum gross gain
+is the accessible classical information times $k_BT$. History compression
+loses exactly its task-conditional information, while a wrong posterior
+has a relative-entropy price. Reference calibration can reduce that price
+and pays through reuse. Two partially mixed record ports give a concrete
+read--harvest--reset example: one drives feedback and the other reduces
+the private memory's reset cost. An exact endpoint balance then locates
+the resources, keeping environmental nonequilibrium, control and
+interaction energy as well as correlations. Three models separate
+backflow, autonomous recurrence and readable memory. These results give
+the memory--self--introspection route a task-level mechanism, without
+making memory necessary for every persistent process or a positive
+finite task balance into an indefinitely renewed apparatus.
+\end{abstract}
+
+\section{What can a process do with its past?}
+\label{read:question}
+
+A stored correlation may return through the dynamics without anyone
+reading it. A public record may remain available while no process has
+the permission to use it. Even when a reader acts on a memory, its own
+mistaken interpretation can consume more work than the record earns.
+The question is therefore not how much past exists, but which past this
+process can turn into a physical capability.
+
+Genesis Trilogy asks how a world and its participants form together.
+HAFF studies the structures and records through which a world becomes
+accessible; Q-RAIF studies physical reading and action; T-DOME studies
+how retained history organizes a continuing participant. This first
+T-DOME paper establishes a specific link: a task-relevant record permits
+a work gain, a correct model of its readout realizes that value, and
+reference calibration can build the required model at a calculable price.
+
+We begin with a complete elementary task rather than identify every
+memory effect with usable information. Its pointer, bath and feedback
+permissions are given. After seeing what the record does, we return to
+the exact thermodynamic balance and ask what paid for it. That order
+keeps the mechanism connected to the subject-formation question without
+assuming a complete subject at the outset.
+
+\section{Read, harvest and reset one pair of mixed records}
+
+Let $X$ be a fair classical pointer bit whose physical source has
+degenerate energy levels. Two independent partially mixed ports acquire
+records through controlled $X$ gates:
+\[
+ M=X\oplus N_1,\qquad G=X\oplus N_2,
+ \quad \Pr(N_i=1)=\epsilon\in(0,1/2).
+\]
+Here $M$ is the private feedback memory and $G$ an additional retained
+port available during reset. Both have degenerate endpoint Hamiltonians;
+their initial purity is a supplied resource. The gates and actual
+$Z$-basis readout implement the law rather than assume an ideal record.
+
+Given $M$, matched thermal feedback on the source approaches gross
+extracted work
+\[
+ k_BT[\ln2-h(\epsilon)],
+ \qquad h(p)=-p\ln p-(1-p)\ln(1-p).
+\]
+It uses the posterior probability of $X$. Its Hamiltonian returns to
+degeneracy and its interaction with an initially independent Gibbs bath
+is off at both endpoints. The construction quenches levels according
+to that posterior and returns them quasistatically; the work is a
+limiting value, not a finite-speed equality.
+
+The fair private record by itself costs $k_BT\ln2$ to reset in the
+declared thermal menu. With $G$, perform the reversible parity operation
+$M\leftarrow M\oplus G$. The new bit is
+$Z=N_1\oplus N_2$, independent of fair $G$, with error
+$t=2\epsilon(1-\epsilon)$. Driven swaps with fresh Gibbs qubits then
+approach reset work $k_BTh(t)$. Proposition~\ref{prop:mixed_task} in
+Appendix~\ref{sec:cycle} gives the full construction and retained-state
+account. The net task value approaches
+\[
+ k_BT[\ln2-h(\epsilon)-h(t)].
+\]
+At $\epsilon=.05$, gross harvest is $.494632\,k_BT$, reset costs
+$.313956\,k_BT$ and net value is $.180676\,k_BT$. Without the second
+record the net is $-.198515\,k_BT$.
+
+This is a physical use of a relation: $G$ lowers reset cost through its
+correlation with $M$, while its marginal stays unchanged. The complete
+source--record correlations, the two prepared ports and the fresh bath
+stock have not returned to their inputs. An active memory can be reset
+without the apparatus having completed a cycle. This distinction will
+remain in every general bound below.
+
+\section{Information has value through the permitted feedback}
+
+For the general task, let a diagonal source pointer have prior
+$P(X=0)=p$. A reader measures an available record fragment $F$ and
+processes its outcome into classical $M$. Without that record, the
+maximum work is $W_0=k_BT[\ln2-h(p)]$. With it, Theorem~\ref{thm:value}
+in Appendix~\ref{sec:value} proves
+\[
+ \mathbb E W_{\rm ext}-W_0
+ \le k_BT I(X{:}M)
+ \le k_BT I_{\rm acc}(X{:}F)
+ \le k_BT\chi(X{:}F).
+\]
+$I$ is classical mutual information, $I_{\rm acc}$ the maximum over
+permitted classical readout and $\chi$ the Holevo quantity encoded in
+the fragment. Matched quasistatic feedback approaches the first value;
+boundary posteriors require full-support approximation and divergent
+level-gap limits. Encoded information is not automatically accessible
+to the chosen instrument.
+
+For two pure conditional fragment states with fair pointer, the Helstrom
+readout gives the actual classical value. At overlap $.8$, one record's
+value is $.1927\,k_BT$ while its Holevo quantity is $.3251$ nats.
+Joint quantum side-information protocols belong to another permission
+class; their conditional entropy does not give the classical reader an
+unimplemented measurement.
+
+The same task says exactly what compression should retain. For a finite
+history $H$ acquired through allowed channels and compression $M$ with
+$X\to H\to M$, the lost supremum gross work is
+\[
+ W_H^*-W_M^*=k_BT I(X{:}H\mid M).
+\]
+Corollary~\ref{cor:history-compression} proves that it vanishes exactly
+when $P(X\mid H)=P(X\mid M)$ almost surely. Retaining the current
+posterior may therefore preserve this harvest while discarding almost
+all raw history. It need not preserve the next posterior update or a
+different task. Acquisition, compression, storage and reset have not
+been deducted from these gross values.
+
+Reset adds the actual side-information menu. Proposition~\ref{prop:cycle}
+allows a thermal bath independent of $MG$, leaves $G$'s marginal
+unchanged and permits no extra purity-bearing workspace or correlated
+side information. It bounds net gain over blind harvest by
+\[
+ \beta(\mathbb E W_{\rm ext}-W_0-W_{\rm reset})
+ \le I(X{:}M)-S(M\mid G),\qquad \beta=(k_BT)^{-1}.
+\]
+Without $G$ the bound is $-H(M\mid X)\le0$. Positive net task value
+in this menu needs useful accessible side information, as realized by
+the mixed pair. Supplying pure replacement blanks changes the resource
+class and must add their free energy to the input account. Exact
+blanking is a vanishing-error limit when the thermal bath is finite and
+full rank.
+
+\section{A usable memory needs a usable model of its reader}
+
+A feedback protocol is a physical operation with an implied expectation
+about its input. Theorem~\ref{thm:selfmodel} shows that every allowed
+protocol has a full-support distribution $Q_\Pi$ whose tangent
+free-energy line bounds its extraction. For protocol $\Pi_m$ after
+record $m$,
+\[
+ \mathbb E W_{\rm ext}-W_0\le k_BT\left[
+ I(X{:}M)-\sum_mP(m)D(P(\cdot\mid m)\Vert Q_{\Pi_m})\right].
+\]
+Here $D$ is relative entropy. A matched quench-and-return approaches
+the bound. Reaching the information value requires the implied
+posterior to match the true one wherever the record occurs. The
+derivation and its relation to mismatch thermodynamics remain in
+Appendix~\ref{sec:value}.
+
+An explicit internal description is not necessary for every protocol;
+$Q_\Pi$ describes what its operation assumes. An agent that constructs
+the posterior from its prior and its own readout likelihood must get
+the relevant part of that likelihood right. It needs neither a perfect
+model of every component nor a verbal self-description.
+
+The failure is measurable. For a true binary readout error $.2$, a record
+is worth $.1927\,k_BT$. Acting as if its error were $.01$ incurs
+divergence loss $.4287\,k_BT$ and leaves the reader $.2359\,k_BT$
+below the no-memory alternative. This is a limitation on a mismatched
+reader, not evidence that memory in general reduces capability.
+
+Calibration supplies a constructive response. Let
+$P(Y=+1\mid X=x)=(1+gx+b)/2$, with $x=\pm1$ and
+$|g|+|b|<1$. Acquire $n$ labelled reference readings per sign.
+For tail-controlled efficient estimates, Proposition~\ref{prop:calibration}
+gives leading expected work loss
+\[
+ \frac{k_BT}{4n}\left(1+\frac{g^2}{1-b^2}\right)+o(n^{-1}).
+\]
+Its local metric is the posterior Fisher form $J_{XM}-J_M$; marginal
+information already available without labels is subtracted. The
+moment and loss-tail assumptions are essential. Raw plug-in frequencies
+can report zero probabilities and have infinite expected mismatch loss
+at every finite $n$. Lemma~\ref{lem:addhalf} proves the required tail
+control for add-one-half estimates.
+
+If each reference costs $w_{\rm ref}$ and the model is reused $U$
+times, Corollary~\ref{cor:amortization} balances reference preparation
+against residual loss. The leading optimum uses
+$n^*=\sqrt{U\kappa k_BT/(8w_{\rm ref})}$ per sign, with
+$\kappa=1+g^2/(1-b^2)$, and overhead per use
+$\sqrt{2\kappa k_BTw_{\rm ref}/U}$.
+Known pure pointer references themselves cost at least $k_BT\ln2$
+when prepared from the degenerate thermal state. Reuse can pay for
+calibration; an apparatus that drifts too quickly cannot amortize it
+under the same assumptions. The scalar drift result cited at
+Proposition~\ref{conj:drift} has its full proof in T-DOME III and
+its own Gaussian/precision conditions.
+
+\section{The endpoint balance says where the gain came from}
+
+The record task is one use of correlations. A general open-system
+account must also keep correlations that are not records. Let the
+total finite system and environment evolve unitarily with fixed bare
+$H_R$, time-dependent control $H_{\rm ctrl}$, fixed bath Hamiltonian
+$H_E$ and interaction $H_{\rm int}$. Define
+$F(\rho_S)=\tr(\rho_SH_R)-k_BTS(\rho_S)$ and inclusive external work
+$W=\Delta\langle H_R+H_{\rm ctrl}+H_E+H_{\rm int}\rangle$.
+For a fixed Gibbs reference $\tau_E$ at temperature $T>0$, the
+survival functional $\mathcal S=\Delta F-W$ obeys
+\[
+ \beta\mathcal S=-\Delta I(S{:}E)-\Delta D(\rho_E\Vert\tau_E)
+ -\beta\Delta\langle H_{\rm ctrl}\rangle
+ -\beta\Delta\langle H_{\rm int}\rangle.
+\]
+Theorem~\ref{thm:advantage}, Appendix~\ref{sec:advantage}, proves the
+identity for correlated initial states and finite relative entropies;
+infinite baths are controlled limits with finite quantities. All
+terms are part of the same endpoint ledger.
+
+If control and interaction energies agree at the endpoints, initial
+correlations and environmental displacement from equilibrium bound a
+positive interval's gain. Building that stock from an initially
+independent thermal environment and then consuming it cannot produce
+positive $\mathcal S$ over the combined interval
+(Corollary~\ref{cor:three_regimes}, Proposition~\ref{prop:full_cycle}).
+Autonomy removes external control work, not interaction-energy changes.
+The restricted Davies baseline in Appendix~\ref{sec:ceiling} has
+monotone free energy, but driven Markovian processes can persist.
+
+The three models in Appendix~\ref{sec:models} show why these
+distinctions matter. Lorentz--Drude pure dephasing has no information
+backflow at any temperature; its interaction energy changes and offsets
+the bath energy. The autonomous two-qubit recurrence exactly consumes
+and restores a correlation budget, yet its environment carries no
+pointer record. Fresh-memory collisions create readable records along
+CP-divisible reduced dynamics; for a diagonal source the memories'
+initial purity can fund those records without a source free-energy
+loss. Their proofs and complete formulas are retained, including the
+correction to the historical oscillatory pure-dephasing example.
+
+A memory kernel, a trace-distance revival and a readable historical
+record are consequently different objects. The temporal-influence
+discussion in Appendix~\ref{sec:arrow} keeps their counterexamples
+and supplied time parameter separate from HAFF-F's order reconstruction.
+None of these diagnostics alone fixes the sign of the full ledger.
+
+\section{From useful history to an organized participant}
+
+The value of a past depends on the next task. One additional result
+shows how a longer finite episode can outperform a fixed observation
+window without identifying classification reward with work. For a fair
+hidden bit flipping with probability $\varepsilon$ and aliased readings
+of bias $0<\delta<1/2$, any last-$k$ rule has risk at least
+$\tfrac12(1-2\delta)^k$. An odd-$n$ majority has risk at most
+$(n-1)\varepsilon+e^{-2n\delta^2}$.
+Proposition~\ref{prop:history_separation}, Appendix~\ref{sec:numerical},
+gives the proof and example $.106704<.215234$ for $n=1001$, $k=8$,
+$\delta=.05$, $\varepsilon=10^{-4}$.
+
+The count needs ten bits rather than an archive of 1001 readings, plus
+its episode clock and update resources. This does not provide one
+fixed memory that defeats every window length. The retained historical
+simulation, figure, source script and summary illustrate a different
+sampled range and are not a computational proof of the thermodynamic
+functional. Appendix~\ref{sec:cost} also prices a specified raw archive
+without making overload a universal reason that a self must form.
+
+The positive subject-side route is now specific. A record carries a
+task-relevant distinction; an implied or represented readout model
+lets action use it; calibration improves that model under a reference
+budget. T-DOME II asks how history further selects the next channel
+and foreground\cite{Liu2026TDOME_II}. T-DOME III asks how such an
+organization keeps diagnosing, reading and maintaining its body while
+its own interface changes\cite{Liu2026TDOME_III}.
+
+These questions need the world's actual supply and the body's physical
+permissions. The two-port task has not generated its source, fresh
+baths, reference or initial reader. It has established a use of history
+and a maintenance budget that a larger formation mechanism can consume.
+The result concerns function and causal organization; a link to
+first-person experience requires the Consciousness series' separate
+argument. Keeping that stronger question open does not diminish the
+record's exact, task-defined physical value.
+
+\input{references.tex}
+\end{document}

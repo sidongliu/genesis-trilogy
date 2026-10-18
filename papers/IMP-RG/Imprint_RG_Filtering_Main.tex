@@ -1,0 +1,451 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{Imprint_RG_Filtering_Appendices}[Imprint_RG_Filtering_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+A large-scale world can preserve the contrast relevant to a reader
+while erasing many details of its formation. We ask which histories
+remain readable across scales, when retained records improve on the
+coarse present, and how those records can select a later physical
+reading and action. Exact Gaussian block spectra separate mass
+information from higher-gradient contrasts. Mixing relaxation rates
+makes a past record useful even though the full dynamics is Markovian.
+Unknown gain then separates physical survival from usable evidence:
+two scales or controlled readout settings can supply references, with
+different noise placements giving different finite-budget limits.
+In a slowly changing source family, five retained bits select the
+next port and beat every fixed allocation under an explicit price
+interval. On one continuing field, a Gaussian conditional state gives
+an optimal one-round choice of reading and bounded force, with a
+strict finite-record advantage. Finally, randomized physical responses
+at two durations identify source relaxation and reader gain without
+resetting the carrier; acquired history selects the next duration
+and command. These are distinct experiments on a supplied lattice
+family, not a derivation of spatial structure or one apparatus with
+all permissions available for free.
+\end{abstract}
+
+\section{Which history is available at the scale of a life?}
+\label{read:question}
+
+Coarse observation may identify a material's phase yet miss the
+microscopic difference that formed it. A current reading can be
+insufficient to predict the next one even when the complete dynamics
+has no memory. A changing amplitude can reflect either a changed
+world or a changed instrument. These are different ways in which
+a history-bearing world fails to present its history to a reader.
+
+The imprint question is consequently relational: which source
+contrast survives in which carrier, through which actual operation?
+Information geometry already relates coarse-graining to parameter
+distinguishability\cite{Machta2013,Raju2018}; projection methods
+explain why eliminating variables introduces memory\cite{Mori1965}.
+We join these questions to a finite reader that retains records,
+changes its next interface and can act on the source it reads.
+The aim is to understand how history becomes organization of later
+participation, not to call every surviving fluctuation knowledge.
+
+The spatial lattice and block maps are given. HAFF A asks how selected
+structure could acquire a spatial interpretation\cite{HAFFA}; the
+present calculation uses one. We keep independent static preparations,
+relaxation of a prepared field, and a stationary trajectory separate.
+Later protocols add history-selected ports and same-carrier forces.
+These experiments share a model family but do not grant simultaneous
+free access to all its observables.
+
+\section{A coarse world preserves some source contrasts and not others}
+
+Take a real centered Gaussian field on the periodic square lattice
+$(\mathbb Z/L\mathbb Z)^2$. Its Fourier precision is
+\[
+ K_\theta(k)=\mu+s(k)+g\,s(k)^2+\gamma a(k),\quad
+ s(k)=4\sum_{i=1}^2\sin^2(k_i/2),\quad
+ a(k)=16\sum_{i=1}^2\sin^4(k_i/2).
+\]
+Here $\mu>0$, $g,\gamma\ge0$ give positive precision; local
+derivatives can use the open finite-lattice positive extension.
+These parameters describe preparation conditions, not every feature
+of a sample's history. The variance of a mode is $K_\theta(k)^{-1}$.
+
+A block of side $\ell$ is read through its mean. In Fourier space
+each coarse momentum combines an alias family of fine momenta, with
+weights fixed by that physical block. Proposition~\ref{prop:block}
+derives the complete covariance eigenvalues $v_{\theta,\ell}(Q)$,
+including the normalization. The effective precision is their inverse;
+we do not assume that it remains in the same short local-coupling
+family. For white noise the block variance is $\ell^{-2}$, while
+the coarse zero mode has variance $1/(\ell^2\mu)$ and is exactly
+blind to $g$ and $\gamma$. A nontrivial fluctuation can carry no
+information about the contrast being asked.
+
+One full coarse snapshot has Fisher matrix
+\[
+ F^{(\ell)}_{ij}=\tfrac12\sum_Q
+    \partial_i\log v_{\theta,\ell}(Q)
+    \partial_j\log v_{\theta,\ell}(Q).
+\]
+The sum counts independent real coordinates, not complex conjugate
+partners twice. Proposition~\ref{prop:information} also gives
+the exact Gaussian Chernoff information $C_\ell$ for two source
+preparations. Nested block averages of the same sample cannot
+increase either information. Known parameter-independent rescaling
+cannot restore it. A vanishing local Fisher direction is only a
+first-order statement; exact zero-mode blindness is stronger.
+
+The numbers show why the source question matters. For $L=256$,
+reference $(\mu,g,\gamma)=(.01,0,0)$, compare a mass change to
+$\mu=.0125$ and a microscopic change to $\gamma=1/12$.
+Coarsening from $\ell=1$ to $32$ changes full-snapshot mass
+Chernoff information from $.183030$ to $.0831354$, but microscopic
+information from $170.010$ to about $1.68534\times10^{-6}$
+(Table~\ref{tab:scale}). The $5\%$ sufficient mass certificate
+then trades $13$ preparations and $851968$ scalar records for
+$28$ preparations and $1792$ records. It is a preparation/readout
+trade, not information gained by discarding data.
+
+Spatial block records are correlated. Information per coarse site
+is therefore a snapshot density, not the information in arbitrary
+independent site reads. The error bound
+$P_e\le\tfrac12e^{-nC_\ell}$ uses $n$ independent preparations.
+A high-frequency spectral coordinate with finite bins can reveal
+the microscopic contrast with far fewer records, but one number
+can require full spatial support. Changing the interface reads the
+carrier again; it is not postprocessing already discarded data.
+The full spectra, finite-bin calculation and resource counts remain
+in the Appendices at Proposition~\ref{prop:information} and
+Table~\ref{tab:scale}.
+
+\section{Forgetting a preparation differs from needing a past record}
+
+After preparing $X_0\sim N(0,K_\theta^{-1})$, let a known common
+bath evolve every alternative with
+\[
+ dX_t=-K_0X_t\,dt+\sqrt2\,dW_t,
+ \qquad K_0=K_{\theta_0}.
+\]
+The source parameter is not continually reapplied. Its mode variance
+becomes
+$K_0^{-1}+e^{-2K_0t}(K_\theta^{-1}-K_0^{-1})$
+(Eq.~\ref{eq:history}). At the reference, full-field Fisher
+information is bounded above by its initial matrix times
+$e^{-4\mu t}$. Fast microscopic contrasts disappear sooner than
+the mass contrast in the displayed example. Source-specific history
+depth is not a universal lifetime of all imprints.
+
+Now start the same bath in its stationary law and follow one coarse
+real Fourier coordinate $Y(t)$. Its normalized correlation is a
+positive mixture
+$r(t)=\sum_jp_je^{-K_j|t|}$ of alias relaxation rates.
+For interval $\Delta>0$, write $r_1=r(\Delta)$,
+$r_2=r(2\Delta)$ and $v=\operatorname{Var}Y$.
+Theorem~\ref{thm:memory} shows that the optimal square risks
+for predicting $Y(\Delta)$ from the present alone and from the
+present plus $Y(-\Delta)$ are
+\[
+ R_1=v(1-r_1^2),\qquad
+ R_2=R_1-\frac{v(r_2-r_1^2)^2}{1-r_1^2}.
+\]
+The gain is strict exactly when the alias support contains more than
+one rate: $r_2-r_1^2$ is the variance of $e^{-K_j\Delta}$.
+Joint Gaussian conditioning proves optimality over every measurable
+predictor, not only linear guesses. The microscopic state remains
+Markovian; its coarse present has lost sufficiency.
+
+This gain need not require an exact-real archive. In the stated
+$L=64$, $\ell=4$, $\mu=.1$, $g=\gamma=0$ example, using coarse
+Fourier index $(3,5)$ and $\Delta=.2$, $R_1=.0214457374$ and
+$R_2=.0214259507$. Two ten-bit clipped records give the certified
+bound $.021431324<R_1$ (Corollary~\ref{cor:finite}); finite
+rational coefficient and output registers also preserve the strict
+comparison (Appendix~\ref{app:force-precision}). Reads, full
+support, model coefficients and computation remain additional.
+
+For stationary Gaussian records, prediction improvement has an
+information interpretation: two retained past records instead of
+one add $\tfrac12\log(R_1/R_2)$ to one-step predictive information.
+Against an iid record law with the same marginal, this is also the
+increment in passive source/interface discrimination used by
+World as Imprint\cite{WorldImprint}. It is not a bound on every
+active experiment. The given noise can even change the informative
+scale: in Table~\ref{tab:self-scale}, increasing read variance
+moves the best listed scale from $64$ to $16$ to $4$.
+Proposition~\ref{prop:self-scale} derives its Gaussian entropy-rate
+law. That calculation compares known fixed interfaces; it does not
+yet tell a damaged reader which scale to choose online.
+
+\section{A surviving contrast can still be confused with the reader}
+
+Introduce an unknown fixed positive gain $b$. For the simple
+$K=\mu+s$ family, a real spectral record at known eigenvalue
+$\lambda_i$ has variance $b^2/(\mu+\lambda_i)$.
+One band cannot separate source mass from gain. Two distinct bands
+can: their variance ratio fixes $\mu$, then their amplitude fixes
+$b$ (Proposition~\ref{prop:gain}). Positivity supplies a sign
+convention; centered variances do not identify a signed gain.
+
+Physical block scales can supply the same type of reference. Read
+one block mean per independently prepared field at two fixed scales,
+with counts $n_\ell,n_m$ chosen in advance. Let $S_\ell,S_m$ be
+their sums of squares and $\sigma_\ell^2(H)$ the source's block
+variance. Then
+\[
+ \frac{S_\ell/n_\ell}{S_m/n_m}
+ \overset d=\frac{\sigma_\ell^2(H)}{\sigma_m^2(H)}
+                      F_{n_\ell,n_m}.
+\]
+The common positive gain cancels exactly. Distinct source ratios
+give consistent identification; finite errors follow from the
+scaled $F$ laws, not an unbiased-ratio approximation
+(Proposition~\ref{prop:ratio}). The statistic is maximal among
+positive-rescaling invariants of the two sufficient statistics.
+With one such statistic every invariant is constant, but a proper
+prior on gain can still supply single-setting source information
+through amplitude. Unknown-fixed-gain ambiguity and every Bayesian
+experiment are not the same claim.
+
+The noise placement decides which reference really exists. If
+$Y=b(Z+\xi)$ with known Gaussian noise variance $r$, controlled
+settings $r_1\ne r_2$ at even one spatial scale identify $b^2$
+from the difference of population variances, then identify the
+source variance. Their ratio again has a gain-free finite $F$ law.
+If $Y=bZ+\xi$, the same setting changes reveal only the product
+$b^2\sigma^2$ at one scale. Two source-sensitive scales can still
+identify source and gain after subtracting known population noise,
+but a finite noise-subtracted sample ratio is not $F$ distributed
+(Proposition~\ref{prop:noise}). Two spatial scales are one
+reference route, not a necessary form of all calibration.
+
+There is a finite-budget difference too. In the second placement,
+suppose read variance is $r(E)=\nu/E$, each fresh preparation uses
+one setting from a finite scale menu, at most $T$ reads are allowed,
+and total probe charge obeys $\sum E_i\le B$ on every history.
+For sources whose largest variance difference is $\delta$, every
+adaptive transcript satisfies
+\[
+ D(P_H\Vert P_{H'})\le\frac{b^4\delta^2B^2}{4\nu^2}.
+\]
+Thus reliable discrimination cannot hold uniformly as $b\to0$
+at fixed budget, although each fixed positive gain is identifiable
+(Proposition~\ref{prop:budget}). Known per-read caps sharpen
+$B^2$ to $BE_{\max}$. With noise before gain the factor $b^4$
+cancels; invariant designs can perform equally at every gain.
+The stipulated energy--noise relation is a probe model, not the
+apparatus's complete work ledger. Appendix~\ref{subsec:noise}
+keeps the decision laws and both budget cases.
+
+\section{Retained history can choose the next physical port}
+
+The next experiment uses fresh preparations in episodes, not the
+previous stationary trajectory. Two known ports read a global mean
+and a site, each returning a threshold bit. A hidden slowly changing
+regime selects which alternative source can occur. The alternatives
+are designed so that each is exactly blind at one port and visible
+at the other; the unknown-gain problem is not added here. Each episode's
+fresh source flag has equal baseline/alternative odds conditional on
+the regime, which starts uniform and flips independently between episodes.
+Each
+episode has $4000$ readings and preparations, and its allocation
+must be chosen before those records arrive.
+
+Every fixed allocation, including history-independent mixtures, has
+average error at least $.042754$, even if its decoder is told the
+current regime. A five-bit policy instead remembers a believed port
+and a bounded counter. Detections raise the counter; sustained silence
+can lower it and switch the port. At regime-switch probability
+$10^{-4}$, its $64$-state regime/controller chain has stationary
+error $.034233$. Theorem~\ref{thm:history-allocation} proves the
+whole-fixed-class bound analytically and constructs this attainable
+policy. Neither the thresholds nor the policy are claimed optimal.
+At regime switch probability $1/2$, history cannot improve the
+episode allocation under this same protocol; reallocating within
+an episode would be a larger class.
+
+Evaluating every $4001$ fixed split with a regime-informed decoder
+gives sharper minimum $.0958969785$. The specified history rule
+gives $.0342328069$. If a correct report has value $V$, an extra
+history-update charge $\lambda<.06166417V$ preserves the net
+advantage, with the displayed decimal understood as evaluation of
+exact finite formulas. The analytic bound supplies the smaller
+closed-form interval, approximately $\lambda<.008521V$
+(Corollary~\ref{cor:history-price}). The public
+\texttt{supplemental/history\_price} script and output retain the
+finite sum and chain calculation; binary64 decimals are not
+directed-interval certificates.
+
+Five bits describe the retained automaton, not the whole apparatus:
+its current count needs twelve further bits, and support, timing,
+randomization, computation and reset are charged separately. Equal
+read and preparation prices do not equate a site port with the
+physical support of a global mean. The value established here is
+that history selects which actual new information is acquired;
+it is not information recovered from an already discarded field.
+
+\section{The next reading can serve an action on the same field}
+
+To connect inquiry with a physical return, retain an old noisy
+block reading $R$ on one stationary field. At the current time,
+choose at most one new noisy block reading $Z_\ell$ or no read.
+Then apply one of the supplied forces $u\in\{-U,0,U\}$ for
+duration $\Delta$. Known linear dynamics gives the unforced
+continuation $Y_\Delta^0$ and actual target
+$Y_\Delta^u=Y_\Delta^0+\alpha u$, with $\alpha>0$ derived from
+the same field and force pattern. Reads here are classical,
+Gaussian and nondisturbing; their apparatus is not derived from
+their noise distribution.
+
+Conditional on authorized history $\mathcal H$, assume target
+and candidate readings are jointly Gaussian. Let
+$m=\mathbb E[Y_\Delta^0\mid\mathcal H]$,
+$q_\ell=\operatorname{Cov}(Y_\Delta^0,Z_\ell\mid\mathcal H)^2/
+\operatorname{Var}(Z_\ell\mid\mathcal H)$ and $D=\alpha U$.
+The optimal force reduces square loss by
+$\mathcal B(m)=2D(|m|-D/2)_+$. A read of task price $c_\ell$
+is worth exactly
+\[
+ G_\ell(m)=\mathbb E\mathcal B(m+\sqrt{q_\ell}N)
+                     -\mathcal B(m)-c_\ell,
+ \qquad N\sim N(0,1).
+\]
+Choose the largest positive $G_\ell$, or no read. With revised
+mean $M$, apply $u=-U\operatorname{sign}M$ when $|M|>D/2$,
+otherwise zero. Theorem~\ref{thm:reading-action} proves optimality
+over every measurable one-round policy using this history, at most
+one allowed read and this force menu. Information matters here
+through the actions it changes, not just an entropy rate.
+
+For $L=32$, $\mu=.1$, $g=\gamma=0$, $\Delta=.5$, read-noise
+variance $.001$ and displacement bound $D=.15$, with a $4\times4$
+target, current $2\times2$ and $4\times4$ ports and respective
+prices $.001,.014$, history-selected task risk is $.097546$.
+The best fixed choice of whether/where to read gives $.098280$,
+even though its later force uses the old record. Sixteen-bit records,
+finite coefficient and threshold precision, and displacement error
+$10^{-5}$ retain a certified risk below $.097763$, against fixed
+risk above $.09827985$ (Appendix~\ref{app:force-precision}).
+The register and directed-interval construction are preserved in
+full; this is one continuation, not an indefinite sixteen-bit
+controller.
+
+The same positive quadratic potential that generates the force
+also gives its switching work. History-selected control uses more
+mechanical work than always reading the smaller block, despite its
+lower priced task risk (Table~\ref{tab:field-control}). Reading
+prices, switching work and total apparatus energy are different
+accounts. Finite force ramps preserve the stated strict comparison
+under its displacement bound. Continued known-parameter linear
+read/control cycles propagate a Gaussian conditional mean and
+covariance on the same carrier; resetting to the old stationary
+prior would be wrong. One-round optimality does not prove
+long-horizon optimality.
+
+\section{Acting can supply a reference without replacing the carrier}
+
+The previous force law assumed known source and reader. One known
+signed force relation can help learn both on the already changed
+field. Take a normalized real spectral mode with unknown fixed
+$\lambda=\mu+s_0>0$, known $s_0$ and force projection $B>0$:
+\[
+ dX=(-\lambda X+Bu_i)dt+\sqrt2\,dW,
+ \qquad Z_i=bX_{t_{i+1}}+\xi_i.
+\]
+Gain $b>0$ is fixed. Before each interval choose a fresh independent
+fair force coin $u_i=\pm U$, independent of the entire carrier
+past, hidden parameters and records. Alternate durations $\Delta$
+and $2\Delta$ without resetting the field. With
+$f_\tau(\lambda)=(1-e^{-\lambda\tau})/\lambda$,
+\[
+ \mathbb E[u_iZ_i/U^2\mid\text{past}]
+       =\kappa_\tau=bBf_\tau(\lambda).
+\]
+The coin cancels the old-state term, not the old state itself.
+Two moment estimates identify
+\[
+ q=\kappa_{2\Delta}/\kappa_\Delta-1=e^{-\lambda\Delta},
+ \quad\lambda=-\log q/\Delta,\quad
+ b=\kappa_\Delta/[Bf_\Delta(\lambda)].
+\]
+Proposition~\ref{prop:active-reference} proves the identity and
+a uniform finite-sample certificate. Known signed $B$ would also
+identify a nonzero signed gain by response sign. Unknown $B$
+leaves only $bB$ identified; changing the force profile or gain
+with duration would invalidate this comparison.
+
+For the certificate supply compact positive intervals for $\lambda,b$,
+a bound $\mathbb E X_0^2\le V_0$, and independent centered read
+noise with variance at most $r_+$. Set
+\[
+ V_* =\max\{V_0,1/\lambda_-+(BU/\lambda_-)^2\},\qquad
+ Q=(b_+^2V_*+b_+^2/\lambda_-+r_+)/U^2.
+\]
+With $n$ responses at each duration, both moment errors are at most
+$\eta$ except with probability at most $\min(1,2Q/(n\eta^2))$.
+The errors are orthogonal martingale differences, not independent
+field samples. Positive lower gain and rate bounds keep the
+ratio/logarithm well conditioned when the moment tolerance also obeys
+$\eta<\kappa_-:=b_-Bf_\Delta(\lambda_+)$. The resulting parameter-error
+bounds and clipping rules are explicit. Unknown read-noise laws
+and varying variances preserve this certificate when the stated
+independence, zero means and cap hold
+(Corollary~\ref{cor:active-noise}). They do not preserve all the
+Gaussian likelihood and entropy-rate formulas elsewhere.
+
+Finite clipped/quantized response records add controlled error
+and need finite integer accumulators
+(Corollary~\ref{cor:active-quantization},
+Appendix~\ref{app:response-record-proof}). The price is $2n$
+force intervals and reads, $3n\Delta$ elapsed time, physical
+support, force coins, records and computation. The Chebyshev budget
+is conservative, not an efficient-design theorem or uniform
+fixed-budget identification as $b\to0$.
+
+After learning, the retained history selects a duration for desired
+decay $q_*$ and a legal bounded force for desired added displacement
+$D_*$. Corollary~\ref{cor:active-next} propagates the parameter
+certificate into errors of those actual commands. The response is
+relative to the unforced continuation of the same current state;
+calibration's perturbation is not erased. With unknown parameters
+the conditional state is generally a mixture, not one Gaussian.
+Plugging estimated parameters into the earlier stationary Gaussian
+rule is not justified. Rectangular force timing is part of the
+exact response ratio; arbitrary ramps require recalculation, not
+an unchanged formula. Appendix~\ref{sec:active-reference} keeps
+the complete response, record and next-action proofs together.
+
+\section{From surviving history to organized reading}
+
+Scale-stable readability is not microscopic reconstruction.
+The exact spectrum shows which formation contrasts survive a block
+interface; the coarse memory theorem shows why the present may
+need a past; calibration separates the world's change from a
+reader's gain. The later protocols make retained history operative:
+it selects the next port, selects a reading for an actual force,
+and learns a response used to choose a subsequent time scale and
+command on the changed carrier.
+
+These are concrete links between history and participation, but
+their permissions are not interchangeable. Independent source
+preparations do not become free repeated reads of one world.
+Known-parameter Gaussian control does not become unknown-mixture
+control. A task-price advantage is not a total-energy advantage.
+T-DOME II's learned foreground and Imprint Chain's maintenance
+and feedback supply distinct interfaces\cite{TDII,ImprintChain}.
+Joining them requires one realization of the actual menus and
+training costs, not identifying similarly named estimates.
+
+The useful object passed to Stable Hulls is a joint record law
+and posterior over target and reading relation, not two independently
+compressed marginal guesses\cite{StableHulls}. A scale suppressing
+one contrast may preserve the reference for another. Organized
+self-reading requires that this relation actually reach later
+inquiry and maintenance; first-person interpretation needs the
+further organizational and interventional claims of World as
+Imprint, not merely a positive information rate. The origin of
+ports, spatial hierarchy, signed force standards and sustained
+apparatus remains a formation problem. The results establish
+what history can do once these interfaces exist, while making
+those remaining physical responsibilities explicit.
+
+\input{references.tex}
+\end{document}

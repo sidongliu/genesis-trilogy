@@ -1,0 +1,19 @@
+{
+  "physical_dimension": 18,
+  "clock_states": 33,
+  "clock_mean": 960.0,
+  "physical_cutoff": 1.3599578906720795,
+  "source_runtime_after_prefix": 0.022359877559829884,
+  "prefix_time": 0.03,
+  "physical_total_runtime": 0.05235987755982988,
+  "joint_purification_distance": 0.002042477140667444,
+  "joint_bound": 0.04082927110917864,
+  "tail_probability": 3.1594656841766617e-12,
+  "physical_energy_actual": 0.40349941917646465,
+  "physical_energy_target": 0.40349940550810776,
+  "weighted_energy_error": 1.3668356890761402e-08,
+  "weighted_bound": 0.002777682903968037,
+  "total_energy_initial": 960.3604614249592,
+  "energy_conservation_residual": 1.1368683772161603e-12,
+  "boundary": "finite three-level oscillators and same always-on Hamiltonian; no continuum spatial outlet or moving-action match"
+}

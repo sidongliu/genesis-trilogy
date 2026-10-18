@@ -1,0 +1,17 @@
+d=2: closed form = Cholesky Schur complement for k<14 (rel. err < 1e-40)
+d=2: fit log I_k = -alpha k log k + beta k + gamma on k=20..200: alpha = 3.9224, beta = -2.048
+       -log I_k/(k log k) at k=10,100,1000: 5.377, 4.400, 4.230
+       rho=3: change of log I_k at k=100 equals 4k log rho? 439.4449 vs 439.4449
+d=3: closed form = Cholesky Schur complement for k<14 (rel. err < 1e-40)
+d=3: fit log I_k = -alpha k log k + beta k + gamma on k=20..200: alpha = 3.9102, beta = -2.127
+       -log I_k/(k log k) at k=10,100,1000: 5.443, 4.408, 4.231
+       rho=3: change of log I_k at k=100 equals 4k log rho? 439.4449 vs 439.4449
+d=4: closed form = Cholesky Schur complement for k<14 (rel. err < 1e-40)
+d=4: fit log I_k = -alpha k log k + beta k + gamma on k=20..200: alpha = 3.8981, beta = -2.206
+       -log I_k/(k log k) at k=10,100,1000: 5.504, 4.415, 4.232
+       rho=3: change of log I_k at k=100 equals 4k log rho? 439.4449 vs 439.4449
+resolution order d=3, rho=1, c=1: log N=10: K(N)=1;  (L/4)/W(L/4) = 2.61
+resolution order d=3, rho=1, c=1: log N=30: K(N)=3;  (L/4)/W(L/4) = 4.79
+resolution order d=3, rho=1, c=1: log N=100: K(N)=8;  (L/4)/W(L/4) = 10.59
+resolution order d=3, rho=1, c=1: log N=300: K(N)=20;  (L/4)/W(L/4) = 23.69
+resolution order d=3, rho=1, c=1: log N=1000: K(N)=55;  (L/4)/W(L/4) = 60.85

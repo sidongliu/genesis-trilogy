@@ -1,0 +1,271 @@
+{
+  "model": "8x8 real lattice; known plant, full Gaussian conditional state; ten rounds with no reset",
+  "covariance_scalars": 2080,
+  "mean_scalars": 64,
+  "binary64_mean_covariance_bits": 137216,
+  "excluded_registers": "plant/eigenvectors/program/sensors and arithmetic workspace",
+  "warning": "Finite numerical run, not stationary or long-horizon optimality proof; not the one-record 16-bit controller.",
+  "seeds": [
+    {
+      "seed": 88101,
+      "runs": 512,
+      "rounds": 10,
+      "results": {
+        "adaptive": {
+          "risk_per_round": {
+            "mean": 0.21761056141411048,
+            "se": 0.007061270659283949
+          },
+          "work_per_round": {
+            "mean": 0.3438700150162308,
+            "se": 0.009403294011111103
+          },
+          "reads_per_round": {
+            "mean": 0.892578125,
+            "se": 0.0055887328593833
+          },
+          "activations_per_round": {
+            "mean": 0.8224609375,
+            "se": 0.0062962146607348935
+          },
+          "normalized_innovation_second_moment": 1.0210042149362852,
+          "min_conditional_target_variance": 0.13778042180277372
+        },
+        "none": {
+          "risk_per_round": {
+            "mean": 0.28523754085384495,
+            "se": 0.010164896342844065
+          },
+          "work_per_round": {
+            "mean": 0.08676667027157695,
+            "se": 0.005381400805659371
+          },
+          "reads_per_round": {
+            "mean": 0.0,
+            "se": 0.0
+          },
+          "activations_per_round": {
+            "mean": 0.3859375,
+            "se": 0.013950617658733826
+          },
+          "normalized_innovation_second_moment": null,
+          "min_conditional_target_variance": 0.19821010723615168
+        },
+        "fine": {
+          "risk_per_round": {
+            "mean": 0.22956896275414923,
+            "se": 0.007367919383446915
+          },
+          "work_per_round": {
+            "mean": 0.2947248477758837,
+            "se": 0.009024363730313779
+          },
+          "reads_per_round": {
+            "mean": 1.0,
+            "se": 0.0
+          },
+          "activations_per_round": {
+            "mean": 0.763671875,
+            "se": 0.007305738212509056
+          },
+          "normalized_innovation_second_moment": 1.0048188648774208,
+          "min_conditional_target_variance": 0.1734291873452221
+        },
+        "coarse": {
+          "risk_per_round": {
+            "mean": 0.21824224769429823,
+            "se": 0.007097621257061255
+          },
+          "work_per_round": {
+            "mean": 0.3602248916245337,
+            "se": 0.009537409141529103
+          },
+          "reads_per_round": {
+            "mean": 1.0,
+            "se": 0.0
+          },
+          "activations_per_round": {
+            "mean": 0.812890625,
+            "se": 0.006357599315386946
+          },
+          "normalized_innovation_second_moment": 1.0449783037153986,
+          "min_conditional_target_variance": 0.13778042180277372
+        }
+      }
+    },
+    {
+      "seed": 88102,
+      "runs": 512,
+      "rounds": 10,
+      "results": {
+        "adaptive": {
+          "risk_per_round": {
+            "mean": 0.2019971714637995,
+            "se": 0.005895803268527676
+          },
+          "work_per_round": {
+            "mean": 0.359475863731347,
+            "se": 0.008940107561150662
+          },
+          "reads_per_round": {
+            "mean": 0.887109375,
+            "se": 0.006223931039728684
+          },
+          "activations_per_round": {
+            "mean": 0.82578125,
+            "se": 0.00616989005925729
+          },
+          "normalized_innovation_second_moment": 1.0137027249493447,
+          "min_conditional_target_variance": 0.13778042180277372
+        },
+        "none": {
+          "risk_per_round": {
+            "mean": 0.25831122879221347,
+            "se": 0.008468698627029828
+          },
+          "work_per_round": {
+            "mean": 0.09222748464034886,
+            "se": 0.005391222135118353
+          },
+          "reads_per_round": {
+            "mean": 0.0,
+            "se": 0.0
+          },
+          "activations_per_round": {
+            "mean": 0.4111328125,
+            "se": 0.014454909426491134
+          },
+          "normalized_innovation_second_moment": null,
+          "min_conditional_target_variance": 0.19821010723615168
+        },
+        "fine": {
+          "risk_per_round": {
+            "mean": 0.21019554299664453,
+            "se": 0.00619776184453257
+          },
+          "work_per_round": {
+            "mean": 0.31538974246868895,
+            "se": 0.008822651923758038
+          },
+          "reads_per_round": {
+            "mean": 1.0,
+            "se": 0.0
+          },
+          "activations_per_round": {
+            "mean": 0.7912109375,
+            "se": 0.006534161866093566
+          },
+          "normalized_innovation_second_moment": 1.032776137272947,
+          "min_conditional_target_variance": 0.1734291873452221
+        },
+        "coarse": {
+          "risk_per_round": {
+            "mean": 0.2035466510656959,
+            "se": 0.005937264560072227
+          },
+          "work_per_round": {
+            "mean": 0.3790854783896826,
+            "se": 0.00914255084832716
+          },
+          "reads_per_round": {
+            "mean": 1.0,
+            "se": 0.0
+          },
+          "activations_per_round": {
+            "mean": 0.8115234375,
+            "se": 0.006299344021727776
+          },
+          "normalized_innovation_second_moment": 1.0004002327074262,
+          "min_conditional_target_variance": 0.13778042180277372
+        }
+      }
+    },
+    {
+      "seed": 88103,
+      "runs": 512,
+      "rounds": 10,
+      "results": {
+        "adaptive": {
+          "risk_per_round": {
+            "mean": 0.21093521765081,
+            "se": 0.006817030160107136
+          },
+          "work_per_round": {
+            "mean": 0.3400237504900769,
+            "se": 0.00926618782327078
+          },
+          "reads_per_round": {
+            "mean": 0.8916015625,
+            "se": 0.006198998956109334
+          },
+          "activations_per_round": {
+            "mean": 0.8302734375,
+            "se": 0.005806408874297919
+          },
+          "normalized_innovation_second_moment": 0.9849180922603389,
+          "min_conditional_target_variance": 0.13778042180277372
+        },
+        "none": {
+          "risk_per_round": {
+            "mean": 0.27316113649722606,
+            "se": 0.009376918401585445
+          },
+          "work_per_round": {
+            "mean": 0.08883408977198755,
+            "se": 0.0051517312982420314
+          },
+          "reads_per_round": {
+            "mean": 0.0,
+            "se": 0.0
+          },
+          "activations_per_round": {
+            "mean": 0.384765625,
+            "se": 0.01399198479801159
+          },
+          "normalized_innovation_second_moment": null,
+          "min_conditional_target_variance": 0.19821010723615168
+        },
+        "fine": {
+          "risk_per_round": {
+            "mean": 0.22184877382670987,
+            "se": 0.00706749923553418
+          },
+          "work_per_round": {
+            "mean": 0.29573545783258764,
+            "se": 0.008735140913525063
+          },
+          "reads_per_round": {
+            "mean": 1.0,
+            "se": 0.0
+          },
+          "activations_per_round": {
+            "mean": 0.7666015625,
+            "se": 0.0068951755195440926
+          },
+          "normalized_innovation_second_moment": 1.0110768330291164,
+          "min_conditional_target_variance": 0.1734291873452221
+        },
+        "coarse": {
+          "risk_per_round": {
+            "mean": 0.21288551906766248,
+            "se": 0.006838125467647081
+          },
+          "work_per_round": {
+            "mean": 0.3641426842369321,
+            "se": 0.009400580812339457
+          },
+          "reads_per_round": {
+            "mean": 1.0,
+            "se": 0.0
+          },
+          "activations_per_round": {
+            "mean": 0.81640625,
+            "se": 0.006250668842636619
+          },
+          "normalized_innovation_second_moment": 1.001749578934368,
+          "min_conditional_target_variance": 0.13778042180277372
+        }
+      }
+    }
+  ]
+}

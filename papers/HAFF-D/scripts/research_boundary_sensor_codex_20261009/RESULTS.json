@@ -1,0 +1,327 @@
+{
+  "clock_duration": 8.0,
+  "boundary_dilaton": 3.0,
+  "model": "Transparent current boundary-source completion; classical mean JT geometry.",
+  "not_claimed": "Full local apparatus/support/clock stress, outcome-conditioned quantum gravity, thermal recycle, independent review.",
+  "stationary": [
+    {
+      "r": 0.5,
+      "c": 1.037498878456875,
+      "temperature": 0.05744988932042248,
+      "fourier_k": 0.5029794543659016,
+      "quad_error": 1.7568265793443687e-12,
+      "real_space": [
+        {
+          "nodes": 160,
+          "k": 0.5029794543657553
+        },
+        {
+          "nodes": 320,
+          "k": 0.5029794543657363
+        },
+        {
+          "nodes": 640,
+          "k": 0.5029794543657641
+        }
+      ],
+      "flip_probability": 0.3171531001780979
+    },
+    {
+      "r": 0.9,
+      "c": 1.067496366200275,
+      "temperature": 0.05838458458087681,
+      "fourier_k": 0.5036239093793744,
+      "quad_error": 1.7570310648393577e-12,
+      "real_space": [
+        {
+          "nodes": 160,
+          "k": 0.5036239093792294
+        },
+        {
+          "nodes": 320,
+          "k": 0.5036239093792108
+        },
+        {
+          "nodes": 640,
+          "k": 0.5036239093792385
+        }
+      ],
+      "flip_probability": 0.3173886215651298
+    }
+  ],
+  "driven": [
+    {
+      "r": 0.5,
+      "kappa": 0.001,
+      "k": 0.5029973157528271,
+      "flip_probability": 0.317159631859884,
+      "real_space": [
+        {
+          "nodes": 160,
+          "k": 0.5029973157528185
+        },
+        {
+          "nodes": 320,
+          "k": 0.5029973157527995
+        },
+        {
+          "nodes": 640,
+          "k": 0.5029973157528271
+        }
+      ],
+      "u_end": 59.096571288739575,
+      "c_end": 1.0391666199118899,
+      "invariant_balance_residual": 4.218847493575595e-15,
+      "clock_source_energy": 0.295526695526694,
+      "null_source_energy": 0.06549148020096154,
+      "clock_energy_balance_residual": 9.000022949123831e-13,
+      "min_one_plus_uv": 0.414290348730334,
+      "min_P": 7.9935705531000005,
+      "min_boundary_gap": 7.96083338008811
+    },
+    {
+      "r": 0.5,
+      "kappa": 0.01,
+      "k": 0.503158165934551,
+      "flip_probability": 0.3172184422126045,
+      "real_space": [
+        {
+          "nodes": 160,
+          "k": 0.5031581659345421
+        },
+        {
+          "nodes": 320,
+          "k": 0.5031581659345232
+        },
+        {
+          "nodes": 640,
+          "k": 0.503158165934551
+        }
+      ],
+      "u_end": 58.79147411277306,
+      "c_end": 1.0541684327645655,
+      "invariant_balance_residual": 6.661338147750939e-16,
+      "clock_source_energy": 0.2955266955266944,
+      "null_source_energy": 0.06554344040097254,
+      "clock_energy_balance_residual": 1.2212453270876722e-14,
+      "min_one_plus_uv": 0.4088630935062094,
+      "min_P": 7.9935705531000005,
+      "min_boundary_gap": 7.945831567235435
+    },
+    {
+      "r": 0.5,
+      "kappa": 0.05,
+      "k": 0.5038751899232804,
+      "flip_probability": 0.3174803718811225,
+      "real_space": [
+        {
+          "nodes": 160,
+          "k": 0.5038751899232713
+        },
+        {
+          "nodes": 320,
+          "k": 0.5038751899232528
+        },
+        {
+          "nodes": 640,
+          "k": 0.5038751899232804
+        }
+      ],
+      "u_end": 57.48085574849296,
+      "c_end": 1.1206719779397931,
+      "invariant_balance_residual": 2.4424906541753444e-15,
+      "clock_source_energy": 0.2955266955266939,
+      "null_source_energy": 0.0657775081972982,
+      "clock_energy_balance_residual": 1.1712852909795402e-14,
+      "min_one_plus_uv": 0.3857717547813345,
+      "min_P": 7.9935705531000005,
+      "min_boundary_gap": 7.879328022060207,
+      "physical_return": {
+        "next_switch_clock_window": [
+          9,
+          11
+        ],
+        "next_switch_amplitude": 0.25,
+        "next_population": 0.773007851247551,
+        "u_next_start": 74.85028801340972,
+        "u_end": 115.29361742957515,
+        "c_end": 1.1296869310714313,
+        "invariant_balance_residual": 2.220446049250313e-16,
+        "next_clock_source_energy": 0.03212500161120607,
+        "next_null_source_energy": 0.001584579029741573,
+        "detector_and_next_null_energy": 0.06736208722703978,
+        "same_current": true,
+        "reset": false,
+        "program_receives_only_record_bit": true,
+        "min_one_plus_uv": 0.25083975161012606
+      }
+    },
+    {
+      "r": 0.9,
+      "kappa": 0.001,
+      "k": 0.503641847487063,
+      "flip_probability": 0.3173951728527545,
+      "real_space": [
+        {
+          "nodes": 160,
+          "k": 0.5036418474870539
+        },
+        {
+          "nodes": 320,
+          "k": 0.5036418474870353
+        },
+        {
+          "nodes": 640,
+          "k": 0.503641847487063
+        }
+      ],
+      "u_end": 53.76634374347958,
+      "c_end": 1.069160963047679,
+      "invariant_balance_residual": 3.552713678800501e-15,
+      "clock_source_energy": 0.2955266955266943,
+      "null_source_energy": 0.06743333550406315,
+      "clock_energy_balance_residual": 4.319877788816484e-13,
+      "min_one_plus_uv": 0.36171525965046725,
+      "min_P": 7.98842699558,
+      "min_boundary_gap": 7.930839036952321
+    },
+    {
+      "r": 0.9,
+      "kappa": 0.01,
+      "k": 0.5038033887552168,
+      "flip_probability": 0.3174541597541193,
+      "real_space": [
+        {
+          "nodes": 160,
+          "k": 0.5038033887552077
+        },
+        {
+          "nodes": 320,
+          "k": 0.5038033887551892
+        },
+        {
+          "nodes": 640,
+          "k": 0.5038033887552168
+        }
+      ],
+      "u_end": 53.519846310135506,
+      "c_end": 1.0841344744317767,
+      "invariant_balance_residual": 4.440892098500626e-16,
+      "clock_source_energy": 0.29552669552669414,
+      "null_source_energy": 0.06749021693219637,
+      "clock_energy_balance_residual": 1.1934897514720433e-14,
+      "min_one_plus_uv": 0.3571900292109169,
+      "min_P": 7.98842699558,
+      "min_boundary_gap": 7.915865525568224
+    },
+    {
+      "r": 0.9,
+      "kappa": 0.05,
+      "k": 0.5045234973487112,
+      "flip_probability": 0.317716876180887,
+      "real_space": [
+        {
+          "nodes": 160,
+          "k": 0.5045234973487018
+        },
+        {
+          "nodes": 320,
+          "k": 0.5045234973486834
+        },
+        {
+          "nodes": 640,
+          "k": 0.5045234973487112
+        }
+      ],
+      "u_end": 52.45764678579727,
+      "c_end": 1.1505122353022406,
+      "invariant_balance_residual": 1.1102230246251565e-15,
+      "clock_source_energy": 0.29552669552669397,
+      "null_source_energy": 0.06774637668514312,
+      "clock_energy_balance_residual": 2.886579864025407e-15,
+      "min_one_plus_uv": 0.3378840502336403,
+      "min_P": 7.98842699558,
+      "min_boundary_gap": 7.849487764697759,
+      "physical_return": {
+        "next_switch_clock_window": [
+          9,
+          11
+        ],
+        "next_switch_amplitude": 0.25,
+        "next_population": 0.7729132495276452,
+        "u_next_start": 65.88418910125647,
+        "u_end": 93.42029883979187,
+        "c_end": 1.1595089959721019,
+        "invariant_balance_residual": 8.881784197001252e-16,
+        "next_clock_source_energy": 0.032121070111225225,
+        "next_null_source_energy": 0.002325171637304349,
+        "detector_and_next_null_energy": 0.07007154832244747,
+        "same_current": true,
+        "reset": false,
+        "program_receives_only_record_bit": true,
+        "min_one_plus_uv": 0.19175843067713727
+      }
+    }
+  ],
+  "wide_pair": [
+    {
+      "c": 1.0,
+      "k": 0.28247591562720964,
+      "probability": 0.21580623769388949
+    },
+    {
+      "c": 4.0,
+      "k": 0.3347219242976634,
+      "probability": 0.24400337780880602
+    }
+  ],
+  "stationary_contrast_optimal_amplitude": 1.328952864546386,
+  "amplitude": 1.3333333333333333,
+  "stationary_record_tv": 0.00023552138703192282,
+  "stationary_equal_prior_binary_error": 0.499882239306484,
+  "next_angle_mean_separation": 0.00036995612963138354,
+  "driven_record_separations": [
+    {
+      "kappa": 0.001,
+      "tv": 0.00023554099287048658
+    },
+    {
+      "kappa": 0.01,
+      "tv": 0.00023571754151480162
+    },
+    {
+      "kappa": 0.05,
+      "tv": 0.00023650429976451726
+    }
+  ],
+  "physical_same_gravity": [
+    {
+      "r": 0.5,
+      "detector_flip_probability": 0.3174803718811225,
+      "next_projection_population": 0.773007851247551
+    },
+    {
+      "r": 0.9,
+      "detector_flip_probability": 0.317716876180887,
+      "next_projection_population": 0.7729132495276452
+    }
+  ],
+  "physical_next_source_coefficient_difference": 9.460171990580691e-05,
+  "exact_clock_source_energy": 0.2955266955266955,
+  "fixed_boundary_charge_budget": [
+    {
+      "r": 0.5,
+      "available_clock_source_charge": 56.43580821266981,
+      "contact_count_strict_upper": 190.96687056337979,
+      "necessary_max_contacts": 190,
+      "scope": "Necessary positive-source budget, not a multiple-contact construction."
+    },
+    {
+      "r": 0.9,
+      "available_clock_source_charge": 56.32940132399677,
+      "contact_count_strict_upper": 190.6068120973133,
+      "necessary_max_contacts": 190,
+      "scope": "Necessary positive-source budget, not a multiple-contact construction."
+    }
+  ]
+}

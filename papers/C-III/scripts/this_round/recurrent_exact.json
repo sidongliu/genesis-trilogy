@@ -1,0 +1,30 @@
+{
+  "three_rounds": [
+    {
+      "round": 1,
+      "branches": 8,
+      "failure": "2891/100000",
+      "failure_float": 0.02891,
+      "repair_probability": "271/2000"
+    },
+    {
+      "round": 2,
+      "branches": 64,
+      "failure": "448512851/8000000000",
+      "failure_float": 0.056064106375,
+      "repair_probability": "287900671/2000000000"
+    },
+    {
+      "round": 3,
+      "branches": 512,
+      "failure": "97906739077799/1280000000000000",
+      "failure_float": 0.07648963990453046,
+      "repair_probability": "53409833634783/320000000000000"
+    }
+  ],
+  "routine_kernels": {
+    "expected_contraction": "9/10",
+    "finite_success_bound_t100": 0.2500199210491657
+  },
+  "scope": "Original exact short routines rerun; no long continuing simulation or 65536-map enumeration rerun."
+}

@@ -1,0 +1,258 @@
+{
+  "parameters": {
+    "mu": 0.3,
+    "omega": 1.4,
+    "lambda": 0.6,
+    "Omega": 0.8,
+    "box_length": 40,
+    "profile_radius": 2,
+    "test_radius": 3
+  },
+  "inertia_scaling": [
+    {
+      "n": 2048,
+      "I": 100,
+      "t": 1.3,
+      "minimum_mass_squared": 0.0899116919114436,
+      "energy_relative_error": 0,
+      "chi_l2_error": 0.00020855774966244774,
+      "u_l2_error": 0.000011036951792810725,
+      "source_test_errors": {
+        "tt": -1.5552506589918067e-7,
+        "xx": 0.000004384212508017396,
+        "tx": -0.000001517169716248386
+      },
+      "clock_energy_debit": -0.014350673313254314,
+      "clock_energy_debit_target": -0.014363129575079452,
+      "pressure_response": -0.0021018188021638194,
+      "momentum_response_odd_test": 0.0021361746056344643,
+      "pressure_response_over_t_squared": -0.001243679764593976,
+      "pressure_small_time_coefficient": -0.010887037749526693
+    },
+    {
+      "n": 2048,
+      "I": 1000,
+      "t": 1.3,
+      "minimum_mass_squared": 0.08999116101035869,
+      "energy_relative_error": 1.6684279586422627e-16,
+      "chi_l2_error": 0.000020858801124314947,
+      "u_l2_error": 0.0000011037713225250578,
+      "source_test_errors": {
+        "tt": -1.555571456739529e-8,
+        "xx": 4.3865843653424256e-7,
+        "tx": -1.5176497278550271e-7
+      },
+      "clock_energy_debit": -0.014361883467641851,
+      "clock_energy_debit_target": -0.014363129575079452,
+      "pressure_response": -0.002105764356235178,
+      "momentum_response_odd_test": 0.0021375400103780173,
+      "pressure_response_over_t_squared": -0.001246014411973478,
+      "pressure_small_time_coefficient": -0.010887037749526693
+    },
+    {
+      "n": 2048,
+      "I": 10000,
+      "t": 1.3,
+      "minimum_mass_squared": 0.08999911601914082,
+      "energy_relative_error": 1.3347423669138102e-16,
+      "chi_l2_error": 0.0000020859103763077882,
+      "u_l2_error": 1.103778937258556e-7,
+      "source_test_errors": {
+        "tt": -1.5555710999079294e-9,
+        "xx": 4.386825163052625e-8,
+        "tx": -1.5177005560569855e-8
+      },
+      "clock_energy_debit": -0.014363004959406702,
+      "clock_energy_debit_target": -0.014363129575079452,
+      "pressure_response": -0.0021061591464228945,
+      "momentum_response_odd_test": 0.002137676598343502,
+      "pressure_response_over_t_squared": -0.0012462480156348486,
+      "pressure_small_time_coefficient": -0.010887037749526693
+    },
+    {
+      "n": 2048,
+      "I": 100000,
+      "t": 1.3,
+      "minimum_mass_squared": 0.08999991160109504,
+      "energy_relative_error": 8.542351148248384e-16,
+      "chi_l2_error": 2.0859134012026728e-7,
+      "u_l2_error": 1.1037796977606443e-8,
+      "source_test_errors": {
+        "tt": -1.5376350426954265e-10,
+        "xx": 4.3882152964642125e-9,
+        "tx": -1.5193840493486104e-9
+      },
+      "clock_energy_debit": -0.014363117106717149,
+      "clock_energy_debit_target": -0.014363129575079452,
+      "pressure_response": -0.0021061986264604145,
+      "momentum_response_odd_test": 0.0021376902559515467,
+      "pressure_response_over_t_squared": -0.0012462713766037954,
+      "pressure_small_time_coefficient": -0.010887037749526693
+    }
+  ],
+  "spatial_refinement": [
+    {
+      "n": 512,
+      "I": 1000,
+      "t": 1.3,
+      "minimum_mass_squared": 0.08999116101035869,
+      "energy_relative_error": 2.529136601238067e-11,
+      "chi_l2_error": 0.000020858797436498483,
+      "u_l2_error": 0.0000011037711708245687,
+      "source_test_errors": {
+        "tt": -1.5555710927624172e-8,
+        "xx": 4.3865825711554653e-7,
+        "tx": -1.51764970995077e-7
+      },
+      "clock_energy_debit": -0.014361877368858706,
+      "clock_energy_debit_target": -0.014363123475746788,
+      "pressure_response": -0.0021057631471305596,
+      "momentum_response_odd_test": 0.002137539963686509,
+      "pressure_response_over_t_squared": -0.001246013696526958,
+      "pressure_small_time_coefficient": -0.010887037681180229
+    },
+    {
+      "n": 1024,
+      "I": 1000,
+      "t": 1.3,
+      "minimum_mass_squared": 0.08999116101035869,
+      "energy_relative_error": 1.3847952056674783e-14,
+      "chi_l2_error": 0.000020858801134157168,
+      "u_l2_error": 0.0000011037713229587522,
+      "source_test_errors": {
+        "tt": -1.5555716225994567e-8,
+        "xx": 4.3865843633093437e-7,
+        "tx": -1.5176497223345836e-7
+      },
+      "clock_energy_debit": -0.014361883483257646,
+      "clock_energy_debit_target": -0.014363129590691873,
+      "pressure_response": -0.002105764359204809,
+      "momentum_response_odd_test": 0.0021375400107244333,
+      "pressure_response_over_t_squared": -0.0012460144137306562,
+      "pressure_small_time_coefficient": -0.010887037749549636
+    },
+    {
+      "n": 2048,
+      "I": 1000,
+      "t": 1.3,
+      "minimum_mass_squared": 0.08999116101035869,
+      "energy_relative_error": 1.6684279586422627e-16,
+      "chi_l2_error": 0.000020858801124314947,
+      "u_l2_error": 0.0000011037713225250578,
+      "source_test_errors": {
+        "tt": -1.555571456739529e-8,
+        "xx": 4.3865843653424256e-7,
+        "tx": -1.5176497278550271e-7
+      },
+      "clock_energy_debit": -0.014361883467641851,
+      "clock_energy_debit_target": -0.014363129575079452,
+      "pressure_response": -0.002105764356235178,
+      "momentum_response_odd_test": 0.0021375400103780173,
+      "pressure_response_over_t_squared": -0.001246014411973478,
+      "pressure_small_time_coefficient": -0.010887037749526693
+    },
+    {
+      "n": 4096,
+      "I": 1000,
+      "t": 1.3,
+      "minimum_mass_squared": 0.08999116101035869,
+      "energy_relative_error": 6.673711834569051e-16,
+      "chi_l2_error": 0.000020858801124296857,
+      "u_l2_error": 0.0000011037713225265196,
+      "source_test_errors": {
+        "tt": -1.5555715220306866e-8,
+        "xx": 4.386584361066115e-7,
+        "tx": -1.5176497253198186e-7
+      },
+      "clock_energy_debit": -0.014361883467637372,
+      "clock_energy_debit_target": -0.014363129575075038,
+      "pressure_response": -0.0021057643562348983,
+      "momentum_response_odd_test": 0.002137540010378155,
+      "pressure_response_over_t_squared": -0.0012460144119733126,
+      "pressure_small_time_coefficient": -0.010887037749526693
+    }
+  ],
+  "pressure_small_time": [
+    {
+      "n": 2048,
+      "I": 10000,
+      "t": 0.2,
+      "minimum_mass_squared": 0.08999911601914082,
+      "energy_relative_error": 1.3347423669138102e-16,
+      "chi_l2_error": 1.0034186755259262e-8,
+      "u_l2_error": 1.2055869442143684e-11,
+      "source_test_errors": {
+        "tt": 1.6586972538050928e-14,
+        "xx": 1.0347059314265252e-10,
+        "tx": -3.672626795599849e-12
+      },
+      "clock_energy_debit": -0.000614782699256156,
+      "clock_energy_debit_target": -0.0006147828496138048,
+      "pressure_response": -0.0004185587716036093,
+      "momentum_response_odd_test": 0.000024874288151767122,
+      "pressure_response_over_t_squared": -0.010463969290090231,
+      "pressure_small_time_coefficient": -0.010887037749526693
+    },
+    {
+      "n": 2048,
+      "I": 10000,
+      "t": 0.1,
+      "minimum_mass_squared": 0.08999911601914082,
+      "energy_relative_error": 1.3347423669138102e-16,
+      "chi_l2_error": 1.2611569721920319e-9,
+      "u_l2_error": 3.7846471852623864e-13,
+      "source_test_errors": {
+        "tt": 5.341346478692815e-14,
+        "xx": 6.67536712986713e-12,
+        "tx": -1.204052081140144e-13
+      },
+      "clock_energy_debit": -0.00015574490345988842,
+      "clock_energy_debit_target": -0.00015574491314770925,
+      "pressure_response": -0.00010779731150677155,
+      "momentum_response_odd_test": 0.0000031687791275828292,
+      "pressure_response_over_t_squared": -0.010779731150677152,
+      "pressure_small_time_coefficient": -0.010887037749526693
+    },
+    {
+      "n": 2048,
+      "I": 10000,
+      "t": 0.05,
+      "minimum_mass_squared": 0.08999911601914082,
+      "energy_relative_error": 1.3347423669138102e-16,
+      "chi_l2_error": 1.5786175772047554e-10,
+      "u_l2_error": 1.1840467128190274e-14,
+      "source_test_errors": {
+        "tt": 5.907779863574538e-14,
+        "xx": 4.643028020665116e-13,
+        "tx": -5.5143963449695544e-15
+      },
+      "clock_energy_debit": -0.0000390671144423918,
+      "clock_energy_debit_target": -0.00003906711520017355,
+      "pressure_response": -0.00002715027640845121,
+      "momentum_response_odd_test": 3.9797356702313017e-7,
+      "pressure_response_over_t_squared": -0.010860110563380482,
+      "pressure_small_time_coefficient": -0.010887037749526693
+    },
+    {
+      "n": 2048,
+      "I": 10000,
+      "t": 0.025,
+      "minimum_mass_squared": 0.08999911601914082,
+      "energy_relative_error": 1.3347423669138102e-16,
+      "chi_l2_error": 1.9739521670064624e-11,
+      "u_l2_error": 3.6964316713397017e-16,
+      "source_test_errors": {
+        "tt": 3.5141557159888795e-14,
+        "xx": 5.820381432464317e-14,
+        "tx": -1.2124104054873423e-15
+      },
+      "clock_energy_debit": -0.000009775008040186498,
+      "clock_energy_debit_target": -0.000009775008179915184,
+      "pressure_response": -0.0000068001872134645415,
+      "momentum_response_odd_test": 4.9805455335063706e-8,
+      "pressure_response_over_t_squared": -0.010880299541543265,
+      "pressure_small_time_coefficient": -0.010887037749526693
+    }
+  ],
+  "scope": "Exact interacting-coherent quantum source difference; continuum energy proof separate. No arbitrary controller or next-record proof."
+}

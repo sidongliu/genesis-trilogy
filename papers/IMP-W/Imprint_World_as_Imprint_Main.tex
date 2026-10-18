@@ -1,0 +1,462 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{Imprint_World_as_Imprint_Appendices}[Imprint_World_as_Imprint_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+The world carries traces, but a trace does not read itself. We ask how
+retained history can become a system's knowledge of its own participation
+and change what it does next. A finite quantum reader learns an unknown
+instrument from supplied references, retains the relation and uses its
+reliability to select inquiry. Learning an unknown diagnostic polarity
+also changes maintenance of the same supplied body. Removing labelled
+references leaves a second route: correlations in a persistent world
+identify the matching command, sharpness, persistence and actuator
+reliability, while exact orientation and axis--wiring ambiguities remain.
+Within the declared control class, weak-reading identification has
+optimal leading rate $\nu^4c^2/[2(1-c^2)]$ nats per reading at fixed
+$0<c<1$. Passive self-information equals one-step prediction gain;
+wrong-axis reading can destroy the world distinction that supplies it.
+Calibrated feedback then writes the reader's convention into actual
+world polarization, readable by another observer with a standard.
+These mechanisms support a subject-formation proposal in which an
+acquired model of participation regulates inquiry and self-maintenance
+across tasks. They do not derive experience from ubiquitous physical
+memory, or originate the carriers, controls and standards they use.
+\end{abstract}
+
+\section{The distance from a trace to a reader}
+\label{read:question}
+
+A measurement record bears something of its target and something of
+the instrument that made it: orientation, noise, gain and adjustment.
+A reader that attributes all of this to the target can learn the wrong
+world with increasing confidence. The problem becomes reflexive when
+that same reader must discover how it reads.
+
+The broader imprint proposal begins with a physical fact: formation
+can leave distinctions that constrain later possibilities. A stable
+mark, a practiced skill and a remembered conversation preserve different
+histories. Calling each an imprint is useful only if we specify the
+contrast retained, the operations that can recover it, and what its
+use changes. Genesis Trilogy's question is how a world-bearing process
+can come to organize a perspective within that world. Here we pursue
+the step by which its own manner of participation becomes an object
+of its activity, rather than identifying all trace-bearing matter
+with mind.
+
+Let $\theta$ label alternative formation conditions and let
+$\rho_\theta$ be the carrier states. A contrast is carried when these
+states are distinguishable, but an actual reader has only a declared
+set of preparations, instruments, controls, storage and elapsed time.
+The best accessible discrimination error can therefore exceed the
+unrestricted one. Historical attribution also needs a causal model of
+how the alternatives formed the carrier; correlation alone need not
+identify the history. Appendix~\ref{sec:carrying} defines both the
+source-relative contrast and its budgeted accessibility.
+
+Functional self-reading adds a further causal role
+(Definition~\ref{def:selfreading}). Retained state specifies a
+revisable prediction about the system's own observation or action map,
+is updated from its available records, and changes its subsequent
+reading, interpretation or action. An external analyst's calibration
+does not suffice; neither does an unused stored self-description.
+A lookup table may do the work without displaying a formula. The
+test is whether changing the relevant records changes the system's
+predictions and later operations while the task and instrument remain
+fixed.
+
+\section{An unknown instrument can become an internal model}
+
+Consider an unknown fixed label $S\in\{0,1\}$ with equal prior odds.
+The qubit instrument has effects
+\[
+ E_{y\mid s}=\tfrac12(I+y\nu\sigma_s),\quad
+ \sigma_0=Z,\quad\sigma_1=X,\quad
+ \nu=1-2\eta,\quad0<\eta<1/2.
+\]
+Each fresh fair world bit $W$ is encoded along $Z$ and may be measured
+once. The two permitted controls are $U_0=I$ and
+$U_1=e^{-i\pi Y/4}$. When action $a=S$, the outcome reads $W$
+with error $\eta$; otherwise it is a fair uninformative bit. The
+action changes the physical measurement basis, not the outcome's name.
+The sign convention $\nu>0$, candidate axes, controls and task are
+supplied. The unknown is which coupling this reader has.
+
+A reference is a prepared $Z=+1$ qubit measured with $a=0$.
+Its positive-outcome probability is $1-\eta$ under $S=0$ and
+$1/2$ under $S=1$. At $\eta=.1$, after $n$ independent references
+with $k$ positive outcomes, the retained counts give
+\[
+ p_{n,k}=\Pr(S=0\mid n,k)=\frac{9^k}{9^k+5^n}.
+\]
+The controller selects the more likely matching action, then reports
+the world outcome. Its own acquired record now predicts which
+measurement will be informative. No external estimate is inserted
+between record and action.
+
+For any complete retained calibration state $M$, put
+$p_M=\Pr(S=0\mid M)$ and $q(M)=\mathbb E\min(p_M,1-p_M)$.
+The optimal world risk in this menu is exactly
+\[
+ R(M)=\eta+(1/2-\eta)q(M).
+\]
+Theorem~\ref{thm:risk} proves it, gives the exact finite binomial
+sum, and shows that achieving risk $r$ requires retained information
+at least $1-h_2((r-\eta)/(1/2-\eta))$ bits about $S$, for
+$\eta\le r\le\eta+(1/2-\eta)/2$. Here $h_2$ is binary entropy in bits. For
+$n=0,8,16,32$, world risks are approximately
+$.300000,.136525,.111082,.101359$; the irreducible matched error is
+$.1$. These are exact sums rounded for display, not simulated
+estimates (Table~\ref{tab:fixed}, Appendix~\ref{app:exact}).
+
+Every persistent physical dependence belongs in $M$: a latched
+switch, altered weight or stopping record can hold the learned
+relation. Deleting a displayed posterior while preserving the correct
+switch does not remove the useful memory. Deleting all
+$S$-dependent state, or supplying records from an independently
+drawn donor instrument, restores risk $.3$. Permuting a fixed
+reference batch preserves the count and risk. History can be necessary
+without its order being relevant to this task.
+
+Unlabelled independent fresh world bits cannot replace the references.
+Averaging over their fair $W$ makes every outcome fair under both
+instrument labels, even with adaptive controls. Such a history teaches
+nothing about $S$ (Proposition~\ref{prop:no_reference}). This is
+not a general impossibility of learning without labels: persistence
+will change the experiment below.
+
+\section{Reliability changes inquiry and maintenance}
+
+The same posterior can decide whether another reference is worth
+acquiring. Stop when its interface error
+$q(n,k)=\min(p_{n,k},1-p_{n,k})$ reaches target $\delta$, or at
+a supplied cap $N$; record any failure to reach the target. Every
+target-reaching branch has next-world conditional error at most
+$\eta+(1/2-\eta)\delta$. The stopping event supplies no extra
+likelihood beyond the acquired path. At $\delta=.05$, cap $32$,
+exact enumeration gives $\mathbb E T=7.552528$, world error
+$.112900$ and cap-without-target probability $.001292$
+(Table~\ref{tab:sequential}).
+
+One action bit retains the best immediate control, but not necessarily
+the decision to keep learning. Two count states can select the same
+action with different uncertainty and different stop decisions.
+At cap $32$, the $561$ possible count states fit in ten bits;
+integer comparisons need up to $102$ bits. Program, stage flags,
+workspace, references, rotations and reset resources are additional.
+For finite allowance the two reference laws overlap on every path,
+so no stopping rule with that cap removes the calibration error
+(Proposition~\ref{prop:finite}). This limit comes from overlapping
+evidence, not finite dimension alone.
+
+Changing permissions changes the benchmark. If every intermediate
+rotation is available, an uncalibrated reader has error $.217157$
+rather than $.3$ at $\eta=.1$. Informative calibration still improves
+its risk strictly, but arbitrary angles have their own program and
+control prices (Appendix~\ref{subsec:continuous}). The two-switch
+result is not a theorem about every possible observer.
+
+Self-reading can also preserve the ability to read again. Extend the
+same-body maintenance protocol of HAFF C\cite{HAFFC}. Its body damage
+bit $D$ is diagnosed through an unknown fixed polarity
+$Y=D\oplus N\oplus u$, with fresh noise probability $e<1/2$.
+The controller may physically swap in trusted healthy blanks and
+read their actual diagnostic outputs. An odd number $m$ of these
+records forms a majority flag $\hat u$, then repair is requested
+when $Y\oplus\hat u=1$. The flag is calculated from records, not
+given by the hidden polarity. The polarity remains fixed; all subsequent
+task, damage and diagnostic draws are independent of calibration outcomes.
+
+Its calibration error is the binomial majority tail $\delta_m$.
+Conditional on the retained flag being correct or wrong, the
+effective diagnostic error is respectively $a=e$ or $a=1-e$.
+With independent subsequent damage probability $d$, pre-diagnostic
+damage obeys $x_{t+1}=d+(1-d)ax_t$; stationary post-repair damage
+is $z_a=ad/[1-(1-d)a]$. If healthy world risk is $R_0$, the
+branch risk is $R_0+(1/2-R_0)z_a$
+(Proposition~\ref{prop:bodycal}). Across independently calibrated
+runs, average the two branch risks with weights $1-\delta_m$ and
+$\delta_m$. A single run retains one flag and approaches that
+branch, not a common mixture steady state.
+
+For $d=e=.1$, $m=3$ and healthy risk $R_0=.1544$ (sensor error $.1$,
+actuator error $.05$, subsequent world-flip probability $.02$), this yields
+world risk $.1626752111$ and repair rate $.1960610758$. A balanced
+calendar of the same long-run repair frequency, with dates independent
+of damage and all damage-informative records, has risk $.2185021685$.
+This compares long-run average use, not every finite branch's repair
+count. The reversible circuit keeps the same supplied body and all
+spent outputs; a finite task bank provides at most one repair blank
+per slot. Healthy reference blanks, diagnostic ports, decision flag,
+clock, purity and workspace are charged. The full protocol and
+preparation free-energy difference remain in
+Appendix~\ref{subsec:bodycal}. Learning an unknown self-interface
+now maintains future intervention capability; it does not form the
+body, its trusted zero standard or unlimited replacement stock.
+
+\section{A persistent world can teach the reader how it reads}
+
+Remove the labelled reference and known scale sign. The world starts
+in $I/2$. Between readings it completely dephases in $Z$ and flips
+with probability $0<d<1/2$, so its population contrast persists with
+factor $c=1-2d$. The full channel's exactly fixed observables are
+only scalars: the pointer population is a finite-lived carrier, not
+an already public record or a noise-fixed sector.
+
+A fixed unknown wiring $\pi$ maps issued command $k\in\{0,1\}$
+to control $U_{\pi(k)}$. A Gaussian pointer couples to
+$O=U_{\pi(k)}^\dagger\sigma_SU_{\pi(k)}$ and records its position
+sign with unknown scale orientation $\sigma=\pm1$. Coupling strength
+$g>0$ gives sharpness $\nu=\operatorname{erf}(g/\sqrt2)$ and
+coherence factor $D=e^{-g^2/2}$. A command is matched when
+$k=\kappa:=\pi^{-1}(S)$; it reads $\sigma W$ with error
+$(1-\nu)/2$. A mismatch gives a fair record and multiplies the
+world's $Z$ contrast by $D$. Lemma~\ref{lem:pointer} derives the
+full instrument, including disturbance; effects alone would not
+specify that update.
+
+For a repeated matched command without actuation,
+\[
+ \mathbb E[Y_{t+1}Y_t]=c\nu^2,\qquad
+ \mathbb E[Y_{t+2}Y_t]=c^2\nu^2.
+\]
+Mismatched records have zero correlations. These stationary
+experiments consistently identify the matching command, then $c$
+and $g$. If an independent flip succeeds with fixed probability $s$
+after each matched read, its lag-one correlation becomes
+$c(1-2s)\nu^2$, identifying $s$ too. The nondegenerate stationary
+family and fixed parameters matter (Theorem~\ref{thm:reach}).
+
+The same theorem proves what every allowed adaptive rule leaves
+unknown. Replacing $(W,\sigma)$ by $(-W,-\sigma)$ preserves all
+record and control laws and the initial state. No action sequence
+fixes the absolute sign. Axis $S$ and wiring $\pi$ enter only as
+$\kappa$, so they cannot be separated either. Acting well can require
+the identifiable relation without identifying its parts. An actuator
+that resets to a labelled world state, a stored standard or another
+anchored reader changes the permission class and can fix relative
+orientation; joint relabelling remains invisible. Each moves the
+standard rather than abolishing it.
+
+\section{Self-information has a rate and can disturb its source}
+
+Persistence supplies evidence slowly when the pointer is weak.
+Theorem~\ref{thm:rate} considers exactly the two commands and
+record-controlled, state-independent flip attempts, with no reset,
+labelled reference, variable strength or extra rotation. Include all
+parameter-independent private randomization in the reader's past.
+For two hypotheses differing only in $\kappa$, each increment of
+their fully informed record-law KL divergence, in either direction,
+is at most
+\[
+ \frac{\nu^2c^2\operatorname{artanh}^2\nu}
+ {2(1-\nu^2)(1-c^2)}.
+\]
+Its finite-time version contains an initial-transient factor; the
+first record has zero divergence. The proof controls both competing
+filters and remains valid with outcome-dependent feedback and
+wrong-axis disturbance. An external transcript omitting a private
+tape has no larger cumulative divergence, but its individual
+increments need not obey the same bound.
+
+At fixed $0<c<1$, repeating one command passively attains forward
+rate
+\[
+ \mathcal D_c(\nu)=\frac{\nu^4c^2}{2(1-c^2)}+O(\nu^6).
+\]
+It matches the policy-uniform upper bound to leading weak-reading
+order. Thus this coefficient is not just a property of a poor
+passive strategy. The expansion is not uniform as $c\to1$;
+at $c=1$ the forward rate is instead $\ln2-h(\nu)$, where
+$h(\nu)$ is the entropy in nats of the coin $(1+\nu)/2$.
+At $c=0$ no independent fresh world can calibrate this reader.
+Corollary~\ref{cor:identificationtime} converts the cumulative
+bound into a necessary deterministic reading cap for a specified
+identification error, not an expected-stopping-time theorem.
+Appendix~\ref{subsec:rate} retains the complete two-filter proof,
+finite-block corrections and rate table.
+
+The passive rate has a direct interpretation. For stationary matched
+records $P$ against iid comparison $Q$, finite-block divergence is
+\[
+ D(P_{Y_1^n}\Vert Q^{\otimes n})
+ =nD(P_{Y_1}\Vert Q)+\sum_{t=2}^nI_P(Y_t;Y_1^{t-1}).
+\]
+When the marginals agree, its rate is
+$I_P(Y_0;Y_{-\infty}^{-1})$: the past's gain in predicting the
+next record (Proposition~\ref{prop:predinfo}). This needs
+stationarity and the stated finite divergences, and concerns fixed
+passive commands, not every feedback law. It is one-step predictive
+information, not mutual information between two entire half-histories
+\cite{Bialek2001,Wibral2014}. The Gaussian counterpart connects it
+to the older-record prediction gain of Imprint RG\cite{ImprintRG}.
+
+Weak reading preserves more of the world, but evidence takes more
+readings. Every qubit instrument with wrong-axis effects
+$(I\pm\nu X)/2$ leaves the initially opposite $Z$ states with
+trace distance at most $\sqrt{1-\nu^2}$. L\"uders attains this;
+the Gaussian pointer gives strictly smaller $e^{-g^2/2}$.
+With dephasing between readings, these contraction factors multiply.
+If $\nu^2>1-c^2$, every wrong read erases more of the stored
+distinction than one natural world step
+(Proposition~\ref{prop:disturb}). A copier commuting with $Z$
+instead preserves its population statistics whatever occurs
+downstream; its alignment is a hardware standard, not free
+absence of disturbance.
+
+A specified thermal-reset architecture also pays for the records.
+For degenerate finite classical register $R$, deterministic updates,
+isothermal outcome erasure and no extra correlated recovery or purity
+resource, the total charge for $K$ readings is at least
+$k_BT[K h(\nu)-\ln|R|]$. Combining the long-run tax with the
+rate bound gives charge per KL nat scaling as
+$2\ln2\,k_BT(1-c^2)/(c^2\nu^4)$ at fixed $c$ and small $\nu$
+(Corollary~\ref{cor:energy}). This is a record-processing ledger,
+not net work for an arbitrary apparatus. Retention can exchange
+erasure for growing storage; it does not make the input bank free.
+
+\section{The reader also leaves an imprint on its world}
+
+Calibration by itself changes access, not necessarily the target.
+Add the declared actuator: after calibration, fix a command, read
+the world, and with gate probability $h$ request a flip when the
+record is negative. Let each requested flip succeed independently
+with probability $s>0$. Write
+$\lambda=c(1-hs)$, $b=chs\nu$, and let $q$ be the probability
+that the fixed calibrated command is wrong. Then
+\[
+ \mathbb E W\longrightarrow\sigma\frac{(1-q)b}{1-\lambda}.
+\]
+This is an ensemble average over fixed calibration branches
+(Proposition~\ref{prop:imprint}). On a matched branch the reader
+polarizes its world in its own convention; a wrong branch remains
+unpolarized. Its own record law still cannot reveal $\sigma$.
+
+A second nondisturbing matched reader with a known sign sees the
+polarization. Conditional on successful calibration, its long-time
+record mean identifies the first reader's sign relative to its
+standard. A single wrong-calibration run gives zero mean for either
+sign. Independent calibration episodes recover the nonzero ensemble
+mean when $q<1$; a fixed mixture is not one ergodic time series.
+The world now carries a measurable distinction the isolated reader
+cannot name in itself. Its actuator activation rate, however, is
+sign-independent. Different physical records reveal different
+contrasts, not every internal choice at once.
+
+Shared anchored records can also enter the reader's own reliability.
+Once a command is matched, retaining polarity mean
+$m=\mathbb E[\sigma\mid H]$ lets it price a fresh-world
+read-and-flip action: if wrong-world loss is $V$ and declared
+operation charge $w_{\rm op}$, act precisely when
+$Vcs\nu|m|/2>w_{\rm op}$. Stable Hulls develops the reliability
+and compression comparison, including previously polarized worlds
+\cite{StableHulls}. The anchor fixes a relative standard; merely
+sharing an unanchored sign would not.
+
+For a separate matter system initially independent of the controller,
+an actuator excitation $V$ used with probability $p$ gives
+$\tau_p=(1-p)\tau_0+pV\tau_0V^\dagger$. Every admissible finite
+observable change is linear in $p$
+(Proposition~\ref{prop:sourcelin}). Deleting controlling records
+after the action cannot undo that marginal change; deleting all
+calibration dependence before the action can change $p$.
+If the observable is stress, actual source change requires the
+declared matter coupling. Q-RAIF B supplies a fresh-drive success
+probability $s_N<1$ rather than an ideal flip, and HAFF D supplies
+its conditional scalar/JT response\cite{QRAIFB,HAFFD}. Field
+equation, state prescription, total stress and boundary data are
+additional physical responsibilities. A different decoder alone
+does not supply them.
+
+\section{A self as maintained participation}
+
+The constructive chain is conditional but substantive. When an
+unknown feature of one's coupling obstructs a task and evidence
+about it is available only through history, better performance
+requires a history-dependent state carrying the relevant relation.
+Using that state's reliability to change inquiry gives self-reading
+a further role. Learned diagnostic polarity then regulates maintenance
+of the same body. These results locate the middle of a formation
+process; they do not originate the candidate couplings, trusted
+preparations or all the purposes an organism coordinates.
+
+The wider proposal is that reflective subjectivity organizes such
+acquired knowledge of participation across tasks
+(Hypothesis~\ref{hyp:subject}). A self-maintaining system's model
+of its access, reliability and action consequences is shared beyond
+the routine that learned it; evaluating that model regulates later
+inquiry and maintenance or revision of its own participation.
+A self on this account is not an invariant inner object or an
+autobiographical archive. It is a stabilized, revisable organization
+of what is noticed, how uncertainty is handled, and what is
+attributed to the world rather than one's condition.
+
+The account has real interpretive content. What this reader learns
+is a relation between its doing and what the doing discloses.
+Continuity can survive loss of redundant memories while disappearing
+despite a surviving external record. Participation can change its
+own conditions: action changes which evidence will arrive and can
+make a convention legible to another reader. These claims do not
+make intention bypass physics. They ask how the ordinary physical
+return supports a perspective inside the world it changes.
+
+Its further phenomenal conjecture identifies reflective first-person
+experience with the lived realization of this organization, not a
+second spectator's report. This identification is stronger than
+Consciousness III's dependence hypothesis; its tests of dependence
+alone cannot establish identity. That commitment exceeds the calibration
+theorems and does not require all experience to include explicit
+self-evaluation. Consciousness III develops its coordinated
+disruption/retention/transfer programme, independent reflective
+markers and competing accounts\cite{CIII}; it is a connected bridge,
+not another independent confirmation. Generic metacognitive
+controllers explain the functional results. If independent
+task-specific calibrators explain all transfer, a common reflective
+organization adds no explanation. If validated reflective access
+survives selective loss of causal self-reading within the stated
+controls, the dependence claim needs revision.
+
+This differs from treating Bayesian self-evaluation as already a
+neural theory of reflection\cite{FlemingDaw2017}. It also separates
+functional revision of a model from phenomenal transparency:
+calibration can change without the world appearing as a constructed
+model\cite{Metzinger2005}. Narrative may integrate a life but is
+not the required format of every useful self-model\cite{Dennett1992}.
+Appendix~\ref{sec:self} develops these comparisons and the proposed
+transfer tests.
+
+\section{What the imprint perspective explains}
+
+There is a world about which the reader can be wrong, an interface
+that makes some contrasts available, and a revisable model of that
+interface. Removing the world removes error; ignoring access and
+its history leaves perspective unformed. The results establish
+functional self-reading, specify its identifiable combinations,
+and quantify how persistence, disturbance and standards constrain
+its acquisition. Across scales and readers, Imprint RG, Chain
+and Stable Hulls extend different parts of this question; their
+permissions are not silently present in this pointer model.
+
+The philosophical reading returns to dependence rather than a
+special mental substance. Reflection can turn from what appears
+to some conditions under which it appears, making habits of
+attention, expectations and bodily conditions revisable. The
+Buddhist comparison concerns that conditionality; it is not a
+doctrine derived from an information bound. The language of light
+can express intelligibility without adding a physical field or
+privileged decoder (Appendix~\ref{sec:interpretation}). Injury,
+deprivation and social constraint can remain under an accurate
+self-model; suffering is not reduced to an error of description.
+
+The formation task remains larger than the finite readers. Continuous
+unknown axes, the origin of usable couplings and shared standards,
+and integration across the activities sustaining a subject require
+further mechanisms. The present constructions show why history
+can become knowledge of participation and why that knowledge
+can matter to the same process's future. They neither grant every
+carrier a mind nor make experiential explanation unnecessary.
+
+\input{references.tex}
+\end{document}

@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "population_response_moments": [
+    0.4387491238464829,
+    0.7479304057956202
+  ],
+  "conditional_old_state_cancellation_residual": 4.996003610813204e-16,
+  "same_carrier_replicas": 64,
+  "intervals_per_duration": 20000,
+  "empirical_mean_moments": [
+    0.44169149234683414,
+    0.746521805197074
+  ],
+  "exact_martingale_variance_of_means": [
+    0.00035389326097337397,
+    0.0003433180950314745
+  ],
+  "uniform_variance_constant": 42.69444444444446,
+  "lambda_error_bound": 0.05879180782689042,
+  "gain_error_bound": 0.0354125892126319,
+  "corner_next_actions": [
+    {
+      "lambda_hat": 0.6908623301791359,
+      "gain_hat": 1.291291827562241,
+      "next_duration": 0.7394029192958561,
+      "next_force": 0.0835963155550033,
+      "actual_readout_displacement": 0.05018188840573427,
+      "displacement_bound": 0.040930308460206316
+    },
+    {
+      "lambda_hat": 0.6651534889949686,
+      "gain_hat": 1.2834841489868563,
+      "next_duration": 0.7679815745052113,
+      "next_force": 0.08097508078888489,
+      "actual_readout_displacement": 0.05002845188848635,
+      "displacement_bound": 0.040930308460206316
+    },
+    {
+      "lambda_hat": 0.7351397326375878,
+      "gain_hat": 1.3167585340501038,
+      "next_duration": 0.6948687454740249,
+      "next_force": 0.08723359693847434,
+      "actual_readout_displacement": 0.0499195425633024,
+      "displacement_bound": 0.040930308460206316
+    },
+    {
+      "lambda_hat": 0.7090961111188716,
+      "gain_hat": 1.3087246451227685,
+      "next_duration": 0.7203898255202204,
+      "next_force": 0.0846597240872851,
+      "actual_readout_displacement": 0.049815917550299085,
+      "displacement_bound": 0.040930308460206316
+    }
+  ],
+  "aligned_coin_bias": 3.053648388781092
+}

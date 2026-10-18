@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "gradient_tests": [
+    {
+      "dimension": 2,
+      "isolated_gradient_components": 2
+    },
+    {
+      "dimension": 3,
+      "isolated_gradient_components": 3
+    },
+    {
+      "dimension": 4,
+      "isolated_gradient_components": 4
+    },
+    {
+      "dimension": 5,
+      "isolated_gradient_components": 5
+    },
+    {
+      "dimension": 6,
+      "isolated_gradient_components": 6
+    }
+  ],
+  "matter_and_selector_off_shell_residuals": "all exactly zero as rational polynomials",
+  "trace_filter_divergence": [
+    "0",
+    "x"
+  ],
+  "scope": "Polynomial two-dimensional witness; manuscript proof covers smooth scalars and all D>=2. No sector formation, quantum Ward identity or vacuum cancellation proved."
+}

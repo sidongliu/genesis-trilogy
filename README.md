@@ -1,59 +1,71 @@
 # The Genesis Trilogy
 
-Sidong Liu · iBioStratix Ltd
+How do a world, a physical interface and a subject form? The papers approach this question through HAFF, Q-RAIF, T-DOME, Foundation, Consciousness, Imprint and Brain Anchor. Finite constructions test the mechanisms and their costs; they do not replace the formation problem.
 
-How do physical interactions form a readable world, the interfaces through which it can be reached, and a subject able to revise its own participation in it? The Genesis Trilogy studies these questions through physical access, retained records and the operations those records make possible.
+**Current edition: 18 October 2026.** Main papers and Appendices are supplied as paired volumes. The matching Zenodo versions are being published; concept DOI links continue to resolve to the latest published versions.
 
-HAFF develops the world side: coupling-selected structure, measurement, agency, temporal direction and gravitational response. Q-RAIF develops the physical interface, from Lorentzian readout and control costs to quantum records, material sources and receiver renewal. T-DOME follows the formation of functional subject organization through memory, learned self-frames and continued calibration.
+## Reading this edition
 
-Foundation, Consciousness, Imprint and Brain Anchor extend these questions to realized and shared structure, physical return, finite self-reading, useful traces and learned bodily access. Each retains its own explanatory task. A functional self-model or successful self-calibration does not by itself establish subjective experience.
+Start with [the overview](papers/HAFF-ABS/HAFF_Abstract_Main.pdf). Main papers follow the question, motivation, model, result and return to the question. Their Appendices retain complete proofs, calculations, protocols and error budgets. Download each pair into the same directory to use its bidirectional links.
 
-**Current GitHub revision: 16 October 2026.** This revision restores the formation questions to the main arguments and separates two long sets of technical certificates from their papers. The matching Zenodo versions have now been published and verified across all 36 existing record lines. See [the exact version DOIs](ZENODO_RECORDS.csv); earlier versions remain available.
+Finite A is a same-history, finite-window existence result in a specified semiclassical mean-action scalar/JT realization, with a signal of order 10^-9, not a practical gain. B (sustained thermal renewal at fixed exhaust capacity over growing runs), C (joint sharp heat export and effective return), the general formation targets and the experience bridge remain open.
 
-This October 2026 edition contains 29 individual documents and seven collected volumes. These are research preprints. The papers distinguish proved results within specified models, conditional physical laws, and stronger conjectures.
+### Papers
 
-## Start reading
+| Paper | Main | Appendices | Concept DOI |
+|---|---|---|---|
+| BRAIN — The Brain as a Plastic Observable-Algebra Network: Learning Shared Access from Sensorimotor History | [PDF](papers/BRAIN/Brain_Anchor_v2_Main.pdf) | [PDF](papers/BRAIN/Brain_Anchor_v2_Appendices.pdf) | [10.5281/zenodo.20044329](https://doi.org/10.5281/zenodo.20044329) |
+| C-I — Geometry Relative to a Cut: Selection, Generation and Modular Inseparability | [PDF](papers/C-I/CI_Inseparability_Main.pdf) | [PDF](papers/C-I/CI_Inseparability_Appendices.pdf) | [10.5281/zenodo.19607387](https://doi.org/10.5281/zenodo.19607387) |
+| C-II — Higher-Dimensional Consistency of Geometry and Modular Flow: Physical Source Identification and a Second-Order Extension | [PDF](papers/C-II/CII_Higher_Dimensional_Main.pdf) | [PDF](papers/C-II/CII_Higher_Dimensional_Appendices.pdf) | [10.5281/zenodo.19607543](https://doi.org/10.5281/zenodo.19607543) |
+| C-III — Finite Self-Models and the Explanatory Gap: What a Continuing Observer Can Know About Itself | [PDF](papers/C-III/CIII_Finite_Self_Models_Main.pdf) | [PDF](papers/C-III/CIII_Finite_Self_Models_Appendices.pdf) | [10.5281/zenodo.19607724](https://doi.org/10.5281/zenodo.19607724) |
+| F-I — Foundation I: From Source to Manifestation. Accessible Algebras from a Source, Its Noise and a Readable Seed | [PDF](papers/F-I/Foundation_I_v2_Main.pdf) | [PDF](papers/F-I/Foundation_I_v2_Appendices.pdf) | [10.5281/zenodo.19627786](https://doi.org/10.5281/zenodo.19627786) |
+| F-II — Foundation II: Shared Manifestation. Shared Structure, Public Calibration and Different Histories | [PDF](papers/F-II/Foundation_II_Main.pdf) | [PDF](papers/F-II/Foundation_II_Appendices.pdf) | [10.5281/zenodo.19641372](https://doi.org/10.5281/zenodo.19641372) |
+| F-III — Foundation III: The Perfuming Loop. Held Content, Learned Frames and Physical Return | [PDF](papers/F-III/Foundation_III_Main.pdf) | [PDF](papers/F-III/Foundation_III_Appendices.pdf) | [10.5281/zenodo.19642189](https://doi.org/10.5281/zenodo.19642189) |
+| HAFF-A — Physical Coarse-Graining and the Problem of Emergent Geometry: The Holographic Alaya-Field Framework | [PDF](papers/HAFF-A/HAFF_A_Main.pdf) | [PDF](papers/HAFF-A/HAFF_A_Appendices.pdf) | [10.5281/zenodo.18361706](https://doi.org/10.5281/zenodo.18361706) |
+| HAFF-ABS — The Holographic Alaya-Field Framework: World, Interface and Subject | [PDF](papers/HAFF-ABS/HAFF_Abstract_Main.pdf) | — | [10.5281/zenodo.18416482](https://doi.org/10.5281/zenodo.18416482) |
+| HAFF-B — Coupling, Records, and Stable Relations: Formation, Protected Content and the Lifetime of a Geometry | [PDF](papers/HAFF-B/HAFF_B_Main.pdf) | [PDF](papers/HAFF-B/HAFF_B_Appendices.pdf) | [10.5281/zenodo.18367060](https://doi.org/10.5281/zenodo.18367060) |
+| HAFF-C — Causation, Agency, and Existence: Historical Control and Maintained Intervention | [PDF](papers/HAFF-C/HAFF_C_Main.pdf) | [PDF](papers/HAFF-C/HAFF_C_Appendices.pdf) | [10.5281/zenodo.18374805](https://doi.org/10.5281/zenodo.18374805) |
+| HAFF-D — Selection, Maintenance and Gravitational Response: Modular Constraints and a Physical Return | [PDF](papers/HAFF-D/HAFF_D_Main.pdf) | [PDF](papers/HAFF-D/HAFF_D_Appendices.pdf) | [10.5281/zenodo.18388881](https://doi.org/10.5281/zenodo.18388881) |
+| HAFF-E — Measurement as Accessibility: Measurement Permissions, Stable Records and Public Readout | [PDF](papers/HAFF-E/HAFF_E_Main.pdf) | [PDF](papers/HAFF-E/HAFF_E_Appendices.pdf) | [10.5281/zenodo.18400065](https://doi.org/10.5281/zenodo.18400065) |
+| HAFF-F — Records, Order and Intervention: Conditions for a Temporal Direction | [PDF](papers/HAFF-F/HAFF_F_Main.pdf) | [PDF](papers/HAFF-F/HAFF_F_Appendices.pdf) | [10.5281/zenodo.18400425](https://doi.org/10.5281/zenodo.18400425) |
+| HAFF-G — Structural Limits of Unification: Internal Selection, Revisable Permissions and Physical Sources | [PDF](papers/HAFF-G/HAFF_G_Main.pdf) | [PDF](papers/HAFF-G/HAFF_G_Appendices.pdf) | [10.5281/zenodo.18402907](https://doi.org/10.5281/zenodo.18402907) |
+| HAFF-PS — On the Closure of Structure: Origins, Persistence and Renewed Participation | [PDF](papers/HAFF-PS/HAFF_Postscript_Main.pdf) | [PDF](papers/HAFF-PS/HAFF_Postscript_Appendices.pdf) | [10.5281/zenodo.18407367](https://doi.org/10.5281/zenodo.18407367) |
+| IMP-CHAIN — The Imprint Chain: Records, Self-Calibration, and Physical Feedback | [PDF](papers/IMP-CHAIN/Imprint_Chain_Main.pdf) | [PDF](papers/IMP-CHAIN/Imprint_Chain_Appendices.pdf) | [10.5281/zenodo.20151594](https://doi.org/10.5281/zenodo.20151594) |
+| IMP-RG — Renormalization and Imprint Filtering: Source Identification, Memory, and Calibration | [PDF](papers/IMP-RG/Imprint_RG_Filtering_Main.pdf) | [PDF](papers/IMP-RG/Imprint_RG_Filtering_Appendices.pdf) | [10.5281/zenodo.20151451](https://doi.org/10.5281/zenodo.20151451) |
+| IMP-SH — Stable Hulls as Imprint Integration: Relations, Anchors and the Cost of Joint Reading | [PDF](papers/IMP-SH/Imprint_Stable_Hulls_Main.pdf) | [PDF](papers/IMP-SH/Imprint_Stable_Hulls_Appendices.pdf) | [10.5281/zenodo.20151508](https://doi.org/10.5281/zenodo.20151508) |
+| IMP-W — The World as Imprint: From Trace-Carrying Structure to Self-Reading Mind | [PDF](papers/IMP-W/Imprint_World_as_Imprint_Main.pdf) | [PDF](papers/IMP-W/Imprint_World_as_Imprint_Appendices.pdf) | [10.5281/zenodo.20122718](https://doi.org/10.5281/zenodo.20122718) |
+| QR-A — Lorentzian Read-out from Local Unitary Propagation: Clifford Relations, Causal Cones and Spectral Mass | [PDF](papers/QR-A/QRAIF_A_Main.pdf) | [PDF](papers/QR-A/QRAIF_A_Appendices.pdf) | [10.5281/zenodo.18525876](https://doi.org/10.5281/zenodo.18525876) |
+| QR-B — Thermodynamic Stability Constraints on Persistent Open Quantum Subsystems: Control Algebra, Physical Actuation and Energy Cost | [PDF](papers/QR-B/QRAIF_B_Main.pdf) | [PDF](papers/QR-B/QRAIF_B_Appendices.pdf) | [10.5281/zenodo.18525890](https://doi.org/10.5281/zenodo.18525890) |
+| QR-C — Representing Control in the World: Retained History, Physical Sources and Renewal in Q-RAIF | [PDF](papers/QR-C/QRAIF_C_Main.pdf) | [PDF](papers/QR-C/QRAIF_C_Appendices.pdf) | [10.5281/zenodo.18528934](https://doi.org/10.5281/zenodo.18528934) |
+| QR-ME — Recovering Mass-Energy Equivalence within Algebraic Lorentzian Read-out: Spectral Mass, Lattice Windows and Finite Records | [PDF](papers/QR-ME/QRAIF_Mass_Energy_Main.pdf) | [PDF](papers/QR-ME/QRAIF_Mass_Energy_Appendices.pdf) | [10.5281/zenodo.20280951](https://doi.org/10.5281/zenodo.20280951) |
+| QR-NC — The Null Cluster: A Closed Source Task and the Null-Boundary Programme | [PDF](papers/QR-NC/QRAIF_Null_Cluster_Main.pdf) | [PDF](papers/QR-NC/QRAIF_Null_Cluster_Appendices.pdf) | [10.5281/zenodo.20283057](https://doi.org/10.5281/zenodo.20283057) |
+| QR-NV — No View from Nowhere: Source Selection, Physical Reaction and Read-out Closure in Q-RAIF | [PDF](papers/QR-NV/QRAIF_No_View_Main.pdf) | [PDF](papers/QR-NV/QRAIF_No_View_Appendices.pdf) | [10.5281/zenodo.20284454](https://doi.org/10.5281/zenodo.20284454) |
+| TD-I — Memory as a Usable Resource: Correlations, Records and Complete Endpoint Accounting | [PDF](papers/TD-I/TDOME_I_Main.pdf) | [PDF](papers/TD-I/TDOME_I_Appendices.pdf) | [10.5281/zenodo.18574342](https://doi.org/10.5281/zenodo.18574342) |
+| TD-II — Reference Frames Selected by History: The Capability and Cost of a Bounded Agent's Self-Frame | [PDF](papers/TD-II/TDOME_II_Main.pdf) | [PDF](papers/TD-II/TDOME_II_Appendices.pdf) | [10.5281/zenodo.18579703](https://doi.org/10.5281/zenodo.18579703) |
+| TD-III — Keeping a Self-Model Calibrated: Drift Detection, the Price of Keeping Up, and Reliability in a Closed Loop | [PDF](papers/TD-III/TDOME_III_Main.pdf) | [PDF](papers/TD-III/TDOME_III_Appendices.pdf) | [10.5281/zenodo.18591771](https://doi.org/10.5281/zenodo.18591771) |
 
-The [general abstract](papers/HAFF-ABS/HAFF_Abstract.pdf) surveys the full programme. The [Genesis Trilogy collection](collections/Genesis_Trilogy_Collection/Genesis_Trilogy_Collection.pdf) brings together the central HAFF, Q-RAIF and T-DOME papers. All seven collected volumes have a dedicated cover, linked contents, a reading map and section-level PDF bookmarks. Contents use PDF page numbers; the component papers retain their original printed pagination.
+### Collections
 
-| Line | Papers | Collected volume |
-|---|---|---|
-| HAFF: world and physical access | [A](papers/HAFF-A/), [B](papers/HAFF-B/), [C](papers/HAFF-C/), [D](papers/HAFF-D/), [E](papers/HAFF-E/), [F](papers/HAFF-F/), [G](papers/HAFF-G/), [Postscript](papers/HAFF-PS/) | [HAFF](collections/HAFF_Complete_Collection/HAFF_Complete_Collection.pdf) |
-| Q-RAIF: physical interface | [A](papers/QR-A/), [B](papers/QR-B/), [C](papers/QR-C/); companions: [Mass–Energy](papers/QR-ME/), [Null Cluster](papers/QR-NC/), [No View](papers/QR-NV/) | [Q-RAIF A–C](collections/QRAIF_Complete_Collection/QRAIF_Complete_Collection.pdf) |
-| T-DOME: memory, self-frames and calibration | [I](papers/TD-I/), [II](papers/TD-II/), [III](papers/TD-III/) | [T-DOME](collections/TDOME_Complete_Collection/TDOME_Complete_Collection.pdf) |
-| Foundation: realization, sharing and return | [I](papers/F-I/), [II](papers/F-II/), [III](papers/F-III/) | [Foundation](collections/Foundation_Trilogy_Complete_Collection/Foundation_Trilogy_Complete_Collection.pdf) |
-| Consciousness: geometry and finite first-person organization | [I](papers/C-I/), [II](papers/C-II/), [III](papers/C-III/) | [Consciousness](collections/Consciousness_Trilogy_Complete_Collection/Consciousness_Trilogy_Complete_Collection.pdf) |
-| Imprint: traces, reading, integration and action | [The World as Imprint](papers/IMP-W/), [Renormalization and Imprint Filtering](papers/IMP-RG/), [Stable Hulls as Imprint Integration](papers/IMP-SH/), [The Imprint Chain](papers/IMP-CHAIN/) | Individual papers |
-| Brain Anchor: learned access on a continuing body | [The Brain as a Plastic Observable-Algebra Network](papers/BRAIN/) | Individual paper |
+The two volumes have covers, contents, reading maps and direct cross-volume links. Collection membership is unchanged. Q-RAIF companions, Imprint and BRAIN retain their separate records.
 
-The [Consciousness Series collection](collections/Consciousness_Series_Complete_Collection/Consciousness_Series_Complete_Collection.pdf) combines Foundation I–III and Consciousness I–III. Collections preserve the individual papers' pagination; their contents overlap with the standalone papers.
+| Collection | Main | Appendices | Concept DOI |
+|---|---|---|---|
+| The Holographic Alaya-Field Framework | [PDF](collections/HAFF_Complete_Collection/HAFF_Complete_Collection_Main.pdf) | [PDF](collections/HAFF_Complete_Collection/HAFF_Complete_Collection_Appendices.pdf) | [10.5281/zenodo.18452194](https://doi.org/10.5281/zenodo.18452194) |
+| Quantum Reference Algebra for Information Flow | [PDF](collections/QRAIF_Complete_Collection/QRAIF_Complete_Collection_Main.pdf) | [PDF](collections/QRAIF_Complete_Collection/QRAIF_Complete_Collection_Appendices.pdf) | [10.5281/zenodo.18548704](https://doi.org/10.5281/zenodo.18548704) |
+| Thermodynamic Dynamics of Observer-Memory Entanglement | [PDF](collections/TDOME_Complete_Collection/TDOME_Complete_Collection_Main.pdf) | [PDF](collections/TDOME_Complete_Collection/TDOME_Complete_Collection_Appendices.pdf) | [10.5281/zenodo.18593180](https://doi.org/10.5281/zenodo.18593180) |
+| The Genesis Trilogy | [PDF](collections/Genesis_Trilogy_Collection/Genesis_Trilogy_Collection_Main.pdf) | [PDF](collections/Genesis_Trilogy_Collection/Genesis_Trilogy_Collection_Appendices.pdf) | [10.5281/zenodo.18608021](https://doi.org/10.5281/zenodo.18608021) |
+| Foundation Trilogy | [PDF](collections/Foundation_Trilogy_Complete_Collection/Foundation_Trilogy_Complete_Collection_Main.pdf) | [PDF](collections/Foundation_Trilogy_Complete_Collection/Foundation_Trilogy_Complete_Collection_Appendices.pdf) | [10.5281/zenodo.19642398](https://doi.org/10.5281/zenodo.19642398) |
+| Consciousness Trilogy | [PDF](collections/Consciousness_Trilogy_Complete_Collection/Consciousness_Trilogy_Complete_Collection_Main.pdf) | [PDF](collections/Consciousness_Trilogy_Complete_Collection/Consciousness_Trilogy_Complete_Collection_Appendices.pdf) | [10.5281/zenodo.19608174](https://doi.org/10.5281/zenodo.19608174) |
+| The Consciousness Series | [PDF](collections/Consciousness_Series_Complete_Collection/Consciousness_Series_Complete_Collection_Main.pdf) | [PDF](collections/Consciousness_Series_Complete_Collection/Consciousness_Series_Complete_Collection_Appendices.pdf) | [10.5281/zenodo.19643449](https://doi.org/10.5281/zenodo.19643449) |
 
-For the world-formation question, read HAFF A and B, then E and F. Process-selected blocks and coherence-decay relations are established in stated models; the transition law and spatial dictionary remain explicit research targets. Q-RAIF A–C follows propagation, actuation and actual quantum history. T-DOME I–III follows memory's task value, the formation of a usable self-frame and its upkeep. The collection introductions give more detailed routes.
+## Sources and evidence
 
-## Finite return and the stronger conjectures
+TeX sources, their local dependencies and scientific reproduction inputs accompany the PDFs. See [BUILDING.md](BUILDING.md). On Zenodo, each record supplies Main.pdf, Appendices.pdf (where present), and one Sources_and_Supplements.zip. Extract that ZIP using its included instructions.
 
-Foundation III constructs a finite semiclassical scalar/JT return under one mean action. An acquired record installs protection for quantum content already held in the apparatus and changes its source. At fixed initial mass and geometric constraints, the resulting geometric response enters a later X-basis reading of the old probe into a spent cell. The content, references, physical cursor and retained history remain in the comparison; task benefit and return occur within the same finite window.
+The edition received Claude cross-model informed review and Codex author self-review. This is not blind review, third-party certification or a claim that all old proofs and long simulations were rerun.
 
-This finite result is distinguished from two stronger targets: sustained thermal renewal on one apparatus, and the joint attainability of sharp complete entropy export with an informative adaptive return. Both remain strong conjectures. Separate quantum receiver-renewal, full-mode source and geometric constructions retain their stated inputs and do not constitute one universal implementation.
+## Earlier editions
 
-The paths linked above identify this edition. Earlier manuscript and collection paths have moved to the historical archive; the remaining legacy entry directories contain only current-reading pointers.
+[July 2026 archive](archive/2026-07-24/README.md). Earlier Zenodo versions remain available through each concept DOI. Historical repository archives are retained, not replaced by this staging overlay.
 
-## July edition
-
-The [24 July 2026 archive](archive/2026-07-24/README.md) preserves the 127 files published across the same 36 Zenodo record lines, with their original checksums. It also supplies the original local `arxiv.sty` build dependency. The October documents above are the current edition; historical manuscripts and supplements should not be mixed with them. Cite the exact version used.
-
-## Earlier repository materials
-
-Earlier manuscripts, flat collection files, build scripts and exploratory author notes are preserved in [archive/legacy-pre-october](archive/legacy-pre-october/). They are not part of the current edition and should not be used to interpret its claims or reproduce its revised experiments. The old [consciousness_series](consciousness_series/) and [notes](notes/) entries now point readers to the current papers and the historical copies. The separately dated July publication archive above is unchanged.
-
-## Sources and citation
-
-Each directory under `papers/` contains its manuscript source and PDF, together with any accompanying dependencies or supplements. The seven assembled PDFs are under `collections/`. Member sources and PDFs are stored only once under `papers/`; collection recipes point to them instead of copying `member_sources` trees. HAFF-D and Q-RAIF C each have a 32-page main paper with a separate technical supplement. Keep the paper directories alongside the collections when downloading so the cross-document links work. Read the relevant supplement instructions before running a calculation: numerical checks illustrate or test the stated models and have their own assumptions.
-
-The October supplements support the current manuscripts; retired figures and experiments remain in the July archive rather than accompanying the revised papers. Zenodo downloads use descriptive attachment names. Where a relative directory layout is needed, each record supplies a `DOWNLOAD.md` guide and a `FILES.json` map with paths and checksums. Restore that layout before compiling sources or running a scientific entry point.
-
-For academic citation, use the DOI and version of the paper or collection consulted. [CITATION.cff](CITATION.cff) provides repository-level citation metadata. Series DOIs printed in the manuscripts identify their archival record lines; consult the record's version history when a specific edition matters.
-
-## License
-
-[Creative Commons Attribution 4.0 International](LICENSE), © 2025–2026 Sidong Liu.
+Author: Sidong Liu, PhD · iBioStratix Ltd · sidongliu@hotmail.com. Licensed under [CC BY 4.0](LICENSE).

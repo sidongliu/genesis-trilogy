@@ -1,0 +1,21 @@
+\begin{theorem}[Leakage and coherence]
+\label{thm:leak}
+For basis states $x,y$ and a fragment $k$, let
+$D_k(x,y)=\tfrac12\bigl\|V_k(x)\omega_kV_k(x)^\dagger-V_k(y)\omega_kV_k(y)^\dagger\bigr\|_1$
+be the fragment's distinguishability of $x$ and $y$, so that an optimal measurement on the fragment identifies one of the two equally likely states with probability $\tfrac12(1+D_k)$ \cite{Helstrom1976}. Then
+\begin{equation}
+|c_k(x,y)|^2+D_k(x,y)^2\le1,
+\label{eq:englert}
+\end{equation}
+with equality when $\omega_k$ is pure. Consequently
+\begin{equation}
+|c(x,y)|\le\prod_k\bigl(1-D_k(x,y)^2\bigr)^{1/2}\le\exp\Bigl(-\tfrac12\sum_kD_k(x,y)^2\Bigr),
+\label{eq:product}
+\end{equation}
+and if the coherence between $x$ and $y$ must stay above $1-\varepsilon$, then
+\begin{equation}
+\sum_kD_k(x,y)^2\le2\ln\frac1{1-\varepsilon}.
+\label{eq:budget}
+\end{equation}
+\end{theorem}
+

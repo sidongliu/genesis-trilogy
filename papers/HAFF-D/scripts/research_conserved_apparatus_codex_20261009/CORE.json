@@ -1,0 +1,332 @@
+{
+  "protocol": "Two constant-gap reads/commands/resets through one contact F; physical Gibbs spin output cells E1/E2 and two zero-gap dephasing cells; all ports retained.",
+  "circuits": [
+    {
+      "battery_levels": 23,
+      "L": 15,
+      "guard": 4,
+      "delta": 0.1,
+      "beta": 21.972245773362193,
+      "battery_energy_initial": 1.1000000000000003,
+      "battery_energy_final": 1.0540000000000003,
+      "heat": 0.04599999999999997,
+      "energy_balance_residual": 1.1796119636642288e-16,
+      "bare_energy_initial": 1.1400000000000003,
+      "bare_energy_final": 1.1400000000000003,
+      "total_bare_energy_cutoff": 2.6,
+      "clock_energy_mean": 0.4,
+      "clock_spectrum_max": 0.8,
+      "total_H_cutoff": 3.4000000000000004,
+      "output_excitation": [
+        0.39999999999999986,
+        0.25999999999999984
+      ],
+      "output_entropy": 1.2396912176574677,
+      "output_entropy_change": 0.5895252708745713,
+      "output_relative_entropy": 0.42119803470008943,
+      "heat_entropy_residual": -4.440892098500626e-16,
+      "purified_joint_distance_bound": 0.1401871127642127,
+      "battery_sine_bound": 0.36580494772252864,
+      "generic_total_unitary_bound": 1.5682742452729697,
+      "unitarity_residual": 0.0,
+      "stages": [
+        {
+          "stage": 1,
+          "sensor_excitation": 0.4,
+          "bare_energy": 1.1400000000000006,
+          "body_reference_bell_fidelity": 0.7500000000000006
+        },
+        {
+          "stage": 2,
+          "sensor_excitation": 0.4,
+          "bare_energy": 1.1400000000000006,
+          "body_reference_bell_fidelity": 0.7500000000000006
+        },
+        {
+          "stage": 3,
+          "sensor_excitation": 0.39999999999999986,
+          "bare_energy": 1.1400000000000006,
+          "body_reference_bell_fidelity": 0.5250000000000004
+        },
+        {
+          "stage": 4,
+          "sensor_excitation": 0.10000000000000007,
+          "bare_energy": 1.1400000000000003,
+          "body_reference_bell_fidelity": 0.5250000000000004
+        },
+        {
+          "stage": 5,
+          "sensor_excitation": 0.1000000000000001,
+          "bare_energy": 1.1400000000000003,
+          "body_reference_bell_fidelity": 0.5250000000000004
+        },
+        {
+          "stage": 6,
+          "sensor_excitation": 0.25999999999999995,
+          "bare_energy": 1.1400000000000006,
+          "body_reference_bell_fidelity": 0.30000000000000016
+        },
+        {
+          "stage": 7,
+          "sensor_excitation": 0.25999999999999995,
+          "bare_energy": 1.1400000000000006,
+          "body_reference_bell_fidelity": 0.30000000000000016
+        },
+        {
+          "stage": 8,
+          "sensor_excitation": 0.2599999999999999,
+          "bare_energy": 1.1400000000000006,
+          "body_reference_bell_fidelity": 0.2500000000000001
+        },
+        {
+          "stage": 9,
+          "sensor_excitation": 0.1000000000000001,
+          "bare_energy": 1.1400000000000003,
+          "body_reference_bell_fidelity": 0.2500000000000001
+        },
+        {
+          "stage": 10,
+          "sensor_excitation": 0.1000000000000001,
+          "bare_energy": 1.1400000000000003,
+          "body_reference_bell_fidelity": 0.2500000000000002
+        }
+      ]
+    },
+    {
+      "battery_levels": 39,
+      "L": 31,
+      "guard": 4,
+      "delta": 0.1,
+      "beta": 21.972245773362193,
+      "battery_energy_initial": 1.9000000000000001,
+      "battery_energy_final": 1.8540000000000003,
+      "heat": 0.04599999999999997,
+      "energy_balance_residual": -2.3592239273284576e-16,
+      "bare_energy_initial": 1.9400000000000004,
+      "bare_energy_final": 1.9400000000000006,
+      "total_bare_energy_cutoff": 4.2,
+      "clock_energy_mean": 0.4,
+      "clock_spectrum_max": 0.8,
+      "total_H_cutoff": 5.0,
+      "output_excitation": [
+        0.39999999999999997,
+        0.2599999999999998
+      ],
+      "output_entropy": 1.2396912176574677,
+      "output_entropy_change": 0.5895252708745713,
+      "output_relative_entropy": 0.42119803470009654,
+      "heat_entropy_residual": -7.549516567451064e-15,
+      "purified_joint_distance_bound": 0.07034729963005548,
+      "battery_sine_bound": 0.18312305359916706,
+      "generic_total_unitary_bound": 0.7850827892386882,
+      "unitarity_residual": 0.0,
+      "stages": [
+        {
+          "stage": 1,
+          "sensor_excitation": 0.4000000000000001,
+          "bare_energy": 1.9400000000000004,
+          "body_reference_bell_fidelity": 0.7500000000000056
+        },
+        {
+          "stage": 2,
+          "sensor_excitation": 0.4000000000000001,
+          "bare_energy": 1.9400000000000004,
+          "body_reference_bell_fidelity": 0.7500000000000056
+        },
+        {
+          "stage": 3,
+          "sensor_excitation": 0.3999999999999999,
+          "bare_energy": 1.9400000000000004,
+          "body_reference_bell_fidelity": 0.5250000000000025
+        },
+        {
+          "stage": 4,
+          "sensor_excitation": 0.09999999999999994,
+          "bare_energy": 1.9400000000000004,
+          "body_reference_bell_fidelity": 0.5250000000000025
+        },
+        {
+          "stage": 5,
+          "sensor_excitation": 0.09999999999999996,
+          "bare_energy": 1.9400000000000004,
+          "body_reference_bell_fidelity": 0.5250000000000025
+        },
+        {
+          "stage": 6,
+          "sensor_excitation": 0.2599999999999998,
+          "bare_energy": 1.9400000000000004,
+          "body_reference_bell_fidelity": 0.30000000000000115
+        },
+        {
+          "stage": 7,
+          "sensor_excitation": 0.2599999999999998,
+          "bare_energy": 1.9400000000000004,
+          "body_reference_bell_fidelity": 0.30000000000000115
+        },
+        {
+          "stage": 8,
+          "sensor_excitation": 0.2599999999999997,
+          "bare_energy": 1.9400000000000004,
+          "body_reference_bell_fidelity": 0.25000000000000056
+        },
+        {
+          "stage": 9,
+          "sensor_excitation": 0.09999999999999995,
+          "bare_energy": 1.9400000000000006,
+          "body_reference_bell_fidelity": 0.25000000000000056
+        },
+        {
+          "stage": 10,
+          "sensor_excitation": 0.09999999999999995,
+          "bare_energy": 1.9400000000000006,
+          "body_reference_bell_fidelity": 0.25000000000000044
+        }
+      ]
+    },
+    {
+      "battery_levels": 135,
+      "L": 127,
+      "guard": 4,
+      "delta": 0.1,
+      "beta": 21.972245773362193,
+      "battery_energy_initial": 6.7,
+      "battery_energy_final": 6.654000000000001,
+      "heat": 0.04599999999999975,
+      "energy_balance_residual": -3.7470027081099033e-16,
+      "bare_energy_initial": 6.740000000000001,
+      "bare_energy_final": 6.740000000000002,
+      "total_bare_energy_cutoff": 13.8,
+      "clock_energy_mean": 0.4,
+      "clock_spectrum_max": 0.8,
+      "total_H_cutoff": 14.600000000000001,
+      "output_excitation": [
+        0.39999999999999875,
+        0.2599999999999988
+      ],
+      "output_entropy": 1.2396912176574673,
+      "output_entropy_change": 0.5895252708745709,
+      "output_relative_entropy": 0.4211980347000872,
+      "heat_entropy_residual": -2.6645352591003757e-15,
+      "purified_joint_distance_bound": 0.01761024576975503,
+      "battery_sine_bound": 0.04579800436933344,
+      "generic_total_unitary_bound": 0.1963446125715188,
+      "unitarity_residual": 0.0,
+      "stages": [
+        {
+          "stage": 1,
+          "sensor_excitation": 0.39999999999999997,
+          "bare_energy": 6.740000000000002,
+          "body_reference_bell_fidelity": 0.7499999999999992
+        },
+        {
+          "stage": 2,
+          "sensor_excitation": 0.39999999999999997,
+          "bare_energy": 6.740000000000002,
+          "body_reference_bell_fidelity": 0.7499999999999992
+        },
+        {
+          "stage": 3,
+          "sensor_excitation": 0.39999999999999875,
+          "bare_energy": 6.740000000000002,
+          "body_reference_bell_fidelity": 0.5249999999999997
+        },
+        {
+          "stage": 4,
+          "sensor_excitation": 0.09999999999999978,
+          "bare_energy": 6.740000000000002,
+          "body_reference_bell_fidelity": 0.5249999999999997
+        },
+        {
+          "stage": 5,
+          "sensor_excitation": 0.09999999999999978,
+          "bare_energy": 6.740000000000002,
+          "body_reference_bell_fidelity": 0.5249999999999997
+        },
+        {
+          "stage": 6,
+          "sensor_excitation": 0.2599999999999991,
+          "bare_energy": 6.740000000000002,
+          "body_reference_bell_fidelity": 0.29999999999999977
+        },
+        {
+          "stage": 7,
+          "sensor_excitation": 0.2599999999999991,
+          "bare_energy": 6.740000000000002,
+          "body_reference_bell_fidelity": 0.29999999999999977
+        },
+        {
+          "stage": 8,
+          "sensor_excitation": 0.25999999999999884,
+          "bare_energy": 6.740000000000002,
+          "body_reference_bell_fidelity": 0.24999999999999997
+        },
+        {
+          "stage": 9,
+          "sensor_excitation": 0.09999999999999977,
+          "bare_energy": 6.740000000000002,
+          "body_reference_bell_fidelity": 0.24999999999999997
+        },
+        {
+          "stage": 10,
+          "sensor_excitation": 0.09999999999999983,
+          "bare_energy": 6.740000000000002,
+          "body_reference_bell_fidelity": 0.2500000000000001
+        }
+      ]
+    }
+  ],
+  "autonomous": {
+    "dimension": 32384,
+    "active_gates": 10,
+    "J": 0.04,
+    "arrival": 39.269908169872416,
+    "operator_state_residual": 9.346429398395047e-15,
+    "bare_energy_conserved_commutator": "exact from all lifted edges",
+    "positive_H": "E_bare plus a unitarily dressed chain with spectrum [0,2 Lambda]",
+    "final_norm": 0.9999999999999998,
+    "total_energy_before": 1.5000000000000002,
+    "total_energy_after": 1.4999999999999998
+  },
+  "idle_padding": [
+    {
+      "clock_dimension": 33,
+      "active_gates": 10,
+      "clock_energy_mean": 0.4,
+      "clock_energy_max": 0.8,
+      "arrival": 125.66370614359172,
+      "use_window": [
+        62.83185307179586,
+        188.49555921538757
+      ],
+      "worst_incomplete_probability": 0.010030803503468633,
+      "joint_clock_error_bound": 0.10015389909268951
+    },
+    {
+      "clock_dimension": 65,
+      "active_gates": 10,
+      "clock_energy_mean": 0.4,
+      "clock_energy_max": 0.8,
+      "arrival": 251.32741228718345,
+      "use_window": [
+        125.66370614359172,
+        376.99111843077515
+      ],
+      "worst_incomplete_probability": 1.771111690087538e-09,
+      "joint_clock_error_bound": 4.2084577817622666e-05
+    },
+    {
+      "clock_dimension": 129,
+      "active_gates": 10,
+      "clock_energy_mean": 0.4,
+      "clock_energy_max": 0.8,
+      "arrival": 502.6548245743669,
+      "use_window": [
+        251.32741228718345,
+        753.9822368615503
+      ],
+      "worst_incomplete_probability": 6.051629962835397e-26,
+      "joint_clock_error_bound": 2.4600060899996564e-13
+    }
+  ],
+  "scope": "Finite guarded battery and spatially labeled spin-cell interface. Continuous waveguide transport, local covariant emission, source norms outside the regulator and sharp fixed-capacity KMS exhaust are not inferred."
+}

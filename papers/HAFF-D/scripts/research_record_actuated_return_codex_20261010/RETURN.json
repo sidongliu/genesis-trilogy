@@ -1,0 +1,443 @@
+{
+  "clock_states": 33,
+  "read_edge": 3,
+  "physical_internal_dimension": 264,
+  "purification_columns": 2,
+  "runs": [
+    {
+      "runs": [
+        {
+          "delta_Cminus": -0.1,
+          "lambda_sensor": 0.2,
+          "chi_feedback": 0.05,
+          "method": "DOP853",
+          "proper_end": 100.0,
+          "initial_mass": 10.0,
+          "initial_mechanical_energy": 0.95,
+          "clock_mean": 0.6283185307179586,
+          "clock_spectral_cutoff": 1.2566370614359172,
+          "rest_mass": 8.100079576917327,
+          "old_reference_dimension": 2,
+          "maximum_norm_error": 2.220446049250313e-15,
+          "maximum_junction_error": 2.9976021664879227e-15,
+          "maximum_mechanical_ledger_error": 8.659739592076221e-15,
+          "maximum_core_ledger_error": 1.3052815833671395e-15,
+          "maximum_potential_work_error": 3.6741443221188774e-14,
+          "minimum_core_positive_margin": 0.03831919771894997,
+          "minimum_exterior": 0.8326283198306754,
+          "maximum_probe_force": 0.00807960450275713,
+          "final_record_probability": 0.5065280092535465,
+          "final_export": 0.5188081113598384,
+          "Cminus_change": 0.010786168722551004,
+          "checkpoints": [
+            {
+              "proper_time": 10.0,
+              "p_record": 0.05925267242452828,
+              "outgoing_power": 0.00558134111489406,
+              "controller_energy": 0.6691003436465911,
+              "clock_energy": 0.6219492245882166
+            },
+            {
+              "proper_time": 20.0,
+              "p_record": 0.37307736159904703,
+              "outgoing_power": 0.003431392054721254,
+              "controller_energy": 0.7133656447092224,
+              "clock_energy": 0.5523578739252772
+            },
+            {
+              "proper_time": 40.0,
+              "p_record": 0.4125072443675107,
+              "outgoing_power": 3.879129945380975e-07,
+              "controller_energy": 0.6130995856106881,
+              "clock_energy": 0.5401358766833069
+            },
+            {
+              "proper_time": 60.0,
+              "p_record": 0.5061284348716035,
+              "outgoing_power": 0.006379122323306643,
+              "controller_energy": 0.6102343571806053,
+              "clock_energy": 0.5391748876750706
+            },
+            {
+              "proper_time": 80.0,
+              "p_record": 0.5065001328368155,
+              "outgoing_power": 0.0006811515607590002,
+              "controller_energy": 0.6206730578862579,
+              "clock_energy": 0.5391485336530549
+            },
+            {
+              "proper_time": 100.0,
+              "p_record": 0.5065280092535465,
+              "outgoing_power": 0.0063796681948028395,
+              "controller_energy": 0.5899283665294901,
+              "clock_energy": 0.5391474094089747
+            }
+          ],
+          "scope": "Complete quantum internal core on one classical scalar/semiclassical JT mean action; no quantum geometry or thermal renewal"
+        },
+        {
+          "delta_Cminus": 0.1,
+          "lambda_sensor": 0.2,
+          "chi_feedback": 0.05,
+          "method": "DOP853",
+          "proper_end": 100.0,
+          "initial_mass": 10.0,
+          "initial_mechanical_energy": 0.95,
+          "clock_mean": 0.6283185307179586,
+          "clock_spectral_cutoff": 1.2566370614359172,
+          "rest_mass": 8.100079576917327,
+          "old_reference_dimension": 2,
+          "maximum_norm_error": 2.4424906541753444e-15,
+          "maximum_junction_error": 4.191091917959966e-15,
+          "maximum_mechanical_ledger_error": 4.218847493575595e-15,
+          "maximum_core_ledger_error": 1.7113669659727434e-15,
+          "maximum_potential_work_error": 2.7911700728466826e-14,
+          "minimum_core_positive_margin": 0.039078121190655735,
+          "minimum_exterior": 0.7826125664672112,
+          "maximum_probe_force": 0.008153025295676077,
+          "final_record_probability": 0.49629201821222596,
+          "final_export": 0.517763844659116,
+          "Cminus_change": 0.010480932626226291,
+          "checkpoints": [
+            {
+              "proper_time": 10.0,
+              "p_record": 0.058643140024411414,
+              "outgoing_power": 0.0055813741355083876,
+              "controller_energy": 0.6690920252901904,
+              "clock_energy": 0.6220210974605914
+            },
+            {
+              "proper_time": 20.0,
+              "p_record": 0.3663288828513783,
+              "outgoing_power": 0.003437843154705493,
+              "controller_energy": 0.7127329512064605,
+              "clock_energy": 0.5538906866734167
+            },
+            {
+              "proper_time": 40.0,
+              "p_record": 0.4044010637898334,
+              "outgoing_power": 7.428027154843144e-07,
+              "controller_energy": 0.6147194626765103,
+              "clock_energy": 0.5420433682618813
+            },
+            {
+              "proper_time": 60.0,
+              "p_record": 0.49590025750839706,
+              "outgoing_power": 0.006403530674753808,
+              "controller_energy": 0.6110402179905225,
+              "clock_energy": 0.5410811203340165
+            },
+            {
+              "proper_time": 80.0,
+              "p_record": 0.49626562480443326,
+              "outgoing_power": 0.0007106380256464621,
+              "controller_energy": 0.6221197369193847,
+              "clock_energy": 0.5410555035546407
+            },
+            {
+              "proper_time": 100.0,
+              "p_record": 0.49629201821222596,
+              "outgoing_power": 0.00637379685052557,
+              "controller_energy": 0.5910791565794532,
+              "clock_energy": 0.5410544102698038
+            }
+          ],
+          "scope": "Complete quantum internal core on one classical scalar/semiclassical JT mean action; no quantum geometry or thermal renewal"
+        }
+      ],
+      "maximum_record_difference": 0.010235991041320502,
+      "maximum_source_power_difference": 0.00010350613194285048,
+      "cumulative_export_difference": -0.0010442667007224404
+    },
+    {
+      "runs": [
+        {
+          "delta_Cminus": -0.1,
+          "lambda_sensor": 0.0,
+          "chi_feedback": 0.05,
+          "method": "DOP853",
+          "proper_end": 100.0,
+          "initial_mass": 10.0,
+          "initial_mechanical_energy": 0.95,
+          "clock_mean": 0.6283185307179586,
+          "clock_spectral_cutoff": 1.2566370614359172,
+          "rest_mass": 8.100079576917327,
+          "old_reference_dimension": 2,
+          "maximum_norm_error": 2.886579864025407e-15,
+          "maximum_junction_error": 8.992806499463768e-15,
+          "maximum_mechanical_ledger_error": 7.216449660063518e-15,
+          "maximum_core_ledger_error": 1.6792123247455493e-15,
+          "maximum_potential_work_error": 1.0273726314125042e-13,
+          "minimum_core_positive_margin": 0.04,
+          "minimum_exterior": 0.8326283198306754,
+          "maximum_probe_force": 0.0,
+          "final_record_probability": 0.49999915369586523,
+          "final_export": 0.5181370446467946,
+          "Cminus_change": 0.010772238853102856,
+          "checkpoints": [
+            {
+              "proper_time": 10.0,
+              "p_record": 0.05891941098750887,
+              "outgoing_power": 0.005581358076548599,
+              "controller_energy": 0.6690936258822182,
+              "clock_energy": 0.6219896202009437
+            },
+            {
+              "proper_time": 20.0,
+              "p_record": 0.3688574430339774,
+              "outgoing_power": 0.0034352296936152513,
+              "controller_energy": 0.7129957535890108,
+              "clock_energy": 0.5533359479562178
+            },
+            {
+              "proper_time": 40.0,
+              "p_record": 0.4073565729391124,
+              "outgoing_power": 5.989516369929766e-07,
+              "controller_energy": 0.6141458378762554,
+              "clock_energy": 0.5413667523525032
+            },
+            {
+              "proper_time": 60.0,
+              "p_record": 0.499604651223706,
+              "outgoing_power": 0.006394352364814982,
+              "controller_energy": 0.6107628805209866,
+              "clock_energy": 0.5404051589275695
+            },
+            {
+              "proper_time": 80.0,
+              "p_record": 0.4999723227106423,
+              "outgoing_power": 0.0006997386119812918,
+              "controller_energy": 0.6216094688403353,
+              "clock_energy": 0.5403792801211134
+            },
+            {
+              "proper_time": 100.0,
+              "p_record": 0.49999915369586523,
+              "outgoing_power": 0.006375917141870377,
+              "controller_energy": 0.5906749111516107,
+              "clock_energy": 0.5403781798584002
+            }
+          ],
+          "scope": "Complete quantum internal core on one classical scalar/semiclassical JT mean action; no quantum geometry or thermal renewal"
+        },
+        {
+          "delta_Cminus": 0.1,
+          "lambda_sensor": 0.0,
+          "chi_feedback": 0.05,
+          "method": "DOP853",
+          "proper_end": 100.0,
+          "initial_mass": 10.0,
+          "initial_mechanical_energy": 0.95,
+          "clock_mean": 0.6283185307179586,
+          "clock_spectral_cutoff": 1.2566370614359172,
+          "rest_mass": 8.100079576917327,
+          "old_reference_dimension": 2,
+          "maximum_norm_error": 3.219646771412954e-15,
+          "maximum_junction_error": 4.593547764386585e-15,
+          "maximum_mechanical_ledger_error": 5.773159728050814e-15,
+          "maximum_core_ledger_error": 2.6229018956769323e-15,
+          "maximum_potential_work_error": 9.067746553625966e-14,
+          "minimum_core_positive_margin": 0.04,
+          "minimum_exterior": 0.7826125665040604,
+          "maximum_probe_force": 0.0,
+          "final_record_probability": 0.4999991536958648,
+          "final_export": 0.5181370446467907,
+          "Cminus_change": 0.010488535787448683,
+          "checkpoints": [
+            {
+              "proper_time": 10.0,
+              "p_record": 0.05891941098750873,
+              "outgoing_power": 0.0055813580765486075,
+              "controller_energy": 0.6690936258822172,
+              "clock_energy": 0.621989620200943
+            },
+            {
+              "proper_time": 20.0,
+              "p_record": 0.3688574430339761,
+              "outgoing_power": 0.003435229693615201,
+              "controller_energy": 0.7129957535890099,
+              "clock_energy": 0.5533359479562174
+            },
+            {
+              "proper_time": 40.0,
+              "p_record": 0.4073565729391111,
+              "outgoing_power": 5.989516369924329e-07,
+              "controller_energy": 0.6141458378762547,
+              "clock_energy": 0.5413667523525028
+            },
+            {
+              "proper_time": 60.0,
+              "p_record": 0.4996046512237047,
+              "outgoing_power": 0.00639435236481496,
+              "controller_energy": 0.6107628805209864,
+              "clock_energy": 0.5404051589275692
+            },
+            {
+              "proper_time": 80.0,
+              "p_record": 0.4999723227106415,
+              "outgoing_power": 0.0006997386119812274,
+              "controller_energy": 0.6216094688403352,
+              "clock_energy": 0.5403792801211134
+            },
+            {
+              "proper_time": 100.0,
+              "p_record": 0.4999991536958648,
+              "outgoing_power": 0.006375917141870319,
+              "controller_energy": 0.5906749111516103,
+              "clock_energy": 0.5403781798584002
+            }
+          ],
+          "scope": "Complete quantum internal core on one classical scalar/semiclassical JT mean action; no quantum geometry or thermal renewal"
+        }
+      ],
+      "maximum_record_difference": 1.5543122344752192e-15,
+      "maximum_source_power_difference": 3.157196726277789e-16,
+      "cumulative_export_difference": -3.885780586188048e-15
+    },
+    {
+      "runs": [
+        {
+          "delta_Cminus": -0.1,
+          "lambda_sensor": 0.2,
+          "chi_feedback": 0.0,
+          "method": "DOP853",
+          "proper_end": 100.0,
+          "initial_mass": 10.0,
+          "initial_mechanical_energy": 0.95,
+          "clock_mean": 0.6283185307179586,
+          "clock_spectral_cutoff": 1.2566370614359172,
+          "rest_mass": 8.100079576917327,
+          "old_reference_dimension": 2,
+          "maximum_norm_error": 1.9984014443252818e-15,
+          "maximum_junction_error": 5.4262150328554526e-15,
+          "maximum_mechanical_ledger_error": 2.6645352591003757e-15,
+          "maximum_core_ledger_error": 1.556991310890567e-15,
+          "maximum_potential_work_error": 4.726080637951213e-14,
+          "minimum_core_positive_margin": 0.03839098061593479,
+          "minimum_exterior": 0.8326283198306754,
+          "maximum_probe_force": 3.075298804673665e-16,
+          "final_record_probability": 0.5065709435436654,
+          "final_export": 0.47258992463123334,
+          "Cminus_change": 0.009824508363148965,
+          "checkpoints": [
+            {
+              "proper_time": 10.0,
+              "p_record": 0.06085462848903517,
+              "outgoing_power": 0.005585914619142517,
+              "controller_energy": 0.6683185307179583,
+              "clock_energy": 0.6283185307179584
+            },
+            {
+              "proper_time": 20.0,
+              "p_record": 0.4386774264162523,
+              "outgoing_power": 0.0038984847169715986,
+              "controller_energy": 0.6683185307179579,
+              "clock_energy": 0.6283185307179581
+            },
+            {
+              "proper_time": 40.0,
+              "p_record": 0.5065712828197428,
+              "outgoing_power": 0.0002036006725994362,
+              "controller_energy": 0.668318530717958,
+              "clock_energy": 0.6283185307179582
+            },
+            {
+              "proper_time": 60.0,
+              "p_record": 0.5065709474789287,
+              "outgoing_power": 0.007269712491941165,
+              "controller_energy": 0.6683185307179578,
+              "clock_energy": 0.6283185307179577
+            },
+            {
+              "proper_time": 80.0,
+              "p_record": 0.5065709435402637,
+              "outgoing_power": 0.003142551092963366,
+              "controller_energy": 0.6683185307179574,
+              "clock_energy": 0.6283185307179575
+            },
+            {
+              "proper_time": 100.0,
+              "p_record": 0.5065709435436654,
+              "outgoing_power": 0.0046722102621809,
+              "controller_energy": 0.6683185307179573,
+              "clock_energy": 0.6283185307179575
+            }
+          ],
+          "scope": "Complete quantum internal core on one classical scalar/semiclassical JT mean action; no quantum geometry or thermal renewal"
+        },
+        {
+          "delta_Cminus": 0.1,
+          "lambda_sensor": 0.2,
+          "chi_feedback": 0.0,
+          "method": "DOP853",
+          "proper_end": 100.0,
+          "initial_mass": 10.0,
+          "initial_mechanical_energy": 0.95,
+          "clock_mean": 0.6283185307179586,
+          "clock_spectral_cutoff": 1.2566370614359172,
+          "rest_mass": 8.100079576917327,
+          "old_reference_dimension": 2,
+          "maximum_norm_error": 2.886579864025407e-15,
+          "maximum_junction_error": 7.591149930874508e-15,
+          "maximum_mechanical_ledger_error": 5.662137425588298e-15,
+          "maximum_core_ledger_error": 1.9997796461018774e-15,
+          "maximum_potential_work_error": 9.034960279930004e-14,
+          "minimum_core_positive_margin": 0.03912925519060698,
+          "minimum_exterior": 0.7826125665040626,
+          "maximum_probe_force": 3.5755912446124517e-16,
+          "final_record_probability": 0.49636400312132245,
+          "final_export": 0.47258992463123445,
+          "Cminus_change": 0.009565589291730348,
+          "checkpoints": [
+            {
+              "proper_time": 10.0,
+              "p_record": 0.060229863759376244,
+              "outgoing_power": 0.0055859146191425115,
+              "controller_energy": 0.6683185307179578,
+              "clock_energy": 0.628318530717958
+            },
+            {
+              "proper_time": 20.0,
+              "p_record": 0.4305668166222374,
+              "outgoing_power": 0.003898484716971588,
+              "controller_energy": 0.6683185307179577,
+              "clock_energy": 0.6283185307179577
+            },
+            {
+              "proper_time": 40.0,
+              "p_record": 0.49636405895573416,
+              "outgoing_power": 0.00020360067259945217,
+              "controller_energy": 0.6683185307179573,
+              "clock_energy": 0.6283185307179578
+            },
+            {
+              "proper_time": 60.0,
+              "p_record": 0.4963640032777227,
+              "outgoing_power": 0.007269712491941159,
+              "controller_energy": 0.6683185307179573,
+              "clock_energy": 0.6283185307179575
+            },
+            {
+              "proper_time": 80.0,
+              "p_record": 0.49636400312131945,
+              "outgoing_power": 0.0031425510929634286,
+              "controller_energy": 0.6683185307179571,
+              "clock_energy": 0.6283185307179571
+            },
+            {
+              "proper_time": 100.0,
+              "p_record": 0.49636400312132245,
+              "outgoing_power": 0.004672210262180873,
+              "controller_energy": 0.6683185307179568,
+              "clock_energy": 0.628318530717957
+            }
+          ],
+          "scope": "Complete quantum internal core on one classical scalar/semiclassical JT mean action; no quantum geometry or thermal renewal"
+        }
+      ],
+      "maximum_record_difference": 0.010207374082409626,
+      "maximum_source_power_difference": 1.4224732503009818e-16,
+      "cumulative_export_difference": 1.1102230246251565e-15
+    }
+  ]
+}

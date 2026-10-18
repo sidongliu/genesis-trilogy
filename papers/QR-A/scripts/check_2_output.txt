@@ -1,0 +1,61 @@
+== (a) frequency integrals ==
+max relative deviation closed form vs quadrature over 5 (v,u) pairs: 3.33e-16
+  v=1, u=1.3: target speed from ratio = 1.200000000000, (v+2u)/3 = 1.200000000000
+  v=0.7, u=1.0: target speed from ratio = 0.900000000000, (v+2u)/3 = 0.900000000000
+  v=1, u=0.4: target speed from ratio = 0.600000000000, (v+2u)/3 = 0.600000000000
+
+== (b) direct evaluation of Sigma'(0) on a spatial momentum shell ==
+  v=1.0, u=1.0: gamma0 coeff 6.33257397e-03 (pred 6.33257398e-03, ratio 1.000000); gamma_z coeff/v 6.33257398e-03 (pred 6.33257398e-03, ratio 1.000000); target v*a_s/a_t = 1.000000 vs (v+2u)/3 = 1.000000
+  v=1.0, u=1.5: gamma0 coeff 2.70189823e-03 (pred 2.70189823e-03, ratio 1.000000); gamma_z coeff/v 3.60253098e-03 (pred 3.60253097e-03, ratio 1.000000); target v*a_s/a_t = 1.333333 vs (v+2u)/3 = 1.333333
+  v=1.0, u=0.6: gamma0 coeff 1.64910780e-02 (pred 1.64910781e-02, ratio 1.000000); gamma_z coeff/v 1.20934573e-02 (pred 1.20934572e-02, ratio 1.000000); target v*a_s/a_t = 0.733333 vs (v+2u)/3 = 0.733333
+
+== (c) fermion loop for the scalar: single-speed loop is Lorentzian at speed v ==
+  v=1.0: Pi coefficient of p0^2 = -2.53302959e-02 (expected -1/(4 pi^2 v^3) = -2.53302959e-02); ratio pz^2/p0^2 = 1.00000000 (v^2 = 1.00000000)
+  v=0.5: Pi coefficient of p0^2 = -2.02642367e-01 (expected -1/(4 pi^2 v^3) = -2.02642367e-01); ratio pz^2/p0^2 = 0.25000000 (v^2 = 0.25000000)
+  v=1.7: Pi coefficient of p0^2 = -5.15576957e-03 (expected -1/(4 pi^2 v^3) = -5.15576957e-03); ratio pz^2/p0^2 = 2.89000000 (v^2 = 2.89000000)
+  (Gamma_phi = p0^2+u^2 p^2 - Pi: the loop adds +N g^2 L/(4 pi^2 v^3) (p0^2 + v^2 p^2))
+
+== (d) comparison with Anber-Donoghue Eq.(18) ==
+  dv/dl + beta_AD(c_f) = 0
+  du/dl + beta_AD(c_b) at N=1 = 0
+  beta_g(mine, N=1) - beta_g(AD) = 0
+  beta_g(mine) at c_f=c_b=1: g**3*(2*N + 3)/(16*pi**2)  (expected (2N+3) g^3/(16 pi^2))
+
+== (e) linearised rate ==
+  eigenvalues of d(v,u)/dl Jacobian at u=v=1: [g**2*(-6*N - 1)/(24*pi**2), 0]  -> expected 0 and -(6N+1) g^2/(24 pi^2)
+  N=1: [-7*g**2/(24*pi**2), 0]
+  left null vector check (6N, 1).J = Matrix([[0, 0]])
+
+== (f) numerical integration of the full one-loop flow ==
+  N=1, v0=1.0, u0=1.3, g0^2=4.0: |u-v| at l=1e9: 3.500e-05; log-log slope -0.4667 (pred -0.4667); common speed 1.035822 vs linear estimate (u0+6N v0)/(1+6N) = 1.042857
+     max speed non-increasing: True, min non-decreasing: True, ordering preserved: True
+  N=1, v0=1.0, u0=0.7, g0^2=4.0: |u-v| at l=1e9: 3.679e-05; log-log slope -0.4666 (pred -0.4667); common speed 0.947170 vs linear estimate (u0+6N v0)/(1+6N) = 0.957143
+     max speed non-increasing: True, min non-decreasing: True, ordering preserved: True
+  N=1, v0=1.0, u0=1.3, g0^2=40.0: |u-v| at l=1e9: 1.195e-05; log-log slope -0.4667 (pred -0.4667); common speed 1.035813 vs linear estimate (u0+6N v0)/(1+6N) = 1.042857
+     max speed non-increasing: True, min non-decreasing: True, ordering preserved: True
+  N=4, v0=1.0, u0=1.3, g0^2=4.0: |u-v| at l=1e9: 7.502e-08; log-log slope -0.7576 (pred -0.7576); common speed 1.009829 vs linear estimate (u0+6N v0)/(1+6N) = 1.012000
+     max speed non-increasing: True, min non-decreasing: True, ordering preserved: True
+  N=4, v0=1.0, u0=0.7, g0^2=4.0: |u-v| at l=1e9: 6.659e-08; log-log slope -0.7576 (pred -0.7576); common speed 0.984801 vs linear estimate (u0+6N v0)/(1+6N) = 0.988000
+     max speed non-increasing: True, min non-decreasing: True, ordering preserved: True
+  N=4, v0=1.0, u0=1.3, g0^2=40.0: |u-v| at l=1e9: 1.311e-08; log-log slope -0.7576 (pred -0.7576); common speed 1.009829 vs linear estimate (u0+6N v0)/(1+6N) = 1.012000
+     max speed non-increasing: True, min non-decreasing: True, ordering preserved: True
+
+== (g) coupling history decides equalisation ==
+  irrelevant (g^2 = 4 e^-l): |u-v| at l=200: 0.271528 (frozen, initial 0.3)
+  fixed point g^2 = 4.0: |u-v| at l=50,100,150: [1.58539990e-03 7.77307722e-06 3.80944316e-08]; decay rate fitted 0.10636 vs 7 g*^2/(24 pi^2 c*^3) = 0.10637 (c* = 1.03581)
+  -> power law (E/Lambda)^{7 g*^2/(24 pi^2)} at a fixed point; power of log for marginal running; frozen for irrelevant.
+
+== (h) running needed for a given suppression (marginal Yukawa, near-equal speeds) ==
+  N=1, g0^2=1.000: exponent p=0.4667; delta/delta0=1e-02 needs ln(Lambda/E) = 3.049e+05
+  N=1, g0^2=1.000: exponent p=0.4667; delta/delta0=1e-13 needs ln(Lambda/E) = 1.136e+29
+  N=1, g0^2=12.566: exponent p=0.4667; delta/delta0=1e-02 needs ln(Lambda/E) = 2.426e+04
+  N=1, g0^2=12.566: exponent p=0.4667; delta/delta0=1e-13 needs ln(Lambda/E) = 9.044e+27
+  N=10, g0^2=1.000: exponent p=0.8841; delta/delta0=1e-02 needs ln(Lambda/E) = 6.246e+02
+  N=10, g0^2=1.000: exponent p=0.8841; delta/delta0=1e-13 needs ln(Lambda/E) = 1.740e+15
+  N=10, g0^2=12.566: exponent p=0.8841; delta/delta0=1e-02 needs ln(Lambda/E) = 4.970e+01
+  N=10, g0^2=12.566: exponent p=0.8841; delta/delta0=1e-13 needs ln(Lambda/E) = 1.385e+14
+  N=100, g0^2=1.000: exponent p=0.9869; delta/delta0=1e-02 needs ln(Lambda/E) = 4.096e+01
+  N=100, g0^2=1.000: exponent p=0.9869; delta/delta0=1e-13 needs ln(Lambda/E) = 5.793e+12
+  N=100, g0^2=12.566: exponent p=0.9869; delta/delta0=1e-02 needs ln(Lambda/E) = 3.260e+00
+  N=100, g0^2=12.566: exponent p=0.9869; delta/delta0=1e-13 needs ln(Lambda/E) = 4.610e+11
+  compare ln(M_Planck/m_e) = 51.5

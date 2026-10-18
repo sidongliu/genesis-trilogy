@@ -1,0 +1,189 @@
+{
+  "subject": {
+    "rational_bracket": [
+      ".00019999976122194292",
+      ".00019999976122194293"
+    ],
+    "confidence_gap_at_endpoints": [
+      [
+        "2.86255601489365276182673e-22",
+        "2.86255601489365276182673e-22"
+      ],
+      [
+        "-6.9528760434215769021277e-22",
+        "-6.9528760434215769021277e-22"
+      ]
+    ],
+    "witnesses": {
+      "-x----++++": {
+        "confidence": [
+          "0.969070313756382389735497",
+          "0.969070313756382389735497"
+        ],
+        "difference": [
+          "0.00219156146448294586866332",
+          "0.00219156146448294586866332"
+        ]
+      },
+      "++-+------": {
+        "confidence": [
+          "0.999973536408871313908239",
+          "0.999973536408871313908239"
+        ],
+        "difference": [
+          "-0.000178193865669287944003338",
+          "-0.000178193865669287944003338"
+        ]
+      },
+      "-+++xxx+-+": {
+        "confidence": [
+          "0.999514603658308140927518",
+          "0.999514603658308147699198"
+        ],
+        "difference": [
+          "0.000256112176069863236727405",
+          "0.000256112176069871483081391"
+        ]
+      },
+      "+--x-+--+-": {
+        "confidence": [
+          "0.999514603658308130666387",
+          "0.999514603658308157960738"
+        ],
+        "difference": [
+          "-0.000845365637501487201415892",
+          "-0.000845365637501454606413146"
+        ]
+      }
+    },
+    "interval_digits": 65,
+    "precision_scope": "Interval endpoints prove existence, not uniqueness; no rounded-centre claim."
+  },
+  "maintenance": {
+    "exact_Bellman_residuals": 14528,
+    "rows": {
+      "1": {
+        "threshold": "0",
+        "threshold_decimal": 0.0,
+        "mu_at_043": "-43/1000",
+        "mu_decimal": -0.043
+      },
+      "2": {
+        "threshold": "729/2000",
+        "threshold_decimal": 0.3645,
+        "mu_at_043": "-131/10000",
+        "mu_decimal": -0.0131
+      },
+      "3": {
+        "threshold": "8019/20000",
+        "threshold_decimal": 0.40095,
+        "mu_at_043": "-1743/200000",
+        "mu_decimal": -0.008715
+      },
+      "4": {
+        "threshold": "4577391/10000000",
+        "threshold_decimal": 0.4577391,
+        "mu_at_043": "277391/25000000",
+        "mu_decimal": 0.01109564
+      },
+      "5": {
+        "threshold": "47404683/100000000",
+        "threshold_decimal": 0.47404683,
+        "mu_at_043": "4404683/200000000",
+        "mu_decimal": 0.022023415
+      }
+    },
+    "scope": "Finite algebra checks at sampled parameters, backed by the all-size paper proof."
+  },
+  "received_P6b": {
+    "files": 3,
+    "corrected_M4_D_rows": [
+      {
+        "rule": "D",
+        "reader": "silence blind",
+        "E": 5,
+        "T_rec": 59.355930675497625,
+        "P_set_at_4000": 0.9503893404404068
+      },
+      {
+        "rule": "D",
+        "reader": "silence aware",
+        "E": 5,
+        "T_rec": 21.45315226703765,
+        "P_set_at_4000": 0.9684211336315558
+      },
+      {
+        "rule": "D",
+        "reader": "silence blind patient",
+        "E": 5,
+        "T_rec": 95.77590106446647,
+        "P_set_at_4000": 0.979999996714872
+      },
+      {
+        "rule": "D",
+        "reader": "probe q=100",
+        "E": 5,
+        "T_rec": 15.166092300538418,
+        "P_set_at_4000": 0.9771990372819866
+      },
+      {
+        "rule": "D",
+        "reader": "silence blind",
+        "E": 20,
+        "T_rec": 595.3760259773247,
+        "P_set_at_4000": 0.846524048731026
+      },
+      {
+        "rule": "D",
+        "reader": "silence aware",
+        "E": 20,
+        "T_rec": 36.313646202303,
+        "P_set_at_4000": 0.9420764710939397
+      },
+      {
+        "rule": "D",
+        "reader": "silence blind patient",
+        "E": 20,
+        "T_rec": 276.44491166380124,
+        "P_set_at_4000": 0.97999998688167
+      },
+      {
+        "rule": "D",
+        "reader": "probe q=100",
+        "E": 20,
+        "T_rec": 15.166092300526678,
+        "P_set_at_4000": 0.9771990372806558
+      },
+      {
+        "rule": "D",
+        "reader": "silence blind",
+        "E": 40,
+        "T_rec": 2910.7440615025034,
+        "P_set_at_4000": 0.5477468864496009
+      },
+      {
+        "rule": "D",
+        "reader": "silence aware",
+        "E": 40,
+        "T_rec": 56.174880497221885,
+        "P_set_at_4000": 0.9091358902280282
+      },
+      {
+        "rule": "D",
+        "reader": "silence blind patient",
+        "E": 40,
+        "T_rec": 838.6435879670181,
+        "P_set_at_4000": 0.9759898966450419
+      },
+      {
+        "rule": "D",
+        "reader": "probe q=100",
+        "E": 40,
+        "T_rec": 15.166092300526678,
+        "P_set_at_4000": 0.9771990372806558
+      }
+    ],
+    "status": "Saved final JSON replaces stale candidate table. Sparse solves not independently replayed.",
+    "scope": "P_rec is set occupancy at time t, not cumulative hitting probability."
+  }
+}

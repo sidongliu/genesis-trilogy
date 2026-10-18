@@ -1,0 +1,14 @@
+{
+  "exact_adm_metric_identity": true,
+  "nonlinear_covariant_conservation_zero_residuals": [
+    "energy",
+    "momentum"
+  ],
+  "first_jet_local_conversion_weyl_trace": true,
+  "conversion": {
+    "energy": "E-gamma*(beta_x/N)^2",
+    "momentum": "P+2*gamma*partial_x(beta_x/N)",
+    "stress": "E_cov+gamma*R_ADM"
+  },
+  "scope": "Interior algebra only. No moving boundary theorem or actual-state existence asserted."
+}

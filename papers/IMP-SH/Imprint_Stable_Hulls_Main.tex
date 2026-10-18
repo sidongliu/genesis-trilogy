@@ -1,0 +1,376 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{Imprint_Stable_Hulls_Appendices}[Imprint_Stable_Hulls_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+Integration is not the storage of several records in one place. We ask
+how incomplete histories become jointly usable, what relations must
+remain available, and when their reliability can govern a paid action.
+A mixed-port two-instrument protocol makes local calibration and
+relative orientation separately useless for a remote reading; together,
+three calibration reads reduce its error from $.5$ to $.2952$.
+Separable composable frame relations form a torsor, distinguishing
+transported relations from borrowed anchors. Full edge posteriors then
+reduce remote reading on a tree to known random-channel broadcasting.
+The strict threshold is $b\mathbb E A_e^2>1$ under independent symmetric
+edge experiments; explicit bounds include critical non-reconstruction
+and independently sampled noisy anchors. Retaining posterior magnitude
+can preserve a remote frame where sign-only memory fails with the same
+edge readings. A joint polarity--world model prices a subsequent mixed-port
+read and physical correction, and updates from their actual outcome.
+Its value must cover the extra representation and inference bill.
+These results support an integration-workspace proposal while leaving
+formation of the routing architecture and reflective organization as
+further tasks, not consequences of storing a sufficient statistic.
+\end{abstract}
+
+\section{How can two incomplete histories become one usable world?}
+\label{read:question}
+
+Knowing how one's instrument behaves need not make another instrument
+readable. Knowing the relation between them can also leave both
+orientations unknown. Yet the two histories together can change what
+the reader can do. Their unity lies in one history's consequence for
+the use of another, not their location in a common store.
+
+World as Imprint distinguishes carrying a historical contrast, being
+able to access it, and using a revisable model of one's own participation
+\cite{WorldImprint}. Here we ask what several such histories must
+preserve to organize a shared reading and action. This is a component
+of the world--interface--subject question: a usable world and knowledge
+of one's coupling can develop together rather than in a rigid sequence
+of first a complete world, then an external reader.
+
+We use ``stable hull'' for the task distinctions a family of histories
+determines and can continue to update. This is an algebra of events
+on a finite history space, not Foundation's von Neumann stable hull,
+its shared sector, or a neural workspace. Those correspondences
+require physical encodings and risk-preserving operations. We first
+construct the readings, then explain why relations and anchors have
+different roles, before asking how far the resulting reliability
+travels and what it is worth.
+
+\section{A calibration and a relation only work together}
+
+Two instruments have unknown fixed polarities $A,B\in\{-1,1\}$,
+independent and uniform during an episode, with known error
+$0<\eta<1/2$ and sharpness $\nu=1-2\eta$. A reading of a
+classical $Z$-bit $W$ gives $Y=sWN$ at polarity $s$, with fresh
+independent noise sign of mean $\nu$. These laws have an actual
+mixed-port implementation: prepare a record qubit in
+$(I+\nu Z)/2$, couple by a controlled NOT from the source's
+$Z$ sector, then read the port. The complete outcome operation is
+\[
+ \mathcal I_{y\mid s}(\rho)=
+ \frac{1+y\nu s}{2}P_+\rho P_+
+ +\frac{1-y\nu s}{2}P_-\rho P_-,\quad P_\pm=(I\pm Z)/2.
+\]
+It preserves source populations but removes general coherences.
+Every source used in this task is $Z$-diagonal; this is not a
+permission to copy an arbitrary quantum state or preserve it
+coherently. Appendix~\ref{sec:model} derives the paired laws
+from the complete couplings, rather than composing abstract effects.
+
+An anchor prepares known $W=+1$ and reads $A$, at one preparation
+and one read. A relation experiment reads both instruments on the
+same fresh fair source without intervening change, costing one
+preparation and two reads. Its product output is
+$Y_AY_B=CN_AN_B$, where $C=AB$, with error
+$\epsilon_R=2\eta(1-\eta)$ and signal $\nu^2$. The pair reveals
+the relation but no absolute polarity. Coordinates $A,C$ are
+independent and uniform, so their separately acquired histories
+have independent posteriors. The reference, paired-access port,
+noise law, routing and correction permissions are given.
+
+After $n$ anchor reads and $m$ relations, keep their counts.
+Let $a=\mathbb E[A\mid H]$ and $c=\mathbb E[C\mid H]$.
+The remote polarity mean is $\mathbb E[B\mid H]=ac$.
+For the fresh-world task, correct the incoming $Z$-bit by $I$ or
+$X$ according to the sign of $ac$, then read it once with $B$.
+Theorem~\ref{thm:risk} proves the optimal conditional error
+\[
+ R_B(H)=\frac{1-\nu|ac|}{2}.
+\]
+If either history is absent the remote error stays exactly $1/2$,
+however long the other history becomes. With one anchor and one
+relation, $\eta=.1$ gives $.2952$ after three calibration reads;
+three of each give $.186997$ after nine. The world reading is
+additional. Table~\ref{tab:history} retains the exact finite sums.
+
+Erasing either history together with every polarity-dependent setting
+derived from it restores chance. Independent-episode donor records
+do not calibrate these instruments; permuting records within a
+count-sufficient batch does not hurt. The relation is historical
+and task-specific, not a requirement for a maximal autobiography.
+
+The ports also have a material bill. Each mixed port has preparation
+purity deficit $\ln2-h(\eta)$ nats, with $h$ binary entropy in nats;
+$n$ anchors and $m$ relations
+use $n+2m$ ports and $n+m$ sources. Ideal preparation free energy
+for degenerate ports is not universal heat released by each record.
+Routing, clock, arithmetic and retention or reset remain separate.
+The physical $X$ correction has a duration/amplitude charge, not
+automatically a work or erasure charge. The full protocol keeps
+these accounts distinct.
+
+\section{Relations transport a frame; anchors supply a standard}
+
+The two-history complementarity is familiar in secrecy, parity and
+information synergy\cite{Shannon1949,Matsui1993,WilliamsBeer2010}.
+What structure makes it composable? Let finite frame set $X$ and
+relation set $R$ have equal size. A transport $\tau(x,r)$ is
+separable when uniform independent local frame and relation make
+the remote frame independent of either alone, with relation a
+function of the two frames. It is composable when consecutive
+relations can be replaced by one relation independently of the
+starting frame. Theorem~\ref{thm:torsor} proves that the transport
+maps then form a simply transitive permutation group: a torsor,
+or composable frame space with no preferred origin. Composability
+is a substantive premise, not supplied by complementarity alone.
+
+Choosing an anchor identifies frames with group elements $g_v$;
+relations are $g_u^{-1}g_v$. Common left relabelling changes all
+frames but no relation. Along a path, independent uniform anchor
+and link variables $c_0,\ldots,c_k$ give remote frame
+$g_k=c_0c_1\cdots c_k$. Independent record families each concern
+their own latent variable. Every proper subfamily is then useless
+for $g_k$; the total information is bounded by its weakest link
+(Proposition~\ref{prop:aon}, Theorem~\ref{thm:weakest}).
+Posteriors convolve in path order. Equivalently their transforms
+multiply, and nonabelian order matters (Theorem~\ref{thm:product}).
+For signs, posterior means simply multiply.
+
+On a connected network, suppose informative spanning-tree relation
+records determine each edge, while anchor $v$ determines its frame
+only up to a subgroup coset $K_vg_v$. The records leave common
+symmetry $K=\bigcap_vK_v$ unbroken, taking $K=G$ without anchors.
+Exactly the functions invariant under that common action are
+determined; remote-frame functions are precisely functions of
+$Kg_r$. Independent repetitions of noisy informative experiments
+make those same functions consistently estimable
+(Theorem~\ref{thm:galois}). Additional anchors can improve precision
+without adding new identifiable functions if they leave $K$ unchanged.
+
+This finite orbit law resembles Foundation I's stabilizer result
+but does not import its modular hypotheses or confer sharp-measurement
+permissions\cite{FoundationI}. An effect can generate a full
+algebra without making every operation in that algebra available.
+Likewise the Gaussian gain group of Imprint RG has its own
+preparation and likelihood assumptions; no uniform prior on a
+finite group extends to noncompact gain\cite{ImprintRG}.
+Anchors break symmetry relative to their standard. They do not
+produce an absolute frame independent of every physical operation.
+
+\section{A shared task changes what memory and inquiry require}
+
+A memory can retain the current best answer without retaining its
+reliability. For a finite task family, let $p_j(H)$ be each target's
+posterior probability. The smallest deterministic history algebra
+preserving those probabilities is $\sigma\{p_j(H)\}$.
+Proposition~\ref{prop:sufficiency} shows that this is equivalent
+to preserving every positive-cost binary Bayes decision for those
+targets. A stable memory must additionally update from its current
+state, the selected experiment and next outcome. This is task
+sufficiency, related to established predictive-state ideas
+\cite{ShaliziCrutchfield}, not a derived cognitive workspace.
+
+For fixed $n,m$, the count pair needs exactly $(n+1)(m+1)$ states
+to support all positive misclassification costs for $A,C$; it also
+supplies $B$'s probabilities (Proposition~\ref{prop:memorysize}).
+Two signs can preserve three current symmetric answers yet lose a
+future decision about whether reliability is adequate. With a general
+joint posterior even the two marginal means are insufficient: equal
+marginals can conceal opposite certain values of their product.
+The composite task needs the relation, not just constituent guesses.
+Proposition~\ref{prop:compression} gives the exact terminal risk
+penalty for arbitrary finite-history compression.
+
+Complementarity also changes inquiry. When at least two required
+path histories are absent, one isolated next record has zero remote
+value. A myopic rule that stops whenever no single record improves
+that objective never begins, whereas a plan acquiring all necessary
+kinds succeeds (Proposition~\ref{prop:complement}). This is a
+failure of that stopping rule, not of sequential decision theory
+or every task value function. With fixed allocations chosen before
+acquisition, the asymptotic reading cost for remote excess error over
+the known-frame risk $(1-\nu)/2$,
+$\delta\to0$, at fixed path length $k$, is
+\[
+ B(\delta)=\log(1/\delta)
+       \left(\frac1{C_A}+\frac{2k}{C_R}\right)(1+o(1)),
+ \quad C_A=-\tfrac12\log(1-\nu^2),\quad
+ C_R=-\tfrac12\log(1-\nu^4).
+\]
+Theorem~\ref{thm:budget} proves both directions. Link experiments
+need two reads; weak relational information has inverse-fourth-power
+cost, versus inverse-square anchor cost. Distance has a price even
+when the relations compose exactly.
+
+\section{Retaining reliability changes how far a frame can travel}
+
+A chain loses remote reliability as a product. Branching can compensate.
+Take a regular $b$-ary tree with remote root and exactly anchored
+depth-$L$ leaves. Edge relations are independent uniform signs;
+their histories are independent identically distributed symmetric
+experiments. Retain each full history's posterior magnitude
+$A_e=|\mathbb E[C_e\mid H_e]|$ and put $s=\mathbb E A_e^2$.
+Conditional on these known magnitudes, the problem is broadcasting
+through independent binary channels with those reliabilities.
+The strict threshold is the binary specialization of known
+random-channel broadcasting\cite{EfthymiouZampetakis2023}; the
+sign-only constant-channel case is standard as well\cite{EKPS2000}.
+Theorem~\ref{thm:fulltree} gives a direct proof with this reader's
+constants, critical case and possible noiseless-edge atoms.
+
+For $b\ge2$, reconstruction survives exactly when $bs>1$.
+If $bs<1$, remote advantage is at most $(bs)^{L/2}/2$.
+At criticality it is at most
+$[2\sqrt{1+L/b^2}]^{-1}$ and tends to zero. The noiseless
+chain $b=s=1$ is a separate reconstructible boundary, not covered
+by the two-child critical argument. For $bs>1$, the root posterior
+mean $M_L$ obeys
+\[
+ \mathbb E|M_L|\ge\alpha:=\frac{bs-1}{(b-1)s}>0
+\]
+at every depth. A weighted observable using all edge magnitudes
+and leaf frames proves this lower bound.
+
+A majority sign with a fair unretained tie coin replaces the
+random reliability by its mean $\mathbb E A_e$. It therefore
+has threshold $b(\mathbb E A_e)^2$, discarding exactly
+$b\operatorname{Var}(A_e)$ from the threshold parameter. No raw
+count or correlated tie tape is also available to that comparator.
+At $\eta=.1$, two relation experiments per edge give
+$s=512/881$. A binary tree has $2s=1024/881>1$, while
+$2(\mathbb E A_e)^2=.8192<1$. The same readings preserve the
+remote frame under full margins and lose it under signs alone.
+An isolated link's symmetric terminal decision does not reveal
+what that compression costs in a network.
+
+Perfect labels at all $b^L$ leaves are not finite noisy anchors.
+Proposition~\ref{prop:sparseanchors} instead samples each leaf
+independently, independently of frames and edge histories, with
+known locations and independent anchor noise of fixed reliability
+$\vartheta>0$. If expected anchor count is $N_L$, then
+$N_Ls^L\to0$ forces chance, while a positive lower limit of
+$N_Ls^L$ preserves nonzero advantage in the supercritical case.
+Thus $N_L=Cs^{-L}$ suffices at permitted depths for any fixed
+$C>0$. These results average over sampled locations and records;
+they do not authorize selecting sites after seeing their quality.
+One actual mixed-port anchor can realize $\vartheta=\nu$.
+Edge calibration, inference and routing still require their own
+resources; fewer anchors do not make the entire network cost
+$O(s^{-L})$.
+
+\section{The joint model must reach a paid action}
+
+A reliable remote frame matters only if the reader uses it.
+Let polarity $U$ and a possibly previously polarized world bit $W$
+have joint history-conditioned moments
+\[
+ m=\mathbb E[U\mid H],\quad \mu=\mathbb E[W\mid H],\quad
+ t=\mathbb E[UW\mid H].
+\]
+The reader may leave the world alone, or pay to read it through
+the same mixed-port law $Y=UWN$ and request a flip when $aY=-1$.
+Sign $a$ is selected before reading; each request succeeds
+independently with probability $\zeta$, followed by the same
+symmetric bath factor $\chi$ on both branches. The controller
+receives $Y$, not hidden $U,W$ or actuator success.
+
+With incorrect-world loss $V>0$, read opportunity charge $w_0$
+and pulse-request charge $w_X$, all in the task's units, the
+optimal conditional value over leaving the world alone is
+\[
+ \Psi(m,\mu,t)=\left[
+ \frac\nu2|V\chi\zeta m+w_Xt|
+ -\frac{V\chi\zeta}2\mu-w_0-\frac{w_X}2\right]_+.
+\]
+Theorem~\ref{thm:priced} derives it from the actual world mean
+and pulse probability. Choose the sign of
+$V\chi\zeta m+w_Xt$ when the bracket is positive; otherwise
+do not operate. Reliability alone need not price a polarized,
+correlated world. The same three moments close after the actual
+outcome, requested flip and bath (Eq.~\ref{eq:jointupdate}).
+They suffice for this task, not every additional network inquiry.
+
+Compression $Z$ has moments $\mathbb E[(m,\mu,t)\mid Z]$.
+Its exact average value loss is the Jensen gap of the convex
+function $\Psi$, hence nonnegative. This is a task-level
+statement; it neither asserts that every utility is nonconcave
+nor equates the task value with extracted work.
+
+For a fresh fair world independent of polarity and calibration,
+the value reduces to $\mathbb E(\gamma|m|-\lambda)_+$,
+where $\gamma=V\chi\zeta\nu/2$ and
+$\lambda=w_0+w_X/2$. Every price
+$0<\lambda<\gamma\alpha$ preserves full-record value at all
+depths while sign-only value vanishes when its tree is subcritical
+(Corollary~\ref{cor:actiontree}). In the two-experiment binary
+tree, $V=1$, $\chi=.9$, $\zeta=1$, $\nu=.8$, $\lambda=.05$
+give full value at least $647/12800=.050546875$ at every depth.
+The finite noisy-anchor version uses the same ten calibration
+reads for each memory class and gives values $.198953392$ and
+$.1527664$. Appendix~\ref{subsec:priced} preserves the raw
+port enumeration and the full amortization ledger.
+
+That ledger is necessary. If one calibration is reused for $K$
+fresh task opportunities, total advantage is $K$ times the
+per-use value difference minus the difference in calibration,
+anchoring, representation, computation and reset charges. A
+fixed extra memory bill can be amortized; an extra per-use bill
+must be below the per-use gain. Reconstruction supplies an
+action-price interval, not free inference or a self-renewing
+thermal bank.
+
+\section{From joint reading to an integration workspace}
+
+The constructed unity is a reusable self--world map: local
+calibration changes what a relation makes readable, and the
+relation changes what local calibration can do elsewhere. Counts,
+updates and physical corrections implement this map without
+another observer inside it. The integration proposal develops
+that organization across a family of activities
+(Hypothesis~\ref{hyp:integration}). Distinctions about the
+environment, one's coupling and relations among channels remain
+available, borrow standards, and are revised through consequences
+of their joint use. Reflective self-reading adds predictions
+about the reach and reliability of that participation.
+
+The finite construction establishes joint use within a supplied
+architecture. Forming a workspace also requires interaction to
+shape relations, routing or representation. A prewired product
+rule learning parameters is not a derivation of that architecture.
+Disrupting a retained relation should impair coordinated use
+while sparing component readings; disrupting an anchor should
+spare relational performance while degrading absolute content.
+Those dissociations make the organizational proposal concrete.
+Global availability is relevant to workspace accounts
+\cite{DehaeneChangeux2011}, but neither it nor our decision
+statistics alone demonstrates experience.
+
+Foundation's algebras, Brain Anchor's acquired graph and this
+history task algebra remain different types
+\cite{FoundationI,FoundationII,BrainAnchor}. A physical workspace
+must encode the statistical distinctions and realize their
+updates/readouts with preserved task risks. Across scales the
+same demand concerns the joint target/interface posterior, not
+two separately sufficient marginals; tree depth is not RG scale
+\cite{ImprintRG}. Foundation III's finite semiclassical return,
+the same-body repair protocols and Imprint Chain's feedback are
+separate physical implementations, not components silently
+supplied by this network\cite{FoundationIII,HAFFC,WorldImprint,ImprintChain}.
+
+The result is a precise sense in which histories become more
+than a collection: their relations alter feasible reading and
+action. Updating a posterior, changing an interface correction
+and changing a persistent world are distinguishable steps.
+Keeping them connected without conflating them is what makes
+integration explanatory. The formation and experiential questions
+remain larger than the constructed task, but the task now says
+what their reusable organization must preserve and pay for.
+
+\input{references.tex}
+\end{document}

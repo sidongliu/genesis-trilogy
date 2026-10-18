@@ -1,0 +1,14 @@
+{
+  "exact_B_Ward": true,
+  "exact_T_Ward": true,
+  "inverse_flow_w": true,
+  "transported_initial_stress": true,
+  "exact_Schwarzian": true,
+  "exact_local_remainders": true,
+  "retained_chiralities": 10,
+  "full_core_variables": 28,
+  "new_parameter_mesh": false,
+  "augmented_symmetry_residual": 1.0963452368173421e-14,
+  "augmented_H_min": 0.1392301470607718,
+  "appended_transport_max_speed": 0.7129447063891757
+}

@@ -1,0 +1,8 @@
+{
+  "quantum_full_rank_targets": 100,
+  "partial_reset_strengths": 4,
+  "minimum_entropy_increase_minus_lambda_mutual_information": 0.004661321594509223,
+  "eight_copy_renewal_entropy_nats": 1.902585987407717,
+  "fair_copy_marginal_maximally_mixed_with_relation": true,
+  "scope": "Finite numerical checks of the existing entropy lower bound. Complete Gibbs/energy proof retained; no cosmic lifetime, autonomous restoration or universal-body theorem inferred."
+}

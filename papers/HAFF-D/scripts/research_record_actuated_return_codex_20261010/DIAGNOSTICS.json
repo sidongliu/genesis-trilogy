@@ -1,0 +1,37 @@
+{
+  "actual_initial_accelerations": [
+    0.07322725318805601,
+    -0.07320547167376334
+  ],
+  "delta_acceleration": -0.14643272486181935,
+  "leading_record_t9_coefficient": -5.54929608320377e-10,
+  "leading_proper_power_t13_coefficient": 1.6727232998529807e-18,
+  "record_windows": [
+    {
+      "branch": "low",
+      "record_range_60_100": 0.0003995743819429354,
+      "record_flow_integral_60_100": 0.0007128510102544249,
+      "final_clock_energy": 0.5391474094089747,
+      "clock_energy_change": -0.08917112130898364,
+      "maximum_clock_change": 0.08981993717744341,
+      "minimum_core_margin": 0.03831919771894997,
+      "minimum_exterior": 0.8326283198306754,
+      "minimum_mass": 9.423964225656507
+    },
+    {
+      "branch": "high",
+      "record_range_60_100": 0.0003917608389722438,
+      "record_flow_integral_60_100": 0.0006919400093396854,
+      "final_clock_energy": 0.5410544102698038,
+      "clock_energy_change": -0.08726412044815446,
+      "maximum_clock_change": 0.08787738689192204,
+      "minimum_core_margin": 0.039078121190655735,
+      "minimum_exterior": 0.7826125664672112,
+      "minimum_mass": 9.450482949755624
+    },
+    {
+      "maximum_power_difference_after_60": 0.00010350613194285048
+    }
+  ],
+  "scope": "Sampled finite window and analytic leading coefficient; no permanent halt or certified global interval"
+}

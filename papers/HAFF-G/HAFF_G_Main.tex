@@ -1,0 +1,323 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{HAFF_G_Appendices}[HAFF_G_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+Can a process form and revise the permissions by which it reads and acts?
+We separate choosing an operation inside a system from explaining the
+architecture that executes it. A fixed executor lets records select
+protected observables and an actual field source. Coherent selections need
+not produce central program labels. A finite loop sustains different
+history-selected sources, with a trace-distance limit on the contrast an
+earlier quantum record can supply and an explicit noisy lifetime. Selecting
+sharp readouts has a separate price: for a one-parameter great-circle
+qubit family, program dimension scales as the inverse square root of the
+allowed basis-state error, equally for pure and mixed programs. Finally,
+two dynamics identical on an instrument-preserved observable algebra give
+identical finite adaptive records within those permissions. That boundary
+can move when permissions change. These results motivate a formation
+mechanism in which historical body relations become usable access, while
+leaving the origin of the executor and its primitive interactions open.
+\end{abstract}
+
+\section{When a history changes what its bearer can do}
+\label{read:question}
+
+A process can retain a correct answer without learning how it obtained it.
+A more demanding possibility is that its history changes the relations
+through which later answers become available. A body may install another
+protective encoding; a reader may change its probe; a past diagnostic may
+alter which response it trusts. The question concerns physical operations
+and their revision, not merely a description of revision.
+
+Genesis Trilogy starts from a global quantum state and asks how a world,
+its interfaces and its participants form. HAFF follows selected structure,
+records and geometry; T-DOME follows memory, self-frameworks and
+calibration; Q-RAIF follows their physical execution. This paper asks how
+far selection can move inside the physical process itself. It also asks
+what remains unexplained after that move.
+
+Three objects must be distinguished at the outset. An operation acts on a
+target system $S$. A program is a state of another physical register $P$.
+An executor is a fixed interaction that turns such a state into an
+operation. For example, a program bit can choose whether noise protects
+the $Z$ or $X$ basis of a memory qubit. The program changes; the mechanism
+that implements those two alternatives need not change with it. A record
+update is an additional instrument that prepares the next program.
+Definition~\ref{def:model} in Appendix~\ref{sec:model} gives the typed
+model, including the possibility of nonorthogonal programs.
+
+This distinction lets us make a constructive claim without confusing its
+scope. Operations, records and updates can all be executed inside a model.
+Acquired history can select a useful relation. Explaining the primitive
+interaction and organization that make them possible requires a further
+mechanism. The first two steps neither establish nor disprove the third.
+
+\section{A selected operation need not become a classical label}
+
+Let an orthogonal program basis control system--environment couplings:
+\[
+ A_k=\sum_p\proj p\otimes A_k^{(p)},
+\]
+where the Hermitian $A_k^{(p)}$ commute within each program branch.
+Dephasing at strictly positive rates fixes their joint commutant. In branch $p$ the surviving target
+algebra is $\{A_k^{(p)}\}'$, so an internal program can select which
+observables are protected. This uses HAFF-B's commuting-coupling
+mechanism\cite{Liu2026PaperB}; the carrier, couplings and noise rates are
+physical inputs.
+
+One might expect every such choice to leave a classical program label in
+the environment. That inference fails when branches share eigenvalues.
+Take one program qubit and one target qubit, with
+\[
+ A=\proj0\otimes Z+\proj1\otimes X.
+\]
+Here $X,Z$ are Pauli operators. Both branches have eigenvalues $\pm1$,
+and $(\ket{0,0}+\ket{1,+})/\sqrt2$ is an eigenvector of $A$.
+Its coherence between program branches survives dephasing. Replacing $X$
+by $X+3I$ separates their spectra and makes that coherence decay.
+Proposition~\ref{prop:own}, Appendix~\ref{sec:own}, proves the full rule:
+a program projector is central in the fixed algebra exactly when its joint
+spectrum is disjoint from that of every other program. Disjointness from
+just one alternative is insufficient when there are more than two.
+
+Selection therefore need not be a publicly readable central label. A
+mathematical program register may describe distributed or coherent
+relations; its existence does not locate a central physical executive.
+The next question is whether the selected operation can have a material
+consequence, rather than merely changing the algebra used to describe it.
+
+\section{Make the program alter an actual source}
+
+Let $R_p$ be target projections and define the joint projection
+$A=\sum_p\proj p\otimes R_p$. Couple it to one bosonic field port by
+$U=\exp(-i\lambda A\otimes Q)$, where $Q=b+b^\dagger$ is its
+dimensionless quadrature and $\lambda\ne0$. Initially the field state
+$\sigma$ is independent of program and target. If
+$r=\operatorname{Tr}(\rho_{PS}A)$, the outgoing field is exactly
+\[
+ \sigma_{\rm out}=(1-r)\sigma+
+ r e^{-i\lambda Q}\sigma e^{i\lambda Q}.
+\]
+In the current normalization $U^\dagger j(u)U=j(u)+A g'(u)/2$, its
+vacuum-subtracted stress, when the moments exist, changes by
+\[
+ r\,[g'(u)\langle j(u)\rangle_\sigma+g'(u)^2/4].
+\]
+Here $j$ is the field current, $u$ the field coordinate and $g$ the supplied
+coupling profile. Proposition~\ref{prop:programsource} derives the complete
+marginal and stress account. In a classical program branch a non-atomic
+quadrature spectral law also makes the reduced channel's exact
+multiplicative domain $\{R_p\}'$.
+
+For $R_0=(I+Z)/2$, $R_1=(I+X)/2$ and target state $(I+.8Z)/2$,
+the two programs give $r=.9$ and $.5$. They select different conditional
+pointer algebras and different actual field sources. Their identical
+coupling spectra do not make the program label central. The global
+executor and its commutant stay fixed; the selected branch and outgoing
+matter change.
+
+A field source is not a reconstructed geometry. HAFF-D supplies the
+corresponding conditional JT response for its matched wavepacket and
+initial coefficient data\cite{Liu2026PaperD}. This construction supplies
+the material side of that interface, without deriving the JT action,
+background or a Type III geometric sector. Field preparation, drive and
+switching remain resources.
+
+\section{A choice can protect the record that selects it}
+
+Let a memory qubit $M$ undergo rotation generated by $\omega Y/2$.
+Program $p=0$ chooses $Z$ dephasing, and $p=1$ chooses $X$ dephasing,
+at rate $\gamma$. Each cycle reads the protected basis and sets $p$ to
+the outcome. Strong dephasing suppresses rotation out of that basis by
+the quantum Zeno mechanism\cite{MisraSudarshan1977,FacchiPascazio2002}.
+The update is applied to the record whose protection it selects.
+
+Without rotation the post-read configurations are
+\[
+ F_0=(0,\ket0),\quad T_1=(1,\ket1),\quad
+ F_1=(1,\ket-),\quad T_0=(0,\ket+).
+\]
+The two $F$ states repeat their own program and record. Each $T$ state
+has probability $1/2$ of reaching an $F$ state on its next read.
+Proposition~\ref{prop:loop} gives absorption into $F_1$ with probabilities
+$2/3$ and $1/3$ from $T_1$ and $T_0$. With a fresh field port inserted
+before each read, $F_0$ supplies the displaced field and $F_1$ the
+unchanged one. Thus the two earlier configurations select late-cycle
+source weights $1/3$ and $2/3$ under one executor
+(Corollary~\ref{cor:historysource}).
+
+The outputs have a history because the read/update process selected them.
+They do not acquire a free infinite supply: every cycle needs a distinct
+field port initially independent of the old process, the protecting
+environment and the read/update operation. For centered field input the
+mean switching work is $r_nE_g$, where $E_g=\int g'^2du/4$ and $r_n$ is
+that cycle's actual source weight. Translations of one wavepacket are
+not automatically independent fresh modes. Appendix~\ref{sec:loop}
+retains their overlap, compact-switch scheduling and resource conditions.
+
+Finite noise also limits the history. In either $F$ state the probability
+of escape in a cycle is $\varepsilon=[1-z(\tau)]/2$, with
+\[
+ \ddot z+2\gamma\dot z+\omega^2z=0,
+ \quad z(0)=1,\quad \dot z(0)=0.
+\]
+For $\gamma\gg|\omega|$, $\gamma\tau\gg1$ and
+$\omega^2\tau/\gamma\ll1$, it is approximately
+$\omega^2\tau/(4\gamma)$. Wrong-basis protection can instead destroy
+the record. Proposition~\ref{prop:noise} gives the exact solution.
+
+Residence in one configuration and persistence of two histories' source
+contrast are different. Proposition~\ref{prop:sourcewindow} derives the
+four-state transition law and its unique stationary distribution. The
+initial histories have different sources over a finite window
+$1\ll n\ll\varepsilon^{-1}$ but ultimately converge to the same mean.
+At $(\gamma,\omega,\tau)=(100,.1,1)$ their source weights after $1000$
+cycles are $.33844$ and $.66090$; after $10^5$ they are $.49370$ and
+$.50579$. This is a metastable consequence of history, not permanent
+separation into two worlds.
+
+\section{How much of an earlier record can reach the source?}
+
+The earlier history need not already be a classical program. Let its two
+possible record states be $\rho_0,\rho_1$ on $R$. A fixed preparation
+channel $\Lambda:R\to P\otimes M$ acts after that record forms; the next
+field port is still fresh and independent. Then
+\[
+ r_0-r_1=\operatorname{Tr}[(\rho_0-\rho_1)\Lambda^*(A)],
+ \qquad |r_0-r_1|\le D(\rho_0,\rho_1),
+\]
+where $D=\|\rho_0-\rho_1\|_1/2$ is trace distance. A positive channel
+pulls the source projection back to an effect between zero and identity,
+which cannot separate the two states more than their trace distance.
+Proposition~\ref{prop:recordsource} gives the proof and an attaining
+preparation: perform their binary Helstrom measurement, then prepare
+$F_0$ or $F_1$. In the zero-rotation loop this contrast survives in every
+subsequent fresh source port.
+
+This identifies an exact attainable interface from quantum history to
+material consequence, given those measurement and preparation permissions.
+A particular executor may fail to use a distinguishable history. A changed
+pointer algebra also need not change the source: a maximally mixed target
+gives $r=1/2$ for either axis. Conversely, the attaining measurement need
+not preserve a coherent input record. An independent older content and
+reference remain jointly unchanged if untouched; conditioning on a
+correlated record requires the separate state account retained in
+Appendix~\ref{sec:recordsource}.
+
+Imperfect execution has an explicit finite price. If the actual
+four-state transition row in cycle $j$ differs in total variation by at
+most $a_j$ and the source observable differs uniformly by $c_n$,
+Corollary~\ref{cor:robustwindow} adds $\sum_{j\le n}a_j+c_n$ to each
+ideal source-window error. The two-history contrast remains certified
+when its lower bound is positive. Better protection extends useful
+history only while accumulated execution error and fresh-port
+correlations remain controlled.
+
+\section{Selecting a precise readout has a register price}
+
+Choosing two axes needs two orthogonal program states. Selecting an
+increasingly accurate continuum of axes is another task. A fixed executor,
+fixed ancilla and fixed final measurement implement effects $E_z^p$ on
+the target. For a labelled target basis $\{\ket{b_z^p}\}$, use the
+worst-case basis-state error
+\[
+ \delta_p=\max_z[1-\langle b_z^p|E_z^p|b_z^p\rangle].
+\]
+The dimension $d_P$ counts the selectable program, not the fixed ancilla.
+This error criterion concerns outcome probabilities, not full-instrument
+diamond distance.
+
+Exact distinct labelled sharp measurements need orthogonal program
+supports. For every qubit axis on one great circle to be available with
+error at most $\delta$, Theorem~\ref{thm:sharp} gives a lower bound
+$L(\delta)$ with
+\[
+ L(\delta)\sqrt\delta\longrightarrow\sqrt3/4,
+ \qquad d_P\le
+ \left\lceil\frac{\pi}{2\arcsin\sqrt\delta}\right\rceil
+ \quad\hbox{by a constructive grid.}
+\]
+Together these bounds establish the exponent $d_P=\Theta(\delta^{-1/2})$
+for the optimal dimension in this task. They do not determine its leading
+constant. Appendix~\ref{app:sharp} retains the near-orthogonality,
+Gram-matrix proof, grid and numerical bounds.
+
+Mixing programs gives no dimension advantage here. For each target there
+are only two Hermitian error operators; joint numerical-range convexity
+permits a pure program matching both errors in the same register
+(Lemma~\ref{lem:twoerrors}). Three errors need not admit that replacement.
+Neither the exponent nor the pure/mixed equality is a universal price for
+all programmable families. Retention and renewal of the chosen program
+also have their own resource account\cite{Liu2026PaperE,Liu2026PaperF}.
+
+\section{What internal experiments can certify}
+
+The constructive loop makes its own choices, but can it uniquely identify
+the dynamics that execute them? Let $\mathcal B$ be a unital observable
+subalgebra. Suppose two models have equal initial restrictions to
+$\mathcal B$. Every permitted evolution and every outcome map must
+preserve $\mathcal B$ and agree there in the two models. Under the same
+history-dependent command policy and model-independent private
+randomness, every finite outcome history then has the same law.
+Proposition~\ref{prop:operational-class}, Appendix~\ref{sec:explanation},
+proves this by pulling each history's effect backward through the allowed
+maps. Agreement of a snapshot alone would not suffice.
+
+For example, the identity channel and complete $Z$ dephasing agree on
+$\operatorname{span}\{I,Z\}$. Instruments closed on that algebra cannot
+distinguish them, even from a common initial $\ket+$. Permit an $X$
+measurement after the channel and its $+$ probability becomes one versus
+$1/2$. The boundary moves with permission. This is the finite adaptive
+record-equivalence interface used by Consciousness~III\cite{PaperCIII};
+it does not establish a final unrevisable Cut.
+
+A finite hierarchy of program registers similarly leaves a top executor
+specified in its architecture. The executor acting on $P\otimes S$
+cannot literally be the same full operation as an operation acting only
+on smaller $S$ when $d_P\ge2$. This dimension comparison permits storing
+a description, and it permits self-application of the loop. It also fails
+as a counting argument in separable infinite dimension. Appendix~\ref{sec:cut}
+places it alongside positive fixed-point and self-reference constructions
+\cite{Kleene1952,Lawvere1969,vonNeumann1966}. It provides no general ban on
+physical self-description or more unified dynamics.
+
+\section{From a supplied choice to a formed permission}
+
+The remaining formation problem is sharper than adding another
+meta-register. History should establish a relation that a body later uses
+to read, protect or act. Conjecture~\ref{conj:permissions} in
+Appendix~\ref{sec:formation}
+proposes locally adjustable couplings, reversible encodings of common
+logical content and actual diagnostics outside that logical algebra.
+Exploration must reach the needed diagnostic relations; task-distinct
+configurations must be identifiable with a nonzero value gap; paid
+installation and maintenance must fit the stationary window. Under those
+conditions, local record updates are proposed to form usable permissions
+while old content stays within a declared error budget, then revise them
+when body or task changes slowly enough.
+
+The failure conditions are part of the proposal. Aliased diagnostics,
+unreachable couplings or loss of old content before learning finishes
+defeat it. Merely changing labels while implemented instruments remain
+fixed does not form access. The two-choice loop supports only part of this
+mechanism. T-DOME supplies signed, history-selected frameworks and
+calibration; Imprint and Brain Anchor supply inquiry and learned bodily
+relations in different models\cite{TDOMEII,TDOMEIII,WorldImprint,BrainAnchor}.
+Their coexistence in one content-preserving, resource-accounted process
+is a further construction, not a premise inherited by naming them together.
+
+Internalization has nevertheless explained something physical. A retained
+history can select its own protection and change an actual source under
+one executor. Trace distance fixes the attainable source distinction;
+noise and execution errors fix its useful window; register size limits
+a specified precise readout family. The broader question returns at the
+relations still supplied: how the executor, primitive couplings and their
+alignment form. Answering it requires another causal mechanism, rather
+than either an assertion of total closure or a prohibition on further
+explanation. None of these forms of closure by itself entails experience.
+
+\input{references.tex}
+\end{document}

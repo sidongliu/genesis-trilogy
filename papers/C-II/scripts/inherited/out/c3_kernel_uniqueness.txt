@@ -1,0 +1,14 @@
+coefficient ratio (A - lambda V)/CHM at order k: (-R*lambda + d + 2*k)/(2*k + 1)
+lambda making the ratio k-independent: [(d - 1)/R]
+ratio at lambda=(d-1)/R: 1
+d/dR (A - lambda V) = 0  ->  lambda = [(d - 1)/R]
+d=2: area-at-fixed-radius / CHM ratios k=1,2,3: [4/3, 6/5, 8/7];  k=2 relative deficit 1/10 = 0.1000
+       volume/(R*CHM) ratios k=1,2,3: [1/3, 1/5, 1/7]
+d=3: area-at-fixed-radius / CHM ratios k=1,2,3: [5/3, 7/5, 9/7];  k=2 relative deficit 4/25 = 0.1600
+       volume/(R*CHM) ratios k=1,2,3: [1/3, 1/5, 1/7]
+d=4: area-at-fixed-radius / CHM ratios k=1,2,3: [2, 8/5, 10/7];  k=2 relative deficit 1/5 = 0.2000
+       volume/(R*CHM) ratios k=1,2,3: [1/3, 1/5, 1/7]
+d=5: area-at-fixed-radius / CHM ratios k=1,2,3: [7/3, 9/5, 11/7];  k=2 relative deficit 8/35 = 0.2286
+       volume/(R*CHM) ratios k=1,2,3: [1/3, 1/5, 1/7]
+d=3: O(z^2) coefficient CHM -1/14, fixed-radius area -3/50, difference 2/175
+ALL c3 CHECKS PASSED

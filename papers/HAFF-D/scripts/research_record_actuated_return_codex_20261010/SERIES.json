@@ -1,0 +1,32 @@
+[
+  {
+    "read_edge": 1,
+    "first_nonzero_power": 5,
+    "positive_x_coefficient": "1/24",
+    "negative_x_coefficient": "-1/24",
+    "old_reference_purified_X_polarization": "4/5",
+    "combined_coefficient": "1/30",
+    "omitted_lower_coefficients": "all exactly zero",
+    "scope": "Exact Dyson witness on arbitrary positive graph weights; not a finite-clock approximation to the scalar field"
+  },
+  {
+    "read_edge": 2,
+    "first_nonzero_power": 7,
+    "positive_x_coefficient": "1/15",
+    "negative_x_coefficient": "-1/15",
+    "old_reference_purified_X_polarization": "4/5",
+    "combined_coefficient": "4/75",
+    "omitted_lower_coefficients": "all exactly zero",
+    "scope": "Exact Dyson witness on arbitrary positive graph weights; not a finite-clock approximation to the scalar field"
+  },
+  {
+    "read_edge": 3,
+    "first_nonzero_power": 9,
+    "positive_x_coefficient": "1/12",
+    "negative_x_coefficient": "-1/12",
+    "old_reference_purified_X_polarization": "4/5",
+    "combined_coefficient": "1/15",
+    "omitted_lower_coefficients": "all exactly zero",
+    "scope": "Exact Dyson witness on arbitrary positive graph weights; not a finite-clock approximation to the scalar field"
+  }
+]

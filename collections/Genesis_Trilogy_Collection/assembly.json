@@ -1,96 +1,233 @@
 {
   "title": "The Genesis Trilogy",
-  "official_pdf": "Genesis_Trilogy_Collection.pdf",
-  "intro_page": 3,
-  "metadata": {
-    "title": "The Genesis Trilogy",
-    "author": "Sidong Liu",
-    "subject": "World, interface and subject: direction-restoration working edition"
-  },
   "members": [
-    {
-      "id": "HAFF-A",
-      "title": "Physical Coarse-Graining and the Problem of Emergent Geometry: The Holographic Alaya-Field Framework",
-      "pdf": "../../papers/HAFF-A/HAFF_A_manuscript.pdf",
-      "sha256": "aeb993b808410c9e1e721d87830e967f7919bac4ca2c761caf23cdfadffe56e1"
+    "HAFF-A",
+    "HAFF-B",
+    "HAFF-C",
+    "HAFF-D",
+    "HAFF-E",
+    "HAFF-F",
+    "HAFF-G",
+    "HAFF-PS",
+    "QR-A",
+    "QR-B",
+    "QR-C",
+    "TD-I",
+    "TD-II",
+    "TD-III"
+  ],
+  "volumes": {
+    "Main": {
+      "pdf": "Genesis_Trilogy_Collection_Main.pdf",
+      "front": "frontmatter_Main.pdf",
+      "front_pages": 4,
+      "members": [
+        {
+          "id": "HAFF-A",
+          "pdf": "../../papers/HAFF-A/HAFF_A_Main.pdf",
+          "sha256": "071ac1891a2641b248af392a01d02d63df08cd64fb7f752f052d8757cfa64fea",
+          "page_start": 5,
+          "pages": 7
+        },
+        {
+          "id": "HAFF-B",
+          "pdf": "../../papers/HAFF-B/HAFF_B_Main.pdf",
+          "sha256": "e7b8d97d298835298f6cb6989f00763dc7f36bd7cc9890a1053d2716d08ad3ad",
+          "page_start": 12,
+          "pages": 5
+        },
+        {
+          "id": "HAFF-C",
+          "pdf": "../../papers/HAFF-C/HAFF_C_Main.pdf",
+          "sha256": "78e904eed57a5c59e333c362ed0a3e2c711d62da58598cd6127b2561c3cb7417",
+          "page_start": 17,
+          "pages": 6
+        },
+        {
+          "id": "HAFF-D",
+          "pdf": "../../papers/HAFF-D/HAFF_D_Main.pdf",
+          "sha256": "7416689cd02f663f8aa1a5788ddd8b9dfb2a695bb4a64ddab82f8dcf85c4385e",
+          "page_start": 23,
+          "pages": 14
+        },
+        {
+          "id": "HAFF-E",
+          "pdf": "../../papers/HAFF-E/HAFF_E_Main.pdf",
+          "sha256": "93646a788fa65b8238bea1c0b7cf38015a561d29dce45759076b9ff2525a69c5",
+          "page_start": 37,
+          "pages": 6
+        },
+        {
+          "id": "HAFF-F",
+          "pdf": "../../papers/HAFF-F/HAFF_F_Main.pdf",
+          "sha256": "075d35eb784c25189e6dfea9bc0a4e2391fd8935df83f272413f2ff8cb5800e2",
+          "page_start": 43,
+          "pages": 7
+        },
+        {
+          "id": "HAFF-G",
+          "pdf": "../../papers/HAFF-G/HAFF_G_Main.pdf",
+          "sha256": "94cdddc16750842362536fd37d2aa85057f69f6d69f788c2678e74873f6345fa",
+          "page_start": 50,
+          "pages": 8
+        },
+        {
+          "id": "HAFF-PS",
+          "pdf": "../../papers/HAFF-PS/HAFF_Postscript_Main.pdf",
+          "sha256": "c4364c29a9d9c21252f82ce036899bfcf8c7243fbd4791a3b30e358954d16c63",
+          "page_start": 58,
+          "pages": 6
+        },
+        {
+          "id": "QR-A",
+          "pdf": "../../papers/QR-A/QRAIF_A_Main.pdf",
+          "sha256": "d8dd67af9ffea7b93c854ce723edfc43e0af5b728ed54c60676036a409564262",
+          "page_start": 64,
+          "pages": 8
+        },
+        {
+          "id": "QR-B",
+          "pdf": "../../papers/QR-B/QRAIF_B_Main.pdf",
+          "sha256": "c800e02be59b709da7edd68721a7bb77ff8fa5b1761b6fc02886e51556ae06ed",
+          "page_start": 72,
+          "pages": 9
+        },
+        {
+          "id": "QR-C",
+          "pdf": "../../papers/QR-C/QRAIF_C_Main.pdf",
+          "sha256": "b4caf8f55c883f42a62d2948f46aa9de795e468602aa970c40c59f04b9003e47",
+          "page_start": 81,
+          "pages": 9
+        },
+        {
+          "id": "TD-I",
+          "pdf": "../../papers/TD-I/TDOME_I_Main.pdf",
+          "sha256": "644cd4e9b8172535aa8478bb4524ad87075525c2eda27c543df69368c7b84515",
+          "page_start": 90,
+          "pages": 7
+        },
+        {
+          "id": "TD-II",
+          "pdf": "../../papers/TD-II/TDOME_II_Main.pdf",
+          "sha256": "0068058ba7c81697e838b0ad877b07117fe0e81e8c48294236f4b5e2d9206c4b",
+          "page_start": 97,
+          "pages": 10
+        },
+        {
+          "id": "TD-III",
+          "pdf": "../../papers/TD-III/TDOME_III_Main.pdf",
+          "sha256": "e69c52cea914471754853e36f1c526c4e173d20c23398fbf9f17456e7c68c74f",
+          "page_start": 107,
+          "pages": 9
+        }
+      ],
+      "member_cross_volume_links": 351
     },
-    {
-      "id": "HAFF-B",
-      "title": "Coupling, Records, and Stable Relations: Formation, Protected Content and the Lifetime of a Geometry",
-      "pdf": "../../papers/HAFF-B/HAFF_B_manuscript.pdf",
-      "sha256": "01c18c5f13d1455c74c0c66fa52affa57644ce2c408d6867aaa21572ea2df922"
-    },
-    {
-      "id": "HAFF-C",
-      "title": "Causation, Agency, and Existence: Historical Control and Maintained Intervention",
-      "pdf": "../../papers/HAFF-C/HAFF_C_manuscript.pdf",
-      "sha256": "ffc28f2267de9eecd44e53b8e62ae6d48dd4234ef245ef1dd028a42c1b35a57e"
-    },
-    {
-      "id": "HAFF-D",
-      "title": "Selection, Maintenance and Gravitational Response: Modular Constraints and a Physical Return",
-      "pdf": "../../papers/HAFF-D/HAFF_D_manuscript.pdf",
-      "sha256": "797e179a7609c85a9ff4c41aabcffb29559058c462d5716e7fdca183f1618726"
-    },
-    {
-      "id": "HAFF-E",
-      "title": "Measurement as Accessibility: Measurement Permissions, Stable Records and Public Readout",
-      "pdf": "../../papers/HAFF-E/HAFF_E_manuscript.pdf",
-      "sha256": "3c32e462a17356e955b7506da639693256726b7efc6a96ff21cff6166b37d83e"
-    },
-    {
-      "id": "HAFF-F",
-      "title": "Records, Order and Intervention: Conditions for a Temporal Direction",
-      "pdf": "../../papers/HAFF-F/HAFF_F_manuscript.pdf",
-      "sha256": "b3fcd223c5b0e12400790e11991f841c53be5dbbc1cc15d4484ac3ba627509ea"
-    },
-    {
-      "id": "HAFF-G",
-      "title": "Structural Limits of Unification: Internal Selection, Revisable Permissions and Physical Sources",
-      "pdf": "../../papers/HAFF-G/HAFF_G_manuscript.pdf",
-      "sha256": "56dcf780eee9d0d6f95125ebb80d00de697859aceb02b1c1e026547b0f864620"
-    },
-    {
-      "id": "HAFF-PS",
-      "title": "On the Closure of Structure: Origins, Persistence and Renewed Participation",
-      "pdf": "../../papers/HAFF-PS/HAFF_Postscript_manuscript.pdf",
-      "sha256": "464811c0db67acb267fdf3c2c24ec3254804bcf6867067f596accea441926b7a"
-    },
-    {
-      "id": "QR-A",
-      "title": "Lorentzian Read-out from Local Unitary Propagation: Clifford Relations, Causal Cones and Spectral Mass",
-      "pdf": "../../papers/QR-A/QRAIF_A_manuscript.pdf",
-      "sha256": "ed226dde8b63095a28c1aa96711fe87ff7ea1083310d1f2abc5a25b2b3c6bc80"
-    },
-    {
-      "id": "QR-B",
-      "title": "Thermodynamic Stability Constraints on Persistent Open Quantum Subsystems: Control Algebra, Physical Actuation and Energy Cost",
-      "pdf": "../../papers/QR-B/QRAIF_B_manuscript.pdf",
-      "sha256": "00ef5590a201565f051e74c8c470e245444f1ba38d0b0aa87baf34f0b3f091af"
-    },
-    {
-      "id": "QR-C",
-      "title": "Representing Control in the World: Retained History, Physical Sources and Renewal in Q-RAIF",
-      "pdf": "../../papers/QR-C/QRAIF_C_manuscript.pdf",
-      "sha256": "b01b95523714700b48a132154a22d1bc5ecdf5dad16fd359f6d1f1c261fe58c3"
-    },
-    {
-      "id": "TD-I",
-      "title": "Memory as a Usable Resource: Correlations, Records and Complete Endpoint Accounting",
-      "pdf": "../../papers/TD-I/TDOME_I_manuscript.pdf",
-      "sha256": "ef56d2588fde7dd9d5d6717d295e07c603997384c9885426650ef4a02be040aa"
-    },
-    {
-      "id": "TD-II",
-      "title": "Reference Frames Selected by History: The Capability and Cost of a Bounded Agent's Self-Frame",
-      "pdf": "../../papers/TD-II/TDOME_II_manuscript.pdf",
-      "sha256": "fb5c4a85723a24541a4b0ea55be647c65ccc74c3ff989ed35ad26123a2536d92"
-    },
-    {
-      "id": "TD-III",
-      "title": "Keeping a Self-Model Calibrated: Drift Detection, the Price of Keeping Up, and Reliability in a Closed Loop",
-      "pdf": "../../papers/TD-III/TDOME_III_manuscript.pdf",
-      "sha256": "d4297a0c1878b9292d9236168179f7af1200eb202c9e91155b0fd54908fcf586"
+    "Appendices": {
+      "pdf": "Genesis_Trilogy_Collection_Appendices.pdf",
+      "front": "frontmatter_Appendices.pdf",
+      "front_pages": 4,
+      "members": [
+        {
+          "id": "HAFF-A",
+          "pdf": "../../papers/HAFF-A/HAFF_A_Appendices.pdf",
+          "sha256": "2a24b35924e89555ae8be2b4bb0a711cae448b976608f07e5d6cd11fb0d9bfa2",
+          "page_start": 5,
+          "pages": 16
+        },
+        {
+          "id": "HAFF-B",
+          "pdf": "../../papers/HAFF-B/HAFF_B_Appendices.pdf",
+          "sha256": "dc6a4f1c35824230bcc527cd215d9beb21000f3485faa299aa210fcdf2517799",
+          "page_start": 21,
+          "pages": 13
+        },
+        {
+          "id": "HAFF-C",
+          "pdf": "../../papers/HAFF-C/HAFF_C_Appendices.pdf",
+          "sha256": "0fc3770dad5fe3cec9ef806aaaef400b5c2b3fd09a0dd17efe239a42e75e8170",
+          "page_start": 34,
+          "pages": 14
+        },
+        {
+          "id": "HAFF-D",
+          "pdf": "../../papers/HAFF-D/HAFF_D_Appendices.pdf",
+          "sha256": "bc57e32f2e695ac2cdb8866b559719e52053bb2782ce5790d579fabca788e0e8",
+          "page_start": 48,
+          "pages": 96
+        },
+        {
+          "id": "HAFF-E",
+          "pdf": "../../papers/HAFF-E/HAFF_E_Appendices.pdf",
+          "sha256": "219f126a0b89fd9c23ec3802c99d4464606517eefb5e1c5e4fce700f425cbe86",
+          "page_start": 144,
+          "pages": 16
+        },
+        {
+          "id": "HAFF-F",
+          "pdf": "../../papers/HAFF-F/HAFF_F_Appendices.pdf",
+          "sha256": "d0cac896a16e362f4f9512c12a7bf46a54183d0cecb0a3658fe6bae322462277",
+          "page_start": 160,
+          "pages": 21
+        },
+        {
+          "id": "HAFF-G",
+          "pdf": "../../papers/HAFF-G/HAFF_G_Appendices.pdf",
+          "sha256": "67d30cc7cea2a74ff0e808da0db771b6eb8b61596e2d1b7dfe5f4b8b4d866d6c",
+          "page_start": 181,
+          "pages": 18
+        },
+        {
+          "id": "HAFF-PS",
+          "pdf": "../../papers/HAFF-PS/HAFF_Postscript_Appendices.pdf",
+          "sha256": "c08ba82424882e193bf9e02d8e432e37b677191474d55936620e1bdb839f7279",
+          "page_start": 199,
+          "pages": 9
+        },
+        {
+          "id": "QR-A",
+          "pdf": "../../papers/QR-A/QRAIF_A_Appendices.pdf",
+          "sha256": "99aa7e80113ae4e479d50f8cacf545c3c028759f0a223f88c17e309ec3175112",
+          "page_start": 208,
+          "pages": 23
+        },
+        {
+          "id": "QR-B",
+          "pdf": "../../papers/QR-B/QRAIF_B_Appendices.pdf",
+          "sha256": "4f0baf49c62e7d8d486cbf540bbecae9db47e774a8b57f4386467f413e915028",
+          "page_start": 231,
+          "pages": 29
+        },
+        {
+          "id": "QR-C",
+          "pdf": "../../papers/QR-C/QRAIF_C_Appendices.pdf",
+          "sha256": "6587391175c6fb9d0ff697bb1eeafccc95907ec478f9e4ba9c159616148e6c76",
+          "page_start": 260,
+          "pages": 89
+        },
+        {
+          "id": "TD-I",
+          "pdf": "../../papers/TD-I/TDOME_I_Appendices.pdf",
+          "sha256": "cab9f428e2cd4e89c175a248ea22b6df6981cd07f01383ad76d04c990fb3d35e",
+          "page_start": 349,
+          "pages": 23
+        },
+        {
+          "id": "TD-II",
+          "pdf": "../../papers/TD-II/TDOME_II_Appendices.pdf",
+          "sha256": "f38a406b4ce35bd1b1e5187f425766968a3ee308c92df716bc144d512b614f8a",
+          "page_start": 372,
+          "pages": 24
+        },
+        {
+          "id": "TD-III",
+          "pdf": "../../papers/TD-III/TDOME_III_Appendices.pdf",
+          "sha256": "69a1e5268c94ef03513c00a3eba2039d536a03840563d82f01900e9e5dd79cc9",
+          "page_start": 396,
+          "pages": 52
+        }
+      ],
+      "member_cross_volume_links": 97
     }
-  ]
+  }
 }

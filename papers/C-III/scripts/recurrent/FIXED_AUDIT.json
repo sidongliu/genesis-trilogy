@@ -1,0 +1,60 @@
+{
+  "h": 0.05,
+  "eps": 0.1,
+  "policies": 65536,
+  "best_failure": 0.19464777438051983,
+  "optimal_within": "all 65536 deterministic memoryless maps from parity and two pilot bits; all use three reads per round",
+  "not_claimed": "arbitrary randomized stationary policies or history-dependent optimum",
+  "observation_order": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "actions": [
+    0,
+    0,
+    0,
+    2,
+    1,
+    4,
+    2,
+    4
+  ]
+}

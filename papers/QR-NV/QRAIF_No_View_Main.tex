@@ -1,0 +1,275 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{QRAIF_No_View_Appendices}[QRAIF_No_View_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+Can a reader's physical interface help select its source, and how much
+source can it certify? These are distinct questions. A universal local
+scalar--trace filter preserves stress conservation only as a constant
+rescaling, and removing every constant vacuum source makes it zero.
+A dynamical coupling field instead carries the compensating reaction
+stress in one action. For certification through a finite quantum channel,
+the distance of a source observable from the dual range equals half the
+largest source difference between equal-output states and the minimax
+absolute error from the exact output. Actual records add sampling cost.
+A second priced record completes a hidden two-qubit interaction; complete
+null stress still misses a real metric-trace source. These results locate
+the obligations of source selection, common vacuum calibration and
+readout closure. They motivate a history-formed covariant interface,
+without making unobserved energy disappear or prohibiting a more complete
+physical account of the reader.
+\end{abstract}
+
+\section{What changes when the instrument sees less?}
+\label{read:question}
+
+An instrument may fail to see energy that still affects the world.
+Alternatively, a physical operation may change the energy itself.
+Confusing these possibilities turns a limitation of evidence into a law
+of matter. The difference is especially consequential when a proposed
+readout interface is asked to explain gravity or vacuum energy.
+
+Genesis Trilogy asks how a world and its participants form in the same
+physical description. Q-RAIF studies the actual couplings through which
+reading and action occur. The question behind ``no view from nowhere''
+is whether those couplings, records and source rules can themselves be
+accounted for inside the world. It need not deny an observer-independent
+world: hidden-source examples will insist that physical differences can
+remain after every allowed record has been fixed.
+
+We first examine physical source selection and its reaction. We then
+hold a source fixed and calculate what an interface can certify. A finite
+completion protocol and the vacuum-trace test make the relation concrete.
+Only after those physical distinctions are established do we return to
+the broader demand that a theory account for its own reader.
+
+\section{A source selector must carry the missing reaction}
+
+Suppose a local rule modifies a stress tensor by
+\[
+ \mathcal F[T]_{\mu\nu}=
+ a(x)T_{\mu\nu}+b(x)(\operatorname{tr}_gT)g_{\mu\nu}.
+\]
+On a connected Minkowski domain of dimension $D\ge2$, require it to
+be conserved for every smooth symmetric conserved tensor $T$, with
+smooth real scalar coefficients $a,b$. Then $a$ must be constant and
+$b=0$. If the rule must also annihilate every constant vacuum source
+$-\rho g$, it is zero. Proposition~\ref{prop:local-filter} in
+Appendix~\ref{sec:dynamic-source} proves this limited but decisive
+obstruction.
+
+Constant trace-free tensors force $da=0$; the metric tensor forces
+$db=0$; a static source with spatially varying $T_{00}$ forces $b=0$.
+The trace-free projection removes constant vacuum energy but fails the
+last conservation test. The proposition concerns this local scalar--trace
+class and all conserved sources. It does not cover derivative, nonlocal,
+additional-field or restricted-matter mechanisms, nor exclude unimodular
+or sequestering equations. A visibility rule of this class cannot alone
+be a universal nontrivial conserved source.
+
+An actual coupling field can exchange stress instead. With scalar
+fields $\chi,\psi$, use one action
+\[
+ S=\int\sqrt{-g}\left[-\tfrac12(\nabla\chi)^2-V(\chi)
+                  +f(\chi)\mathcal L_m\right]d^Dx,
+ \quad \mathcal L_m=-\tfrac12(\nabla\psi)^2-U(\psi),\ f>0.
+\]
+On the matter equation,
+$\nabla^\mu(fT^m_{\mu\nu})=\mathcal L_m\partial_\nu f$.
+On the $\chi$ equation its own stress has exactly the opposite
+divergence, making $T^{\rm tot}=T^\chi+fT^m$ conserved.
+Proposition~\ref{prop:selector-ward} gives the full equations and proof.
+The coupling is physical; treating $f$ as an external switch while
+omitting its reaction would give an incomplete source.
+
+This supplies the conservation part of a selector, not its formation.
+A record would need a further actual interaction to control $\chi$.
+Nor is vacuum energy canceled: $\mathcal L_m\mapsto\mathcal L_m-\rho$
+adds $-\rho f g$ to total stress and $-\rho f'$ to the selector equation.
+A vacuum-adjustment proposal must solve both changed equations with one
+calibration. A conformal modular response cannot simply be reused while
+the interaction changes the matter theory.
+
+Conjecture~\ref{conj:dynamic-interface} proposes the stronger common
+matter--record--controller dynamics: retained histories form stable
+access and change total source through the same interactions. A prescribed
+coupling sequence is not that result. A test must compare formed access
+with fixed and history-erased controls, include controller stress and
+retain one response law. This is the source-selection formation question
+that HAFF-D's physical return can approach\cite{Liu2026HAFFD}.
+
+\section{How much source can remain hidden in the same output?}
+
+Now hold the source observable fixed. Let $\Lambda$ be a trace-preserving
+quantum channel between finite matrix algebras and $H=H^*$ a specified
+source operator. It may be a finite energy or regulated bounded source;
+we do not assign an operator-norm bound to arbitrary continuum stress.
+The datum is $\tr H\rho$, while the ideal interface output is $\Lambda\rho$.
+
+Exact output determines that datum for every input state if and only if
+$H=\Lambda^*O$ for a Hermitian output observable $O$.
+Proposition~\ref{prop:source-complete}, Appendix~\ref{sec:source},
+proves this by identifying the annihilator of $\ker\Lambda$ with the
+dual range. It requires no full tomography of the source.
+
+When it fails, define the operator-norm distance
+\[
+ \delta_H(\Lambda)=\inf_{O=O^*}\|H-\Lambda^*O\|_\infty.
+\]
+Theorem~\ref{thm:minimax} proves the sharp equality
+\[
+ \delta_H(\Lambda)=
+ \frac12\max_{\Lambda\rho=\Lambda\sigma}|\tr H(\rho-\sigma)|
+ =\inf_f\sup_\rho|\tr H\rho-f(\Lambda\rho)|.
+\]
+The function $f$ may be nonlinear and use the exact output state. An
+optimal affine observable already reaches the minimax error. The factor
+one-half matters: trace-norm duality uses kernel elements of norm at
+most one, corresponding to half an equal-output state difference.
+Trace preservation includes constants in the dual range, so no centering
+convention is being hidden in the distance.
+
+The theorem locates irreducible source uncertainty relative to this
+interface. It does not give a finite reader an exact output density
+matrix or a measurement of every dual-range observable. For an actual
+allowed POVM $F_y$ with scores $c_y$, set $O=\sum_yc_yF_y$, score width
+$w=\max c_y-\min c_y$ and residual
+$\delta_O=\|H-\Lambda^*O\|_\infty$. On $n$ independently acquired
+outputs of the same state, Proposition~\ref{prop:finite} guarantees
+\[
+ |\tr H\rho-\overline c|
+ \le\delta_O+w\sqrt{\frac{\ln(2/\zeta)}{2n}}
+\]
+with probability at least $1-\zeta$. Bias and sample error are distinct.
+State acquisition, independent production, effects, stable calibration,
+storage and old references remain physical inputs. Producing independent
+copies is not cloning an unknown state. A supplied Lipschitz response
+law can propagate this source interval, without being derived by it.
+
+\section{Add a record of the missing relation}
+
+Two source qubits give a positive example. Let
+\[
+ H=E_0I+\omega P_{1,A}+gZ_AZ_B,
+ \quad \omega\ge0,\quad E_0\ge|g|,
+\]
+where $P_{1,A}$ projects onto the first qubit's state one.
+If the interface returns only $A$, then $|00\rangle$ and $|01\rangle$
+have identical outputs and energy difference $2g$. The observable
+$E_0I+\omega P_{1,A}$ leaves residual norm $|g|$, so the theorem gives
+$\delta_H(\tr_B)=|g|$. Complete knowledge of $A$ cannot remove that
+interaction uncertainty. The interaction remains in the source.
+
+For actual records, couple a fresh mixed memory of polarization
+$0<v\le1$ to each source qubit by controlled $X$ and read its $Z$
+outcome. The induced effect is $F_y=(I+yvZ)/2$. These gates dephase
+coherence; they are not the L\"uders instrument of that unsharp effect.
+They preserve the diagonal source energy. The $A$ record's score
+$c_A(y)=E_0+\frac\omega2(1-y/v)$ has the same hidden bias $|g|$.
+
+Add a second independent memory coupled to $B$ on the same source pair.
+Use the paired score
+\[
+ c(y_A,y_B)=E_0+\frac\omega2(1-y_A/v)
+                     +g\,y_Ay_B/v^2.
+\]
+The four physical joint effects, weighted by these scores, sum exactly
+to $H$. The missing interaction bias is now zero. The two noises are
+independent conditional on source labels; their outputs need not be
+independent after averaging a correlated source. Appendix~\ref{sec:completion}
+retains the instruments and proof for all two-qubit input states.
+
+At $E_0=1$, $\omega=2$, $g=1/4$, $v=.6$, a conservative $95\%$
+absolute-error certificate of $.5$ needs 328 pairs and 328 ports in
+the one-port task, versus 165 pairs and 330 ports in the completed task.
+It is a tradeoff between source acquisition and port stock, not a
+universal total-energy saving. Each memory has a purity account; the
+gates, reference gain, paired labels, archive and later renewal are
+additional. The new port improves the question the interface can answer,
+rather than merely giving more records of the same marginal.
+
+Even exact algebraic completeness may be ill-conditioned. For a qubit
+dephasing channel with transverse gain $\eta>0$, the source $E(I+X)$
+is reconstructed by $E(I+X/\eta)$; its sensitivity grows as $E/\eta$.
+At $\eta=0$ it acquires hidden floor $E$. Appendix~\ref{sec:conditioning}
+gives commuting test states and a necessary copy count of order
+$\eta^{-2}$ at small gain. An exact dual range and a usable finite
+instrument therefore answer different questions.
+
+\section{Null blindness does not remove vacuum stress}
+
+Complete null contractions of a symmetric tensor determine it only
+up to a metric trace. In dimension $D\ge2$,
+$S_{\mu\nu}k^\mu k^\nu=0$ for every null $k$ exactly when $S=\alpha g$.
+Lemma~\ref{lem:null-trace}, Appendix~\ref{sec:vacuum}, proves this by
+comparing opposite null directions. If both underlying sources are
+conserved on a connected domain, the remaining $\alpha$ is constant.
+It is not an arbitrary invisible spatial profile.
+
+A real vacuum-density difference $-\delta\rho g$ lies in this kernel.
+Q-RAIF Null Cluster reads a gradient contribution economically while
+missing a potential contribution exactly\cite{Liu2026NullCluster}.
+That efficiency is task-specific. In HAFF-D's supplied JT equations,
+the trace shift has zero null components but shifts the dilaton by
+$\kappa L^2\delta\rho$. Missing the source leaves response uncertainty;
+it does not establish degravitation.
+
+We must also distinguish a bookkeeping offset $H\mapsto H+CI$ with
+stress held fixed from a physical change of stress. The first only
+changes an overall phase in ordinary quantum mechanics. The second
+enters the semiclassical source equation with one renormalized vacuum
+calibration\cite{Weinberg1989,Wald1977}. A bare regulator sum is not a
+parameter-free measured vacuum stress.
+
+A material comparison makes the calibration responsibility concrete.
+Changing a coupling profile $a(x)$ in the fixed Gaussian material of
+HAFF-D changes its positive fluctuation operator, spectrum and response.
+The matched one-loop comparison contains
+\[
+ \Delta E_\Lambda=
+ \frac1{8\pi}\int a(x)^2dx\,\ln(\Lambda/\mu)+C_\mu[a]+o(1).
+\]
+Appendix~\ref{sec:material-vacuum} retains the operator, stability,
+boundaries and common counterterm. The logarithm is not a universal finite
+gravitational cost. Once couplings and finite normalization are commonly
+fixed, each profile cannot acquire a separate arbitrary zero to remove
+its response. Causal control further requires an initial-state retarded
+calculation, controller work and reaction stress; a static vacuum
+comparison does not implement that operation.
+
+The source-completion principle is consequently operational: certify
+the source data needed by a proposed response, or retain their uncertainty.
+It supplies no new gravitational eligibility law. Casimir, phase-transition
+and trace-anomaly effects require their own matched source calculations;
+their reality does not depend on a preferred reader's visibility menu
+(Appendix~\ref{sec:visibility}).
+
+\section{Can the account include its own reader?}
+
+The source theorem assumes $H$, $\Lambda$ and an actual instrument.
+Writing them inside a mathematical model is not yet forming their
+physical carrier, coupling and record permissions. The stronger target
+is a common dynamics in which histories change access, access selects
+action, and the total source and later records respond.
+
+The readout-closure conjecture in Appendix~\ref{sec:closure} states this
+explanatory demand and asks whether some interfaces require another level
+of structure. Its stronger possibility is testable. A typed fixed point,
+stratified model or formed executor that accounts internally for its
+records and resources would count positively, even against that
+possibility. It cannot be dismissed by renaming every successful
+construction an external interface. Finite programming and hidden-source
+obstructions do not prohibit those routes.
+
+The world can exceed its current records while remaining available for
+improved interaction. The two-qubit protocol has shown how such an
+improvement can be physical and priced. The coupling-field action has
+shown where selection's reaction must go. Keeping those two achievements
+distinct leaves a sharper formation problem: generate source, sector,
+record and usable apparatus together under one law and calibration.
+Neither an unseen operator nor a philosophical slogan already solves it.
+
+\input{references.tex}
+\end{document}

@@ -1,0 +1,14 @@
+{
+  "minimum_visibility_full_theta_domain": 0.9556565977146235,
+  "joint_vector_radius": 0.07509382142977193,
+  "coarse_theta_bound": 0.07912867733168569,
+  "fine_theta_bound": 0.004296822440195081,
+  "branch_uniqueness_margin": 0.07365413290760889,
+  "boundary_error_checks": 40581,
+  "max_coarse_error_on_grid": 0.037743931792737495,
+  "max_final_error_on_grid": 0.00392716712762331,
+  "source_preparations": 40000,
+  "fresh_field_pulses": 220000,
+  "read_ports_and_binary_records": 40000,
+  "scope": "specified Gaussian coin and supplied .6-purity X/Z instruments, full theta domain; no unique continuum generator"
+}

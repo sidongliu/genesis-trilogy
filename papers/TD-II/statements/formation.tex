@@ -1,0 +1,34 @@
+\begin{proposition}[A finite history-selected frame beats every history-independent foreground]
+\label{prop:finite-formation}
+Let $\rho>0$, $s\ge0$, and use the training and test task above.
+For $L,q>0$, preprocess each observed sample by
+\[
+ z_\ell=y_\ell x_\ell/\rho,\qquad
+ v_\ell=\operatorname{proj}_{\{|v|\le L\}}z_\ell,\qquad
+ \widetilde z_{\ell,i}=q\,\operatorname{round}(v_{\ell,i}/q),
+\]
+with fixed nearest-integer tie rules independent of $U$.
+Set $g=n^{-1}\sum_{\ell=1}^n\widetilde z_\ell$ and choose
+$w\in\arg\max_{a\in\mathcal C}a\cdot g$, again with a fixed tie rule.
+With
+\begin{equation}
+ M_2=4+\frac{2s^2}{\rho^2},\qquad
+ e_{n,L,q}=\sqrt{\frac{M_2}{n}}+\frac{M_2}{L}
+                                     +\frac q{\sqrt2},
+ \label{eq:finite-frame-error}
+\end{equation}
+the prediction risk, averaged over $U$, training and the independent
+test input, satisfies
+\begin{equation}
+ R_{\rm formed}\le s^2+\rho^2
+           [1-\mu^2+4\mu e_{n,L,q}].
+ \label{eq:finite-frame-risk}
+\end{equation}
+Every rank-one foreground chosen independently of the training history
+and $U$, even with its exact $U$-dependent regression coefficient
+supplied, has risk at least $s^2+\rho^2/2$.
+Thus the finite formed frame is strictly better whenever
+$4\mu e_{n,L,q}<\mu^2-1/2$.
+For $n=4096$, $\rho=s=1$, $L=256$, $q=1/1024$, the upper bound is
+$1.414155<1.5$.
+\end{proposition}

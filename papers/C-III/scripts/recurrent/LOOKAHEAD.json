@@ -1,0 +1,42 @@
+{
+  "h": 0.05,
+  "eps": 0.1,
+  "blocks": [
+    {
+      "seed": 91101,
+      "trajectories": 5000,
+      "steps": 700,
+      "burn": 250,
+      "failure": 0.09087733333333334,
+      "se": 0.0003573454825992564,
+      "repair_rate": 0.1919546666666667,
+      "reads_per_round": 3,
+      "objective": "exact sum of current and next restoration success at each retained posterior",
+      "scope": "receding two-step policy, not infinite-horizon optimality; simulated posterior arithmetic binary64"
+    },
+    {
+      "seed": 91102,
+      "trajectories": 5000,
+      "steps": 700,
+      "burn": 250,
+      "failure": 0.09086355555555556,
+      "se": 0.0003537279802271295,
+      "repair_rate": 0.19187733333333334,
+      "reads_per_round": 3,
+      "objective": "exact sum of current and next restoration success at each retained posterior",
+      "scope": "receding two-step policy, not infinite-horizon optimality; simulated posterior arithmetic binary64"
+    },
+    {
+      "seed": 91103,
+      "trajectories": 5000,
+      "steps": 700,
+      "burn": 250,
+      "failure": 0.09029777777777778,
+      "se": 0.000355772815976309,
+      "repair_rate": 0.19155999999999998,
+      "reads_per_round": 3,
+      "objective": "exact sum of current and next restoration success at each retained posterior",
+      "scope": "receding two-step policy, not infinite-horizon optimality; simulated posterior arithmetic binary64"
+    }
+  ]
+}

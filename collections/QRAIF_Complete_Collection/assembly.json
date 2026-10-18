@@ -1,30 +1,68 @@
 {
   "title": "Quantum Reference Algebra for Information Flow",
-  "official_pdf": "QRAIF_Complete_Collection.pdf",
-  "intro_page": 3,
-  "metadata": {
-    "title": "Quantum Reference Algebra for Information Flow",
-    "author": "Sidong Liu",
-    "subject": "World, interface and subject: direction-restoration working edition"
-  },
   "members": [
-    {
-      "id": "QR-A",
-      "title": "Lorentzian Read-out from Local Unitary Propagation: Clifford Relations, Causal Cones and Spectral Mass",
-      "pdf": "../../papers/QR-A/QRAIF_A_manuscript.pdf",
-      "sha256": "ed226dde8b63095a28c1aa96711fe87ff7ea1083310d1f2abc5a25b2b3c6bc80"
+    "QR-A",
+    "QR-B",
+    "QR-C"
+  ],
+  "volumes": {
+    "Main": {
+      "pdf": "QRAIF_Complete_Collection_Main.pdf",
+      "front": "frontmatter_Main.pdf",
+      "front_pages": 3,
+      "members": [
+        {
+          "id": "QR-A",
+          "pdf": "../../papers/QR-A/QRAIF_A_Main.pdf",
+          "sha256": "d8dd67af9ffea7b93c854ce723edfc43e0af5b728ed54c60676036a409564262",
+          "page_start": 4,
+          "pages": 8
+        },
+        {
+          "id": "QR-B",
+          "pdf": "../../papers/QR-B/QRAIF_B_Main.pdf",
+          "sha256": "c800e02be59b709da7edd68721a7bb77ff8fa5b1761b6fc02886e51556ae06ed",
+          "page_start": 12,
+          "pages": 9
+        },
+        {
+          "id": "QR-C",
+          "pdf": "../../papers/QR-C/QRAIF_C_Main.pdf",
+          "sha256": "b4caf8f55c883f42a62d2948f46aa9de795e468602aa970c40c59f04b9003e47",
+          "page_start": 21,
+          "pages": 9
+        }
+      ],
+      "member_cross_volume_links": 89
     },
-    {
-      "id": "QR-B",
-      "title": "Thermodynamic Stability Constraints on Persistent Open Quantum Subsystems: Control Algebra, Physical Actuation and Energy Cost",
-      "pdf": "../../papers/QR-B/QRAIF_B_manuscript.pdf",
-      "sha256": "00ef5590a201565f051e74c8c470e245444f1ba38d0b0aa87baf34f0b3f091af"
-    },
-    {
-      "id": "QR-C",
-      "title": "Representing Control in the World: Retained History, Physical Sources and Renewal in Q-RAIF",
-      "pdf": "../../papers/QR-C/QRAIF_C_manuscript.pdf",
-      "sha256": "b01b95523714700b48a132154a22d1bc5ecdf5dad16fd359f6d1f1c261fe58c3"
+    "Appendices": {
+      "pdf": "QRAIF_Complete_Collection_Appendices.pdf",
+      "front": "frontmatter_Appendices.pdf",
+      "front_pages": 3,
+      "members": [
+        {
+          "id": "QR-A",
+          "pdf": "../../papers/QR-A/QRAIF_A_Appendices.pdf",
+          "sha256": "99aa7e80113ae4e479d50f8cacf545c3c028759f0a223f88c17e309ec3175112",
+          "page_start": 4,
+          "pages": 23
+        },
+        {
+          "id": "QR-B",
+          "pdf": "../../papers/QR-B/QRAIF_B_Appendices.pdf",
+          "sha256": "4f0baf49c62e7d8d486cbf540bbecae9db47e774a8b57f4386467f413e915028",
+          "page_start": 27,
+          "pages": 29
+        },
+        {
+          "id": "QR-C",
+          "pdf": "../../papers/QR-C/QRAIF_C_Appendices.pdf",
+          "sha256": "6587391175c6fb9d0ff697bb1eeafccc95907ec478f9e4ba9c159616148e6c76",
+          "page_start": 56,
+          "pages": 89
+        }
+      ],
+      "member_cross_volume_links": 14
     }
-  ]
+  }
 }

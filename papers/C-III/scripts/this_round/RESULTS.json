@@ -1,0 +1,1144 @@
+{
+  "model": "Three labelled commuting pointer registers, one unknown fault, two paid local diagnostic ports, actual one-bit repair.",
+  "epsilon": {
+    "exact": "1/10",
+    "decimal": 0.1
+  },
+  "read_task_price": {
+    "exact": "1/20",
+    "decimal": 0.05
+  },
+  "adaptive": {
+    "value": {
+      "exact": "29/120",
+      "decimal": 0.24166666666666667
+    },
+    "error": {
+      "exact": "4/25",
+      "decimal": 0.16
+    },
+    "reads": {
+      "exact": "49/30",
+      "decimal": 1.6333333333333333
+    },
+    "operation": "sensor",
+    "cause": null,
+    "children": {
+      "-1": {
+        "prob": {
+          "exact": "11/30",
+          "decimal": 0.36666666666666664
+        },
+        "posterior": [
+          {
+            "exact": "1/11",
+            "decimal": 0.09090909090909091
+          },
+          {
+            "exact": "9/11",
+            "decimal": 0.8181818181818182
+          },
+          {
+            "exact": "1/11",
+            "decimal": 0.09090909090909091
+          }
+        ],
+        "policy": {
+          "value": {
+            "exact": "2/11",
+            "decimal": 0.18181818181818182
+          },
+          "error": {
+            "exact": "2/11",
+            "decimal": 0.18181818181818182
+          },
+          "reads": {
+            "exact": "0",
+            "decimal": 0.0
+          },
+          "operation": "repair",
+          "cause": 1,
+          "children": {}
+        }
+      },
+      "1": {
+        "prob": {
+          "exact": "19/30",
+          "decimal": 0.6333333333333333
+        },
+        "posterior": [
+          {
+            "exact": "9/19",
+            "decimal": 0.47368421052631576
+          },
+          {
+            "exact": "1/19",
+            "decimal": 0.05263157894736842
+          },
+          {
+            "exact": "9/19",
+            "decimal": 0.47368421052631576
+          }
+        ],
+        "policy": {
+          "value": {
+            "exact": "15/76",
+            "decimal": 0.19736842105263158
+          },
+          "error": {
+            "exact": "14/95",
+            "decimal": 0.14736842105263157
+          },
+          "reads": {
+            "exact": "1",
+            "decimal": 1.0
+          },
+          "operation": "record_frame",
+          "cause": null,
+          "children": {
+            "-1": {
+              "prob": {
+                "exact": "91/190",
+                "decimal": 0.4789473684210526
+              },
+              "posterior": [
+                {
+                  "exact": "9/91",
+                  "decimal": 0.0989010989010989
+                },
+                {
+                  "exact": "1/91",
+                  "decimal": 0.01098901098901099
+                },
+                {
+                  "exact": "81/91",
+                  "decimal": 0.8901098901098901
+                }
+              ],
+              "policy": {
+                "value": {
+                  "exact": "10/91",
+                  "decimal": 0.10989010989010989
+                },
+                "error": {
+                  "exact": "10/91",
+                  "decimal": 0.10989010989010989
+                },
+                "reads": {
+                  "exact": "0",
+                  "decimal": 0.0
+                },
+                "operation": "repair",
+                "cause": 2,
+                "children": {}
+              }
+            },
+            "1": {
+              "prob": {
+                "exact": "99/190",
+                "decimal": 0.5210526315789473
+              },
+              "posterior": [
+                {
+                  "exact": "9/11",
+                  "decimal": 0.8181818181818182
+                },
+                {
+                  "exact": "1/11",
+                  "decimal": 0.09090909090909091
+                },
+                {
+                  "exact": "1/11",
+                  "decimal": 0.09090909090909091
+                }
+              ],
+              "policy": {
+                "value": {
+                  "exact": "2/11",
+                  "decimal": 0.18181818181818182
+                },
+                "error": {
+                  "exact": "2/11",
+                  "decimal": 0.18181818181818182
+                },
+                "reads": {
+                  "exact": "0",
+                  "decimal": 0.0
+                },
+                "operation": "repair",
+                "cause": 0,
+                "children": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "fixed": [
+    {
+      "ports": [],
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": 0,
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      }
+    },
+    {
+      "ports": [
+        "sensor"
+      ],
+      "error": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "reads": 1,
+      "value": {
+        "exact": "9/20",
+        "decimal": 0.45
+      }
+    },
+    {
+      "ports": [
+        "record_frame"
+      ],
+      "error": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "reads": 1,
+      "value": {
+        "exact": "9/20",
+        "decimal": 0.45
+      }
+    },
+    {
+      "ports": [
+        "sensor",
+        "sensor"
+      ],
+      "error": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "reads": 2,
+      "value": {
+        "exact": "1/2",
+        "decimal": 0.5
+      }
+    },
+    {
+      "ports": [
+        "sensor",
+        "record_frame"
+      ],
+      "error": {
+        "exact": "4/25",
+        "decimal": 0.16
+      },
+      "reads": 2,
+      "value": {
+        "exact": "13/50",
+        "decimal": 0.26
+      }
+    },
+    {
+      "ports": [
+        "record_frame",
+        "sensor"
+      ],
+      "error": {
+        "exact": "4/25",
+        "decimal": 0.16
+      },
+      "reads": 2,
+      "value": {
+        "exact": "13/50",
+        "decimal": 0.26
+      }
+    },
+    {
+      "ports": [
+        "record_frame",
+        "record_frame"
+      ],
+      "error": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "reads": 2,
+      "value": {
+        "exact": "1/2",
+        "decimal": 0.5
+      }
+    }
+  ],
+  "best_fixed": {
+    "exact": "13/50",
+    "decimal": 0.26
+  },
+  "strict_gap": {
+    "exact": "11/600",
+    "decimal": 0.018333333333333333
+  },
+  "finite_gate_delta": {
+    "exact": "1/10000",
+    "decimal": 0.0001
+  },
+  "finite_risk_upper": {
+    "exact": "36349/150000",
+    "decimal": 0.24232666666666666
+  },
+  "finite_regret": {
+    "exact": "33/50000",
+    "decimal": 0.00066
+  },
+  "exact_grid": [
+    {
+      "epsilon": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "cost": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "value": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "error": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "reads": {
+        "exact": "5/3",
+        "decimal": 1.6666666666666667
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "cost": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "value": {
+        "exact": "1/60",
+        "decimal": 0.016666666666666666
+      },
+      "error": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "reads": {
+        "exact": "5/3",
+        "decimal": 1.6666666666666667
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "cost": {
+        "exact": "1/20",
+        "decimal": 0.05
+      },
+      "value": {
+        "exact": "1/12",
+        "decimal": 0.08333333333333333
+      },
+      "error": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "reads": {
+        "exact": "5/3",
+        "decimal": 1.6666666666666667
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "cost": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "value": {
+        "exact": "1/6",
+        "decimal": 0.16666666666666666
+      },
+      "error": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "reads": {
+        "exact": "5/3",
+        "decimal": 1.6666666666666667
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "cost": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "cost": {
+        "exact": "1/2",
+        "decimal": 0.5
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "cost": {
+        "exact": "3/5",
+        "decimal": 0.6
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "cost": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "value": {
+        "exact": "83/5000",
+        "decimal": 0.0166
+      },
+      "error": {
+        "exact": "83/5000",
+        "decimal": 0.0166
+      },
+      "reads": {
+        "exact": "499/300",
+        "decimal": 1.6633333333333333
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "cost": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "value": {
+        "exact": "997/30000",
+        "decimal": 0.03323333333333333
+      },
+      "error": {
+        "exact": "83/5000",
+        "decimal": 0.0166
+      },
+      "reads": {
+        "exact": "499/300",
+        "decimal": 1.6633333333333333
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "cost": {
+        "exact": "1/20",
+        "decimal": 0.05
+      },
+      "value": {
+        "exact": "2993/30000",
+        "decimal": 0.09976666666666667
+      },
+      "error": {
+        "exact": "83/5000",
+        "decimal": 0.0166
+      },
+      "reads": {
+        "exact": "499/300",
+        "decimal": 1.6633333333333333
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "cost": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "value": {
+        "exact": "343/1875",
+        "decimal": 0.18293333333333334
+      },
+      "error": {
+        "exact": "83/5000",
+        "decimal": 0.0166
+      },
+      "reads": {
+        "exact": "499/300",
+        "decimal": 1.6633333333333333
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "cost": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "cost": {
+        "exact": "1/2",
+        "decimal": 0.5
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "cost": {
+        "exact": "3/5",
+        "decimal": 0.6
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "cost": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "value": {
+        "exact": "4/25",
+        "decimal": 0.16
+      },
+      "error": {
+        "exact": "4/25",
+        "decimal": 0.16
+      },
+      "reads": {
+        "exact": "49/30",
+        "decimal": 1.6333333333333333
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "cost": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "value": {
+        "exact": "529/3000",
+        "decimal": 0.17633333333333334
+      },
+      "error": {
+        "exact": "4/25",
+        "decimal": 0.16
+      },
+      "reads": {
+        "exact": "49/30",
+        "decimal": 1.6333333333333333
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "cost": {
+        "exact": "1/20",
+        "decimal": 0.05
+      },
+      "value": {
+        "exact": "29/120",
+        "decimal": 0.24166666666666667
+      },
+      "error": {
+        "exact": "4/25",
+        "decimal": 0.16
+      },
+      "reads": {
+        "exact": "49/30",
+        "decimal": 1.6333333333333333
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "cost": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "value": {
+        "exact": "97/300",
+        "decimal": 0.3233333333333333
+      },
+      "error": {
+        "exact": "4/25",
+        "decimal": 0.16
+      },
+      "reads": {
+        "exact": "49/30",
+        "decimal": 1.6333333333333333
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "cost": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "cost": {
+        "exact": "1/2",
+        "decimal": 0.5
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "cost": {
+        "exact": "3/5",
+        "decimal": 0.6
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/5",
+        "decimal": 0.2
+      },
+      "cost": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "value": {
+        "exact": "23/75",
+        "decimal": 0.30666666666666664
+      },
+      "error": {
+        "exact": "23/75",
+        "decimal": 0.30666666666666664
+      },
+      "reads": {
+        "exact": "8/5",
+        "decimal": 1.6
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/5",
+        "decimal": 0.2
+      },
+      "cost": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "value": {
+        "exact": "121/375",
+        "decimal": 0.32266666666666666
+      },
+      "error": {
+        "exact": "23/75",
+        "decimal": 0.30666666666666664
+      },
+      "reads": {
+        "exact": "8/5",
+        "decimal": 1.6
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/5",
+        "decimal": 0.2
+      },
+      "cost": {
+        "exact": "1/20",
+        "decimal": 0.05
+      },
+      "value": {
+        "exact": "29/75",
+        "decimal": 0.38666666666666666
+      },
+      "error": {
+        "exact": "23/75",
+        "decimal": 0.30666666666666664
+      },
+      "reads": {
+        "exact": "8/5",
+        "decimal": 1.6
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/5",
+        "decimal": 0.2
+      },
+      "cost": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "value": {
+        "exact": "7/15",
+        "decimal": 0.4666666666666667
+      },
+      "error": {
+        "exact": "23/75",
+        "decimal": 0.30666666666666664
+      },
+      "reads": {
+        "exact": "8/5",
+        "decimal": 1.6
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/5",
+        "decimal": 0.2
+      },
+      "cost": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/5",
+        "decimal": 0.2
+      },
+      "cost": {
+        "exact": "1/2",
+        "decimal": 0.5
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "1/5",
+        "decimal": 0.2
+      },
+      "cost": {
+        "exact": "3/5",
+        "decimal": 0.6
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "cost": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "value": {
+        "exact": "14/25",
+        "decimal": 0.56
+      },
+      "error": {
+        "exact": "14/25",
+        "decimal": 0.56
+      },
+      "reads": {
+        "exact": "23/15",
+        "decimal": 1.5333333333333334
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "cost": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "value": {
+        "exact": "863/1500",
+        "decimal": 0.5753333333333334
+      },
+      "error": {
+        "exact": "14/25",
+        "decimal": 0.56
+      },
+      "reads": {
+        "exact": "23/15",
+        "decimal": 1.5333333333333334
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "cost": {
+        "exact": "1/20",
+        "decimal": 0.05
+      },
+      "value": {
+        "exact": "191/300",
+        "decimal": 0.6366666666666667
+      },
+      "error": {
+        "exact": "14/25",
+        "decimal": 0.56
+      },
+      "reads": {
+        "exact": "23/15",
+        "decimal": 1.5333333333333334
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "cost": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "cost": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "cost": {
+        "exact": "1/2",
+        "decimal": 0.5
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    },
+    {
+      "epsilon": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "cost": {
+        "exact": "3/5",
+        "decimal": 0.6
+      },
+      "value": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "error": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "reads": {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    }
+  ],
+  "repair_truth_table": [
+    {
+      "fault": "world",
+      "command": "world",
+      "routine_after": 1,
+      "restored": true
+    },
+    {
+      "fault": "world",
+      "command": "sensor",
+      "routine_after": 1,
+      "restored": false
+    },
+    {
+      "fault": "world",
+      "command": "record_frame",
+      "routine_after": 1,
+      "restored": false
+    },
+    {
+      "fault": "sensor",
+      "command": "world",
+      "routine_after": 1,
+      "restored": false
+    },
+    {
+      "fault": "sensor",
+      "command": "sensor",
+      "routine_after": 1,
+      "restored": true
+    },
+    {
+      "fault": "sensor",
+      "command": "record_frame",
+      "routine_after": 1,
+      "restored": false
+    },
+    {
+      "fault": "record_frame",
+      "command": "world",
+      "routine_after": 1,
+      "restored": false
+    },
+    {
+      "fault": "record_frame",
+      "command": "sensor",
+      "routine_after": 1,
+      "restored": false
+    },
+    {
+      "fault": "record_frame",
+      "command": "record_frame",
+      "routine_after": 1,
+      "restored": true
+    }
+  ],
+  "four_cause_diagnosis": {
+    "error": {
+      "exact": "0",
+      "decimal": 0.0
+    },
+    "reads": {
+      "exact": "2",
+      "decimal": 2.0
+    }
+  },
+  "replay_independent_repair_error": {
+    "exact": "2/3",
+    "decimal": 0.6666666666666666
+  },
+  "phase_before_query": "All routine product records have the same law; no fault label or hidden body bit enters the policy.",
+  "limitations": "Given fault family, reference ports, independent noise, clock and control permissions; no claim of phenomenal experience or total heat."
+}

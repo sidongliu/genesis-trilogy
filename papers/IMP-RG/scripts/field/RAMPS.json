@@ -1,0 +1,11 @@
+{
+  "ramp_duration": 6.687179217594346e-06,
+  "max_force_slope": 55905.44176521992,
+  "alpha_rectangular": 0.4012307530556607,
+  "alpha_ramped": 0.40122520973423403,
+  "displacement_change": 2.0723690984963505e-06,
+  "certified_change_bound": 5e-06,
+  "remaining_amplitude_allowance": 5e-06,
+  "work": "Actual ramp work is -u integral f_prime(s) B^T X_s ds; table gives rectangular work only.",
+  "scope": "Known envelope, K, clock and calibrated amplitude supplied; force-device total energy uncomputed."
+}

@@ -1,0 +1,31 @@
+{
+  "matrix_error": 1.6533472334416248e-15,
+  "clock_states": 9,
+  "clock_energy": 0.16,
+  "time": 78.53981633974483,
+  "learned_sign": [
+    {
+      "n": 8,
+      "frame_error": 0.023127640473599977,
+      "reads": 16
+    },
+    {
+      "n": 32,
+      "frame_error": 2.2921511960356995e-05,
+      "reads": 64
+    },
+    {
+      "n": 64,
+      "frame_error": 3.6107495824583832e-09,
+      "reads": 128
+    },
+    {
+      "n": 128,
+      "frame_error": 1.2273048821879533e-16,
+      "reads": 256
+    }
+  ],
+  "frame_recoverable_from_body_parity": true,
+  "input_scope": "held dual-rail qubit, coherent reference allowed; no storage noise in matrix check",
+  "noise_certificate": "add 16 gamma T during this two-site installation, plus training and wrong-frame exposures"
+}

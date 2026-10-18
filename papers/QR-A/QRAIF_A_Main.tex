@@ -1,0 +1,299 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{QRAIF_A_Appendices}[QRAIF_A_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+How can propagation acquire a Lorentzian read-out when the costs of control
+are positive? We begin with a finite-range unitary step and separate its
+control norm, characteristic shell, spacetime form and spectral mass. For
+a first-order Hermitian symbol with independent spatial coefficients, all
+bands share one quadratic shell exactly when the coefficients satisfy the
+corresponding Clifford relations. The frequency of the supplied evolution
+gives the relative sign in that form; both branches are needed for the
+complete cone. A finite carrier bounds the available directions, while
+lattice examples separate support, group and rest-and-curvature speeds.
+Actual angle records certify a prescribed walk's dictionary within a
+declared window. For several species, fixed-block mixing cannot merge
+different shells, whereas a mediator flow aligns speeds under accumulated
+interaction conditions. Stability at a supplied Lorentz-invariant fixed
+point is a further result. These steps locate a conditional physical
+interface, leaving the carrier, time, accessible momentum window and
+formation of aligned control as distinct responsibilities.
+\end{abstract}
+
+\section{Where could an indefinite direction come from?}
+\label{read:question}
+
+A process can pay a positive cost to control another process. Nothing in
+that fact says that the world through which either propagates must carry
+a Lorentzian metric. A positive quadratic form remains positive after
+every invertible change of variables. Writing one coordinate with a minus
+sign would add a new physical claim.
+
+Genesis Trilogy asks how a world, its readers and their physical interfaces
+form from a global quantum description. HAFF follows selected distinctions
+and geometric reconstruction, T-DOME follows historical organization, and
+Q-RAIF asks how control and reading connect to physical propagation. This
+paper pursues one precise part: which propagation condition supplies an
+indefinite read-out, and what must still be given before it becomes the
+common spacetime of interacting matter?
+
+We start with a local unitary dynamics, rather than assume Clifford
+generators for a chosen signature. The lattice of positions, neighborhood
+and step time are supplied. This does not yet explain their origin, but it
+lets us identify exactly which later structure follows from them. Four
+objects will remain separate:
+\begin{center}
+\small
+\begin{tabular}{P{2.6cm}P{4.7cm}P{5.8cm}}
+\toprule
+Object & Meaning & What it does not identify by itself\\
+\midrule
+Positive control form & Norm or physical work on internal generators & An indefinite spacetime metric\\
+Propagation shell & Allowed frequency--momentum branches & The support of every lattice state\\
+Lorentzian form & A quadratic frequency--momentum relation with one opposed sign & A shared cone for every species\\
+Spectral mass & Rest gap and momentum curvature in a selected band & Positive-energy covariance or particle-mass origin\\
+\bottomrule
+\end{tabular}
+\end{center}
+Appendix~\ref{sec:objects} gives the definitions and
+Proposition~\ref{prop:sylvester} proves the positivity obstruction. The
+distinction is essential to finding a physical bridge rather than an
+identity between unlike quantities.
+
+\section{A unitary step makes a spectral question possible}
+
+A finite-range translation-invariant step acts on
+$\ell^2(\Lambda)\otimes\mathbb C^s$ by
+\[
+ (W\psi)(x)=\sum_{h\in N}A_h\psi(x-h),
+ \qquad W(k)=\sum_{h\in N}A_h e^{-ik\cdot h}.
+\]
+Here $N$ is the finite set of allowed displacements, $s$ the internal
+dimension, and $W(k)$ is unitary at every lattice momentum $k$. A step
+takes time $\tau$; eigenphases $e^{-i\omega_b(k)\tau}$ define bands.
+Near a chosen band point, a selected logarithm has first-order symbol
+\[
+ H(q)=\sum_{i=1}^d q_i\alpha_i+\mu\beta,
+ \qquad \alpha_i,\beta\ \hbox{Hermitian}.
+\]
+$q$ is momentum relative to that point, $\mu$ a gap parameter, and $H$
+has frequency units with $\hbar=1$ in this symbol. The model and its
+scaling limit are given in Appendix~\ref{sec:model}.
+
+Hermiticity makes every frequency root of $\det(\omega I-H(q))$ real.
+Its homogeneous principal part is therefore hyperbolic in the supplied
+frequency direction (Theorem~\ref{thm:hyperbolic}). Hyperbolicity alone
+does not make all bands obey one quadratic relation. That is an additional
+condition to test.
+
+Assume the spatial matrices $\alpha_i$ are linearly independent. All
+eigenvalues obey $\omega^2=Q(q)+\mu^2$ for every $q$ if and only if
+\[
+ H(q)^2=[Q(q)+\mu^2]I.
+\]
+Expanding this identity gives exactly
+\[
+ \{\alpha_i,\alpha_j\}=2Q_{ij}I,\qquad
+ \mu\{\alpha_i,\beta\}=0,\qquad
+ \mu^2(\beta^2-I)=0.
+\]
+The quadratic form $Q$ is positive definite: a Hermitian spatial symbol
+has nonnegative square, and independence excludes a nonzero null
+direction. It is its normalized Hilbert--Schmidt square,
+$Q(q)=s^{-1}\tr[(\sum_iq_i\alpha_i)^2]$.
+Theorem~\ref{thm:shell} in Appendix~\ref{sec:indefinite} proves both
+directions, the branch multiplicities and group-velocity relation.
+
+The read-out form is now
+$\eta(\omega,q)=\omega^2-Q(q)$, with signature $(1,d)$.
+The relative minus sign comes from solving the evolution's characteristic
+equation, rather than converting a positive control norm. When $\mu\ne0$,
+$\gamma^0=\beta$ and $\gamma^i=\beta\alpha_i$ give the Lorentzian
+Clifford generators (Corollary~\ref{cor:gamma}). For a massless symbol
+one may double the carrier to construct them. The quadratic characteristic
+form can exist on the original smaller carrier without such a
+representation there.
+
+The entire null cone requires both signs of the principal frequency.
+They are present for $d\ge2$, for $\mu\ne0$, or in the remaining
+one-dimensional massless case if $\alpha_1$ has both positive and negative
+eigenvalues. The single chiral shift $H(q)=cq$ lies on only one branch.
+Conversely, a constrained field such as Maxwell theory can have a
+quadratic physical cone while its unconstrained symbol also has a flat
+band. The theorem covers every internal band, not that constrained class
+(Remark~\ref{rem:boundary}).
+
+These conditions give the argument its reach. The signature follows from
+the single-shell property of the supplied Hermitian evolution. The
+absence of birefringence, the linear band point and the evolution time
+still have to be physically obtained.
+
+\section{What a finite carrier permits, and what a calibration certifies}
+
+Clifford relations constrain how many independent spatial directions a
+carrier can support. Write $s=2^\nu m$ with odd $m$. Then
+\[
+ d+[\mu\ne0]\le2\nu+1.
+\]
+Theorem~\ref{thm:dimension}, Appendix~\ref{sec:dimension}, proves this
+using complex Clifford representations and constructs every allowed
+case. A qubit allows up to three massless directions or two massive ones;
+three massive directions require internal dimension divisible by four.
+
+For a traceless massless qubit symbol, every internal rotation axis is
+coupled to momentum exactly when $d=3$ (Proposition~\ref{prop:qubit}).
+That is a characterization, with full use of the internal axes as a
+premise. Even an irreducible two-dimensional symbol
+$q_x\sigma_x+q_y\sigma_y$ omits one axis. The minimal-carrier
+conjecture asks for a physical reason to favor full coupling and the
+qubit itself; it does not derive three dimensions from irreducibility
+(Conjecture~\ref{conj:minimal}).
+
+Finite records must also distinguish an exact identity from an approximate
+one. Proposition~\ref{prop:residual} in Appendix~\ref{sec:residual}
+propagates calibrated anticommutator residuals and implementation error
+into a bound on each squared band energy. It is a forward certificate on
+the stated momentum window. It neither repairs approximate generators
+to an exact Clifford representation nor grants operator-norm calibration
+from a weak effect menu.
+
+An average trace identity is insufficient. The walk
+$W(k)=\operatorname{diag}(e^{-ik},e^{-2ik})$ has a positive spatial
+Hilbert--Schmidt square $5q^2/2$, yet its two states move at speeds one
+and two. The scalar operator square carries more physical information
+than its average over the carrier.
+
+\section{A lattice reader must say which speed it reads}
+
+Here a read-out dictionary is the specified map from calibrated walk
+parameters to quantities such as rest energy, mass and inferred speed.
+An effect menu is the set of measurement effects the reader is actually
+allowed to implement; a small such set need not certify an operator norm.
+
+The original neighborhood gives strict support:
+after $n$ steps an initial support $S$ remains in $S+nN$. At a smooth
+nondegenerate band point, the group velocity lies in
+$\tau^{-1}\conv N$ (Proposition~\ref{prop:polytope}). A round massless
+cone therefore has speed at most the inradius of that polytope per step.
+Appendix~\ref{sec:lattice} retains the proof, Weyl-automaton calculations,
+nodes and wave-packet diagnostics.
+
+A one-dimensional coined walk makes the distinctions visible. With
+spacing $a$, time $\tau$ and coin angle $0<\theta<\pi/2$,
+$\cos(\omega\tau)=\cos\theta\cos(ka)$. Its three speeds are
+\[
+ c_{\rm support}=a/\tau,\qquad
+ v_{\max}=(a/\tau)\cos\theta,\qquad
+ c_{\rm eff}=(a/\tau)\sqrt{\theta\cot\theta}.
+\]
+The last is inferred from rest energy $E_0=\hbar\theta/\tau$ and
+inertial curvature mass $m_*=\hbar\tau\tan\theta/a^2$ by
+$E_0=m_*c_{\rm eff}^2$. It lies strictly between the fastest wave-packet
+speed and the support speed, and no wave packet reaches it.
+Proposition~\ref{prop:walk} proves these statements. They coincide only
+in the relevant scaling limit.
+
+The same issue persists in higher dimensions. The Weyl automaton has a
+round low-momentum cone inside a cubic support region. A one-site input
+populates the whole band and puts substantial probability outside the
+round cone while staying inside the cube. Narrow-momentum preparation
+reduces that leakage. Which node, momentum window and speed observable
+the instrument reaches are therefore physical parts of the read-out map
+(Appendix~\ref{sec:readout}).
+
+That map can be calibrated. The companion mass--energy protocol uses
+actual mixed-memory records, a uniform zero mode on a supplied ring and
+a fresh Gaussian oscillator drive to certify the coin angle
+\cite{Liu2026QRAIF_ME}. Appendix~\ref{sec:actual-cone} propagates its
+confidence interval into the ideal dictionary. At true angle $.3$ and
+$a=\tau=1$, its stated $95\%$ event implies
+\[
+ c_{\rm eff}\in[.9838969,.9856636],\qquad
+ v_{\max}\in[.9527616,.9578408].
+\]
+The support speed one is supplied. These are conditional inferences about
+the prescribed walk, not measured long-time velocities of its noisy drive
+channel. The actual ring, axes, phase reference, gain, clock, ports and
+record archive enter the budget. The finite-angle mass window has a
+testable failure boundary rather than global Lorentzian validity.
+
+\section{Why one species' shell is not everyone's spacetime}
+
+Suppose two species separately have quadratic spatial forms $Q_1,Q_2$.
+An off-diagonal one-particle coupling can mix them without changing those
+principal blocks. It cannot make their squared symbol scalar when
+$Q_1\ne Q_2$: Theorem~\ref{thm:mixing} gives a nonzero
+Hilbert--Schmidt residual independent of mixing strength. Even equal
+slopes at one avoided crossing do not imply a common quadratic cone.
+This obstruction must be separated from interactions that actually
+renormalize the propagation coefficients.
+
+The mediator model supplies the latter possibility. Fermions of speeds
+$v_a$ couple to one scalar of speed $u$ through prescribed nonnegative
+coupling histories $g_a^2(l)$, with scale variable
+$l=\ln(\Lambda/E)$. At one loop each speed moves toward the others;
+all remain between the initial extreme speeds. Theorem~\ref{thm:consensus}
+in Appendix~\ref{sec:species} bounds their diameter using the integral
+of the weakest simultaneous coupling. Corollary~\ref{cor:intermittent}
+gives a stronger convergence criterion: if every edge has divergent
+accumulated coupling $\int_0^\infty g_a^2 dl$, every species reaches the
+mediator's limiting speed, even if different edges act on disjoint scale
+intervals. That statement concerns renormalization scale, not alternating
+contacts in laboratory time. A multispecies beta function must establish
+the assumed coupling histories, and the weak-coupling description must
+remain applicable.
+
+Finite accumulated interaction need not erase initial differences.
+Marginally irrelevant Yukawa coupling gives only logarithmic alignment;
+for one Dirac species the relative difference decays with exponent $7/15$
+in $\ln(\Lambda/E)$. The full flow and numerical diagnostics are retained
+in Proposition~\ref{prop:yukawa} and equation~\eqref{eq:log-rate}.
+Its slow rate motivates the stronger-coupling or protecting-symmetry
+proposal of Conjecture~\ref{conj:power}, rather than a claim that weak
+coupling explains the observed equality of cones.
+
+A supplied Lorentz-invariant conformal fixed point permits a different
+test. In $D\ge3$, under the stated translation, rotation and CPT
+conditions, relative-speed spin-two perturbations are irrelevant when
+the stress tensor is the only conserved spin-two current
+(Theorem~\ref{thm:cft-cones}). Extra conserved currents are marginal
+exceptions; their count alone does not count independent sectors.
+This is stability near that fixed point, not its derivation from a
+microscopic walk. Two-dimensional sectors and composite bands have
+further counterexamples, kept in Appendix~\ref{sec:species}.
+
+\section{Returning the shell to the physical interface}
+
+The single-shell result supplies an exact relation that other parts of
+the theory can consume. For a centered independent field input, Q-RAIF B
+prices a control generator by the expectation of its square. If a
+calibrated invertible map makes that control the actual spatial symbol,
+state-independent charging is equivalent to the scalar-square shell
+condition\cite{Liu2026QRAIF_B}. Appendix~\ref{sec:physical-interfaces}
+keeps the energy scale, alignment and commuting-free-evolution
+conditions. Its work form is the positive spatial pullback; it is not
+$\omega^2-Q$.
+
+Q-RAIF C uses the closed carrier's generators for an exact representation
+\cite{Liu2026QRAIF_C}. Discarding its drive is a different channel problem.
+The mass--energy interface additionally needs the selected positive band
+and its positive-energy Poincar\'e representation; a symmetric pair of
+symbol eigenvalues alone does not supply either. A finite lattice window
+is not closed under arbitrary boosts.
+
+The world problem has consequently advanced to identifiable physical
+relations. A local Hermitian evolution with one shell supplies a Lorentzian
+characteristic form; its finite carrier constrains dimensions; actual
+records can calibrate a window; sufficiently accumulated interactions can
+align distinct speeds. A common interacting infrared regime, the origin
+of the carrier and clock, and historical formation of control alignment
+remain stronger generation tasks. The modular and geometric connections
+in Appendix~\ref{sec:relations} require their own continuum and state
+conditions. The present cone can enter those questions as a conditional
+output, without being treated as the spacetime of every possible process.
+
+\input{references.tex}
+\end{document}

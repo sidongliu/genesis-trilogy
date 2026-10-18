@@ -1,0 +1,504 @@
+\input{shared_preamble.tex}
+\externaldocument[][nocite]{Brain_Anchor_v2_Appendices}[Brain_Anchor_v2_Appendices.pdf]
+\begin{document}
+\emergencystretch=2em
+\raggedbottom
+\maketitle
+\begin{abstract}
+A brain-centered observer reaches its world through relations that it can learn,
+lose and restore. The proposed anchor is therefore not an anatomical boundary
+alone, but a maintained organization of usable access. A finite channel model
+shows how joint history acquires unknown source membership and relative
+orientation, enabling one channel to replace another and changing a physical
+carrier through feedback. Relation-specific lesions, maintenance prices and
+randomized interventions distinguish that mechanism from mere correlation.
+Quantum constructions ask the stronger question of forming access while unknown
+content is already held. Past access-dependent damage can change the best next
+command even when the present body channel and ordinary parameter posterior
+agree. Records can also select a protected encoding and install it through
+finite local pulses with noise left on; the error includes training loss,
+mistaken relations and migration. More training can improve identification while
+damaging the content it is meant to preserve. Biological and reflective
+interventions are proposed separately from these finite physical witnesses.
+Neither the witnesses nor the proposed interventions establish phenomenal
+experience or a quantum neural encoding.
+\end{abstract}
+
+\section{What anchors an observer to a changing body?}
+\label{read:question}
+
+Starting from a physical world does not yet tell us which parts of it constitute
+an observer's usable access. A retina, a hand and an internal estimate do not
+become one workspace simply because their signals are correlated. Some process
+must learn which signal can substitute for another, which discrepancy calls for
+a correction, and which route is worth keeping available. The body supplies
+constraints and possibilities; its functional boundary can change without a
+change in the inventory of sensors.
+
+The hypothesis of this paper is that learned, maintained causal relations help
+anchor a brain-centered observer. A relation belongs to this organization when
+an actual consumer can use it: to recover a missing reading, predict a failure,
+select a correction or protect content through a bodily change. This is a
+proposal about physical organization, not a definition of consciousness. It
+also leaves a real formation question: which useful relations come from history,
+and which channels, consumers and interventions have been supplied beforehand?
+
+There are established precedents. Multisensory causal-inference models estimate
+whether cues have a common cause \cite{Kording2007}; sensorimotor models distinguish
+body errors from environmental errors through generalization \cite{Berniker2008};
+plasticity can organize and maintain neural assemblies \cite{LitwinKumar2014}.
+Here the aim is to connect acquisition, use and bodily consequence in a finite
+construction, rather than claim invention of correlation learning or evidence
+that neurons implement the quantum codes studied below.
+
+This proposal suggests a biological experiment before any algebra is written.
+Train a sensorimotor transformation, preserve current inputs and single-channel
+accuracy, and separately disrupt its translation, its throughput and its route
+to correction. Restore throughput without paired retraining; then supply paired
+experience without restoring the old route. A learned-access account predicts
+relation-specific substitution, transfer and recovery, with maintenance changing
+when a route's future task value changes. An availability-only account need not
+predict these relational effects. Fatigue, arousal and nonspecific load require
+separate controls. A completely copied adaptive controller can reproduce the
+effect; biological origin is not an extra operational privilege
+(Appendices, Section~\ref{sec:biology}).
+
+To see what such a test would establish, we first construct learned access using
+classical records and an actual physical consumer. We then ask whether history
+can reorganize access to quantum content without replacing that content. The
+second question exposes both a stronger positive result and an irreversible
+cost that a fresh-state calibration experiment would miss.
+
+\section{A relation becomes access when something can use it}
+
+Consider $K$ binary carriers. A fixed unknown partition puts them into source
+blocks. On every trial, each block draws its own independent fair sign $X_C$.
+Carrier $i$ has value $V_i=s_iX_{[i]}$, where $s_i=\pm1$ is an unknown, fixed
+orientation. Its noisy reader returns
+\[
+ Y_i=V_i\epsilon_i,\qquad
+ \Prb(\epsilon_i=-1)=\eta\in(0,1/2),\qquad \nu=1-2\eta.
+\]
+Trials are independent and the readout noises are independent. The learner knows
+this family and the permitted links, but not the grouping, signs or true carrier
+values. Every individual reader has a fair marginal. The joint moments carry
+the information that the separate readers lack:
+\[
+ \E(Y_iY_j)=\nu^2s_is_j\quad\hbox{within a source block},
+ \qquad \E(Y_iY_j)=0\quad\hbox{between blocks}.
+\]
+Absolute orientation of an entire block is unidentifiable: reversing its source
+and every sign changes nothing observable. Relative orientation is enough for
+substitution.
+
+After $n$ joint trials, threshold the magnitude of each empirical pair moment at
+$\nu^2/2$, retain its sign, and use a fixed spanning-tree rule to translate within
+each resulting component. This acquires the exact signed source cliques except
+with probability at most
+\begin{equation}
+ \varepsilon_n=\min\{1,K(K-1)e^{-n\nu^4/8}\}.
+ \label{read:formation}
+\end{equation}
+The proof only needs independence across trials, not between pairs sharing a
+channel. A passive two-channel shared-source versus independent-source lower
+bound has the same $\nu^{-4}$ noise scaling near an uninformative reader;
+the sufficient bound is not presented as optimal in $K$ or in its constants
+(Theorem~\ref{thm:formation}, Proposition~\ref{prop:lower}).
+
+This certificate assumes joint accumulation of all the pair statistics
+and a supplied procedure to turn them into usable routing. Those
+processing permissions are inputs; the learned objects are membership
+and relative orientation, not the accumulator or routing hardware.
+
+Identification alone is not yet a workspace. On a fresh trial make one target
+unreadable, permit one reading of each other channel, and let a target-specific
+consumer route the learned peers into a majority register after correcting their
+relative signs. A fair independent coin resolves ties, including no available
+peers. If the target has $m$ true peers, their known-structure majority error
+$q_m(\eta)$ is the binomial tail, with half weight on a tie. For learned routing,
+\[
+ 0\le R_n-q_m\le(1-2q_m)\varepsilon_n.
+\]
+Thus a retained relation becomes useful missing information in a real decoding
+channel, rather than an additional direct observation of the target
+(Section~\ref{sec:register}, Theorem~\ref{thm:risk}). Separate consumers may receive
+copies of this classical register even when their carrier algebras have no
+nontrivial literal intersection.
+
+The task gives a precise sense in which memory matters. Under independent uniform
+unknown signs, fresh peer records with no target-apparatus relational memory give
+target error exactly $1/2$, even with an independent donor's records and routing.
+The target-sign reversal leaves all permitted observations invariant. Retained
+routing breaks that ambiguity for the target apparatus. Erasing the raw log but
+keeping the acquired transformation does not erase this memory; a faithful copy
+of that transformation can retain the ability (Proposition~\ref{prop:memory}).
+
+The same estimate can act. Flip the target with a physical $X$ pulse when its
+estimated sign is negative, then allow an independent bath flip of probability
+$d\le1/2$. Its final negative-state probability is
+\[
+ L_n=d+(1-2d)R_n.
+\]
+For three peers with $\eta=.1$ and $d=.05$, correct routing gives $L=.0752$
+instead of $1/2$. This is a changed carrier, not a changed description of an
+unchanged world. Sources and task inputs are freshly prepared each episode;
+the calculation does not give a continuously controlled neural steady state.
+The finite pulse cost, amplitude limit and separate acquisition and memory costs
+are specified in Section~\ref{sec:action}.
+
+What has formed is membership and translation within supplied sensors, links,
+sampling, powered lookup and consumers. The result does not generate those
+primitive permissions. It does show why a boundary defined solely by the
+unchanging hardware can miss a material difference created by history.
+
+\section{Learning and keeping access are different physical jobs}
+
+A record cannot be acquired through a failed port, and a stored translation
+cannot execute itself. These two facts lead to different tests. When ports fail
+and recover independently with failure probability $h\in(0,1)$ and recovery probability
+$r\in(0,1)$ per operating step, their stationary working fraction is $q=r/(r+h)$ and
+paired acquisition has long-run throughput $q^2$. This is not a finite-deadline
+guarantee. Installation must use actual completed records, with completion chosen
+before, or conditionally independently of, the current fresh source and noise.
+Outcome-dependent retention can bias the learned relation. A time-uniform
+martingale certificate permits adaptive installation on this actual acquisition
+clock (Proposition~\ref{prop:recordclock}).
+
+Even correct memory does not replace present availability. For a correctly routed
+block of size $b$, let $Q_b(q)$ be the majority error averaged over the binomial
+number of its $b-1$ available peers. A target that is unavailable cannot be
+corrected. The physical task loss is exactly
+\[
+ L_b(q)=\frac{1-q}{2}
+       +q\{d+(1-2d)Q_b(q)\}.
+\]
+For $b=4,\eta=.1,d=.05$, this is $.0752$ at $q=1$ and $.33845$ at $q=.5$.
+Acquired translations and operating ports are complementary resources
+(Section~\ref{sec:availability}).
+
+Now keep every port working and damage only the stored relations. In a correctly
+learned four-port clique, independently erase each translation edge with
+probability $p$, leaving surviving translations and routing permissions usable.
+A direct-only reader incurs excess physical loss
+\[
+ \frac{9p(59p^2-27p+27)}{1250}.
+\]
+A reader that composes surviving paths incurs instead
+\[
+ \frac{9p^3(54p^3-108p^2+27p+86)}{1250}.
+\]
+The leading lesion cost changes from linear to cubic. This is a prediction about
+redundant usable translations, not about graph connectivity without a consumer.
+The general clique result has order $p^{b-1}$; its memoryless comparison is a
+specified prior-averaged task, not a universal worst-case claim about every
+memoryless rule (Proposition~\ref{prop:reroute}).
+
+Maintenance can depend on this learned organization rather than on a fixed
+hardware label. Suppose a correct component has size $s$ among $K$ uniformly
+targeted carriers. A task is performed first, failed ports may then be repaired
+at price $c$ each, and fresh failures occur with probability $h$; there is no
+natural recovery. Let $A_{s,s}$ denote expected task loss with all $s$ ports
+repaired before those fresh failures, as defined by the finite binomial account
+in Section~\ref{sec:maintained}. If a unit task loss costs $V$, the optimal
+long-run account over all randomized history-dependent repair policies is
+\[
+ \min\left\{VA_{s,s}+chs,\;\frac{Vs}{2K}\right\}.
+\]
+Repairing every failed port or abandoning the component attains the respective
+branches. For $K=8,\eta=.1,d=.05,h=.1,V=1$, the repair-price thresholds for
+$s=3,4$ are $.40095$ and $.4577391$. At $c=.43$, a four-member relation is worth
+maintaining while a three-member relation is not. This is an all-policy theorem
+for the stated timing and task, not a thermodynamic law for arbitrary repair
+(Theorem~\ref{thm:maintenance}).
+
+An apparatus can learn this value from its own paid outcome checks rather than
+receive it as a label. A bounded usage statistic has mean equal to the net
+repair advantage; a time-uniform test can commit to its sign, with finite
+expected commitment time away from zero. The counters, checks and continued
+probes cost resources. A controller that stops all probes after abandonment
+cannot thereby learn a later change in value (Proposition~\ref{prop:local_usage}).
+Repair also accelerates acquisition before a useful component exists: in the
+explicit eight-channel evidence-buffer example, expected first formation takes
+about $68994.6$ steps with natural recovery alone and $139.6$ with all-port
+repair. Hitting the evidence threshold and certifying the graph at a chosen
+confidence are separate events (Proposition~\ref{prop:formation_clock}).
+
+The distinction between a useful relation and an artifact is causal. Passive
+records can be identical when reports share a real carrier or merely share an
+unrelated signal. Apply a fresh fair local command $J$ that physically flips the
+candidate carrier, and de-rotate the report by that known command. The physical
+carrier model keeps its paired law; an artifact uninformed about $J$ becomes
+uniform. If the artifact sees the command, or the actuator does not reach the
+carrier, the distinction fails. This is a discriminating intervention with
+specified permissions, not unrestricted causal discovery
+(Proposition~\ref{prop:intervene}).
+
+\section{From acquired routing to an algebra of shared access}
+
+The preceding workspace is an implemented register with writers and consumers.
+An exact algebraic workspace is another level of description. In a von Neumann
+algebra, let a finite family of normal unital completely positive maps preserve
+one faithful normal state. Their common fixed operators form a von Neumann
+algebra and admit a faithful normal state-preserving conditional expectation.
+This gives an exact shared object for the specified operations
+(Theorem~\ref{thm:ucp}, proof in Appendix~\ref{app:workspace-proof}).
+
+The state and fixed-point hypotheses matter. A general equalizer of UCP maps is
+only an operator system; identifying it with a fixed algebra requires the stated
+identity-map setup or an additional argument. Approximate preservation does not
+turn a tolerance ball into an algebra. Nor does a private kernel automatically
+supply an independent private tensor factor. The exact shared-factor example
+in Section~\ref{sec:algebra} has nonzero coupling: on the stated qubit factors,
+a coupling of strength $\theta$ gives shared-observable disturbance exactly
+$|\sin2\theta|$. The model thereby relates a tolerance to a coupling without
+claiming that every learned finite graph suddenly creates an exact algebra.
+
+This distinction keeps the formation question intact. A stable algebra can
+describe already realized access. The causal question is how a body comes to
+implement the channels and records that support it. For a quantum carrier, that
+question cannot be answered by repeatedly throwing away the old content and
+preparing a new test state.
+
+\section{A continuing body retains the consequences of its access}
+
+Take a two-qubit body, with logical code spanned by $|01\rangle,|10\rangle$.
+It meets a field through $A=Z_1+\alpha aZ_2$, where $\alpha>0$ is an unknown
+gain and $a$ is an adjustable command. On this code $A=mZ_L$ with
+$m=1-\alpha a$. A fresh independent vacuum port gives coherence multiplier
+$e^{-2km^2}$, where $k$ is the known smeared-field vacuum variance. The same
+interaction adds mean stress $m^2F_f$ for its supplied switch profile $f$;
+the time-ordering phase is scalar on the code, not on the full body
+(Section~\ref{sec:quantum_learning}).
+
+Fresh logical test preparations permit finite calibration of $\alpha$, followed
+by a rounded command near $1/\alpha$. Finite confidence, command precision,
+predictable drift and the energy of calibration are all included in
+Theorem~\ref{thm:quantum_certificate}. This is useful, but by itself says nothing
+about keeping an arbitrary state already present. There is also a blind spot:
+gains $(1+d)/a_0$ and $(1-d)/a_0$ give identical code records at working command
+$a_0$, although retuning away from it requires opposite changes
+(Proposition~\ref{prop:quantum_selfblind}).
+
+Environmental access changes what is necessary. Collect a fraction $\xi$ of
+the outgoing mode, measure its parity and correct the corresponding logical
+phase. The remaining coherence multiplier is
+\[
+ \tau_x(a)=e^{-2k(1-\xi_x)(1-\alpha_xa)^2}.
+\]
+At full collection this is the identity channel even on an unknown input with a
+retained reference, without first identifying the sign of $m$. The parity and
+corrected body still cannot identify that sign. Thus learning is not
+unconditionally necessary for preservation: sufficiently strong recovery can
+replace it. The statement assumes the specified vacuum preparation; output
+parity alone is not the same recovery for an unknown thermal input
+(Proposition~\ref{prop:parity_recovery}). Correcting the logical error does not
+remove the emitted field source.
+
+Parity queries can nevertheless be used while content remains held. Three
+settings can calibrate collection and gain with bounded predictable drift;
+partial collection incurs real damage during these queries. The finite
+held-content certificate and its exposure account are in
+Theorem~\ref{thm:continuing-body}. With known Gaussian family but unknown variance,
+three settings can separate variance and gain; one measured variance does not
+identify an arbitrary bath temperature or its entire energy distribution
+(Appendix~\ref{app:quantum-baselines}). Query value is likewise conditional on
+the future opportunity count, allowed commands and actual read price
+(Proposition~\ref{prop:priced-inquiry}).
+
+The deeper history requirement appears when gain and collection drift. Let $x$
+range over a finite hidden family $(\alpha_x,\xi_x)$. Supplied transition and
+maintenance kernels act independently of the unknown logical input; maintenance
+may restore collection but cannot undo lost coherence. Incoming vacuum ports
+are fresh. Given the retained history, define
+\[
+ b_x=\Prb(x\mid\hbox{history}),\qquad
+ c_x=b_x\E(\hbox{past coherence multiplier}\mid\hbox{history},x).
+\]
+The current logical channel has coherence $\sum_xc_x$. For the stated commuting
+storage, $(b,c)$, remaining horizon and resource credits suffice for optimal
+finite inquiry, command and maintenance decisions. Both masses receive the same
+likelihood and hidden-state transition; only $c$ receives the new damage factor
+$\tau_x$. Terminal entanglement infidelity is $(1-\sum c_x)/2$.
+The exact recursion, finite-policy optimality and Choi-map extension for
+prescribed noncommuting gates are in Theorem~\ref{thm:coherence-belief}; the latter
+still requires content-independent record likelihoods.
+
+Why not keep just the posterior and current body state? There are two allowed
+histories with the same equal posterior on gains $.8,1.2$ and the same logical
+channel, coherence $.6$, on every input and reference. Their coherence masses
+are $(.5,.1)$ and $(.1,.5)$. On the same next command menu $\{1.25,5/6\}$ they
+require opposite optimal actions. One retained history bit removes a strictly
+positive minimax excess loss. The histories have different finite sunk costs;
+only their future menus are matched (Proposition~\ref{prop:history-hidden-damage}).
+The past matters through a hidden correlation between interface and accumulated
+damage, not through a measurement of the unknown content.
+
+The joint finite example in Section~\ref{sec:joint-held-loop} permits four
+encounters, two retained parity bits and one collection repair. With its stated
+four hidden states, command set, drift and prices, optimized reads and repair
+give total account $.297162$ and infidelity $.017964$, against $.455100$ and
+$.052678$ without either permission. Twenty earlier unrecorded exposures change
+the first optimal action even at the same ordinary prior. These are bounded
+decision windows with priced inputs, not a renewed thermal apparatus. The
+coherence belief prevents an implicit replacement of the continuing body by a
+fresh one at every update.
+
+\section{Can a useful carrier form around content already present?}
+
+So far records tune protection within a supplied code. A stronger construction
+lets records select the bodily pair that will carry the same unknown qubit.
+There are $K$ degenerate occupation sites with unknown coupling vectors
+$\boldsymbol g_i=s_i\boldsymbol e_{[i]}$. Diagnostic records have the source-group
+and sign structure used earlier, and their relation to storage noise is supplied
+physically. The body obeys the stated collective-dephasing Lindblad law, with
+rate $\gamma$ and diagonal operators
+$A_s=2\sum_i g_{i,s}n_i$. This effective law is an input, not a derivation of a
+local finite-band field collector (Section~\ref{sec:formed-carrier}).
+At least one source block contains two sites. At fixed true couplings,
+diagnostic randomness is independent of storage noise and of the unknown input;
+matching the diagnostic pair law alone would not imply that independence.
+
+For sites $i,j$ with learned relative sign $\sigma$, use the odd code
+$\{|01\rangle,|10\rangle\}$ when $\sigma=+1$, and the even code
+$\{|00\rangle,|11\rangle\}$ when $\sigma=-1$. Its variance is
+$V_{ij,\sigma}=\|\boldsymbol g_i-\sigma\boldsymbol g_j\|^2$, and storage coherence
+decays as $e^{-2\gamma tV_{ij,\sigma}}$. Correctly learned members of the same
+source have $V_{ij,\sigma}=0$: their logical corner is genuinely noncommutative,
+not merely a shared classical report.
+
+The input qubit starts in given dual rails with the other sites blank, possibly
+entangled with an untouched reference. Acquire $n$ diagnostic records in time
+$T_0=n\tau$ while it remains there. A known connected hardware graph of diameter
+$D$ supplies finite local SWAP pulses and, if needed, a final $X$ pulse to migrate
+it into the selected code. At most $4D-2$ SWAPs suffice. Noise stays on throughout;
+the content is neither measured nor reset. These gate permissions and the
+diagnostic/storage connection are supplied, whereas the usable pair and relative
+orientation are acquired.
+
+Let $V_0$ be the initial-rail variance, $T_g^{\max}$ the maximum compiled migration
+duration and $T_1$ the subsequent storage duration. Put
+$p_0=(1-e^{-2\gamma T_0V_0})/2$ and $\delta_n=\varepsilon_n$ from
+Eq.~\eqref{read:formation}. The half-diamond error of the frame-labelled output,
+averaged over diagnostic records relative to the ideal encoding of that same
+original input in those same frames, is bounded by
+\begin{equation}
+ \min\left\{1,\;
+ p_0+\frac{\delta_n}{2}e^{-2\gamma T_0V_0}
+       (1-e^{-8\gamma T_1})+16\gamma T_g^{\max}\right\}.
+ \label{read:held-formation}
+\end{equation}
+This also bounds average entanglement infidelity for arbitrary retained
+references. Pulse errors add their stated angle-precision contribution.
+Theorem~\ref{thm:formed-carrier} gives the full proof and permitted readout of
+noncommuting logical observables.
+
+The three terms tell a physical story: damage while the old access is used,
+damage from selecting a wrong relation, and damage during its bodily installation.
+The record average must not be confused with a guarantee for every installed
+frame. For frame $f$, the conditional bound uses
+$\delta_f=\Prb(\hbox{wrong graph}\mid F=f)$ instead of $\delta_n$.
+Only $\sum_f\Prb(F=f)\delta_f\le\delta_n$ follows; a rare frame can have much larger
+conditional error. Conditioning on the acquired frame is not a free certificate.
+
+More accurate learning can therefore produce worse preservation. In the
+four-site noise-active experiment with $\eta=.1$, $\gamma=2\times10^{-5}$,
+storage window $4096$ and the specified local pulses, 64 records give infidelity
+$.003833\pm.000050$ against $.139703$ without migration; 512 records give $.02022$
+despite better identification. Sixty-four is best among seven tested acquisition
+counts, not a universal optimum. The simulation and its sampling uncertainty are
+separate from the uniform analytic bound (Section~\ref{sec:formed-carrier};
+reproduction materials in \texttt{scripts/}).
+
+There is a corresponding impossibility result under specified recovery
+restrictions. While training takes place in the unchanged initial code, suppose
+the escaped phase environment and its syndrome are unavailable, diagnostic
+records are independent of the logical phase, fresh ancillas are independent of
+the input, and the retained reference is untouched. No later deterministic,
+record-controlled CPTP encoding can raise entanglement fidelity above
+$(1+e^{-2\gamma T_0V_0})/2$. The training-loss floor $p_0$ survives every such
+encoding. This concerns the entanglement test, not equal damage to every
+individual input: phase-noise eigenstates can be unchanged. Earlier blind or
+partial migration, environment recovery or postselection changes the permissions
+(Proposition~\ref{prop:training_irreversibility}).
+
+The positive formation result and this floor belong together. A learned carrier
+can improve future access, but cannot make its earlier bodily history disappear.
+Learning must occur before the content it protects has been lost.
+
+\section{What has to remain when the learning is over?}
+
+An acquired frame must be installed, not merely named. A finite positive
+history-clock Hamiltonian can execute the selected local circuit with exact
+endpoint transfer on arbitrary input and reference. In the two-site example,
+nine clock states and eight edges at $J=.02$ give transfer time $78.5398$ and
+initial mean clock energy $.16$; the noise account adds its actual duration.
+This uses Q-RAIF~C's supplied program architecture, not a derivation of that
+architecture from diagnostic records (Proposition~\ref{prop:installed-program}).
+
+After installation the relevant memory need not remain in an external program.
+A fixed CNOT maps an odd-code state to $|\psi\rangle|1\rangle$ and an even-code
+state to $|\psi\rangle|0\rangle$. The body parity can retain the acquired frame
+after a named log is discarded. Erasing that log is therefore not an experiment
+that removes all usable history. Conversely, exact distinct full-unitary programs
+require orthogonal program states; this standard programming result does not
+force an extra external log for every restricted encoding isometry
+(Section~\ref{sec:retained-frame}, \cite{NielsenChuang1997}).
+
+Nor is every protected code physically interchangeable. A correct even and odd
+code can both preserve content while contributing different occupation-coupled
+field sources, $0$ and $4F_f$ in the stated example. Re-encoding and correcting
+errors do not delete those sources. The complete apparatus stress of the gate
+controller is not calculated in that example. Independent Gaussian field
+profiles can also make the noise-weighted Gram matrix inferred from logical
+records differ from the stress-weighted matrix needed to predict action.
+A sufficient preservation model is not automatically a sufficient source model.
+Finite pair-selection and correlated reuse variants, with their separate input
+conditions and calibration costs, are retained in Appendix~\ref{app:quantum-baselines}.
+
+The functional anchor is thus a continuing organization: learned relations,
+their actual consumers, a bodily implementation and retained consequences that
+matter to later action. It can survive replacement of a component or deletion
+of a particular record format if the usable relation survives. It can fail while
+the hardware remains intact if translation or corrective access is lost.
+
+\section{Returning to the brain-centered proposal}
+
+The finite constructions support a partial formation mechanism. Joint history
+acquires membership and translation; actual consumers turn them into access;
+task history changes maintenance; the same held body can move into an acquired
+protected carrier without resetting its content. None supplies the primordial
+channels, a general neural learning architecture or the relation between physical
+organization and experience. Sparse asynchronous neural communication, correlated
+sampling, changing reliability and local learning would have to preserve the
+acquisition-to-behavior link for a biological realization. The quantum examples
+carry the additional burden of identifying a real carrier, noise correlations,
+training damage and physical operations. No neural evidence reported here meets
+that burden.
+
+This organization nevertheless gives reflective self-attribution a concrete
+possible role. A self-model can retain how this body reaches its world, rather
+than exhaustively inspect its current microscopic state. Following
+Consciousness~III's organizational and causal bridge \cite{ConsciousnessIII},
+train a usable sensorimotor relation and independently establish reflective
+access. Then selectively break the return from distinctions about world,
+interface and record to correction, while matching routine accuracy and
+confidence. Ask whether the subject can still attribute a change to the world
+or its own access, predict its failures and transfer a correction to a held-out
+task. Prespecify effect size and equivalence margins, and separate throughput
+lesions and general processing load. Preserved reflective performance after a
+verified selective break would count against the proposed dependence; redundant
+routes must be checked before declaring the causal state unavailable
+(Section~\ref{sec:biology}).
+
+This is a proposed discrimination between organizations, not an inference from
+good control to experience. The classical routing model, quantum carrier models
+and other papers' witnesses are not independent experiential confirmations or
+one already assembled apparatus. Their common contribution is a more precise
+answer to the formation question: access can be acquired as an actionable
+relation, maintained for its use, and installed in the same body whose history
+it changes. A brain-centered theory must test that explanation rather than
+assume either that the anatomical boundary already explains access or that an
+observer must be perfectly self-transparent to continue participating in its world.
+
+{\hbadness=10000\input{references.tex}}
+\end{document}

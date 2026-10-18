@@ -1,0 +1,62 @@
+\section{Proof of the new finite-code comparison}
+\label{app:code-allocation}
+
+\begin{proof}[Proof of Proposition~\ref{prop:code-allocation}]
+Let $H=((x_\ell,y_\ell))_{\ell=1}^n$ be the training records. The experiment is invariant under
+\[
+ (U,x_\ell,\xi_\ell,y_\ell)\longmapsto
+ (-U,x_\ell,-\xi_\ell,-y_\ell).
+\]
+The prior of $U$ and the centred Gaussian noises are invariant, including $s=0$ as a degenerate case. Radial clipping and odd rounding imply $g\mapsto-g$. Coordinate-first ties make $J(-g)=J(g)$, and the threshold bit is also unchanged. Thus the joint law of $(U,M_e)$ equals that of $(-U,M_e)$ and
+\[
+\E[U\mid M_e]=0.
+\]
+This uses the actual training experiment, not an oracle replacement of $g$ by $U$.
+
+Implement both policies by measuring $x_J$; the signed policy applies its retained sign in the response. This gives the original noiseless signed linear functional without an additional input read. The fresh input is independent of the training experiment. Conditional on $M_e$, its measured coordinate $x_J$ is standard normal and its unmeasured coordinate is an independent centred normal. In particular, seeing $x_J$ cannot break the conditional symmetry of $U$. The test consequence therefore has
+\[
+\E[y\mid M_e,x_J]=\rho\E[U_J\mid M_e]x_J=0.
+\]
+Conditional expectation minimizes square loss over all measurable responses, not merely linear ones. Its integrated risk is $\E y^2=s^2+\rho^2$. The signed encoder has the same axis $J$ and is precisely the encoder in Proposition~\ref{prop:finite-formation} with the specified ties, so that proposition supplies its finite bound. Their alignments agree pointwise: both projections are $e_Je_J^\top$.
+
+For the second part, condition on any history $H$ before the independent test input. A chosen code $w$ with the fixed decoder has conditional expected risk
+\[
+s^2+\rho^2\{1+\mu^2-2\mu\,w\cdot m_H\}.
+\]
+Its only action-dependent term is linear in $w$. Maximizing it over the four signed coordinate vectors gives $\|m_H\|_\infty$; randomized choices are convex combinations and do not improve it. Integrating over $H$ proves equation~\eqref{eq:four-code-optimum}. Jensen's inequality gives
+\[
+\E\|\E[U\mid H]\|_\infty\le\E\|U\|_\infty=\mu.
+\]
+Hence $R^*_{\mathcal C}\ge s^2+\rho^2(1-\mu^2)$. Equality is attained when $H$ determines $U$, an ideal information limit rather than a finite training claim. The actual clipped-and-quantized encoder is one admissible encoder based on the full finite records, so its certified upper bound bounds the infimum from above. At $\rho=s=1$, $\mu=2\sqrt2/\pi$, and the stated $n,L,q$, the endpoints are approximately $1.1894305309$ and $1.41415420534$.
+\end{proof}
+
+The variational optimum is a characterization, not a new finite-register implementation of posterior computation. Its access to the specified training records does not provide the unobserved $U$. Computing or tabulating $m_H$, storing raw history, and implementing the confidence bit have their own workspace and hardware costs. No such cost is made equal to the signed learner's declared $77$ working bits. The elementary posterior action principle is standard decision theory; the new use here is the finite-code comparison and its explicit role in this task. No optimality among arbitrary two-bit decoders is inferred.
+
+\paragraph{What depends on the threshold?}
+The proof works for every $a>0$. The displayed $a=0.85$ makes the flag vary even in the ideal limit $g=U$. At $a=1/2$, $\max_i|U_i|\ge1/\sqrt2$ makes that limiting flag constant; it does not make the finite-training flag constant. For example, a neighbourhood of sufficiently small training products rounds to zero and has positive probability in the stated noisy task. The unsigned code loses predictive sign information whichever threshold is used.
+
+\begin{corollary}[Sign-invariant retained history]
+\label{cor:even-memory}
+In the same static Gaussian task, let $M=f(H)$ be any deterministic retained memory satisfying $f((x_\ell,-y_\ell)_\ell)=f((x_\ell,y_\ell)_\ell)$. Select an orthogonal foreground $P(M)$ before the fresh input. If the test response has access only to $(M,P(M)x)$, its optimal square-loss risk is $s^2+\rho^2$, regardless of the capacity of $M$ or the rank of $P(M)$.
+\end{corollary}
+\begin{proof}
+The same sign-reversal invariance gives $\E[U\mid M]=0$. Independence of the fresh Gaussian input then gives $\E[y\mid M,P(M)x]=\rho\E[U\mid M]\cdot P(M)x=0$. The conditional-mean response is zero and its risk is $\E y^2=s^2+\rho^2$.
+\end{proof}
+The corollary isolates a symmetry of the retained relation, not a universal claim that confidence or large memories are useless. A signed auxiliary record or new retained test outcomes changes its premises.
+
+\section{A reproducible finite-code risk diagnostic}
+\label{app:code-diagnostic}
+
+The supplementary file \texttt{scripts/finite\_code\_risk\_mc.py} draws independent training histories with $\rho=s=1$, $n=4096$, clipping radius $256$ and quantum $1/1024$. It uses NumPy's default random generator with seed $7$, odd ties-to-even rounding and coordinate-first ties. The confidence threshold is $0.85$. Run \texttt{python3 scripts/finite\_code\_risk\_mc.py 40000}; the saved output is \texttt{finite\_code\_risk\_40000.txt}.
+
+For each history the signed code's test risk is evaluated analytically as $1+\|U-\mu w\|^2$. The fixed four-action posterior mean is approximated by $8192$ equally spaced angles with uniform prior and likelihood
+\[
+ L(u)\ \propto\ \exp\{u\cdot X^Ty-\tfrac12 u^TX^TXu\}.
+\]
+The decoder uses that posterior, not the simulated unknown $U$. The ideal comparison $R_0=2-\mu^2$ permits the control-variate estimates
+\[
+ \widehat R_s=R_0+\overline{2\mu(\|U\|_\infty-U\cdot w)},\qquad
+ \widehat R_{\mathcal C}=R_0+
+   \overline{2\mu(\|U\|_\infty-\|m_H\|_\infty)} .
+\]
+The bar averages independent histories; the script also reports the unadjusted risk means. The saved $40000$-history estimates are approximately $1.18986$ and $1.18964$. Their Monte Carlo standard errors, estimated with these control variates, are about $0.00002$ and $0.00006$. The angular integration error is not certified. These diagnostics explain why the actual risks can be close while the conservative analytic upper bound is loose; they do not tighten that bound or establish optimality over other decoders. Hardware costs of posterior calculation remain outside the finite-register construction.

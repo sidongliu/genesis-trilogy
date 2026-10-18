@@ -1,0 +1,36 @@
+{
+  "adc_bits": 16,
+  "clip": 4.0,
+  "steps": 0.00012207217517357137,
+  "eta_past": 6.103608882963919e-05,
+  "eta_ports": [
+    6.132358647024136e-05,
+    6.103608882963919e-05
+  ],
+  "selection_regret": 5.1151279225177985e-05,
+  "command_regret": 6.143811753414228e-05,
+  "threshold_regret": 3.996132631018815e-07,
+  "decoder_regret": 4.1198730468749996e-05,
+  "force_regret": 1.05992783577684e-05,
+  "total_regret": 0.00016478701884894054,
+  "finite_risk_upper": 0.09771070065425486,
+  "ideal_fixed_lower": 0.09827985191869988,
+  "retained_record_bits": 16,
+  "transient_record_bits": 16,
+  "read_choice_bits": 2,
+  "force_choice_bits": 2,
+  "constant_decoder_codes": [
+    45769,
+    33919,
+    14441,
+    5010,
+    49669
+  ],
+  "constant_decoder_bits": 80,
+  "two_threshold_constant_bits": 40,
+  "signed_accumulator_bits": 40,
+  "revised_mean_register_bits": 21,
+  "thresholds_fractional_bits": 20,
+  "decoder_fractional_bits": 16,
+  "note": "Logical register sizes; program, guard bits, clock, ADC hardware and physical storage separate. Numerical evaluation of proved explicit formulas, not interval arithmetic."
+}

@@ -1,0 +1,10 @@
+{
+  "optical_curvature_derived_from_metric": true,
+  "both_physical_light_gauge_curvatures_vanish": true,
+  "clock_static_curvature": "I*(C - 1)",
+  "alignment_plus_clock_curvature": "I*(C - 1) + Lambda*n0**2",
+  "light_mode_coupling_sums_and_stiffness_cancellation": true,
+  "noncommuting_symmetric_split_second_coefficient": "A^2/2, no A_prime",
+  "regular_current_first_coefficient": "{A,J}/2",
+  "scope": "Does not test the different-gap covariant boundary conversion, moving walls, nonlinear metric constraints, or indefinite renewal."
+}

@@ -1,0 +1,105 @@
+{
+  "symbolic": {
+    "curvature_junction": "0",
+    "force": "0",
+    "constraint_jump": "0",
+    "null_emission_invariant": "0",
+    "recoil_mass_shell": "0",
+    "general_stability_identity": "0"
+  },
+  "exact_stability": {
+    "V_derivative_0": "0",
+    "V_derivative_1": "0",
+    "V_derivative_2": "388805871/5681780"
+  },
+  "reference": {
+    "L": 1.0,
+    "kappa": 0.01,
+    "phi": 3.0,
+    "target_mass": 10.0,
+    "material_offset": 9.718398107635283,
+    "stiffness": 100.0,
+    "phistar": 3.075046904315197,
+    "Mprime": -7.504690431519701,
+    "dplus": 1.95,
+    "dminus": 2.05,
+    "Cplus": 5.1975,
+    "Cminus": 4.7975,
+    "effective_V": 8.881784197001252e-15,
+    "effective_Vprime": 2.3092638912203256e-14,
+    "effective_Vsecond": 68.43029314756984,
+    "radial_frequency": 5.849371468267759
+  },
+  "patch_constraint_residuals": [
+    8.881784197001252e-16,
+    8.881784197001252e-16
+  ],
+  "radial_run": {
+    "turning_phi": 3.002444857193187,
+    "phi_min": 2.9975493328052054,
+    "phi_max": 3.002444857193187,
+    "constraint_residual": 6.536604075938271e-15
+  },
+  "same_material_family": [
+    {
+      "Cplus": 4.5,
+      "phi": 3.0126772284181573,
+      "mass": 9.912896931210371,
+      "dplus": 2.1392110888431066,
+      "Cminus": 4.066057866687038
+    },
+    {
+      "Cplus": 5.1975,
+      "phi": 3.0000000000001656,
+      "mass": 9.999999999998755,
+      "dplus": 1.950000000000255,
+      "Cminus": 4.797499999999999
+    },
+    {
+      "Cplus": 5.8,
+      "phi": 2.9826406655945137,
+      "mass": 10.145343755360477,
+      "dplus": 1.7595866958061726,
+      "Cminus": 5.432674962082306
+    }
+  ],
+  "null_outputs": [
+    {
+      "proper_photon_energy": 0.001,
+      "mass_final": 9.998999949995,
+      "outward_velocity": 0.00010001000100010001,
+      "phi_dot_final": 0.00019501950292548758,
+      "Cminus_final": 4.797541,
+      "invariant_gain": 4.099999999951365e-05,
+      "predicted_gain": 4.0999999999999994e-05,
+      "wall_Killing_charge_loss": 0.0020499999999969987,
+      "incoming_horizon_Killing_energy": 0.0020499999999999997,
+      "falsely_fixed_worldline_gain": 4.0999899999999993e-05
+    },
+    {
+      "proper_photon_energy": 0.06,
+      "mass_final": 9.939818911831342,
+      "outward_velocity": 0.006036217303822938,
+      "phi_dot_final": 0.01177083818506343,
+      "Cminus_final": 4.79996,
+      "invariant_gain": 0.0024599999999992406,
+      "predicted_gain": 0.0024599999999999995,
+      "wall_Killing_charge_loss": 0.12300000000000111,
+      "incoming_horizon_Killing_energy": 0.12299999999999998,
+      "falsely_fixed_worldline_gain": 0.0024596399999999995
+    },
+    {
+      "proper_photon_energy": 0.2,
+      "mass_final": 9.797958971132712,
+      "outward_velocity": 0.02040816326530612,
+      "phi_dot_final": 0.03980420832022665,
+      "Cminus_final": 4.805699999999998,
+      "invariant_gain": 0.008199999999997765,
+      "predicted_gain": 0.008199999999999999,
+      "wall_Killing_charge_loss": 0.4099999999999966,
+      "incoming_horizon_Killing_energy": 0.41,
+      "falsely_fixed_worldline_gain": 0.008195999999999998
+    }
+  ],
+  "scope": "A new dilaton-coupled thin-shell matter model with positive support and classical recoil. No quantum-field release Hamiltonian or joint running thermal-loop solution has been inferred."
+}

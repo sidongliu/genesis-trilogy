@@ -1,0 +1,151 @@
+{
+  "parameters": {
+    "omega": 20.0,
+    "band": 5.0,
+    "density": 0.15915494309189535,
+    "spectral_shape": "(1-(delta/B)^2)^2",
+    "gamma": 1.0,
+    "coupling_norm": 0.9213177319235613,
+    "simple_gap_lower": 14.078682268076438
+  },
+  "matched_continuum": [
+    {
+      "n": 2048,
+      "time": 2,
+      "survival": 0.3728070100750639,
+      "imaginary": 6.6379596659099e-17,
+      "numerical_capture": 0.8610149332388912,
+      "survival_certificate_epsilon": 0.0048828125,
+      "continuum_capture_lower": 0.8573503979232168,
+      "norm_residual": 2.55351295663786e-15
+    },
+    {
+      "n": 8192,
+      "time": 5,
+      "survival": 0.05749881522613794,
+      "imaginary": 7.241262149158254e-17,
+      "numerical_capture": 0.9966938862475905,
+      "survival_certificate_epsilon": 0.0030517578125,
+      "continuum_capture_lower": 0.9963336281046926,
+      "norm_residual": 7.105427357601002e-15
+    },
+    {
+      "n": 32768,
+      "time": 10,
+      "survival": 0.0025518230851231784,
+      "imaginary": 2.922657821405769e-17,
+      "numerical_capture": 0.9999934881989422,
+      "survival_certificate_epsilon": 0.00152587890625,
+      "continuum_capture_lower": 0.9999833723464695,
+      "norm_residual": 7.105427357601002e-15
+    },
+    {
+      "n": 131072,
+      "time": 16,
+      "survival": 6.174329989518759e-05,
+      "imaginary": 2.899531613356461e-16,
+      "numerical_capture": 0.9999999961877649,
+      "survival_certificate_epsilon": 0.0006103515625,
+      "continuum_capture_lower": 0.9999995482884959,
+      "norm_residual": 4.0190073491430667e-14
+    },
+    {
+      "n": 131072,
+      "time": 20,
+      "survival": 5.31786760363807e-06,
+      "imaginary": 6.339447455960504e-16,
+      "numerical_capture": 0.9999999999717203,
+      "survival_certificate_epsilon": 0.000762939453125,
+      "continuum_capture_lower": 0.9999994097806891,
+      "norm_residual": 5.10702591327572e-15
+    }
+  ],
+  "compiled_pulse": [
+    {
+      "n": 4096,
+      "time": 16,
+      "pulse_bins": 512,
+      "pulse_nodes": 513,
+      "numerical_capture": 0.9999999951242179,
+      "continuum_capture_lower": 0.9970958369718795,
+      "source_amplitude_norm": 0.9999903625180842,
+      "source_error": 0.03253553062054724,
+      "collector_error": 0.01953125,
+      "relative_actual_k_interval": [
+        0.9359868927884613,
+        1.0661302695250903
+      ],
+      "pulse_max": 1.0,
+      "pulse_integral": 1.999906063079834,
+      "initial_energy_per_unit_drive": 19.99961450258098,
+      "receiver_energy_per_unit_drive": 19.999614405067224,
+      "released_energy_per_unit_drive": 9.751373714884467e-08,
+      "switch_work_per_unit_drive": -1.7763568394002505e-14,
+      "source_carrier_energy_residual": -7.105427357601002e-15,
+      "total_norm_residual": 6.661338147750939e-16,
+      "receiver_phase_imaginary": 9.978692509494697e-16
+    },
+    {
+      "n": 32768,
+      "time": 16,
+      "pulse_bins": 512,
+      "pulse_nodes": 513,
+      "numerical_capture": 0.9999999951230089,
+      "continuum_capture_lower": 0.9999563728521448,
+      "source_amplitude_norm": 0.9999903802269525,
+      "source_error": 0.004066941327568405,
+      "collector_error": 0.00244140625,
+      "relative_actual_k_interval": [
+        0.9918825794279942,
+        1.0081505012319836
+      ],
+      "pulse_max": 1.0,
+      "pulse_integral": 1.999906063079834,
+      "initial_energy_per_unit_drive": 19.9996152109289,
+      "receiver_energy_per_unit_drive": 19.999615113390956,
+      "released_energy_per_unit_drive": 9.753819666656181e-08,
+      "switch_work_per_unit_drive": 2.5224267119483557e-13,
+      "source_carrier_energy_residual": 0.0,
+      "total_norm_residual": 1.0547118733938987e-14,
+      "receiver_phase_imaginary": 1.0425461225642051e-16
+    }
+  ],
+  "independent_dense_check": {
+    "sparse_dense_residual": 4.685951083896675e-15,
+    "preparation_adjoint_residual": 4.412350417430002e-13,
+    "matched_capture": 0.9920953238122109,
+    "survival_formula": 0.9920953238122113,
+    "wrong_single_frequency_capture": 4.7271183904779484e-07,
+    "positive_hamiltonian_gap": 15.052081337069328,
+    "spectral_shape": "(1-(delta/B)^2)^2"
+  },
+  "recycling": {
+    "reset_receiver_amplitude": 0.0,
+    "exported_occupation": 0.48999999999999994,
+    "markov_comparison_only": [
+      {
+        "kappa_T": 0.5,
+        "optimal_flat_packet_fraction": 0.39143274855858945
+      },
+      {
+        "kappa_T": 1.0,
+        "optimal_flat_packet_fraction": 0.6192724869847019
+      },
+      {
+        "kappa_T": 2.0,
+        "optimal_flat_packet_fraction": 0.8068528194400547
+      },
+      {
+        "kappa_T": 10.0,
+        "optimal_flat_packet_fraction": 0.9613705638880109
+      },
+      {
+        "kappa_T": 40.0,
+        "optimal_flat_packet_fraction": 0.9903426409720028
+      }
+    ],
+    "capture_clock_amplitude_bound_coefficient": 5.921317731923561,
+    "full_thermal_apparatus": "Not supplied or certified"
+  },
+  "scope": "Root informed exact linear dynamics and analytic bounds; no external audit"
+}
