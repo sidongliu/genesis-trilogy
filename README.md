@@ -2,7 +2,7 @@
 
 How do a world, a physical interface and a subject form? The papers approach this question through HAFF, Q-RAIF, T-DOME, Foundation, Consciousness, Imprint and Brain Anchor. Finite constructions test the mechanisms and their costs; they do not replace the formation problem.
 
-**Current edition: 18 October 2026.** Main papers and Appendices are supplied as paired volumes. The matching Zenodo versions are being published; concept DOI links continue to resolve to the latest published versions.
+**Current edition: 18 October 2026.** Main papers and Appendices are supplied as paired volumes. The matching Zenodo versions are published and verified across all 36 existing records. See [exact version DOIs](ZENODO_RECORDS.csv); earlier versions remain available through each concept DOI.
 
 ## Reading this edition
 
