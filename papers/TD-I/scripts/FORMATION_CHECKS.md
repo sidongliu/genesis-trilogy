@@ -1,0 +1,1 @@
+Run `python3 scripts/check_history_comparison.py`. It enumerates the fixed finite-history comparison and finds the mixed-port net-value threshold. It does not run long trajectories or certify general controller optimality.

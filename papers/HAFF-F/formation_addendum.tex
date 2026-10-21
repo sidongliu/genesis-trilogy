@@ -1,0 +1,79 @@
+\clearpage
+\begingroup
+\setcounter{theorem}{0}\setcounter{equation}{0}
+\renewcommand{\thetheorem}{B\arabic{theorem}}
+\renewcommand{\theequation}{B\arabic{equation}}
+\renewcommand{\theHtheorem}{addB.\arabic{theorem}}
+\renewcommand{\theHequation}{addB.\arabic{equation}}
+\section*{Addendum: A Used Record and the Target of Reversal}
+
+
+\noindent This supplement proves the record--use--undo composition used in \href{HAFF_F_Main.pdf\#section.3}{the main paper, Section~3}. Its quantum operations are standard; the composition supplies an explicit same-history check of the passage from an acquired record to an internal action and a later trace.
+
+\section*{Registers and permissions}
+
+The source $S$ and memory $M$ are qubits. An action target $A$ starts in a pure ready state $|r\rangle$. The initial state is
+\[
+ |\psi_{\rm in}\rangle=(a|0\rangle+b|1\rangle)_S|0\rangle_M|r\rangle_A,
+ \qquad |a|^2+|b|^2=1.
+\]
+The process has the recording gate $U=\operatorname{CNOT}_{S\to M}$ and the internal control
+\[
+ W=\sum_{m=0}^1|m\rangle\langle m|_M\otimes W_m,
+ \qquad |a_m\rangle=W_m|r\rangle.
+\]
+Each $W_m$ is unitary. The target may interact with later systems. All registers acted on in the comparison are included; no measurement, discarded record or external classical re-encoding intervenes.
+
+\begin{proposition}[Used-record partial echo]
+\label{prop:bridge}
+Recording, internal use and reversal of the recording gate alone give
+\begin{equation}
+ |\psi_{\rm out}\rangle=U^\dagger WU|\psi_{\rm in}\rangle
+ =a|0\rangle_S|0\rangle_M|a_0\rangle_A+
+  b|1\rangle_S|0\rangle_M|a_1\rangle_A.
+ \label{eq:bridge-state}
+\end{equation}
+The memory returns exactly to its original pure state, independently of $SA$. The source's off-diagonal entry is $ab^*\gamma$, where $\gamma=\langle a_1|a_0\rangle$. For $ab\ne0$, its original density operator returns exactly under this partial echo if and only if $\gamma=1$. For $ab\ne0$, recovery by a further diagonal source unitary is possible if and only if $|\gamma|=1$.
+
+Writing $p=|a|^2$, the source entropy after the partial echo is
+\begin{equation}
+ s=h\!\left(\frac{1+\sqrt{(2p-1)^2+4p(1-p)|\gamma|^2}}2\right).
+ \label{eq:bridge-entropy}
+\end{equation}
+The $SA$ state is pure, $S(A)=S(S)=s$ and $I(S{:}A)=2s$. In particular, orthogonal action states give $s=h(p)$ and retain the complete pointer distinction outside $M$.
+
+The full inverse of the forward composite $U^\dagger WU$ is $U^\dagger W^\dagger U$ and restores the entire input. If a later gate $V$ writes a port from $A$, the full inverse is instead $U^\dagger W^\dagger U V^\dagger$.
+\end{proposition}
+\begin{proof}
+The first $U$ gives $a|00r\rangle+b|11r\rangle$. Controlled $W$ gives $a|00a_0\rangle+b|11a_1\rangle$. The last $U^\dagger=U$ flips $M$ on the second branch, proving Eq.~\eqref{eq:bridge-state}. Tracing $A$ gives
+\[
+ \rho_S=\begin{pmatrix}p&ab^*\gamma\\a^*b\gamma^*&1-p\end{pmatrix}.
+\]
+Its eigenvalues are $(1\pm\sqrt{(2p-1)^2+4p(1-p)|\gamma|^2})/2$. This proves Eq.~\eqref{eq:bridge-entropy}. The memory factors, and the remaining $SA$ state is pure. Equality with the initial source state requires $ab^*(\gamma-1)=0$. A diagonal source unitary can change the phase but not the modulus of this off-diagonal entry; when $ab\ne0$ it succeeds exactly when $|\gamma|=1$. Equality in the overlap bound for normalized $|a_m\rangle$ then means their difference is only a phase. The inverse formulas follow from reversing the order and taking adjoints of the actual gates.
+\end{proof}
+
+\section*{A later trace and the classical version}
+
+Let $A$ and $L$ be ready qubits, with $|r\rangle=|0\rangle_A$, $W_m=X_A^m$, and $V=\operatorname{CNOT}_{A\to L}$. Equation~\eqref{eq:bridge-state}, followed by $V$, gives
+\[
+ a|0\rangle_S|0\rangle_M|0\rangle_A|0\rangle_L+
+ b|1\rangle_S|0\rangle_M|1\rangle_A|1\rangle_L.
+\]
+For a source initially diagonal in the pointer basis the same gates yield
+\[
+ \sum_xp_x|x\rangle\langle x|_S\otimes|0\rangle\langle0|_M
+ \otimes|x\rangle\langle x|_A\otimes|x\rangle\langle x|_L.
+\]
+The original memory is blank in both cases. The later physical record has not been blanked. Acting on $M$ before $W$ changes the action applied to $A$, while omitting $W$ removes the dependence entirely. This defines internal causal use in this finite model without assuming thermodynamic reward or first-person experience.
+
+\section*{Stock and boundary cases}
+
+For $A,L$ ready qubits and a coherent pure source, all four modeled registers start pure and the complete state stays pure. For a diagonal source its complete entropy stays $h(p)$. All bare register Hamiltonians can be degenerate at both endpoints, with the ideal driven pulses off there; the net inclusive endpoint work of these basis-permutation gates is then zero. The blank memories, ready action target, pulse control and schedule are supplied physical resources. In the classical version the source--descendant mutual information is $h(p)$, funded by those ready targets. Neither increased marginal entropy nor failure of the partial echo establishes bath heat in this model.
+
+If $a=0$ or $b=0$, there is no initial source coherence to test. If $W_0|r\rangle=W_1|r\rangle$, no distinction is left in $A$ and the source is restored. If the two states differ by a phase, $A$ contains no distinguishable pointer information, but a phase correction may still be needed on $S$. If $|\gamma|<1$, restoring $S$ by the partial echo and a source-only unitary is impossible; the displayed full inverse nevertheless succeeds. This is not an impossibility theorem for every source--memory channel: a channel can reprepare a known source using additional stock while leaving its old correlations elsewhere.
+
+A decoupled record cannot control the target. A used action target with no later outgoing coupling still records an internal consequence; it simply supplies no further trace through that absent channel. A record of an independent variable can be perfectly readable while having zero value for a specified future task. These cases delimit the physical-use claim rather than contradict it.
+
+The original preparation, the ordered contacts, and the controller permissions select the direction being followed. No ensemble of reverse histories has been introduced. The result concerns propagation and partial reversal of a supplied recording asymmetry, not the statistical origin of that asymmetry or the construction of a primitive clock.
+
+\endgroup

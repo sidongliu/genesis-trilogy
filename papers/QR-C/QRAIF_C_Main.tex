@@ -1,11 +1,14 @@
+% Copyright (c) 2025-2026 Sidong Liu. CC BY 4.0.
 \input{shared_preamble.tex}
-\externaldocument[][nocite]{QRAIF_C_Appendices}[QRAIF_C_Appendices.pdf]
+\newcommand{\Capp}[2]{\href{QRAIF_C_Appendices.pdf\##1}{#2}}
+\newcommand{\Bapp}[2]{\href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/QR-B/QRAIF_B_Appendices.pdf\##1}{#2}}
+\newcommand{\Cadd}[2]{\href{QRAIF_C_Appendices.pdf\##1}{#2}}
 \begin{document}
 \emergencystretch=2em
 \raggedbottom
 \maketitle
 \begin{abstract}
-How can a rule for an agent's operations become an operation in the world? An abstract representation preserves products by assumption; a physical coupling may lose that property when part of its history is discarded. We compute the exactly represented algebra for finite-spectrum dephasing and contrast an inaccessible port with a coherently retained oscillator. A closed propagation supplies a faithful internal algebra; its single-shell condition supplies spatial Clifford relations. A calibrated actuator can charge the same spatial form, but only with an actual alignment of generators. We then follow acquired records into forces, a later reading and finite receiver renewal under one positive material Hamiltonian. The proofs and implementation certificates remain in the accompanying appendices. Their contribution is a set of physical conditions for the world--control interface, not a derivation of its initial carrier, generator alignment or indefinitely renewed apparatus.
+How can a rule for an agent's operations become an operation in the world? An abstract representation preserves products by assumption; a physical coupling may lose that property when part of its history is discarded. We compute the exactly represented algebra for finite-spectrum dephasing and contrast an inaccessible port with a coherently retained oscillator. A closed propagation supplies a faithful internal algebra; its single-shell condition supplies spatial Clifford relations. A calibrated actuator can charge a positive pullback of the spatial form when its actual generators lie in the spatial-generator subspace. An orthogonal decomposition separates that shared part from a transverse control component: equal scalar costs alone can conceal the latter. This gives a concrete condition for a common coupling, and identifies what history can learn or select without changing the underlying actuator. We then follow acquired records into forces, a later reading and finite receiver renewal under one positive material Hamiltonian. The proofs and implementation certificates remain in the accompanying appendices. Together they support a formation proposal: shared physical couplings make an interface possible, while acquired history can organize its routing and readout. The initial carrier, the origin of those shared couplings and indefinite apparatus renewal remain distinct questions.
 \end{abstract}
 
 \section{What must connect a decision to the world?}
@@ -15,9 +18,9 @@ A global quantum state does not label one of its operations as a decision, or an
 
 Genesis Trilogy asks how world structure (HAFF), subjects (T-DOME) and their physical connection (Q-RAIF) form. Foundation studies realization, sharing and return; Consciousness studies perspectives, self-description and experience bridges; Imprint studies readable traces, integration and self-reading; Brain Anchor studies embodiment. Here we ask which operational relations survive an interaction, and what must be retained for another operation to follow.
 
-We enter this question with a supplied carrier, interaction and evolution parameter. Q-RAIF~A supplies conditions on a propagation symbol, not a world derived from a bare state. Q-RAIF~B supplies a field actuator and its work account, not free access to every control. We restate the conditions needed from both \cite{Liu2026QRAIF_A,Liu2026QRAIF_B}. Their forming and aligning within a common world is part of the larger problem. We use $\hbar=c=k_B=1$ and entropy in nats.
+We enter this question with a supplied carrier, interaction and evolution parameter. Q-RAIF~A supplies conditions on a propagation symbol, not a world derived from a bare state. Q-RAIF~B supplies a field actuator and its work account, not free access to every control. We restate the conditions needed from both \cite{Liu2026QRAIF_A,Liu2026QRAIF_B}. The central proposal is that control acquires its connection to propagation through shared physical couplings, while history learns or selects how to use them. We will distinguish this possibility from matching two measured quadratic forms. We use $\hbar=c=k_B=1$ and entropy in nats.
 
-Our route is to ask what an operation preserves, what is lost when a port escapes, what retention changes, how control work can share a propagation structure, and how an actual record becomes a later cause. The final question is what another round requires. The appendices retain all previous proofs, numerical diagnostics and implementation protocols; the present argument follows the questions those certificates answer.
+Our route is to ask what an operation preserves, what is lost when a port escapes, what retention changes, how control work can share a propagation structure, and how an actual record becomes a later cause. Renewal then tests which parts of the resulting interface can support another round. The appendices retain all previous proofs, numerical diagnostics and implementation protocols; the present argument follows the questions those certificates answer.
 
 \section{A coupling need not preserve the controller's rules}
 \label{read:representation}
@@ -26,7 +29,7 @@ An algebra expresses how operations compose. An exact physical representation sh
 
 \input{statements/def_rep.tex}
 
-This definition says what a representation must do, not how to obtain it. Its algebraic consequences are recorded in Lemma~\ref{lem:semisimple} and Proposition~\ref{prop:image}. To find a physical map, begin instead with a finite system, an independent environment in state $\sigma$, and their unitary $U$. Ignoring the environment gives the Heisenberg map
+This definition says what a representation must do, not how to obtain it. Its algebraic consequences are recorded in Lemma~\Capp{theorem.2}{S2} and Proposition~\Capp{theorem.3}{S3}. To find a physical map, begin instead with a finite system, an independent environment in state $\sigma$, and their unitary $U$. Ignoring the environment gives the Heisenberg map
 \[
  \Phi^*(A)=\tr_{\mathcal E}[(I\otimes\sigma)U^*(A\otimes I)U].
 \]
@@ -39,34 +42,40 @@ These are standard properties of completely positive maps \cite{Stinespring1955,
 
 \input{statements/thm_md.tex}
 
-Here $\sigma$ is the initial port state, $\chi$ its spectral characteristic function, and $\{X\}'$ the operators commuting with $X$, including all operators within degenerate eigenspaces. A non-atomic spectral law gives $|\chi(t)|<1$ for each nonzero eigenvalue difference, so this exact algebra is the commutant (Corollary~\ref{cor:ac}). It need not be commutative. This result classifies the stated coupling, not every possible physical interface.
+The blockwise proof is in \Capp{section.2}{Appendices, Section S2 (Couplings give channels)}.
 
-For a qubit coupled through $X$, the operators commuting with $X$ survive exactly; the transverse Pauli operators need not. The full evolution is still unitary. The loss enters when the port carrying the distinguishing correlations is no longer accessible. Can later control undo it?
+Here $\sigma$ is the initial port state, $\chi$ its spectral characteristic function, and $\{X\}'$ the operators commuting with $X$, including all operators within degenerate eigenspaces. A non-atomic spectral law gives $|\chi(t)|<1$ for each nonzero eigenvalue difference, so this exact algebra is the commutant (Corollary~\Capp{theorem.5}{S5}). It need not be commutative. This result classifies the stated coupling, not every possible physical interface.
+
+For a qubit coupled through $X$, the operators commuting with $X$ survive exactly; the transverse Pauli operators need not. The full evolution is still unitary. The loss enters when the port carrying the distinguishing correlations is no longer accessible.
+
+Exactness and accuracy respond differently to weak coupling. For the vacuum quadrature example below, $\chi=e^{-2\lambda^2}$: every nonzero $\lambda$ leaves only $\{X\}'$ exact, although the transverse defect $1-e^{-4\lambda^2}$ tends to zero with $\lambda$. At zero coupling the whole matrix algebra is exact. Thus a nearly ideal operation need not have nearly the same exact multiplicative domain; its accuracy is measured by a defect or channel error instead. Can later control undo the loss?
 
 \section{What changes when the port is retained?}
 \label{read:retention}
 
-First suppose the lost port is initially independent not only of the system but of \emph{all} auxiliary systems accessible later. For any two distinct eigenvalues $x,x'$ of $X$, Proposition~\ref{prop:fresh} gives
+First suppose the lost port is initially independent not only of the system but of \emph{all} auxiliary systems accessible later. For any two distinct eigenvalues $x,x'$ of $X$, Proposition~\Capp{theorem.11}{S11} gives
 \[
  \frac12\|\Lambda-\mathcal V\|_\diamond
  \ge \frac{1-|\chi(x'-x)|}{2}
 \]
 for the complete controlled channel $\Lambda$ and every unitary channel $\mathcal V$. Two initially orthogonal superpositions have become less distinguishable; later inaccessible-port recovery cannot increase their trace distance. A purification available later would change the permissions and invalidate this argument.
 
-The field actuator makes the same loss quantitative. Let $Q=b+b^\dagger$, $P=i(b^\dagger-b)$, $[Q,P]=2i$, and use $U=e^{-i\lambda XQ}$ with a qubit Pauli $X$. If $\chi=\tr(\sigma e^{-2i\lambda Q})$, Theorem~\ref{thm:flip} gives the half-turn failure $\epsilon=(1+\operatorname{Re}\chi)/2$ and transverse multiplicative defect $1-|\chi|^2$. A pure drive leaves two conditional field states whose squared distinguishability is that defect. Drive occupation limits accuracy. For $\theta_\epsilon=\arccos(2\epsilon-1)$,
+The field actuator makes the same loss quantitative. Let $Q=b+b^\dagger$, $P=i(b^\dagger-b)$, $[Q,P]=2i$, and use $U=e^{-i\lambda XQ}$ with a qubit Pauli $X$. If $\chi=\tr(\sigma e^{-2i\lambda Q})$, Theorem~\Capp{theorem.6}{S6} gives the half-turn failure $\epsilon=(1+\operatorname{Re}\chi)/2$ and transverse multiplicative defect $1-|\chi|^2$. A pure drive leaves two conditional field states whose squared distinguishability is that defect. Drive occupation limits accuracy. For $\theta_\epsilon=\arccos(2\epsilon-1)$,
 \[
  N\ge
  \frac{\theta_\epsilon(1-2\epsilon)}
       {4\sqrt{\epsilon(1-\epsilon)}}-\frac12 .
 \]
-This is Q-RAIF~B's occupation bound, interpreted through the representation defect (Corollary~\ref{cor:energy}), not a total-device heat budget. Clock mismatch further reduces the occupation in the mode the coupling actually uses (Proposition~\ref{prop:clock}).
+This is Q-RAIF~B's occupation bound, interpreted through the representation defect (Corollary~\Capp{theorem.7}{S7}), not a total-device heat budget.
+
+Clock mismatch reduces the occupation in the mode the coupling actually uses. For normalized coupling and drive modes $f,f'$, put $c_f=\langle f,f'\rangle$. If the drive occupies $f'$ with mean occupation $N'$ and every orthogonal mode is in vacuum, the coupled mode has occupation $|c_f|^2N'$ (Proposition~\Capp{theorem.8}{S8}). For a delay $\Delta$ in a positive-frequency field, the exact overlap is $c_f(\Delta)=\int_0^\infty |f(\omega)|^2e^{i\omega\Delta}\,d\omega$. The occupation bound applies to that reduced mode, giving an inverse-overlap penalty when $c_f\ne0$. Extending a narrowband Gaussian spectrum to the whole real line gives a useful approximation, not a long-delay law; long delays require the positive-frequency integral. Occupied or correlated orthogonal modes require their actual reduced state, rather than this vacuum-loss formula.
 
 Now retain the oscillator and both quadratures until closure. In the following Weyl identity $X$ can be any finite-spectrum Hermitian coupling observable, not just the Pauli operator used in the flip above:
 \[
  e^{-i\lambda XQ}e^{-i\mu XP}e^{i\lambda XQ}e^{i\mu XP}
        =e^{-2i\lambda\mu X^2}\otimes I .
 \]
-The oscillator returns exactly, for every initial state. Set $X=P_x=(I+\sigma_x)/2$, now a projector rather than a Pauli operator. With $\lambda\mu=\pi/2$, the loop is an exact qubit flip. Proposition~\ref{prop:loop} and Corollary~\ref{cor:universal} give the retained-loop construction; the gate principle is established geometric control \cite{Milburn1999}.
+The oscillator returns exactly, for every initial state. Set $X=P_x=(I+\sigma_x)/2$, now a projector rather than a Pauli operator. With $\lambda\mu=\pi/2$, the loop is an exact qubit flip. Proposition~\Capp{theorem.12}{S12} and Corollary~\Capp{theorem.13}{S13} give the retained-loop construction; the gate principle is established geometric control \cite{Milburn1999}.
 
 The difference is access to a record, not a finite versus infinite Hilbert space. Reversible return is not thermal erasure. It requires a retained port, coherent routing, two quadratures, switching and a clock. For a centered oscillator the optimized flip stores up to $\pi\omega\langle P_x\rangle$ of additional intermediate energy, even though its endpoint energy returns. Exact algebraic access has physical permissions and costs. We next ask when a closed carrier supplies the representation itself.
 
@@ -81,6 +90,8 @@ $H(q)=\sum_iq_i\alpha_i+\mu\beta$, with Hermitian coefficients. Now the issue is
 
 \input{statements/prop_symbol.tex}
 
+The proof is retained in \Capp{section.4}{Appendices, Section S4 (A representation generated by propagation)}.
+
 The eigenvalue condition is a single \emph{squared} dispersion shell; a full two-sided massless cone additionally needs both frequency signs. The spatial statement is exact for the specified linear symbol. At finite lattice momentum the symbol need not remain linear or isotropic. The supplied time parameter and mass anticommutator enter separately in its Lorentzian extension.
 
 A positive control cost is not that indefinite Lorentzian form. To make a connection, fix $A(a)=\sum_i a_iA_i$ and a centered independent finite-energy field input. A nonzero real smooth compact switch $g$ couples $A(a)$ to a chiral current, while the carrier free Hamiltonian is zero or commutes with $A(a)$. Q-RAIF~B gives the field work
@@ -88,41 +99,67 @@ A positive control cost is not that indefinite Lorentzian form. To make a connec
  W_\rho(a)=\kappa_g\tr[\rho A(a)^2],\qquad
  \kappa_g=\frac14\int g'(u)^2du>0 .
 \]
-Demanding this charge be the same for \emph{every} carrier state forces
+\Bapp{theorem.6}{Q-RAIF B, Proposition S6 (Content-independent switching work)} proves this formula under the stated input and free-evolution conditions. Demanding this charge be the same for \emph{every} carrier state forces
 $A(a)^2=Q_{\rm ctrl}(a)I$; polarization gives the corresponding Clifford relations. One average-state cost cannot establish that condition.
 
-Suppose measurement also establishes the actual alignment
+Suppose the actual generators satisfy
 \[
  A(a)=j_{\rm prop}(Ca)/E_*,\qquad
  j_{\rm prop}(p)^2=Q_{\rm prop}(p)I,\quad E_*>0 .
 \]
-Here $C$ maps commands into momenta. Corollary~\ref{cor:aligned-exact} then gives
+Here $C$ maps commands into momenta. Corollary~\Capp{theorem.10}{S10} then gives
 \[
  K_{\rm op}=\frac{\kappa_g}{E_*^2}C^TQ_{\rm prop}C .
 \]
-Work is a positive pullback of the spatial propagation form. The actual equality of generators, not similarity between quadratic formulas, makes the bridge. With Pauli matrices $j_{\rm prop}(p)=p_1\sigma_x+p_2\sigma_z$ and $C=\operatorname{diag}(1,2)$, an unchanged Euclidean shell gives $K_{\rm op}/\kappa_g=\operatorname{diag}(1,4)$. Cost alone cannot recover the alignment.
+Work is a positive pullback of the spatial propagation form. The actual equality of generators makes the bridge; \Bapp{theorem.7}{Q-RAIF B, Corollary S7 (Aligned work and propagation)} gives its converse for invertible $C$. With Pauli matrices $j_{\rm prop}(p)=p_1\sigma_x+p_2\sigma_z$ and $C=\operatorname{diag}(1,2)$, an unchanged Euclidean shell gives $K_{\rm op}/\kappa_g=\operatorname{diag}(1,4)$. Cost alone cannot recover the alignment.
 
-The same calibrated encounter can still have reduced exact algebra $\{j_{\rm prop}(Ca)\}'$ after its port is discarded. Exact closed representation, state-independent work and exact reduced control are different properties. These conditional bridges explain how a world structure and a control structure can agree. Why the required carrier and alignment form remains open. They also leave a more concrete question: what happens when the command is an acquired quantum record rather than a supplied classical number?
+
+What would test the generator equality itself? Work and shell metrics each describe one family's internal geometry. They do not measure the two families' relative position on the same physical carrier. To expose this missing relation, use the real inner product $\langle U,V\rangle=s^{-1}\tr(UV)$ on Hermitian $s\times s$ matrices. Absorb the energy scale by setting $\widetilde\alpha_j=\alpha_j/E_*$ and $\widetilde j(p)=j_{\rm prop}(p)/E_*$, whose values are dimensionless; $p$ retains its momentum units. The positive definite propagation Gram matrix is $Q_{jk}=\langle\widetilde\alpha_j,\widetilde\alpha_k\rangle=(Q_{\rm prop})_{jk}/E_*^2$.
+
+For $m$ command generators $A_i$, define their cross overlaps $B_{ji}=\langle\widetilde\alpha_j,A_i\rangle$, projected calibration $C=Q^{-1}B$, and residuals $R_i=A_i-\widetilde j(Ce_i)$, where $e_i$ is the $i$th command basis vector. This $C$ is determined by the projection, rather than inferred from matching costs. The residuals are orthogonal to every propagation generator. Their Gram matrix therefore gives
+\begin{equation}
+ G_{\rm ctrl}=B^TQ^{-1}B+G_\perp,\qquad
+ (G_{\rm ctrl})_{ik}=\langle A_i,A_k\rangle,\quad
+ (G_\perp)_{ik}=\langle R_i,R_k\rangle .
+ \label{eq:alignment-decomposition}
+\end{equation}
+$G_\perp$ is positive semidefinite, and vanishes exactly when $A(a)=\widetilde j(Ca)$ for every command. This is the standard orthogonal-projection theorem applied to the physical generator families; its proof and invariances are \Cadd{theorem.addC.1}{Appendix Addendum, Proposition C1 (Physical alignment and the transverse residual)}. No rank condition on $C$ is needed for membership; using every spatial propagation direction would additionally require full row rank.
+
+The Gram form alone always gives $W_{I/s}(a)/\kappa_g=a^TG_{\rm ctrl}a$. It gives the charge for every state only under the all-state scalar-square condition above. Even that stronger condition does not determine $B$ or $G_\perp$ from the two separate metrics. On one fixed qubit take
+\[
+ j_{\rm prop}(p)=p_1X+p_2Z,\qquad A(a)=a_1X+a_2Y,\qquad E_*=1 .
+\]
+Both families square to the Euclidean form, so every command has the same all-state work as the apparently matched propagation form. Yet $C=\operatorname{diag}(1,0)$ and $G_\perp=\operatorname{diag}(0,1)$. The control $Y$ lies outside the physical span of $X,Z$: no linear calibration maps the full family into that span. Invertible command changes transform $G_\perp$ by congruence and cannot remove it. Restricting to $a_2=0$ removes the residual only by giving up a control direction. A common unitary change of carrier basis leaves the residual unchanged; rotating only the controls is an additional physical operation. The addendum gives these statements on the fixed carrier identification.
+
+Here the comparison space contains the spatial generators $\alpha_j$, not every term of the Hamiltonian. In a standard massive Dirac representation, a scalar-potential control proportional to $I$ and a mass control proportional to $\beta$ are orthogonal to this space. They give nonzero residuals without being unphysical controls. In the two-spatial-direction qubit example, $Y$ itself can be the mass matrix. Thus C1 tests spatial-generator alignment, not compatibility with the whole propagation Hamiltonian.
+
+There is already a familiar positive mechanism. Minimal electromagnetic coupling replaces momentum by $\mathbf p-q\mathbf{\mathcal A}$ in a Dirac Hamiltonian\cite{TongQFT}. With fixed gauge, fixed mass and scalar potential, its vector-potential controls use the same spatial matrices as propagation and hence have zero residual after the stated energy rescaling. This is a local matrix statement for prescribed field values, not a classification of all interactions; scalar-potential or mass modulation adds other directions. The addendum spells out this example and a conditional measurement route for $B$: maximally mixed work on a generator, a momentum-normalized propagation generator and their physically implemented sum yields their cross overlap by polarization (\Cadd{alignment-tests}{Alignment tests and a familiar mechanism}). Separate work metrics do not supply that joint actuation permission, and finite noisy estimates give bounds rather than exact identities.
+
+This distinction sharpens the formation proposal. Minimal coupling explains an important existing alignment; within that route the further question is why the available actuator enters through this covariant momentum coupling, and how history acquires access to it. More general interactions need their own shared-generator mechanism. Acquired records can select an available channel, tune its gain or change which consequence is read. For a fixed family with nonzero transverse residual, spatial alignment requires a change in the effective physical control, for example an additional coherent rotation, or a restriction of the usable commands. Such a rotation may already be available through pulse composition in the supplied repertoire; re-estimating a metric does not implement it. The remaining formation task concerns those physical couplings and access relations, not the existence of any known aligned interaction.
+
+The residual also provides a controlled way to discuss imperfect alignment. At fixed propagation subspace, let $\Pi$ be its orthogonal projector in the normalized Hilbert--Schmidt norm $\|U\|_{\rm HS}^2=s^{-1}\tr(U^*U)$. Since $R_i=(I-\Pi)A_i$, a control error obeys $\|\delta R_i\|_{\rm HS}\le\|\delta A_i\|_{\rm HS}$. The residual and its Gram matrix therefore vary continuously, without making a small residual exactly zero. If the propagation generators themselves change, a uniform bound additionally needs a fixed rank and a lower bound on the smallest eigenvalue of $Q$; nearly dependent generators make calibration ill-conditioned. This is a finite-dimensional alignment estimate, not a clock or dispersion error bound.
+
+The same calibrated encounter can still have reduced exact algebra $\{j_{\rm prop}(Ca)\}'$ after its port is discarded. Exact closed representation, state-independent work and exact reduced control are different properties. The shared-generator condition identifies how world structure can constrain a control interface, while the transverse residual identifies what a proposed formation mechanism still has to change. They also leave a more concrete question: what happens when the command is an acquired quantum record rather than a supplied classical number?
 
 \section{From an acquired record to another reading}
 \label{read:material}
 
-One binary record is enough to see the mechanism. Place a material field in a finite interval with Dirichlet boundaries. Its gradient, mass and coupling terms define a positive restoring operator $K$ with a spectral gap, as specified in Appendix~\ref{sec:Gaussian-source-certificate}. Keep all its modes, not just one oscillator, and put $\omega=\sqrt K$, $H_F=d\Gamma(\omega)$. A real smooth profile $h$ specifies where a force acts. The corresponding smeared coordinate is $Q(h)=[a(\omega^{-1/2}h)+a^*(\omega^{-1/2}h)]/\sqrt2$, with $[Q(h),P(k)]=i\langle h,k\rangle$. These canonical fields have a different normalization from the earlier dimensionless quadratures.
+One binary record is enough to see the mechanism. Place a material field in a finite interval with Dirichlet boundaries. Its gradient, mass and coupling terms define a positive restoring operator $K$ with a spectral gap, as specified in Appendix~\Capp{subsection.A.3}{SA.3}. Keep all its modes, not just one oscillator, and put $\omega=\sqrt K$, $H_F=d\Gamma(\omega)$. A real smooth profile $h$ specifies where a force acts. The corresponding smeared coordinate is $Q(h)=[a(\omega^{-1/2}h)+a^*(\omega^{-1/2}h)]/\sqrt2$, with $[Q(h),P(k)]=i\langle h,k\rangle$. These canonical fields have a different normalization from the earlier dimensionless quadratures.
 
 Let $n_R=|1\rangle\langle1|$ be the occupation of record $R$. A positive controller Hamiltonian $H_D$ retains its probes, cursor and old references, and can acquire or change that record. The simplest record force has Hamiltonian
 \[
  H_{\rm tot}=H_D+H_F-n_RQ(h)
        +\tfrac12n_R\langle h,K^{-1}h\rangle .
 \]
-For $R=0$ the force is absent; for $R=1$ it acts with profile $h$. The last term completes the field square and makes this common Hamiltonian nonnegative. Proposition~\ref{prop:quantum-material-positive} proves the general bounded-amplitude version and a uniform physical rms bound. Its positive-square argument is not a free preparation of a dressed field.
+For $R=0$ the force is absent; for $R=1$ it acts with profile $h$. The last term completes the field square and makes this common Hamiltonian nonnegative. Proposition~\Capp{theorem.14}{S14} proves the general bounded-amplitude version and a uniform physical rms bound. Its positive-square argument is not a free preparation of a dressed field.
 
-First acquire a probe's Pauli $Y$ value into $R$, keeping the probe and its old references. For a subsequent interval conserving $R$, the record controls a displacement of the material. Both branches and their off-diagonal correlations remain in the joint quantum state; equation~\eqref{eq:quantum-record-blocks} gives that full state in the appendices.
+First acquire a probe's Pauli $Y$ value into $R$, keeping the probe and its old references. For a subsequent interval conserving $R$, the record controls a displacement of the material. Both branches and their off-diagonal correlations remain in the joint quantum state; equation~\Capp{equation.18}{(S18)} gives that full state in the appendices.
 
 For a simple sequential block, start the material in a centered Gaussian state independent of that probe and hold the force for duration $t$. A later real smooth sensing profile $b$ measures $Q(b)$. Conditional on $R=r$, its mean is
 \[
  \mu_r(t)=r\langle b,K^{-1}[I-\cos(\omega t)]h\rangle .
 \]
-This is the constant-force specialization of the operator retarded equation~\eqref{eq:quantum-material-retarded}. A displacement changes the mean but not the Gaussian variance, which we denote by $V_b$. The formula describes a conditional mean of the retained quantum history, not a classical source substituted for that history.
+This is the constant-force specialization of the operator retarded equation~\Capp{equation.17}{(S17)}. A displacement changes the mean but not the Gaussian variance, which we denote by $V_b$. The formula describes a conditional mean of the retained quantum history, not a classical source substituted for that history.
 
 Now prepare a fresh sensor $S$ in the positive Pauli-$X$ state $|+x\rangle$, couple it through $e^{igZ_SQ(b)}$, and acquire its Pauli $Y$ reading in a separate cell $E$. Here $Z_S$ is the sensor's Pauli operator and $g$ its real coupling strength. Initially $E$ is independent with occupation $\nu$ and its purifier retained; for a Gibbs cell of gap $\delta>0$ at inverse temperature $\beta$, $\nu=(1+e^{\beta\delta})^{-1}$. Its final record law is
 \[
@@ -131,9 +168,21 @@ Now prepare a fresh sensor $S$ in the positive Pauli-$X$ state $|+x\rangle$, cou
 \]
 The new occupation $n_E=|1\rangle\langle1|$ can control a later force. Thus an acquired record changes the field mean, that change alters a physical sensor's outcome, and the new record changes another operation. Non-Gaussian or initially correlated material uses its actual characteristic function instead of this Gaussian specialization.
 
-These formulas exhibit the sequential mechanism. A dispersive autonomous cursor can revisit its earlier operations; its deadline probabilities must be computed or bounded under the joint Hamiltonian, not assigned from the ideal sequence. Proposition~\ref{prop:one-path-rounds} gives a finite sequence with a controlled error while retaining its untrimmed cursor and all references. Its material moment bound is independent of cursor length; at fixed duration the clock energy grows with that length.
+\begin{figure}[htbp]
+\centering
+\small
+\begin{tabular}{@{}ccccc@{}}
+Retained record $R$ & $\longrightarrow$ & Material $Q(b)$ & $\longrightarrow$ & New record $E$\\
+ & force $-n_RQ(h)$ & mean $\mu_r$ & sensor $S$ & later force $n_E$\\[8pt]
+\multicolumn{5}{c}{Force-idle receiver $E$ $\ \overset{\mathrm{SWAP}}{\longleftrightarrow}\ $ prepared bank cell $B$}
+\end{tabular}
+\caption{A record becomes a cause of a later reading. The upper route summarizes the sequential block, with correlations retained rather than measured away. The lower operation prepares the receiver for reuse by moving its old content and correlations into the bank; it is not erasure. Section~\ref{read:renewal} states the renewal conditions. The autonomous-clock realization has its own finite error bound.}
+\label{fig:record-renewal}
+\end{figure}
 
-The source account also retains fluctuations. For a conserved source record with probability $p$ and a centered product input, a current shift $j_h$ gives mean $pj_h$ but added quadratic stress $pj_h^2$, not $p^2j_h^2$. The connected contribution $p(1-p)j_h^2$ belongs to the same energy, not an extra charge. Proposition~\ref{prop:interacting-material-source} bounds smooth field-source tests during the encounter; it does not supply the controller's covariant stress. Trace distance by itself would not bound an unbounded stress observable.
+These formulas exhibit the sequential mechanism. A dispersive autonomous cursor can revisit its earlier operations; its deadline probabilities must be computed or bounded under the joint Hamiltonian, not assigned from the ideal sequence. Proposition~\Capp{theorem.20}{S20} gives a finite sequence with a controlled error while retaining its untrimmed cursor and all references. Its material moment bound is independent of cursor length; at fixed duration the clock energy grows with that length.
+
+The source account also retains fluctuations. For a conserved source record with probability $p$ and a centered product input, a current shift $j_h$ gives mean $pj_h$ but added quadratic stress $pj_h^2$, not $p^2j_h^2$. The connected contribution $p(1-p)j_h^2$ belongs to the same energy, not an extra charge. Proposition~\Capp{theorem.15}{S15} bounds smooth field-source tests during the encounter; it does not supply the controller's covariant stress. Trace distance by itself would not bound an unbounded stress observable.
 
 Thus a record can cause a material change that enters a later record in a finite quantum interface. That achievement still leaves the spent receiver and its old correlations. What can be made ready for the next round without destroying the content the system is meant to hold?
 
@@ -142,15 +191,19 @@ Thus a record can cause a material change that enters a later record in a finite
 
 A specified receiver can be replaced. Give $E$ and a prepared bank cell $B$ the same energy gap, retain the bank's purifier, and perform a true SWAP while $E$ is force-idle. The new receiver has the bank's Gibbs state; the old receiver and its correlations have moved to the spent slot. The old held-system marginal is unchanged nonselectively, not necessarily after conditioning on a new outcome. Bare cell-energy conservation makes an isolated matched SWAP's endpoint switch work zero; preparation, control, storage and later disposal are not free.
 
-A live residual force spoils exact replacement. Proposition~\ref{prop:quantum-port-renewal} bounds its joint error using a force-leakage probability and a physical energy moment. Corollary~\ref{cor:quantum-renewal-family} makes that error vanish with bounded clock energy, growing duration and more clock states. Proposition~\ref{prop:one-path-rounds} instead fixes duration by allowing growing clock energy. These are different resource limits.
+A live residual force spoils exact replacement. Proposition~\Capp{theorem.18}{S18} bounds its joint error using a force-leakage probability and a physical energy moment. Corollary~\Capp{theorem.19}{S19} makes that error vanish with bounded clock energy, growing duration and more clock states. Proposition~\Capp{theorem.20}{S20} instead fixes duration by allowing growing clock energy. These are different resource limits.
+
+These dynamical estimates address specified leakage and clock propagation, not arbitrary laboratory imperfections. Additional clock drift or altered field dispersion must enter an explicit perturbation of the joint dynamics, with the required energy and domain bounds; small timing error alone does not control unbounded field observables. The single-mode overlap above quantifies one timing effect, whereas S18--S20 control the stated receiver and retained-history protocols. Neither gives a universal robustness law for an unspecified noisy apparatus.
 
 Replacing a port is not preparing the whole interacting material in equilibrium while preserving arbitrary held quantum content.
 
 \input{statements/prop_thermal-product-obstruction.tex}
 
+The product-extension and coherence proofs are in \Capp{subsection.9.1}{Appendices, Section S9.1 (Replacing a port is not renewing the interacting material)}.
+
 The obstruction concerns universal identity-channel preservation. It does not forbid preparing a specified state or maintaining selected classical content. It explains why separate successes in port replacement and equilibrium preparation do not automatically compose.
 
-A complete interface must also account for the support and clock that move its coupling profiles. The common action of Proposition~\ref{prop:common-material-action} makes their coordinates dynamical, derives their reaction forces and a conserved classical matter stress, and gives a specified positive finite-regulator canonical ordering. Its match to the quantum acquisition model, charged continuum and total renormalized stress is not yet proved.
+A complete interface must also account for the support and clock that move its coupling profiles. The common action of Proposition~\Capp{theorem.21}{S21} makes their coordinates dynamical, derives their reaction forces and a conserved classical matter stress, and gives a specified positive finite-regulator canonical ordering. Its match to the quantum acquisition model, charged continuum and total renormalized stress is not yet proved.
 
 The stronger continuing targets are kept distinct. HAFF-D's target B asks for sustained thermal renewal of the body, controls and ports over growing runs while preserving independently held unknown content. At fixed declared exhaust capacity, temperature and cycle rate, its joint target C additionally requires sharp \emph{complete adaptive-output} exhaust, a nonvanishing matched whole-window program contrast, and causal response gain averaged over every declared decision opportunity. There must be arbitrarily many such decisions, with sorting and reading delays charged. Machine size and installed resources may grow along that conjectured family; it is not an indefinitely running apparatus with a fixed whole-body resource stock \cite{Liu2026HAFFD}.
 
@@ -159,26 +212,27 @@ Foundation~III's finite target A is different: a same-history, finite-window sca
 \section{What this supplies to the formation problem}
 \label{read:conclusion}
 
-The interface question now has a sequence of answers. A reduced coupling specifies which algebraic relations are transported exactly. Retention can restore operations lost by discarding a port. A propagation symbol supplies spatial quadratic relations under a single-shell condition; physically aligned charging can measure their positive pullback. An acquired record can drive the same quantum material into another reading, and finite receivers can be renewed with their spent correlations accounted for.
+The interface question now has a sequence of answers. A reduced coupling specifies which algebraic relations are transported exactly. Retention can restore operations lost by discarding a port. A propagation symbol supplies spatial quadratic relations under a single-shell condition. The cross-family overlaps then distinguish a physical shared-generator bridge from equality of positive metrics; aligned charging measures its spatial pullback. An acquired record can drive the same quantum material into another reading, and finite receivers can be renewed with their spent correlations accounted for.
 
-The prepared carrier, task, access permissions, clock and generator alignment specify the scope of these constructions. T-DOME uses such permissions to ask how history shapes later access and maintenance. HAFF-D uses source and work certificates; Foundation~III uses finite-update and retained-history methods. These conditional interfaces identify what a common realization must join.
+The prepared carrier, task, access permissions, clock and coupling repertoire specify the scope of these constructions. Equation~\eqref{eq:alignment-decomposition} makes generator alignment a condition on those actual couplings. T-DOME uses such permissions to ask how history shapes later access and maintenance. HAFF-D uses source and work certificates; Foundation~III uses finite-update and retained-history methods. These conditional interfaces identify what a common realization must join.
 
 \begin{center}\small
 \begin{tabular}{@{}P{.25\linewidth}P{.34\linewidth}P{.32\linewidth}@{}}
 \toprule
 Question & Result retained & Appendix entry\\
 \midrule
-Which products survive? & Exact domain; escaped-port defect & Sections~\ref{sec:channels}, \ref{sec:flip}, \ref{sec:return}\\
-How do control and propagation agree? & Single shell; aligned work & Sections~\ref{sec:propagation}, \ref{sec:charge-shell}\\
-Can an actual record act and return? & Positive material, new sensing, smooth source & Sections~\ref{sec:quantum-material-records}, \ref{sec:interacting-material-source}\\
-Can another round follow? & Paid port renewal; retained finite sequences & Appendix~\ref{sec:finite-renewal}\\
-Where are the full implementations? & Material, ring, clock, outlet, recoil and stress-flow certificates & Appendices~\ref{sec:charged-material}--\ref{app:linear-stress}\\
+Which products survive? & Exact domain; escaped-port defect & Sections~\Capp{section.2}{S2}, \Capp{section.3}{S3}, \Capp{section.6}{S6}\\
+How do control and propagation agree? & Single shell; aligned work; transverse residual & Sections~\Capp{section.4}{S4}, \Capp{section.5}{S5}; \Cadd{theorem.addC.1}{Addendum C1}\\
+Can an actual record act and return? & Positive material, new sensing, smooth source & Sections~\Capp{section.8}{S8}, \Capp{subsection.8.3}{S8.3}\\
+Can another round follow? & Paid port renewal; retained finite sequences & Appendix~\Capp{section.9}{S9}\\
+Where are the full implementations? & Material, ring, clock, outlet, recoil and stress-flow certificates & Appendices~\Capp{appendix.A}{SA}--\Capp{appendix.K}{SK}\\
 \bottomrule
 \end{tabular}
 \end{center}
 
-The next formation problem is to produce the alignment and maintained permissions within one supported quantum apparatus. Its joint informative return must meet the renewal and exhaust conditions above. That is the physical connection still sought between a formed world and a continuing subject.
+The formation question has two connected parts: what common physical history supplies couplings shared by propagation and control, and how a process's acquired records organize their later routing and readout. The projection criterion tells us when the first relation is present; the retained-record construction shows how a history can use a supplied coupling to change a later encounter. A mechanism that changes the repertoire itself must explain its dynamics and resources. Sustained renewal and informative return test the continued operation of such an interface, while the physical origin of its shared couplings remains an explanatory task in its own right.
 
 \input{main_references.tex}
 \end{document}
+
 

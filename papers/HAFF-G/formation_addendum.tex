@@ -1,0 +1,124 @@
+\clearpage
+\begingroup
+\setcounter{theorem}{0}\setcounter{equation}{0}
+\renewcommand{\thetheorem}{G\arabic{theorem}}
+\renewcommand{\theequation}{G\arabic{equation}}
+\renewcommand{\theHtheorem}{addG.\arabic{theorem}}
+\renewcommand{\theHequation}{addG.\arabic{equation}}
+\section*{Addendum: The Same Record at the Next Coupling}
+
+
+\noindent This supplement proves the same-carrier composition used in \href{HAFF_G_Main.pdf\#section.2}{Main, Section 2}. HAFF-F supplies the record--use--undo circuit; the existing \href{HAFF_G_Appendices.pdf\#theorem.4.2}{HAFF-G Appendices, Proposition S4.2}, supplies the projector-controlled field identity. The addition is an explicit common physical history for these two constructions, not a new record-distinguishability theorem.
+
+\section*{Registers and supplied interactions}
+
+Take standard qubits $S,M,A$, with initial state
+\[
+ \rho_S\otimes|0\rangle\langle0|_M\otimes|0\rangle\langle0|_A.
+\]
+Apply $U=\operatorname{CNOT}_{S\to M}$, $W=\operatorname{CNOT}_{M\to A}$ and $U^\dagger$ in that order. Identify the actual register $A$ with $P$; no channel replaces it. A new target $T$ in $\rho_T=(I+0.8Z)/2$ and a bosonic port in $\sigma$ are initially independent of this entire history. With $P_x=|x\rangle\langle x|_P$, let
+\[
+ R_0=(I+Z)/2,\quad R_1=(I+X)/2,\quad
+ C=P_0\otimes R_0+P_1\otimes R_1,
+\]
+\[
+ D=e^{-i\lambda Q},\qquad
+ V=e^{-i\lambda C\otimes Q}=(I-C)\otimes I+C\otimes D.
+\]
+$Q=c+c^\dagger$ is a dimensionless field quadrature and $\lambda\ne0$. The field annihilation operator is denoted $c$ here to avoid confusion with a source amplitude. Target projections, ready states, control pulses, schedule and process boundary are given. All source, memory, program, target and field degrees of freedom are retained in the global account.
+
+\begin{proposition}[A used record directly selects the next coupling]
+\label{prop:composition}
+For $\rho_S=|\psi\rangle\langle\psi|$ with $|\psi\rangle=a|0\rangle+b|1\rangle$, the first three gates give
+\begin{equation}
+ |0\rangle_M|\Psi\rangle_{SP},\qquad
+ |\Psi\rangle_{SP}=a|0,0\rangle+b|1,1\rangle.
+ \label{eq:history}
+\end{equation}
+The subsequent fixed executor has field marginal
+\begin{equation}
+ \sigma_{\rm out}=(1-r)\sigma+rD\sigma D^\dagger,
+ \qquad r=0.9|a|^2+0.5|b|^2.
+ \label{eq:weight}
+\end{equation}
+For the diagonal input $\rho_S=p|0\rangle\langle0|+(1-p)|1\rangle\langle1|$, the output after the first three gates is instead the mixture of the two branches of Eq.~\eqref{eq:history}, and Eq.~\eqref{eq:weight} holds with $|a|^2=p$.
+
+In either pointer branch $x$, the reduced target channel has exact multiplicative domain $\{R_x\}'$ if the quadrature spectral law of $\sigma$ is non-atomic. The global program projector $P_0\otimes I_T$ is nevertheless not central in $\{C\}'$. For the coherent source, the $SPT$ matrix element between $|0,0,0\rangle$ and $|1,1,+\rangle$ equals $0.9ab^*/\sqrt2$ both before and after tracing the outgoing field. Thus a classical-looking field mixture neither implies that every joint coherence has been erased nor makes $P$ a central program label.
+\end{proposition}
+\begin{proof}
+Apply the three gates to the computational branches: $|x,0,0\rangle$ goes to $|x,x,0\rangle$, then $|x,x,x\rangle$, then $|x,0,x\rangle$. Linearity proves Eq.~\eqref{eq:history}; applying the same permutation to a diagonal density matrix proves its mixture version.
+
+Since $C$ is a projection, expansion of $V$ gives two diagonal terms and two off-diagonal terms. The latter have zero partial trace over $SPT$, because the trace of $C\Omega(I-C)$ is zero for every trace-class $\Omega$. Consequently the field marginal has the stated mixture with
+\[
+ r=\operatorname{Tr}\bigl[(|\Psi\rangle\langle\Psi|_{SP}\otimes\rho_T)
+        (I_S\otimes C)\bigr]
+   =|a|^2\operatorname{Tr}(\rho_TR_0)+|b|^2\operatorname{Tr}(\rho_TR_1).
+\]
+The traces are $0.9$ and $0.5$. Coherent off-diagonal source--program terms give zero contribution; the same computation applies to the diagonal input. This proves Eq.~\eqref{eq:weight} without replacing or measuring $P$.
+
+In branch $x$, write $E_x=I-R_x$ and $\chi=\operatorname{Tr}(\sigma D)$. The target channel is
+\[
+ \Phi_x(\rho)=E_x\rho E_x+R_x\rho R_x+
+       \chi R_x\rho E_x+\chi^*E_x\rho R_x.
+\]
+Equivalently, it is the random-unitary channel obtained from $e^{-i\lambda qR_x}$ with the quadrature law of $\sigma$. Non-atomicity implies $|\chi|<1$: equality in the triangle inequality would require $e^{-i\lambda q}$ to be constant almost surely, whose level sets are countable for $\lambda\ne0$. For its unital dual and any target operator $O$, the positive Schwarz defect has trace
+\[
+ \operatorname{Tr}\!\left[\Phi_x^*(O^\dagger O)-\Phi_x^*(O)^\dagger\Phi_x^*(O)\right]
+ =(1-|\chi|^2)\left(\|R_xOE_x\|_2^2+\|E_xOR_x\|_2^2\right).
+\]
+This follows by subtracting the squared Hilbert--Schmidt norm of the blockwise image from $\|O\|_2^2$. The defect vanishes exactly when both off-block parts vanish; these block-diagonal operators also satisfy the other Schwarz equality for $OO^\dagger$. Thus the multiplicative domain is $\{R_x\}'$, as in existing Proposition S4.2.
+
+Both $|0,0\rangle_{PT}$ and $|1,+\rangle_{PT}$ have $C$-eigenvalue one. Their connecting operator commutes with $C$ but not with $P_0\otimes I_T$, proving noncentrality. Including the untouched source, $V$ acts as the same $D$ on the field in both of these configurations. Their reduced $SPT$ matrix element is therefore unchanged. Its input value is
+\[
+ ab^*\langle0|\rho_T|+\rangle=0.9ab^*/\sqrt2.
+\]
+For completeness, the full source--program off-diagonal block after tracing the field is
+\begin{equation}
+ ab^*|0,0\rangle\langle1,1|_{SP}\otimes
+ \left[E_0\rho_TE_1+\chi^*E_0\rho_TR_1+
+       \chi R_0\rho_TE_1+R_0\rho_TR_1\right],
+ \label{eq:crossblock}
+\end{equation}
+with its adjoint. It follows directly by expanding the two conditional field unitaries, and makes the joint coherence account explicit.
+\end{proof}
+
+\section*{Field normalization and source energy}
+\hypertarget{field-normalization}{}
+
+The stress formula uses HAFF-D's right-moving free massless scalar, with null coordinate $u$, current $j=\partial_u\phi$ and vacuum-subtracted stress $T_{uu}=:j^2:$. In natural units with the reduced Planck constant $\hbar$ and the speed of light set to one, choose a real smooth profile $g$ such that
+\[
+ \widehat g(\omega)=\int g(u)e^{-i\omega u}\,du,\qquad
+ 0<\lambda^2=\frac1{4\pi}\int_0^\infty\omega|\widehat g(\omega)|^2d\omega<\infty.
+\]
+Require $\int|g'|^2du<\infty$ for finite added energy and, for the cited JT moment account, $\int u^2|g'|^2du<\infty$ as well. Smooth compact profiles are sufficient; compact support is not required. The normalized mode satisfies $[c,c^\dagger]=1$ and
+\[
+ \int g(u)j(u)\,du=\lambda(c+c^\dagger),\qquad
+ E_g=\lambda^2\bar\omega=\frac14\int g'(u)^2du,
+\]
+where $\bar\omega$ is that mode's mean frequency. Thus the profile and the chosen mode fix $\lambda$; they are not independent normalization choices. If $u$ has length dimension, $g$, $\lambda$ and $Q$ are dimensionless, $j$ has inverse-length dimension, $T_{uu}$ inverse-length-squared dimension, and $E_g$ inverse-length (energy) dimension.
+
+With $[j(u),j(v)]=i\delta'(u-v)/2$, the same Weyl coupling gives $V^\dagger j(u)V=j(u)+Cg'(u)/2$. This yields Main Eq.~(5) using $C^2=C$ and the initially independent field. The displayed field moments and any moments used for the JT response must exist; normal ordering is relative to the same vacuum. These are the conventions and admissibility conditions of \href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-D/HAFF_D_Appendices.pdf\#subsection.8.2}{HAFF-D Appendices, Section S8.2}, with the selected-projection calculation in \href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-D/HAFF_D_Appendices.pdf\#theorem.8.3}{Proposition S8.3}. A full-line smearing does not itself implement a causal finite-time switch after an acquired decision; that scheduling condition remains separate, as discussed in Main Section 4.
+
+\section*{Accounting and decisive comparisons}
+
+The memory $M$ stays exactly blank and independent after Eq.~\eqref{eq:history}; $S$ and $P$ are correlated. The local $P$ state is diagonal even for the coherent source, but its coherence with $S$ must not be discarded from the global account. The same $r$ for equal pointer probabilities and different phases shows that the outgoing field uses only those probabilities. A joint measurement with the appropriate coherent access can still distinguish some of those input histories. No claim of optimal use of arbitrary quantum histories follows.
+
+For comparison, replace the record-bearing $P$ by an independently prepared classical program with probabilities $p,1-p$, keeping its marginal, target and field fixed. It gives the same $r$ and exactly the same field marginal, so that marginal alone cannot certify provenance. For $0<p<1$, pointer measurements on $S,P$ instead show perfect agreement for the acquired record, versus independent outcomes for the replacement. Conditioned on source pointer $x$, the acquired history also gives field-displacement weights $.9$ or $.5$, whereas the independent replacement gives $r$ for either $x$; distinguishing these field laws requires distinct input and displaced field states. At $p=0$ or $1$ these provenance comparisons coincide. Omitting $U^\dagger$ also leaves the field marginal unchanged: blanking $M$ tests reversal, but is not needed for the record to control this executor.
+
+For a pure source, $S(SP)=0$ after the three gates; for the diagonal source, $S(SP)=h(p)$, where $h(p)=-p\ln p-(1-p)\ln(1-p)$. The independent target has entropy $h(0.9)$, and the field has its supplied entropy when finite. All subsequent dynamics on the declared system and field is unitary, so total von Neumann entropy is unchanged when defined. If the target and field are purified by retained references, this entire enlarged state is pure in the coherent-source version and remains pure. Those references are not reset by taking a marginal. No assertion of global purity is made for an unpurified mixed target or field.
+
+The bare qubit Hamiltonians may be degenerate at endpoints with recording pulses off there. Their ideal basis permutations then have zero inclusive endpoint work. Ready memories, the polarized target, pulse control and timing are still supplied resources. With the current normalization of the existing source proposition, the outgoing stress obeys Main Eq.~(5) and the centered-input field energy increase is $rE_g$, $E_g=\int g'^2du/4$. This energy is delivered by the supplied switching interaction. A noncentered field adds the stated current cross term. The circuit includes neither a thermal bath nor a logically irreversible reset of the complete retained state from which a positive erasure heat could be inferred.
+
+That statement concerns this one modeled use, not the preparation or recycling of its resources. A repeatable operation must include the production or recovery of ready memories, polarized targets and independent ports, together with any retained correlations. Specifying these operations may yield a work cost, a heat flow and entropy production, but those quantities are not interchangeable. In particular, a unitary dilation that includes a thermal reservoir can still transfer heat to that reservoir. Conversely, repeated use or an energy expenditure alone is not a proof of strictly positive irreversible entropy production. A reservoir state, allowed recovery operations and complete cyclic resource conditions are needed before a reset or renewal bound can be applied.
+
+The entire forward operation is $V U^\dagger WU$ (identities on unused factors understood). Its inverse is
+\[
+ U^\dagger W^\dagger U V^\dagger.
+\]
+It restores the complete input when the field and required coherent controls remain available. Applying only the original recording inverse after use does not undo either the action bit or its later target--field consequences. Discarding the outgoing field is a different permission and recovery problem, not an irreversible step hidden in the unitary calculation.
+
+Omitting $W$ leaves $P=0$ and fixes $r=0.9$. Replacing $\rho_T$ by $I/2$ gives $r=0.5$ for both pointer branches while their conditional target channels still differ. A source supported in a single pointer branch supplies no two-branch coherence test. Initial correlations with the field invalidate the product-state derivation of the mixture and stress; they require their own joint account. The target $T$ here is not the memory of the separate self-grounding loop, and the composition supplies neither its read/update sequence nor its repeated fresh ports.
+
+The existing record-to-source proposition already allows an arbitrary fixed preparation channel from record to program and target, so this construction is a concrete subcase at the channel level. Its additional content is to exhibit the prehistory and preserve the identity of the action carrier: the program value follows from the earlier interaction. Ready $M,A$, the gates, schedule and executor remain inputs; total preparation and control resources have not been reduced. It produces a history-selected branch within a fixed repertoire. It does not generate that repertoire, the body's boundary, the executor, a primitive time parameter or a subject.
+
+\endgroup

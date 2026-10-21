@@ -2,9 +2,11 @@
 
 How do a world, a physical interface and a subject form? The papers approach this question through HAFF, Q-RAIF, T-DOME, Foundation, Consciousness, Imprint and Brain Anchor. Finite constructions test the mechanisms and their costs; they do not replace the formation problem.
 
-**Current edition: 18 October 2026.** Main papers and Appendices are supplied as paired volumes. The matching Zenodo versions are published and verified across all 36 existing records. See [exact version DOIs](ZENODO_RECORDS.csv); earlier versions remain available through each concept DOI.
-
 ## Reading this edition
+
+**Formation edition — October 21, 2026.** This GitHub edition includes the reviewed formation revisions and full paired Main/Appendices volumes. The matching Zenodo updates have not yet been uploaded: 20 existing records are planned for new versions, while 16 retain their October 18 versions. `ZENODO_RECORDS.csv` still records the verified October 18 publication, not new versions of this GitHub edition. No new Zenodo version DOI or publication date is assigned here.
+
+The finite F–G–D connection follows the same action carrier into a later program and conditional port response. It establishes a traceable program value while ready registers, coupling repertoire, executor and timing remain inputs. Q-RAIF C tests spatial-generator alignment and identifies minimal vector-potential coupling as a familiar aligned case. The four formation addenda are included at the end of their full Appendices, with their B/G/D/C result numbers retained.
 
 Start with [the overview](papers/HAFF-ABS/HAFF_Abstract_Main.pdf). Main papers follow the question, motivation, model, result and return to the question. Their Appendices retain complete proofs, calculations, protocols and error budgets. Download each pair into the same directory to use its bidirectional links.
 
@@ -25,10 +27,10 @@ Finite A is a same-history, finite-window existence result in a specified semicl
 | HAFF-ABS — The Holographic Alaya-Field Framework: World, Interface and Subject | [PDF](papers/HAFF-ABS/HAFF_Abstract_Main.pdf) | — | [10.5281/zenodo.18416482](https://doi.org/10.5281/zenodo.18416482) |
 | HAFF-B — Coupling, Records, and Stable Relations: Formation, Protected Content and the Lifetime of a Geometry | [PDF](papers/HAFF-B/HAFF_B_Main.pdf) | [PDF](papers/HAFF-B/HAFF_B_Appendices.pdf) | [10.5281/zenodo.18367060](https://doi.org/10.5281/zenodo.18367060) |
 | HAFF-C — Causation, Agency, and Existence: Historical Control and Maintained Intervention | [PDF](papers/HAFF-C/HAFF_C_Main.pdf) | [PDF](papers/HAFF-C/HAFF_C_Appendices.pdf) | [10.5281/zenodo.18374805](https://doi.org/10.5281/zenodo.18374805) |
-| HAFF-D — Selection, Maintenance and Gravitational Response: Modular Constraints and a Physical Return | [PDF](papers/HAFF-D/HAFF_D_Main.pdf) | [PDF](papers/HAFF-D/HAFF_D_Appendices.pdf) | [10.5281/zenodo.18388881](https://doi.org/10.5281/zenodo.18388881) |
+| HAFF-D — Selection, Maintenance and Gravitational Response: History-Formed Couplings and a Common Geometric Law | [PDF](papers/HAFF-D/HAFF_D_Main.pdf) | [PDF](papers/HAFF-D/HAFF_D_Appendices.pdf) | [10.5281/zenodo.18388881](https://doi.org/10.5281/zenodo.18388881) |
 | HAFF-E — Measurement as Accessibility: Measurement Permissions, Stable Records and Public Readout | [PDF](papers/HAFF-E/HAFF_E_Main.pdf) | [PDF](papers/HAFF-E/HAFF_E_Appendices.pdf) | [10.5281/zenodo.18400065](https://doi.org/10.5281/zenodo.18400065) |
-| HAFF-F — Records, Order and Intervention: Conditions for a Temporal Direction | [PDF](papers/HAFF-F/HAFF_F_Main.pdf) | [PDF](papers/HAFF-F/HAFF_F_Appendices.pdf) | [10.5281/zenodo.18400425](https://doi.org/10.5281/zenodo.18400425) |
-| HAFF-G — Structural Limits of Unification: Internal Selection, Revisable Permissions and Physical Sources | [PDF](papers/HAFF-G/HAFF_G_Main.pdf) | [PDF](papers/HAFF-G/HAFF_G_Appendices.pdf) | [10.5281/zenodo.18402907](https://doi.org/10.5281/zenodo.18402907) |
+| HAFF-F — The Arrow of Time: From Physical Records to Usable History | [PDF](papers/HAFF-F/HAFF_F_Main.pdf) | [PDF](papers/HAFF-F/HAFF_F_Appendices.pdf) | [10.5281/zenodo.18400425](https://doi.org/10.5281/zenodo.18400425) |
+| HAFF-G — Structural Limits of Unification: History-Formed Permissions and the Reach of Internal Explanation | [PDF](papers/HAFF-G/HAFF_G_Main.pdf) | [PDF](papers/HAFF-G/HAFF_G_Appendices.pdf) | [10.5281/zenodo.18402907](https://doi.org/10.5281/zenodo.18402907) |
 | HAFF-PS — On the Closure of Structure: Origins, Persistence and Renewed Participation | [PDF](papers/HAFF-PS/HAFF_Postscript_Main.pdf) | [PDF](papers/HAFF-PS/HAFF_Postscript_Appendices.pdf) | [10.5281/zenodo.18407367](https://doi.org/10.5281/zenodo.18407367) |
 | IMP-CHAIN — The Imprint Chain: Records, Self-Calibration, and Physical Feedback | [PDF](papers/IMP-CHAIN/Imprint_Chain_Main.pdf) | [PDF](papers/IMP-CHAIN/Imprint_Chain_Appendices.pdf) | [10.5281/zenodo.20151594](https://doi.org/10.5281/zenodo.20151594) |
 | IMP-RG — Renormalization and Imprint Filtering: Source Identification, Memory, and Calibration | [PDF](papers/IMP-RG/Imprint_RG_Filtering_Main.pdf) | [PDF](papers/IMP-RG/Imprint_RG_Filtering_Appendices.pdf) | [10.5281/zenodo.20151451](https://doi.org/10.5281/zenodo.20151451) |

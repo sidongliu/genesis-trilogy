@@ -14,26 +14,25 @@
         {
           "id": "TD-I",
           "pdf": "../../papers/TD-I/TDOME_I_Main.pdf",
-          "sha256": "644cd4e9b8172535aa8478bb4524ad87075525c2eda27c543df69368c7b84515",
+          "sha256": "63f85f15de5dbf80802ab832ed660ff76de1942956f8509252792f97295ad3a3",
           "page_start": 4,
-          "pages": 7
+          "pages": 11
         },
         {
           "id": "TD-II",
           "pdf": "../../papers/TD-II/TDOME_II_Main.pdf",
           "sha256": "0068058ba7c81697e838b0ad877b07117fe0e81e8c48294236f4b5e2d9206c4b",
-          "page_start": 11,
+          "page_start": 15,
           "pages": 10
         },
         {
           "id": "TD-III",
           "pdf": "../../papers/TD-III/TDOME_III_Main.pdf",
-          "sha256": "e69c52cea914471754853e36f1c526c4e173d20c23398fbf9f17456e7c68c74f",
-          "page_start": 21,
+          "sha256": "39dade9cd7747b324579936e54b0550b2fa01bebba4c091e6ee1ddba2cb4be51",
+          "page_start": 25,
           "pages": 9
         }
-      ],
-      "member_cross_volume_links": 78
+      ]
     },
     "Appendices": {
       "pdf": "TDOME_Complete_Collection_Appendices.pdf",
@@ -43,7 +42,7 @@
         {
           "id": "TD-I",
           "pdf": "../../papers/TD-I/TDOME_I_Appendices.pdf",
-          "sha256": "cab9f428e2cd4e89c175a248ea22b6df6981cd07f01383ad76d04c990fb3d35e",
+          "sha256": "15c817d9afff69e0631329c0355965b8f52c6f1e25a7fa1b846c3b0ae76bbb63",
           "page_start": 4,
           "pages": 23
         },
@@ -57,12 +56,11 @@
         {
           "id": "TD-III",
           "pdf": "../../papers/TD-III/TDOME_III_Appendices.pdf",
-          "sha256": "69a1e5268c94ef03513c00a3eba2039d536a03840563d82f01900e9e5dd79cc9",
+          "sha256": "c8cc0fb8f1a6bf1a8c3344135e8395d159b1150e70d2b8d3b9524eef69ff8bdb",
           "page_start": 51,
           "pages": 52
         }
-      ],
-      "member_cross_volume_links": 24
+      ]
     }
   }
 }

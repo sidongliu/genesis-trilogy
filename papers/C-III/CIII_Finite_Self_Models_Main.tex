@@ -1,5 +1,5 @@
 \input{shared_preamble.tex}
-\externaldocument[][nocite]{CIII_Finite_Self_Models_Appendices}[CIII_Finite_Self_Models_Appendices.pdf]
+\externaldocument[app-][nocite]{CIII_Finite_Self_Models_Appendices}[CIII_Finite_Self_Models_Appendices.pdf]
 \begin{document}
 \emergencystretch=2em
 \raggedbottom
@@ -66,13 +66,13 @@ permitted instruments. Their acquired record is $Y$, a retained code
 $Z=f(Y)$ has at most $2^B$ values, and a physical decoder produces
 a state $\sigma_Z$. The description loss is the average Araki relative
 entropy $\mathbb E S(\omega_\Theta\Vert\sigma_Z)$ in nats
-(Definition~\ref{def:observer}). Permissions, target and decoder are
+(Definition~\ref{app-def:observer}). Permissions, target and decoder are
 specified, not inferred from the word ``self.''
 
 A two-outcome measurement can have an injective probability $p(s)$
 on a short smooth one-parameter state family. Given that exact real
 probability, a recovery map reconstructs the state with zero loss
-(Proposition~\ref{prop:noFloor}). But a finite outcome record is not
+(Proposition~\ref{app-prop:noFloor}). But a finite outcome record is not
 that probability, and a $B$-bit code is not a real-valued register.
 The counterexample locates the missing resources instead of proving
 that every finite observer knows itself exactly.
@@ -82,7 +82,7 @@ complete record law, with $\Theta\to P\to Y\to Z$ a Markov chain.
 For independent fresh uses $P$ is the one-use outcome law; for an
 adaptive protocol it must determine the full conditional experiment.
 Write $\rho_P=\mathbb E[\omega_\Theta\mid P]$, and similarly
-$\rho_Y,\rho_Z$. Theorem~\ref{thm:decomp} gives
+$\rho_Y,\rho_Z$. Theorem~\ref{app-thm:decomp} gives
 \begin{align*}
  \mathbb E S(\omega_\Theta\Vert\sigma_Z)
  ={}&\mathbb E S(\omega_\Theta\Vert\rho_P)
@@ -92,8 +92,10 @@ $\rho_Y,\rho_Z$. Theorem~\ref{thm:decomp} gives
 \end{align*}
 In order these are unobservable, finite-record, compression and decoding
 loss. Their additivity comes from one joint experiment, not from adding
-unrelated bounds. The optimal decoder is the posterior predictive
-state $\rho_Z$. Appendix~\ref{sec:3} gives the conditional
+unrelated bounds or statistical independence of the four losses.
+Changing the instrument can change several terms at once.
+The optimal decoder is the posterior predictive
+state $\rho_Z$. Appendix~\ref{app-sec:3} gives the conditional
 relative-entropy identity proving every term.
 
 The four remedies differ. A better decoder cannot recover a distinction
@@ -108,7 +110,7 @@ unknown however many outcomes arrive. The unobservable term is exactly
 $1/4$ nat; the finite-record excess tends to zero as $1/(2N)$.
 The total risks at $N=0,10,100,1000$ are approximately
 $.35981,.28408,.25477,.25050$ nat. The explicit posterior and sum in
-Example~\ref{ex:bloch} make the difference between a stable blind
+Example~\ref{app-ex:bloch} make the difference between a stable blind
 spot and inadequate evidence visible.
 
 \section{Continuing access supports knowledge, but not unlimited storage}
@@ -122,7 +124,7 @@ $\Theta$, the optimal uncompressed risk decreases to
                            \mathbb E[\omega_\Theta\mid P]\bigr).
 \]
 It vanishes exactly when the self-state is almost surely determined
-by the permitted outcome law (Proposition~\ref{prop:learn}). Copies
+by the permitted outcome law (Proposition~\ref{app-prop:learn}). Copies
 of one old outcome do not provide fresh expressions. Changing what
 the body permits the observer to acquire can therefore matter more
 than extending its autobiography.
@@ -137,7 +139,7 @@ mean zero, the full-record Fisher information is
 \]
 Here $F_t$ is the predictable information of the acquired outcome.
 Orthogonal conditional scores prove the identity
-(Proposition~\ref{prop:accessinfo}). A parameter-dependent erasure
+(Proposition~\ref{app-prop:accessinfo}). A parameter-dependent erasure
 or working-status pattern has its own score and cannot be discarded.
 The complete record includes access and action labels; those labels
 do not give a disabled internal processor a free clock.
@@ -154,7 +156,7 @@ the scalar van Trees regularity conditions, every decoder obeys
 Correlated retained tapes belong in the record; remaining decoder
 randomness is conditionally independent. Measurement monotonicity,
 binary Pinsker and van Trees give this bound without a local
-Type III entropy expansion (Theorem~\ref{thm:vanTrees}).
+Type III entropy expansion (Theorem~\ref{app-thm:vanTrees}).
 
 For a reader starting working, failing with probability $h$ after
 each working slot and recovering with probability $r$ after a failed
@@ -163,11 +165,11 @@ outcome stream. Positive repair gives infinitely many acquisitions
 and restores the attainable fibre limit. Without repair the eventual
 number of reads is geometric, so the limiting risk is
 $\sum_{n\ge1}h(1-h)^{n-1}R_n^*$, generally above the fibre limit
-(Proposition~\ref{prop:repairlimit}). More generally predictable
+(Proposition~\ref{app-prop:repairlimit}). More generally predictable
 parameter-neutral access selected from earlier outcomes reaches
 that limit whenever acquisitions diverge almost surely. But then
 finite-horizon risk need not equal $\mathbb E R_{N(H)}^*$: stopping
-selects the observed outcomes (Proposition~\ref{prop:neutral_limit}).
+selects the observed outcomes (Proposition~\ref{app-prop:neutral_limit}).
 
 These attainability statements need uncompressed or asymptotically
 sufficient growing memory. For $k$ outcomes, counts use
@@ -178,8 +180,8 @@ with at most $M\le2^B$ values has loss at least
 \[
  \frac9{2560}M^{-2}\ge\frac9{2560}2^{-2B}\quad\text{nat}.
 \]
-Proposition~\ref{prop:fixedmemory} proves it by a quantization bound;
-random decoding cannot evade it. Appendix~\ref{sec:working} keeps
+Proposition~\ref{app-prop:fixedmemory} proves it by a quantization bound;
+random decoding cannot evade it. Appendix~\ref{app-sec:working} keeps
 the access, repair, stopping and memory proofs together. Maintaining
 the reader, changing its permissions and enlarging memory are
 different mechanisms, not interchangeable names for more information.
@@ -194,7 +196,7 @@ the record law of a single POVM. Under the uniform Bloch-ball prior,
 the optimal relative-entropy reconstruction risk is
 $h_2(3/5)-1/3=.33968$ nat, compared with $\ln2-1/3=.35981$ with
 no record; $h_2$ denotes binary entropy in nats
-(Theorem~\ref{thm:onecopy}). Resetting to a known state changes the
+(Theorem~\ref{app-thm:onecopy}). Resetting to a known state changes the
 target rather than reconstructing the old one. This is a quantitative
 relative of the self-measurement problem\cite{Breuer1995}, not an
 identification of the unknown state with experience.
@@ -210,11 +212,11 @@ This is a one-test-read memory comparison, not a matched-total-cost
 comparison. Training workspace, analog inputs, processing and the
 four-code menu remain resources. The code acquires a useful
 task--channel relation; it does not derive spontaneous continuous
-symmetry breaking. Appendix~\ref{sec:formation} sets out this bridge.
+symmetry breaking. Appendix~\ref{app-sec:formation} sets out this bridge.
 
 When a current self-model chooses the protocol, it also chooses its
 blind fibres, conditional on its fixed current history and model
-(Proposition~\ref{prop:selfshaped}). An even likelihood cannot
+(Proposition~\ref{app-prop:selfshaped}). An even likelihood cannot
 separate $\theta$ and $-\theta$ by repetition. A new signed reference
 can, if it is physically permitted. A learned frame need not be
 relearned merely to remain useful: it keeps its value under the original
@@ -234,12 +236,12 @@ predictive risk tends to
  P=\frac{-q+\sqrt{q^2+4qr/N}}2.
 \]
 This is the exact Kalman filtering result for this target and loss
-(Theorem~\ref{thm:drift}), not a universal penalty of selfhood.
+(Theorem~\ref{app-thm:drift}), not a universal penalty of selfhood.
 The square-root approximation requires both $P/v\to0$ and
 $qN/r\to0$. With controllable real precision and price $wN$, its
 leading optimum is
 $N^*=(\sqrt{qr}/(4vw))^{2/3}$ and loss plus price $3wN^*$
-(Corollary~\ref{cor:price}). Whole independent readings retain a
+(Corollary~\ref{app-cor:price}). Whole independent readings retain a
 continuous-precision relaxation, not automatic attainability.
 T-DOME III's stronger all-policy result uses the realized Gaussian
 posterior recursion, not Jensen applied to an averaged squared error
@@ -248,10 +250,10 @@ posterior recursion, not Jensen applied to an averaged squared error
 Monitoring turns this knowledge into an estimate of reliability.
 Under a correct model and integrable loss, the conditional assessment
 $Q(R)=\mathbb E[L\mid R]$ is calibrated on every record event
-(Proposition~\ref{prop:monitor}). Computing it still requires an
+(Proposition~\ref{app-prop:monitor}). Computing it still requires an
 implemented posterior and paid processing. If the model assigns wrong
 weights to an invisible fibre, the confidence can be persistently and
-undetectably wrong (Proposition~\ref{prop:blindmonitor}). The next
+undetectably wrong (Proposition~\ref{app-prop:blindmonitor}). The next
 question is consequently not just how confident the observer is,
 but which cause its retained evidence permits it to correct.
 
@@ -265,7 +267,28 @@ independent report noise. All three faults therefore have identical
 routine laws. A labelled sensor pilot bypasses the record frame;
 a labelled record-frame pilot bypasses the sensor. Their ideal
 outcomes are respectively $(+,+)$ for a world fault, $(-,+)$ for
-a sensor fault and $(+,-)$ for a record-frame fault.
+a sensor fault and $(+,-)$ for a record-frame fault
+(Figure~\ref{read:ports}).
+
+\begin{figure}[ht]
+\centering
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Port & Ideal signal path & Bypassed component\\
+\midrule
+Routine & $w\xrightarrow{\times g}gw\xrightarrow{\times m}mgw$ & None\\[5pt]
+Sensor pilot & $+1\xrightarrow{\times g}g$ & Record frame $m$\\[5pt]
+Record-frame pilot & $+1\xrightarrow{\times m}m$ & Sensor $g$\\
+\bottomrule
+\end{tabular}
+\caption{Three access routes to one process. The pilots replace the
+unknown world input by a supplied labelled reference and bypass one
+potential fault. The arrows show multiplication of pointer signs, not
+three independent bodies. Read noise is applied after these ideal routes;
+the retained port label tells the repair selector which relation was tested.}
+\label{read:ports}
+\end{figure}
 
 After at most two pilots, one repair flips a chosen register. Loss
 is failure to restore the actual triple plus price $c\ge0$ per
@@ -281,7 +304,7 @@ Every outcome-independent query list of length at most two,
 including repeated ports and random mixtures, has risk at least
 $13/50$. A negative first pilot identifies a sufficiently likely
 fault to stop; a positive one makes the other pilot worth buying.
-Proposition~\ref{prop:causal_diagnosis} gives the exact Bellman
+Proposition~\ref{app-prop:causal_diagnosis} gives the exact Bellman
 branches and the fixed-list comparison. Adding possible triple
 faults, correlated pilot copies or further repair operations changes
 this declared experiment.
@@ -293,7 +316,7 @@ $(1,9,1)/11$ and $(1,1,9)/11$. Each has maximum confidence $9/11$,
 but they need different repairs. Keeping the port label gives failure
 $2/11$; retaining confidence alone, with no label or correlated tape,
 gives $6/11$. The conditional penalty is $4/11$.
-Proposition~\ref{prop:decision_compression} proves the general rule:
+Proposition~\ref{app-prop:decision_compression} proves the general rule:
 compressing a record loses no finite-menu decision value exactly when
 one action is almost surely optimal throughout each retained cell.
 A continuation policy may be the action, but its future clocks,
@@ -314,9 +337,18 @@ the triple. Only commuting pointer content is copied.
 Each gate has amplitude-duration charge
 $\int_0^\tau\|H\|^2dt=\pi^2/\tau$, not net work or heat.
 Pilot preparation, reference labels, noise, clock, controller and
-record storage remain inputs. Appendix~\ref{sec:causal} retains
+record storage remain inputs. Appendix~\ref{app-sec:causal} retains
 the gate construction and finite pulse-error bound; at pulse-area
 error $10^{-4}$ its risk bound $.242327$ is still below $.26$.
+
+Pricing the clock, preparation and cyclic restoration would determine
+which diagnostic resolutions a continuing observer can sustain.
+It requires their actual states, Hamiltonians, available correlations
+and reservoir conditions. The pulse charge alone fixes neither that
+work nor the entropy exported. A finite complete budget can restrict
+the feasible acquisition and repair policies; an additional numerical
+self-description floor needs those restrictions to be specified,
+not merely the observation that control has a physical cost.
 
 Independent-trial replay of repair labels fails with probability
 $2/3$, as does blocking the pilots from the repair selector.
@@ -340,7 +372,7 @@ action history has restoration success at interval $t$ at most
 \]
 Thus its limiting success is at most $1/4$, even though a fixed
 parity-normalizing repair displays the nominal report after every
-interval (Theorem~\ref{thm:recurrent-routine}). The proof tracks
+interval (Theorem~\ref{app-thm:recurrent-routine}). The proof tracks
 contraction toward a uniform four-state hidden parity coset.
 
 Now buy two independent noisy pilots every interval in addition to
@@ -357,12 +389,20 @@ maps, not every randomized or historical policy. Three independent
 standard errors about $.00036$. These are empirical continuing
 comparisons, not stationary certificates.
 
+There are two different comparisons here. The pilots enlarge the
+permitted evidence beyond parity, so their success does not violate
+the routine-only bound. Within the pilot menu, the memoryless,
+present-success and two-step rules distinguish the use of history
+and future consequences. The change from routine failure near $.75$
+to two-step failure near $.091$ is therefore not attributable to
+looking ahead alone.
+
 History alone does not ensure improvement: the persistent-posterior
 rule maximizing only present success gives failure near $.2614$.
 The two-step rule uses more repairs too. Its empirical per-interval
 charge is $3c_Q+.19180c_R$ for read price $c_Q$ and repair price
 $c_R$, before computation, preparations, retention and heat export.
-Appendix~\ref{sec:recurrent-body} gives the rules, full table and
+Appendix~\ref{app-sec:recurrent-body} gives the rules, full table and
 exact three-interval branch comparison; the scripts retain the
 original long simulation and deterministic-map enumeration.
 
@@ -374,7 +414,7 @@ Q-RAIF C supplies a positive history-clock route for each specified
 finite decision circuit, keeping body, meters, thermal cells and
 purification references\cite{QRAIFC}. The first-interval meter word
 controls actual repair and exchange, with failure $.02891$ and
-cold-cell gain $.00761031$. Appendix~\ref{app:quantum-route} retains
+cold-cell gain $.00761031$. Appendix~\ref{app-app:quantum-route} retains
 the full source note. Preallocated ancillas and memory grow with the
 horizon; the route does not identify the repeated simulation with
 a sustained thermal apparatus.
@@ -391,7 +431,7 @@ not repeated independent tests of one conscious device.
 
 Functional self-access, first-person organization and phenomenal
 presence are different questions. We propose one bridge with two
-layers (Hypothesis~\ref{hyp:bridge}). Reflective organization is a
+layers (Hypothesis~\ref{app-hyp:bridge}). Reflective organization is a
 maintained participation in the world: an acquired model makes the
 process's own dispositions, access conditions and reliability
 available across changing states. Its continuity lies in retained
@@ -412,6 +452,10 @@ its medium or origin. The stronger experiential claim is that
 reflective first-person continuity depends on this organization.
 Neither the single-copy bound nor the repair benefit proves
 phenomenal presence, valence or qualitative character.
+World as Imprint proposes a stronger identification of reflective
+first-person experience with the lived realization of the self-reading
+organization\cite{WorldImprint}.
+The dependence test here cannot establish that identification.
 
 The geometry-to-self-description interface also needs an actual
 instrument and decoder. Selected modular structure becomes a
@@ -420,7 +464,7 @@ produce its records, internal compression retains the relevant
 distinction, and implemented report/action maps use it. An external
 mathematical correspondence does not install these maps. Modular
 flow, an update clock and experienced time are not automatically
-the same object. Appendix~\ref{sec:bridge} develops this physical
+the same object. Appendix~\ref{app-sec:bridge} develops this physical
 and interpretive interface.
 
 A coordinated experiment would match routine content, confidence
@@ -444,6 +488,17 @@ removes cause-specific return while a validated reflective marker
 remains equivalent to sham within that margin, the claimed dependence
 is refuted. Merely failing to reject a difference is not that result.
 
+A concrete comparison would randomize selective and sham disruption
+after baseline calibration, keep stimulus difficulty, reward schedule
+and response demands fixed, and measure motor and reward responses
+on separate control trials. A load control should match nonspecific
+disruption while leaving cause-specific return available. Report
+post-intervention first-order performance as an outcome as well:
+selecting only equally successful trials could remove part of the
+effect under test. A loss of the candidate reflective marker together
+with broad task or motivational impairment would not, by itself,
+identify dependence on causal self-access.
+
 A display-only theory need not predict the selective dependence.
 A generic metacognitive controller explains all the functional
 benefits; a global-integration account may attribute marker changes
@@ -460,7 +515,7 @@ initial accessible information, operation labels, retained tapes
 and any independently measured markers. Equal-prior discrimination
 error is at least $(1-\delta_{\mathfrak P})/2$; any $[0,1]$ marker's
 expectation differs by at most $\delta_{\mathfrak P}$
-(Proposition~\ref{prop:bridge_boundary}). Identical routine reports
+(Proposition~\ref{app-prop:bridge_boundary}). Identical routine reports
 may be separated by new pilots, but identical complete permitted
 laws cannot. This bounds evidence; it does not prove experience
 absent or identical.
@@ -475,8 +530,8 @@ drifting dispositions and damaged acquisition hardware set different
 boundaries. Even a supplied factorial information spectrum gives
 only conditional resolution order
 $\log N/(\alpha\log\log N)$, not a law derived from finiteness
-(Proposition~\ref{prop:horizon}; full signal qualification in
-Appendix~\ref{moment:app:chm}).
+(Proposition~\ref{app-prop:horizon}; full signal qualification in
+Appendix~\ref{app-moment:app:chm}).
 
 The positive result is a route from retained distinctions to actual
 correction. A formed frame selects later evidence; paid diagnosis

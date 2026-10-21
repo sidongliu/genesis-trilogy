@@ -1,0 +1,82 @@
+\clearpage
+\begingroup
+\setcounter{theorem}{0}\setcounter{equation}{0}
+\renewcommand{\thetheorem}{D\arabic{theorem}}
+\renewcommand{\theequation}{D\arabic{equation}}
+\renewcommand{\theHtheorem}{addD.\arabic{theorem}}
+\renewcommand{\theHequation}{addD.\arabic{equation}}
+\section*{Addendum: A History-Formed Port and Its Conditional Response}
+
+
+\noindent This addendum supports \href{HAFF_D_Main.pdf\#section.2}{Main, Section 2}. It composes \href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-G/HAFF_G_Appendices.pdf\#theorem.addG.1}{HAFF-G's Proposition G1} with the existing \href{HAFF_D_Appendices.pdf\#theorem.8.4}{HAFF-D Proposition S8.4}. The result concerns an outgoing field-port source and its contribution under a supplied JT mean-source law. It does not construct the complete source of the recording and switching apparatus.
+
+\section*{State, coupling and source conventions}
+
+Start with the actual F record--use--undo output
+\[
+ |0\rangle_M(a|0,0\rangle_{SP}+b|1,1\rangle_{SP}),\qquad p=|a|^2.
+\]
+It is produced by $U^\dagger WU$ with $U=\operatorname{CNOT}_{S\to M}$ and $W=\operatorname{CNOT}_{M\to P}$ from ready $M,P$. A diagonal source gives the corresponding mixture. No measurement or re-preparation replaces $P$. The target $T$ in $\rho_T=(I+.8Z)/2$ is initially independent of $SMP$, and the field port is initially independent of all these registers. Source--program correlations are retained and permitted.
+
+Use $R_0=(I+Z)/2$, $R_1=(I+X)/2$, $P_x=|x\rangle\langle x|_P$ and $C=P_0\otimes R_0+P_1\otimes R_1$. In the free right-moving current normalization $[j(u),j(v)]=i\delta'(u-v)/2$, put
+\[
+ V=\exp[-iC J_g],\quad J_g=\int g(u)j(u)du,\quad
+ f_g(u)=g'(u)^2/4.
+\]
+Take nonzero real $g\in C_c^\infty((u_0,u_1))$ and centered normal field input $\sigma$, with the displayed current and stress expectations defined. The program is formed before the causal execution of this pulse. One assumes the executor realizes this field coupling with that ordering; compact support and a unitary formula alone do not construct its clock, switch or their stress. Vacuum input is sufficient for the moment conditions and non-atomic quadrature law. The coupled normalized mode and $\lambda$ obey $J_g=\lambda(c+c^\dagger)$, $\lambda^2=(4\pi)^{-1}\int_0^\infty\omega|\widehat g(\omega)|^2d\omega>0$; they are not independent adjustable normalizations.
+
+Let $\kappa=8\pi G>0$. In the anomaly-subtracted traceless single-chiral JT sector, fix a connected common patch with $1+uv\ne0$ and the same vacuum dilaton $\bar\Phi=H_0(1-uv)/(1+uv)$, $H_0>0$. The source-to-response comparison uses matched retarded coefficient data $A=B=0$ before $u_0$. Responses are semiclassical solutions for expectation sources. No separate stochastic branch geometry is asserted.
+
+\begin{proposition}[A formed port and its conditional response]
+\label{prop:transfer}
+The outgoing field-port stress above its input is $F_p=r(p)f_g$, where $r(p)=.5+.4p$. The branch target channels have exact multiplicative domains $\{R_0\}'$ and $\{R_1\}'$ for a non-atomic quadrature law. With
+\begin{equation}
+ \mathcal R[F](u,v)=\frac{-\kappa}{1+uv}
+          \int_{-\infty}^u(u-z)(1+vz)F(z)dz,
+ \label{eq:map}
+\end{equation}
+the port contribution to a difference between two such histories is
+\begin{equation}
+ \Delta\Phi_{\rm port}=.4(p-p')\mathcal R[f_g].
+ \label{eq:port-difference}
+\end{equation}
+For $p\ne p'$ this function is nonzero, including at $v=0$, $u>u_1$ wherever that comparison is made on the common patch. Equality of the full response with Eq.~\eqref{eq:port-difference} requires matching all other source contributions in the relevant sector. If the remaining total-source difference is a chiral $\Delta F_{\rm other}$, then instead
+\begin{equation}
+ \Delta\Phi=.4(p-p')\mathcal R[f_g]+\mathcal R[\Delta F_{\rm other}].
+ \label{eq:remainder}
+\end{equation}
+Other tensor components must be included through the full JT equations. This construction contains no response sensor and proves no return-to-program edge.
+\end{proposition}
+\begin{proof}
+The controlled operator is a projection. Thus $V=(I-C)\otimes I+C\otimes e^{-iJ_g}$. Tracing the retained registers eliminates its cross blocks and gives the field mixture with weight
+\[
+ \operatorname{Tr}(\rho_{PT}C)=p\operatorname{Tr}(\rho_TR_0)
+                      +(1-p)\operatorname{Tr}(\rho_TR_1)=.9p+.5(1-p).
+\]
+This uses the actual reduced state of $P$; it does not destroy its correlations with $S$. G1 proves the branch multiplicative-domain statement and the surviving equal-$C$ cross-program coherences.
+
+The current shift $V^\dagger j(u)V=j(u)+Cg'(u)/2$ gives
+\[
+ \Delta\langle T_{uu}(u)\rangle
+ =r(p)\bigl[g'(u)\langle j(u)\rangle_\sigma+g'(u)^2/4\bigr].
+\]
+Initial field independence and centering give $F_p$. Compact smooth $g$ makes $f_g$ have all moments and positive integral $E_g$. Applying the existing retarded solution, whose two coefficients are $A=-\kappa\int_{-\infty}^u(u-z)F(z)dz$ and $B=-\kappa\int_{-\infty}^uz(u-z)F(z)dz$, gives Eq.~\eqref{eq:map}. The two initial coefficient conditions exclude its homogeneous ambiguity. Linearity now gives Eqs.~\eqref{eq:port-difference}--\eqref{eq:remainder} in the declared chiral sector.
+
+Put $m_1=\int zf_g(z)dz$. At $v=0$, $u>u_1$, the port term is $-.4\kappa(p-p')(uE_g-m_1)$. The factor $uE_g-m_1=\int(u-z)f_g(z)dz$ is strictly positive. Hence this contribution is nonzero. A sufficiently small pulse amplitude preserves any strict positive-dilaton margin on a fixed compact observation domain; no all-time positive exterior is inferred. JT's curvature equation still gives $\mathcal R_g=-2/L^2$. Finally, the defined circuit has no output-to-program channel, so a response alone cannot constitute a return.
+\end{proof}
+
+\section*{Comparisons and the incomplete common action}
+
+Omitting the use gate $W$ keeps the actual $P=0$ for the same initial source and yields the port source $.9f_g$. Keeping it gives the port difference $-.4(1-p)f_g$ relative to that intervention. The recording and switch contributions to the two complete histories have not been shown equal; their difference remains in the total-source remainder. Likewise, varying $p$ compares different prepared source states. It is not a change of description at fixed matter history.
+
+Taking $\rho_T=I/2$ instead makes $r=1/2$ for both program branches while their protected embedded target algebras still differ. Thus the port stress cannot universally certify which structure was selected. Changing the relative phase of $a,b$ at fixed $p$ also leaves the port response unchanged, while joint coherence can survive. Taking a field marginal is no physical reset of that coherence or of any old reference.
+
+There is a separate obstruction to treating a nonzero port response as a feedback result. Under the hypotheses of \href{HAFF_D_Appendices.pdf\#theorem.G.1}{Proposition SG.1}, equal metric, equal accessible matter inputs and instruments that never couple to dilaton or a dilaton-sensitive boundary give equal adaptive record laws for different dilatons. Induction on the outcome history proves this statement: each next conditional instrument has the same state and metric dependence. For this test one holds those matter inputs fixed; it does not deny that distinct outgoing sources can be measured directly. A sensor that reads the outgoing pulse would diagnose matter, not establish a causal edge from its gravitational response.
+
+The added field energy is $r(p)E_g$ and is supplied by the switching interaction. Ready registers, target polarization, contact order, controls and their stress are inputs. No bath or cyclic reset is specified by this finite unitary composition; work expenditure alone is not a positive erasure-heat proof. A conserved complete matter--controller action and compatible gravitational initial data would have to determine the remainder in Eq.~\eqref{eq:remainder}, including nonchiral components when present. It might reinforce or cancel a chosen local response. This addendum neither assumes its vanishing as an output nor supplies a lower bound on the complete apparatus contrast.
+
+For a closed completion with a common time-independent total Hamiltonian, equal initial total energy across $p,p'$ and no external supply, conservation makes the total-energy difference zero: the port difference $.4(p-p')E_g$ is compensated elsewhere. An asymptotic readout of that complete energy has zero contrast. This does not identify a JT boundary observable with that energy or cancel every local dilaton response. A surviving local contrast requires its own check of the complete action, source distribution, constraints and boundary data. No such completion is constructed here; the abstract switch may represent external work.
+
+The transfer determines a selector's value through its actual physical prehistory; it does not reduce the supplied ready-register, coupling and timing resources. An independent program with the same marginal gives the same port marginal and conditional JT contribution. Joint source--program statistics for $0<p<1$, or source-conditioned field statistics when the field branches are distinguishable, test the difference in provenance described in G1. The transfer does not identify a finite pointer algebra with a Type III localization family, derive a gravitational action, merge with Foundation III's finite A apparatus, or establish sustained renewal and sharp causal return. The higher-dimensional conformal common-source law is a different model and requires its own fields, ball algebras, source regularity and surface data. These remaining inputs are exactly where common-action gravitational selection must add explanatory content.
+
+\endgroup

@@ -1,166 +1,205 @@
 \begingroup\small
 \setlength{\tabcolsep}{4pt}
-\begin{longtable}{@{}P{.18\textwidth}P{.44\textwidth}P{.32\textwidth}@{}}
+\begin{longtable}{@{}P{.14\textwidth}P{.12\textwidth}P{.38\textwidth}P{.29\textwidth}@{}}
 \caption{Selected load-bearing transfers and their remaining physical inputs.
 References name each result's main location; model compatibility is
-part of the claim, not inferred from the arrow.}
+part of the claim, not inferred from the arrow. Types distinguish result
+use, conditional interface, runtime command, same-carrier transfer and
+non-transfer (a comparison, boundary or interpretive relation).}
 \label{read:interfaces}\\
 \toprule
-Source $\to$ use & Object and condition & Status of composition\\
+Source $\to$ use & Type & Object and condition & Status of composition\\
 \midrule
 \endfirsthead
-\toprule Source $\to$ use & Object and condition & Status of composition\\
+\toprule Source $\to$ use & Type & Object and condition & Status of composition\\
 \midrule\endhead
-B $\to$ A \cite{HAFFB,HAFFA} &
+B $\to$ A \cite{HAFFB,HAFFA} & Result use &
 Interaction-selected blocks and coherence-decay rates, with
 specified couplings and readable projectors. &
 Proved finite route to a coherence-decay rate relation; transition
 responses remain conditional. A centre is not a tensor factorization
 or a continuum space.\\
-A/B $\to$ F-I \cite{HAFFA,HAFFB,FoundationI} &
+A/B $\to$ F-I \cite{HAFFA,HAFFB,FoundationI} & Conditional interface &
 Noise-stable effects and authorized seeds; closure must preserve the
 operations actually available. &
 Conditional interface. Finite selection does not produce the ambient
 conformal net.\\
-F-I $\to$ C-I \cite{FoundationI,PaperI} &
+F-I $\to$ C-I \cite{FoundationI,PaperI} & Conditional interface &
 Selected algebra, its state and cyclic representation, plus a standard
 half-sided modular inclusion internally. &
 Common conformal instances. The selected algebra itself is not the
 ambient Cut.\\
-C-I $\to$ C-II \cite{PaperI,PaperII} &
+C-I $\to$ C-II \cite{PaperI,PaperII} & Conditional interface &
 Modular regions and response data; higher-dimensional balls need their
 own net, state and geometric assumptions. &
 Chiral correspondence is not a dimension-changing theorem.\\
-F-II $\to$ C-II \cite{FoundationII,PaperII} &
+F-II $\to$ C-II \cite{FoundationII,PaperII} & Conditional interface &
 Common finite-energy pulse, weak-mixture source tangent, authorized
 preparation, and integrable positive-energy Radon data. &
 Conditional common-source test. Agreement alone supplies no pulse or
 correctness criterion.\\
-C-II $\to$ D \cite{PaperII,HAFFD} &
+C-II $\to$ D \cite{PaperII,HAFFD} & Conditional interface &
 The same conserved stress in modular and physical response; all tested
 balls and frames, supplied area density and bulk modular-energy/geometric
 matching with any required surface subtraction. &
 Conditional linearized field-law constraint; the matching inputs are
 not derived by source identification.\\
-QR-A $\to$ QR-ME \cite{QRAIFA,QRAIFME} &
+QR-A $\to$ QR-ME \cite{QRAIFA,QRAIFME} & Result use &
 A selected positive spectral branch, its gap and continuum window
 under the single-shell hypotheses. &
 Mass readout on the common propagation family; not a particle-mass
 origin theorem.\\
-QR-A $\to$ QR-C \cite{QRAIFA,QRAIFC} &
+QR-A $\to$ QR-C \cite{QRAIFA,QRAIFC} & Result use &
 Closed local propagation and its exact operator representation. &
 A represented spatial quadratic form extends to Lorentz readout under
 the declared shell conditions.\\
-QR-B $\to$ QR-C \cite{QRAIFB,QRAIFC} &
-Centred field-pulse cost and control generators; source-state independence
-requires the relevant squared generator to be scalar. &
-Conditional cost--propagation alignment. Two positive quadratic forms
-alone give no bridge.\\
-QR-NC $\to$ propagation \cite{QRAIFNC,QRAIFA} &
+QR-B $\to$ QR-C \cite{QRAIFB,QRAIFC} & Conditional interface &
+Centred independent field input, the declared switch and common physical
+carrier; state-independent work requires scalar generator squares.
+\Cadd{C1} tests the transverse residual. &
+Zero residual gives membership in the spatial-generator span; covering every
+direction additionally requires the calibration map's full row rank
+(\href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/QR-C/QRAIF_C_Main.pdf\#section.4}{QR-C Main, \S4}).
+The aligned cost is the spatial form's positive pullback. Equal positive
+cost forms alone give no alignment.\\
+QR-NC $\to$ propagation \cite{QRAIFNC,QRAIFA} & Non-transfer &
 Null and nonnull data in one source task with matched resources. &
 Task comparison, not universal completeness of null data.\\
-QR-NV $\to$ D \cite{QRAIFNV,HAFFD} &
+QR-NV $\to$ D \cite{QRAIFNV,HAFFD} & Conditional interface &
 Physical conserved stress and an admissible local source filter;
 readout blindness is kept separate. &
 Ward constraints restrict the filter. An unread vacuum shift is not
 therefore nongravitating.\\
-E $\to$ F \cite{HAFFE,HAFFF} &
-Actual record instruments and, for the order experiment, distinguishable
-tags and permitted exchange gates. &
-The strengthened protocol identifies event order. Ordinary copying
-alone can leave the complete endpoint order-blind.\\
-F $\to$ TD-I \cite{HAFFF,TDOMEI} &
+E $\to$ F \cite{HAFFE,HAFFF} & Conditional interface &
+Actual record instruments, ready targets and a permitted internal-use
+coupling; the order experiment separately needs distinguishable tags
+and exchange gates. &
+A used record can leave action consequences after the recording contact
+is undone (\Fadd{B1}). Order-sensitive relations identify event order;
+ordinary copying can remain order-blind.\\
+F $\to$ TD-I \cite{HAFFF,TDOMEI} & Conditional interface &
 A complete retained-state resource account and an acquired history
 available to the next feedback task. &
 Record direction and task value differ; no universal memory necessity
 or primitive time parameter is inferred.\\
-TD-I $\to$ TD-II \cite{TDOMEI,TDOMEII} &
+TD-I $\to$ TD-II \cite{TDOMEI,TDOMEII} & Non-transfer &
 Task-relevant retained distinctions: current feedback posterior versus
 a code selecting the next reading. &
 Complementary sufficient statistics, not one universal compressed
 state or an online update theorem.\\
-TD-II $\to$ TD-III \cite{TDOMEII,TDOMEIII} &
-A history-formed self-frame with its training resources; drift and
-diagnostic permissions must then be specified. &
-Finite formation plus a separate maintenance theory. Drift is not
-derived from static training.\\
-TD-III $\to$ C-III \cite{TDOMEIII,PaperIII} &
+TD-II $\to$ TD-III \cite{TDOMEII,TDOMEIII} & Conditional interface &
+The in-frame residual law of the two-channel reader, with separately
+specified drift and diagnostic permissions. &
+Evenness leaves repair direction blind. The later gain/sign and body
+models use their own states and dynamics, rather than evolving TD-II's code.\\
+TD-III $\to$ C-III \cite{TDOMEIII,PaperIII} & Conditional interface &
 Retained causal distinctions, actual observations and correction
 permissions; confidence alone can lose action value. &
 Functional self-access interface; an experience bridge needs
 independent evidence.\\
-W $\to$ this chain \cite{WorldImprint} &
+W $\to$ this chain \cite{WorldImprint} & Result use &
 The declared qubit sensor and controls; repeated access replaces a
 fresh labelled world reference in calibration. &
 Common instrument construction. The copier, blank probes and actuator
 remain supplied.\\
-RG $\to$ this chain \cite{ImprintRG} &
+RG $\to$ this chain \cite{ImprintRG} & Result use &
 Gaussian conditional state, actual chosen block reading and bounded
 force on one continuing field. &
 Exact conditional return with known parameters. Unknown-parameter
 posteriors are not silently one Gaussian.\\
-SH $\to$ BRAIN \cite{StableHulls,BrainAnchor} &
+SH $\to$ BRAIN \cite{StableHulls,BrainAnchor} & Conditional interface &
 Joint relations, orientation anchors and the graph carrying them;
 readings and labels must share a declared distribution. &
 Compatible integration tasks, not one apparatus or a neural proof.\\
-F-III $\to$ D \cite{FoundationIII,HAFFD} &
+F-III $\to$ D \cite{FoundationIII,HAFFD} & Conditional interface &
 Same-history scalar/JT mean-action record, source and later X-basis
 probe, with retained references and finite window. &
 Finite A in one implementation; the distinct full quantum QR-C
 constructions are not automatically joined to it.\\
-G $\to$ C-III \cite{HAFFG,PaperIII} &
+G $\to$ C-III \cite{HAFFG,PaperIII} & Result use &
 Invariant accessible algebra and identical restrictions of initial
 states and all permitted instruments. &
 Finite adaptive record equivalence; enlargement of permissions may
 break it. No universal final Cut follows.\\
-C-III $\to$ C-I \cite{PaperIII,PaperI} &
+C-III $\to$ C-I \cite{PaperIII,PaperI} & Non-transfer &
 Geometry must reach internal instruments, decoded records and
 causally usable reports to enter a system's perspective. &
 One coordinated bridge hypothesis, not several independent proofs of
 experience.\\
-BRAIN $\to$ C-III \cite{BrainAnchor,PaperIII} &
+BRAIN $\to$ C-III \cite{BrainAnchor,PaperIII} & Non-transfer &
 Learned cross-task access and held-content protection; causal
 interventions and independently validated reflective markers. &
 Physical witnesses and biological hypotheses remain distinct.\\
-Chain $\to$ Postscript \cite{Postscript} &
+Chain $\to$ Postscript \cite{Postscript} & Non-transfer &
 A maintained history can change later access and source; resource
 quantifiers determine its duration. &
 Supports conditional participation bounds, not cosmic origin or
 recurrence of structural epochs.\\
 
-QR-B $\to$ TD-III \cite{QRAIFB,TDOMEIII} &
+QR-B $\to$ TD-III \cite{QRAIFB,TDOMEIII} & Result use &
 The specified joint filter uses the field-coupled bit flip with its
 drive state, success law, per-opportunity charge and old references. &
 Conditional result use. It imports an actuator, not all of Q-RAIF or
 an origin theorem for the self-frame.\\
-TD-III records $\to$ actuator \cite{TDOMEIII,QRAIFB} &
+TD-III records $\to$ actuator \cite{TDOMEIII,QRAIFB} & Runtime command &
 Actual retained records select whether to activate the QR-B-type gate
 inside its legal command, input-state and energy conditions. &
 Runtime command interface, not reverse proof dependence. A physical
 feedback cycle supplies no circular mathematical premise.\\
-QR-B $\to$ this chain \cite{QRAIFB} &
+QR-B $\to$ this chain \cite{QRAIFB} & Conditional interface &
 Fresh independent scheduled drive, passive calibration, compensated
 randomization and actual commanded coupling rate of the joint model. &
-Conditional common actuator realization. It is not automatically the
+The task and likelihood are defined in CHAIN; QR-B proves its own
+success law $s_N$ and persistence recursion. This conditional common
+actuator is not automatically the
 full quantum QR-C material or the complete JT source.\\
-F-I $\to$ F-II \cite{FoundationI,FoundationII} &
+F-I $\to$ F-II \cite{FoundationI,FoundationII} & Conditional interface &
 Admissible hulls of one source and common reference, with the stated
 closure, state and modular invariance conditions. &
 Conditional shared-structure interface. Intersection does not itself
 supply preparation permission or correct decoded records.\\
-QR-C $\to$ F-III \cite{QRAIFC,FoundationIII} &
+QR-C $\to$ F-III \cite{QRAIFC,FoundationIII} & Result use &
 Finite quantum history control, positive-Hamiltonian smooth source
 bounds, and retained-history receiver--bank renewal families under
 their initial-state, independent-input and energy-tail conditions. &
 Result use, not one device. F-III's scalar/JT example has its own
 Gibbs cells; no full quantum JT match is inferred.\\
-QR-C $\to$ D \cite{QRAIFC,HAFFD} &
+QR-C $\to$ D \cite{QRAIFC,HAFFD} & Result use &
 Multiplicative-domain projection source, positive gate-conjugated
 history clock, neutral paired code and charge-sector pointer sorter;
 each retains its own states, old references, product-source and
 controlled spectral/energy-tail conditions. &
 Four specified result imports. Their separate quantum constructions
 do not prove that D's entire source, clock and JT layouts coincide.\\
+
+
+F $\to$ G \cite{HAFFF,HAFFG} & Same carrier &
+The action carrier left by record--use--undo is the actual next program
+$P$, with no measurement or replacement; independent target and field,
+given projections and executor. &
+Same-carrier transfer (\Fadd{B1}, \Gadd{G1}). History supplies the
+selector value; its repertoire, ready states and boundary remain inputs.
+Joint source--program correlations stay in the account.\\
+G $\to$ D \cite{HAFFG,HAFFD} & Conditional interface &
+G1's selected-projection port, centered independent field, a causally
+executed smooth compact profile and matched retarded coefficient data
+in the supplied single-chiral JT sector. &
+Conditional port-source response (\Dadd{D1}). Other apparatus sources
+remain in the full response. There is no response-to-program channel;
+this is not Foundation III's finite A return.\\
+
+TD-I $\to$ TD-III \cite{TDOMEI,TDOMEIII} & Result use &
+The local readout mismatch metric $G$, or a declared global quadratic
+loss, sets $c=k_BTG/2$ in TD-III's scalar calibration model. &
+The Gaussian increment, information budget and real-precision attainment
+conditions belong to TD-III. A local work-loss expansion is not a global
+bounded-instrument tracking theorem.\\
+TD-II $\to$ C-III \cite{TDOMEII,PaperIII} & Result use &
+The 4096-probe signed-coordinate learner and its two-bit retained code,
+under the original one-test-read comparison. &
+C-III uses the finite formation result for acquired reading permissions.
+The comparator has a free exact coefficient; total training and
+implementation costs are not matched.\\
 
 \bottomrule
 \end{longtable}

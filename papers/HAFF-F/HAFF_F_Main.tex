@@ -1,5 +1,9 @@
+% Copyright (c) 2025-2026 Sidong Liu. CC BY 4.0.
 \input{shared_preamble.tex}
-\externaldocument[][nocite]{HAFF_F_Appendices}[HAFF_F_Appendices.pdf]
+\newcommand{\Fappendix}[2][section.1]{\href{HAFF_F_Appendices.pdf\##1}{HAFF-F Appendices, #2}}
+\newcommand{\TDappendix}[2][section.6]{\href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/TD-I/TDOME_I_Appendices.pdf\##1}{T-DOME I Appendices, #2}}
+\title{The Arrow of Time:\\From Physical Records to Usable History}
+\hypersetup{pdftitle={The Arrow of Time: From Physical Records to Usable History}}
 \begin{document}
 \emergencystretch=2em
 \raggedbottom
@@ -7,163 +11,226 @@
 \vbadness=5000
 \maketitle
 \begin{abstract}
-A record tells us what left a trace. When do relations among records also tell us which event came first? Ordinary pointer copying cannot answer: its gates commute, leaving the same complete endpoint state for every visit order. We contrast it with a reversible record-before-exchange protocol. Each station records the carrier's arriving bit, then replaces it by an independent label whose copy is retained. Station-indexed endpoint correlations reveal the predecessor of every station and recover the unknown global permutation. The local gate orientation, one-pass architecture and preparation boundary are supplied; timestamps and chronological station ranks are not. We then follow the resources that make these records available. Joint purity bounds price acquisition, recontact can restore coherence, and renewing a noisy bank removes the entropy of the complete retained state. These are distinct tasks, with distinct physical permissions. The result connects identifiable order to the history and maintenance of records, while leaving the origin of the clock parameter and acquisition boundary as formation questions. Complete proofs, finite-sample constants and renewal protocols are retained in the appendices.
+Why do records and memories refer to a past, and under what conditions does their direction agree with thermodynamic change? We develop a boundary-conditioned explanation: prepared ports and reference correlations allow an interaction to leave a distinction; later couplings make that distinction available to other processes; internal use carries its consequences beyond the original record. Reversing one recording contact then need not reverse the history that has grown from it. An exact record--use--undo composition makes this point without irreversible dynamics: the original memory can return to its blank while an action target retains the distinction and the source fails to recover its coherence. Complete reversal remains possible. Record relations can also identify an unknown order, but ordinary redundant copying can be completely order-blind. Joint purity and renewal bounds locate the resources supporting acquisition and repeated use, and separate them from entropy production in the source. The resulting account explains how a supplied preparation asymmetry can propagate into readable history, internal action and conditional maintenance costs. It leaves the origin and statistical selection of that preparation boundary, and the origin of a time parameter, as further formation problems.
 \end{abstract}
 
-\section{What would make an earlier event readable?}
+\section{Why does the world retain a past?}
 \label{sec:intro}
 
-Starting from a global quantum state, identifying persistent structure is only part of the world problem. A structure must also leave usable records. Even then, a collection of records may say nothing about the order in which they formed. Writing the same fact into ten memories does not necessarily leave ten stages of a history.
+A broken object leaves fragments, light and changes in its surroundings. An observer remembers the break through some of those changes and can act on that memory. The reverse motion is allowed by reversible microscopic laws, yet preparing a fresh observer and a fresh environment does not prepare the correlations needed to retrace it. The question is how this difference enters the physical formation and use of records.
 
-Within Genesis Trilogy, HAFF follows world structure and records, T-DOME follows memory, self-frameworks and self-reflection, and Q-RAIF follows their physical connection. Foundation, Consciousness, Imprint and Brain Anchor pursue realization and return, perspectives and self-description, readable traces and embodiment. This paper asks what a history must leave behind for its order to be recovered. It supplies a record-side interface, not a clock already derived by another series.
+Our proposal is that a recording direction is transmitted through three linked relations. A preparation supplies distinctions and correlations that can be spent on recording. An interaction makes one part of the world conditional on another. Subsequent interactions retain, read or use that dependence, allowing it to organize later events. A trace is usable by a process when the process can access its distinction through permitted operations; actual use occurs when that distinction enters a subsequent operation. A record may remain available without yet being used. The relation between memory and time therefore concerns both what has been written and what can still be done with it.
 
-The distinction matters because several time questions can look alike. Can a reader reconstruct an unknown sequence? What prepares a recording process in one direction? What lets that process continue? We begin with the first question and let it lead to the other two.
+The proposal has a boundary and a mechanism. The boundary supplies an asymmetry: suitable record ports and references are available before acquisition, while the correlated output is available afterward. The mechanism distributes that asymmetry through actual interactions. A time parameter labels changes but does not by itself specify which end supplies ready records. Here the preparation and ordered contacts do supply that orientation. What remains to explain is how it passes into available history, changes subsequent action and constrains restoration. Undoing one trace can then leave its consequences intact, even though the complete dynamics remains reversible. The origin of the preparation is a distinct part of the formation problem.
 
-Only elementary circuit language is needed. A CNOT adds a control bit to a target modulo two; a SWAP exchanges two registers. All labels below are orthogonal classical bits. A physical channel is a completely positive trace-preserving map; a pointer projection specifies a possible classical report. The carrier, gates and allowed contact histories are supplied, along with the external parameter implementing them. The unknown to be inferred is their global visit permutation.
+This is a conditional explanation of temporal asymmetry in the spirit of boundary-condition accounts~\cite{Albert2000}. Its particular concern is the physical connection between a record's formation, its availability to a finite process, and its later use. Neither an increasing record count nor a work cost alone establishes that connection. We first show how the boundary enters, then follow a trace into an internal action. We next ask what records can reveal about event order, and finally what makes a recording direction maintainable.
 
-\section{Many copies can leave no order at all}
+Within Genesis Trilogy, HAFF studies world structure and records, T-DOME studies how history organizes a continuing participant, and Q-RAIF studies physical access and control. The immediate interface here is from HAFF-E's recording instruments to T-DOME I's usable history. The models below specify the relevant registers, couplings and initial states. Their physical time parameter and contact schedule are supplied. The question they test is how an asymmetry in those conditions becomes an asymmetry of available history.
+
+\section{A boundary becomes a direction through interaction}
+\label{read:boundary}
+
+Consider a classical pointer bit $X$ held by a source $S$. A port $M$ begins independently with error bit $N$, where $\Pr(N=1)=\varepsilon<1/2$. A controlled-NOT from the source writes
+\begin{equation}
+ M=X\oplus N .
+ \label{eq:formed-record}
+\end{equation}
+Here $\oplus$ means addition modulo two. For a fair $X$, both source and written port are individually fair, but their relation contains
+\begin{equation}
+ I(X{:}M)=\ln2-h(\varepsilon),\qquad
+ h(u)=-u\ln u-(1-u)\ln(1-u)
+ \label{eq:record-information}
+\end{equation}
+nats. The port's initial entropy deficit relative to a fair bit has become a readable correlation. This is the saturated mixed-port acquisition result in \Fappendix[subsection.B.1]{\S SB.1, Proposition ``A saturated acquisition and action ledger''}; no measurement of an unknown quantum state is being copied.
+
+The reverse gate can return the port to its original noise state if the source and port remain available in the required joint state. Its input is the correlated output of Eq.~\eqref{eq:formed-record}. Starting instead with a fresh independent source and port gives a new acquisition experiment. The same reversible gate therefore has different historical roles at the two boundaries because its input relations differ.
+
+Freshness need not mean a pure local marginal. Let independent fair bits $X,L$ be supplied, with two retained copies $K=L$ and $E=L$. Writing $Y=X\oplus L$ into $E$ leaves $Y$ alone independent of $X$; access to $K,Y$ recovers $X$ exactly. The physical stock lies in the earlier $K,E$ correlation. \Fappendix[subsection.B.2]{\S SB.2, Proposition ``Conditional budget with a retained reference''} proves the corresponding conditional entropy bound. A boundary able to support records can thus contain biased ports, old reference relations, driven work or combinations of them.
+
+This makes accessibility part of the explanation without assigning it a new force. For a \emph{fixed material history}, denying access to $K$ removes the reader's information about $X$; granting it restores that information. Neither choice changes the already realized joint state. A physical coupler that lets $K$ control a later operation is a different experiment: its Hamiltonian and contact schedule must be included. We will make precisely that change in the next section.
+
+The dependence of later traces on earlier interactions also has a dynamical condition. In a one-contact architecture, acting on the source after a port has detached cannot change that earlier port's marginal. It can change the records formed at later contacts. \Fappendix[theorem.5.2]{\S S5, Proposition ``Interventions reach only later records''} proves this by invariance of the partial trace under operations on the complementary systems. Recontact changes the condition: an unmeasured coherent echo can remove a record and restore source coherence (the same section, Proposition ``Repeated interaction lets a later intervention rewrite an earlier record''). Thus a stable direction of records requires a contact structure that carries information onward while limiting the available reversals. Detached records, readable references and coherent recontact are distinct physical possibilities.
+
+\section{When a trace enters the process that uses it}
+\label{read:internal-use}
+
+A record can exist outside a process that has no coupling to it. A permitted coupling makes the distinction available; its execution can carry the record into later action. A three-register example follows this passage from available to used history and exposes what the original recording inverse leaves behind.
+
+Let an initially uncorrelated source, memory and action target begin in $a|0\rangle+b|1\rangle$, $|0\rangle_M$ and $|r\rangle_A$, respectively, with $|a|^2+|b|^2=1$. The process includes $M$ and $A$ and has two declared internal couplings. First, $U=\operatorname{CNOT}_{S\to M}$ records the source pointer. Second, with unitary $W_0,W_1$,
+\[
+ W=|0\rangle\langle0|_M\otimes W_0+
+   |1\rangle\langle1|_M\otimes W_1,
+ \qquad |a_x\rangle=W_x|r\rangle,
+\]
+uses that same physical memory to act on $A$. There is no separate external readout or uncharged copy between the two operations. The ready state, controlled coupling and schedule are inputs; the dependence of the actual action target on the acquired record is produced by their operation.
+
+\begin{proposition}[A used record enlarges the target of reversal]
+\label{prop:used-record-echo}
+After recording, internal use, and inversion of the recording gate alone, the joint state is
+\begin{equation}
+ U^\dagger WU\bigl[(a|0\rangle+b|1\rangle)|0\rangle_M|r\rangle_A\bigr]
+ =a|0,0,a_0\rangle+b|1,0,a_1\rangle .
+ \label{eq:used-record-echo}
+\end{equation}
+The memory is exactly blank again, while the source coherence is
+\begin{equation}
+ (\rho_S^{\rm out})_{01}=ab^*\gamma,
+ \qquad \gamma=\langle a_1|a_0\rangle .
+ \label{eq:used-record-overlap}
+\end{equation}
+For $ab\ne0$, the source itself is fully restored by this partial echo exactly when $\gamma=1$. If $|\gamma|=1$, an appropriate source phase correction suffices. Distinguishable conditional action states have $|\gamma|<1$ and leave a coherence deficit.
+\end{proposition}
+
+Here $U^\dagger$ acts jointly on $S$ and $M$, not on $M$ alone. The overlap $\gamma$ measures how much the two conditional action states coincide: a phase difference alone leaves $|\gamma|=1$, while orthogonal states give $\gamma=0$. Thus different state vectors need not represent distinguishable records. Equation~\eqref{eq:used-record-echo} follows by applying the three controlled operations branch by branch. A proof, the resource ledger and boundary cases are given in the accompanying \href{HAFF_F_Appendices.pdf\#theorem.addB.1}{Appendix Addendum}, Proposition~B1; the remaining proofs are in the HAFF-F Appendices linked at their uses. This composition of standard reversible operations connects record formation, internal use and the limits of partial reversal in one history.
+
+Take $A$ to be a ready qubit and $W_x=X_A^x$. The target becomes an actual action bit $A=x$. It can subsequently control a change in another system or write a later port $L$ through $\operatorname{CNOT}_{A\to L}$. After the original memory has been blanked, the source, action and later port are then
+\begin{equation}
+ a|0,0,0\rangle_{SAL}+b|1,1,1\rangle_{SAL},
+ \qquad M=0 .
+ \label{eq:consequence-chain}
+\end{equation}
+The physical history survives in descendants of the original record. On a diagonal source the same circuit yields the classical mixture of these two branches; coherence is then irrelevant, but the causal dependence and later record persist. Changing the record value before $W$ changes the target operation. Removing $W$ removes that use. These interventions identify the causal role of the acquired distinction.
+
+The names ``memory'' and ``action target'' specify roles in these couplings: $M$ retains a source-dependent distinction and subsequently controls a change in $A$. Calling that use internal is relative to the declared process containing $M$ and $A$; its boundary has not been dynamically selected. Ordinary copying can satisfy this minimal causal criterion. What it establishes is history entering subsequent dynamics, not a distinction between a subject and every other information-processing network. A formed subject would additionally require an account of how its boundary, access and continuing organization arise.
+
+For the time question, blanking the first memory and restoring the whole process are now observably different tasks. One sufficient restoration is to undo the later writing, recreate the original memory by $U$, undo $W$, and finally undo $U$. The explicit inverse is given in Appendix Addendum Proposition~B1. Other recovery protocols are not excluded; the point is that the original recording inverse alone leaves the descendants in their changed state.
+
+The direction has been propagated, not created without conditions. The ready targets and the recording--use schedule supplied the orientation. The calculation explains how their consequence remains when one earlier trace is locally removed. It does not make such a consequence inevitable: if $W_0|r\rangle=W_1|r\rangle$, the target carries no distinction. If they differ only by a phase, there is only a correctable source phase and no distinguishable action record. If all descendants and inverse controls are available, complete recovery remains possible.
+
+\subsection*{What this supplies to T-DOME I}
+
+The existing F$\to$TD-I interface already contains acquired mixed records, their posterior, direct physical feedback and complete retained-state accounting. In Eq.~\eqref{eq:formed-record}, the same port can control $S\mapsto S\oplus M$, moving its initial purity into the source. \Fappendix[subsection.B.1]{\S SB.1} proves this exact action. T-DOME I goes further in a declared thermal task: a diagonal source, independent Gibbs bath, permitted record reading and matched feedback yield supremum gross gain
+\begin{equation}
+ W^*_M-W^*_\varnothing=k_BT I(X{:}M).
+ \label{eq:td-value}
+\end{equation}
+The short argument uses the free energy of a diagonal qubit with degenerate endpoint Hamiltonian. Its work supremum is $k_BT[\ln2-H(X)]$. Conditioned on a retained outcome $m$, matched feedback instead approaches $k_BT[\ln2-H(X\mid M=m)]$. Averaging and subtracting the blind value gives $k_BT[H(X)-H(X\mid M)]$, which is Eq.~\eqref{eq:td-value}. These are gross quasistatic suprema; posteriors with zero probabilities require full-support limiting approximations. Acquisition, retention and reset have not been deducted. The full bound and feedback construction are in \TDappendix{\S S6, Theorem ``Value of a stored record''}; the two-mixed-port harvest and conditional reset are in \TDappendix[theorem.24]{\S S7.1}. These results establish task value for an acquired record. The record--use--undo composition concerns a different consequence of using it: the enlarged target of restoration.
+
+Equation~\eqref{eq:td-value} requires information about the \emph{task's source}. A readable chronology need not provide it. If the future task bit is independent of the recorded variables, its mutual information with those records is zero. In the exchange protocol below, a station's read port reports the \emph{incoming} carrier label; the independently chosen outgoing replacement need not be predicted by that one port at all. Likewise, a process isolated from a record cannot condition its operations on it. The relevant coupling and a task-relevant joint law are therefore necessary entries in the interface, rather than consequences of the word ``memory.''
+
+For a matched task, the posterior can be obtained from the record's actual likelihood. A wrong likelihood has T-DOME I's relative-entropy penalty; a posterior preserving the present work value need not preserve the next posterior update (\TDappendix{\S S6, Corollary ``Task loss under history compression'' and Theorem ``Every protocol assumes a posterior''}). The present model generates neither the reader's body nor its calibration. It does establish a finite passage from formed trace to actual internal control and later trace without an external reconstruction of the record. T-DOME I's thermal extraction remains a further task with the additional conditions just specified, not an operation already implemented by this three-register composition.
+
+\section{What has a directed history actually recorded?}
 \label{read:obstruction}
 
-Let a fixed system pointer have projections $P_x$. Its collision with a separate port $E_i$ is
+The preceding mechanism gives a role to prepared contacts and continued use. It does not allow every collection of records to tell the same history. A direction of acquisition, knowledge of event order and usefulness for a later action are separate properties.
+
+Suppose a fixed pointer has projections $P_x$ and each separate port $E_i$ is contacted once by
 \[
- U_i=\sum_x P_x\otimes V_{x,i},
+ U_i=\sum_xP_x\otimes V_{x,i}.
 \]
-where $V_{x,i}$ acts on that port alone. With no intervening drift, inserted operation or controller tag, two such gates commute. They keep asking the same pointer the same question, in different memories.
+There is no intervening source drift, inserted operation or controller tag. The $V_{x,i}$ act on separate ports, hence all $U_i$ commute.
 
 \input{statements/prop_endpoint-order.tex}
 
-The proof in Appendix~\ref{sec:order-obstruction} multiplies the complete gates, including an untouched reference. The obstruction therefore survives even if every modeled output is available jointly. More accurate endpoint measurements cannot recover a difference that the entire endpoint state does not contain.
+The complete proof is in \Fappendix[section.1]{\S S1}. It applies to coherent sources, arbitrary fixed joint inputs and untouched references. The resulting records may be abundant, stable and useful for feedback about the pointer value. They still cannot identify the visit permutation. No endpoint measurement repairs an order dependence absent from the entire state.
 
-This example separates record abundance from historical information. To make the order readable, the next contact must depend on something the previous contact actually changed.
+For event order to become readable in the endpoint, the permitted output statistics must depend on that order. A minimal exchange model supplies such a dependence. Exchange is a sufficient mechanism, not a necessary form of every order-sensitive interaction.
 
-\section{Let each station leave a reference for the next}
+\subsection*{A predecessor can be written without a timestamp}
 \label{read:protocol}
 
-Consider $n$ stations with fixed names $1,\ldots,n$ and one qubit carrier $S$. The carrier visits each station once, in an unknown order $\pi$. A station name identifies a device; it is not its chronological position.
+One carrier visits $n$ stations, with permanent names $1,\ldots,n$, once each in an unknown permutation $\pi$. Independent fair bits $Z_0,\ldots,Z_n$ prepare $S=K_0=Z_0$ and each station's replacement--reference pair $T_i=K_i=Z_i$. Read ports begin with error bits $R_i=N_i$, independent of one another and of all labels, with $\Pr(N_i=1)=\varepsilon_i<1/2$. At station $i$ apply
+\begin{equation}
+ V_i=\operatorname{SWAP}_{S,T_i}\operatorname{CNOT}_{S\to R_i} .
+ \label{eq:relational-station}
+\end{equation}
+The rightmost operation acts first: record the arrival, then supply an independent label for the next contact. All exited ports remain retained. Independent trials repeat the same unknown permutation and preparation law. The final readout permits only the $K_i$ and $R_j$, paired within each trial; write their outcomes $K_i,Y_j$. Station names identify devices, not chronological ranks.
 
-Prepare independent fair bits $Z_0,\ldots,Z_n$. Initially $S=K_0=Z_0$. Station $i$ has a replacement port $T_i=Z_i$, a retained copy $K_i=Z_i$, and a read port $R_i=N_i$ whose error bit satisfies $\Pr(N_i=1)=\varepsilon_i<1/2$. The read errors are independent of all labels and of one another. Each correlated pair $T_i,K_i$ is a prepared physical resource.
-
-At station $i$, perform
+If $\operatorname{pred}_\pi(j)$ is station $j$'s hidden predecessor, with $0$ denoting the initial carrier, induction gives
 \[
- V_i=\operatorname{SWAP}_{S,T_i}\operatorname{CNOT}_{S\to R_i}.
+ Y_j=N_j\oplus Z_{\operatorname{pred}_\pi(j)},\qquad
+ (T_j)_{\rm out}=Z_{\operatorname{pred}_\pi(j)} .
 \]
-The rightmost gate acts first: write the arriving value, then replace it. The new carrier value is now the station's own label, ready to become the next station's input. All exited ports remain isolated and retained. The reader finally measures only $K_0,\ldots,K_n$ and $R_1,\ldots,R_n$, pairing results from the same trial. Write the read-port outcomes as $Y_j$.
-
-For illustration, suppose the hidden order is $(2,1,3)$:
-\begin{center}
-\begin{tabular}{cccc}
-\toprule
-Station visited & Carrier arriving & Record written & Carrier leaving\\
-\midrule
-2 & $Z_0$ & $Y_2=N_2\oplus Z_0$ & $Z_2$\\
-1 & $Z_2$ & $Y_1=N_1\oplus Z_2$ & $Z_1$\\
-3 & $Z_1$ & $Y_3=N_3\oplus Z_1$ & $Z_3$\\
-\bottomrule
-\end{tabular}
-\end{center}
-The chronological row order is shown here to explain the circuit, not supplied in the observations. The endpoint data retain only station identities. Repeated trials use the same unknown permutation and independently prepared labels and errors. Neither the final carrier nor the spent $T_i$ is read.
-
-Put $g_j=1-2\varepsilon_j>0$ and let $\operatorname{pred}_\pi(j)$ denote the hidden predecessor of $j$, with predecessor $0$ for the first station.
+Thus a retained reference can reveal which station supplied the value another station received.
 
 \input{statements/thm_label-order.tex}
 
-The induction and complete output state are in Appendix~\ref{sec:label-order}, equation~\eqref{eq:full-label-output}. The mechanism is simple: $K_i$ identifies who supplied a value, while $Y_j$ identifies who received it. A previous event becomes readable through their relation, rather than through a timestamp attached afterward.
+The theorem identifies the order from the exact correlation matrix, not from one endpoint sample. Repeated trials estimate that matrix; with a calibrated positive lower signal, the finite-sample certificate bounds the probability of recovery failure. The gate proof, full output and certificate are in \Fappendix[section.2]{\S S2}; exact rational checks are in \Fappendix[appendix.A]{\S SA}. For example, order $(2,1,3)$ yields positive correlations on $0\to2$, $2\to1$ and $1\to3$. The global permutation is inferred from endpoint relations. The local record-before-exchange orientation and one-pass architecture are supplied.
 
-With errors $(.1,.2,.3)$, the example above has
-\[
- C=\begin{pmatrix}0&.6&0\\0&0&.4\\.8&0&0\\0&0&0\end{pmatrix},
-\]
-with rows $0,1,2,3$ and columns $1,2,3$. Following the positive entries gives $0\to2\to1\to3$. Global order is inferred; the local record-before-exchange rule and one-pass architecture are inputs.
-
-\section{How much evidence identifies the chain?}
 \label{read:certificate}
+Permissions matter here in a precisely testable way. Discarding all reference readings $K_i$ makes the complete permitted $Y$ law independent of $\pi$. Making every read port fair removes even the $(K,Y)$ dependence, while the retained spent $T_j$ still contain predecessor labels. Granting their measurement changes readability, not the physical history. Taking one common label at every station instead of independent labels changes the preparation and destroys their identifying role. The boundary cases, including partially missing columns, are in \Fappendix[subsection.2.3]{\S S2.3}.
 
-A finite experiment estimates these correlations. Suppose repeated trials are independent and calibration supplies $g_{\min}=\min_jg_j>0$. After $N$ trials, declare $i\to j$ when the empirical correlation exceeds $g_{\min}/2$, and require one chain from $0$ through every station. Corollary~\ref{cor:finite-order} bounds the probability of a wrong reconstruction or rejection by
-\[
- 2n(n+1)e^{-Ng_{\min}^2/8}.
-\]
-The sufficient integer choice for failure below $\zeta$ is
-\[
- N=1+\left\lfloor\frac8{g_{\min}^2}\ln\frac{2n(n+1)}\zeta\right\rfloor.
-\]
-The strict threshold event, union bound and integer rounding are retained in Appendix~\ref{sec:label-order}; exact reversible-gate checks are in Appendix~\ref{app:order-checks}. For the three-station example, $g_{\min}=.4$, $\zeta=.01$ give $390$ trials and bound $.00983364$.
+The exchange result strengthens the account of records by showing that an unknown order can be physically encoded in their relations. The commuting example prevents it from being generalized to redundancy alone. Neither result explains why one preparation boundary rather than its reverse occurs in nature.
 
-Which permissions carry this information? Discard all $K_i$ and the complete permitted $Y$ law becomes independent of the order. Make all read ports fair and even the $(K,Y)$ law loses it. Yet granting access to the retained spent $T_i$ changes the experiment: those ports still carry predecessor labels. These are readout-relative failures, unlike the complete-state obstruction of Proposition~\ref{prop:endpoint-order}.
+\section{What does the reverse require?}
+\label{read:reverse}
 
-Independent labels are essential: using one common label everywhere erases their identifying role. Positive $g_{\min}$ is sufficient for this certificate, not necessary for every inverse problem; a missing column may be forced by the remaining chain constraints. Appendix~\ref{sec:label-order} gives the boundary cases, including shared label-independent noise within a trial. The observations do not certify the entire contact architecture from scratch.
+Each exchange gate is invertible. Applying all inverses in reverse order to the \emph{actual} endpoint, including every spent port and correlation, restores the full input. A fresh trial has $T_j=K_j$; the inverse history instead starts with $T_j=K_{\operatorname{pred}_\pi(j)}$ and the associated read-port relation. It is a different boundary condition under the same reversible theory. \Fappendix[section.3]{\S S3} gives the complete account.
 
-We have recovered a sequence within a declared family of histories. What physically distinguishes its recording end from its reverse?
+The internal-use example makes the same requirement visible locally. Once the first record has controlled an action and a later trace, its original source--memory inverse no longer reaches every consequence. Access restrictions can make the enlarged reversal unavailable to a particular process, even when it exists globally. The demonstrated mechanism enlarges the restoration target as traces propagate beyond the original operation's reach; the preparation and contact order still supply its direction.
 
-\section{A directed history needs a prepared boundary}
-\label{read:boundary}
+One must distinguish two comparisons. Holding the joint state and history fixed while changing the permitted measurement changes what a reader can reconstruct. Adding or removing the consumer coupling $W$ changes the actual material history and the correlations that a reversal must restore. In the latter comparison, the added ready state, gate and schedule must be counted. A change of description by itself produces no action target or new physical arrow.
 
-Every station gate is reversible. Apply the inverses in reverse order to the actual output, including spent ports and all old correlations, and the full input returns. The reverse input differs from a newly prepared trial. Initially $T_j=K_j$; afterward $T_j=K_{\operatorname{pred}_\pi(j)}$, while its read port retains information about that arriving label. Inverse evolution uses these actual correlations.
+For the exchange circuit, the full $3n+2$-qubit preparation has entropy deficit
+\begin{equation}
+ (n+1)\ln2+\sum_j[\ln2-h(\varepsilon_j)]
+ \label{eq:boundary-stock}
+\end{equation}
+relative to the completely mixed state of its degenerate registers. The first term is label--copy correlation, the second read-port purity. Reversible gates preserve complete entropy while moving this stock among marginals and correlations. An independent repeated trial needs a new prepared instance or restoration of the required joint state. Ignoring a spent register in the readout does not remove it from the ledger.
 
-The circuit has $3n+2$ qubits: $S,K_0$ and the triples $T_j,K_j,R_j$. With $h(u)=-u\ln u-(1-u)\ln(1-u)$, its entropy deficit relative to the completely mixed state is
-\[
- (n+1)\ln2+\sum_j[\ln2-h(\varepsilon_j)].
-\]
-The first term is stored in label--copy correlations, even though each label marginal is fair. The second is read-port purity. The reversible circuit preserves the complete entropy. Appendix~\ref{sec:direction-boundary}, equation~\eqref{eq:order-boundary-resource}, gives this account and the gate assumptions.
+These statements specify forward and reverse preparations. They assign no relative probability to them. An assertion that reverse histories are exponentially rare would additionally need an ensemble of microscopic inputs, a measure, a coarse-graining and a probability estimate. The present finite models do not supply that argument. The strongest supported claim is the transmission and use of a boundary asymmetry, with exact tests of where partial reversal succeeds or fails.
 
-Each independent trial needs a new prepared instance or a paid restoration of the required joint state. Ignoring spent registers in the readout does not erase them from the resource account. With degenerate endpoint Hamiltonians and pulses off at the endpoints, ideal gates have zero net endpoint work; preparation, controls, measurement, timing and renewal remain separate physical tasks. There is no probability law suppressing reversed histories unless an ensemble and measure are also specified.
+The larger time problem remains twofold. Clock correlations can recover an effective evolution relative to a chosen clock~\cite{PageWootters1983}; a directed record boundary addresses why records accumulate on one side of a history. Our circuits use a given evolution parameter and contact order. Their production of relational evidence for an unknown permutation therefore belongs to the second problem's internal structure, rather than a derivation of the parameter itself.
 
-The prepared boundary makes the acquired chain a directed history relative to that boundary and the supplied local gate order. Its quantitative role is broader than the special label protocol: how much readable history can a given physical stock support?
-
-\section{Acquiring, undoing and renewing are different tasks}
+\section{How can the direction be sustained?}
 \label{read:resources}
 
-Theorem~\ref{thm:purity} starts from an independent product of source $\rho_S$, memories $\sigma_k$ of dimensions $d_k$, and a Gibbs bath. Memories have degenerate endpoint Hamiltonians, interactions vanish at the endpoints, and the final pointer measurement has rank-one projections. For disjoint memory fragments $F_j$,
-\[
- \sum_j\chi(X:E_{F_j})\le
+An old trace can persist, a new trace can be acquired, and a noisy trace can be corrected. Their resources need not coincide. For the boundary-conditioned explanation, the relevant question is which of these tasks an ongoing process must actually perform.
+
+The general acquisition bound starts with a product source $\rho_S$, independent memories $\sigma_k$ of dimensions $d_k$, and a Gibbs bath. Memory Hamiltonians are degenerate at the endpoints, interactions vanish there, and the final source pointer measurement has rank-one projections. If $F_j$ are disjoint memory fragments, then
+\begin{equation}
+ \sum_j\chi(X{:}E_{F_j})\le
  \sum_k[\ln d_k-S(\sigma_k)]
  +\beta(W-\Delta E_S)+H(X)-S(\rho_S).
-\]
-Here $X$ is the final pointer outcome, $S(\rho)=-\operatorname{Tr}\rho\ln\rho$, $H$ is classical entropy, $\chi$ is Holevo information, $\beta=1/(k_BT)$, and $W$ is total driven work. The source entropy on the right is initial. Without a bath the middle term is absent. Appendix~\ref{sec:purity} proves the joint entropy balance and treats finite-reservoir limits.
+ \label{eq:joint-purity}
+\end{equation}
+Here $S(\rho)=-\operatorname{Tr}\rho\ln\rho$, $H$ is classical entropy, $\chi$ is Holevo information, $\beta=1/(k_BT)$, $W$ is driven work on the whole, and $\Delta E_S$ is source energy change. The last source entropy is \emph{initial}. \Fappendix[theorem.6.1]{\S S6, Theorem ``Purity law for records'' and its corollary} gives the joint entropy proof, the bath-free case and controlled-recording improvements.
 
-This counts simultaneously present information, not every record ever written. Holevo information bounds what is encoded; a permitted measurement may read less. A readable record at relative threshold $(1-\delta)H(X)$ contributes at least that amount, giving Corollary~\ref{cor:budget}. For bath-free pointer-controlled recording the source term can be removed. The product-unitary case prices each fragment by its own initial purity deficit; that stronger local bound needs the product structure.
+The inequality puts a quantitative condition on a recording boundary. Simultaneously present records need available stock; the stock may come from memory purity, source change or driving with a bath. The bound counts encoded information. An actual permitted instrument may read less. Initially correlated references require the conditional version discussed above, rather than treating them as fresh independent ports.
 
-Three tasks then need different ledgers:
-\begin{center}
-\begin{tabular}{P{2.4cm}P{4.6cm}P{6.3cm}}
-\toprule
-Task & What changes & Where the resource goes\\
-\midrule
-Acquisition & A new port becomes conditional on a label & Initial purity or usable reference correlations become readable correlations; driven work and source stock may contribute.\\
-Coherent undoing & Source and old port recontact before an irreversible readout or export & A specified echo can remove the record and return source coherence; old correlations remain accessible.\\
-Cyclic renewal & The complete retained label--bank--controller state is restored after inaccessible noise & Its entropy increment must leave the retained target through a declared bath or exhaust.\\
-\bottomrule
-\end{tabular}
-\end{center}
+The same statement explains why acquisition alone is not an entropy-production law. A coherent source can lose free energy as its records form; a diagonal source produces the same pointer records while its own state and free energy remain unchanged. The prepared ports fund the difference. The complete recording unitary preserves joint entropy in both cases. \Fappendix[section.7]{\S S7, Propositions ``Records bound the coherence that survives'' and ``Local and global entropy''} gives the exact formulas. Growing fragment entropies can largely represent correlations among many records of one label.
 
-For acquisition, a fair pointer and a partially mixed port of error $\varepsilon$ can record $\ln2-h(\varepsilon)$ nats, saturating the pointer-controlled purity bound. One-port feedback transfers that purity into the source at zero endpoint gate work. It has not delivered work to a battery or completed a thermal cycle. Old reference correlations can also supply the stock: two fair copies of a bit make a masked new record jointly readable. Appendix~\ref{app:acquisition-details} retains the complete states, posterior, feedback and conditional bound; quantum conditional information alone does not grant measurement permission.
+When a bank actually suffers inaccessible independent flips, renewal has a different target. Let $R$ retained registers be conditionally independent copies of an unchanged label, each with error $\varepsilon<1/2$. Independent flip probability $p\in(0,1/2]$ changes their error to $q=p+(1-2p)\varepsilon$. Restoring the complete label--bank--controller state removes
+\begin{equation}
+ \Delta s_{\rm removed}=R[h(q)-h(\varepsilon)],\qquad
+ \beta Q\ge\Delta s_{\rm removed}
+ \label{eq:renewal-price}
+\end{equation}
+nats to an initially independent Gibbs bath, with endpoint interactions off. The controller is initially independent and unchanged by the noise. Cyclicity of the complete retained target prevents it from silently absorbing the entropy. \Fappendix[theorem.D.1]{\S SD, Proposition ``The entropy price of a cyclic record bank''} proves the bound.
 
-For undoing, Proposition~\ref{prop:recollision} reuses one rotation port with a source flip between contacts. The coherent echo removes the pointer record and restores source coherence. No measurement or export intervenes. Appendix~\ref{sec:intervention} gives its complete entropy ledger and distinguishes it from an intervention on a detached port. Acting on the source cannot change a detached earlier marginal. Thermal blank reset, label relabelling, transferring a record and reversing the complete history have different targets; their work bounds and the finite-bath purification obstruction are in Appendix~\ref{sec:erasure}.
-
-For renewal, retain $R$ conditionally independent copies of one unchanged label, each with error $\varepsilon\in[0,1/2)$. The controller starts independent of this label and bank and is unchanged by the noise. Independent inaccessible flips of probability $p\in(0,1/2]$ change the error to $q=p+(1-2p)\varepsilon$. Returning the complete retained target removes
+For positive target error, accessible-label XOR gates and driven thermal swaps restore that joint target and approach the entropy-removal price. The same appendix's Proposition ``Thermal correction with an accessible label'' supplies finite steps, finite gaps and their relative-entropy excess. It charges the controls and leaves spent bath qubits as spent resources. A sole thermal, zero-charge chiral exhaust imposes the additional long-window rate bound
 \[
- R d_{p,\varepsilon},\qquad d_{p,\varepsilon}=h(q)-h(\varepsilon)
+ \overline{\dot Q}\ge k_BT\dot s+
+       \frac{3\hbar}{\pi c_{\rm ex}}\dot s^2,
+ \qquad \dot s=\nu R[h(q)-h(\varepsilon)] ,
 \]
-nats. With an initially independent Gibbs bath and interactions off at the endpoints, Proposition~\ref{prop:renewal} gives $\beta Q\ge R d_{p,\varepsilon}$. For $p=.12$, $\varepsilon=.05$, eight copies of one fair label require removal of $1.9025859874$ nats. Their independent degradation, rather than eight distinct labels, sets the bill.
+where $\nu$ is correction frequency and $c_{\rm ex}$ chiral capacity. These exhaust assumptions are separate from the thermal-qubit implementation; the entropy bound does not require them. The full heat-current and capacity equations are in \Fappendix[theorem.D.1]{\S SD, Proposition ``The entropy price of a cyclic record bank''}. A protected record with no entropy increment can persist without positive renewal heat.
 
-Proposition~\ref{prop:thermal-correction} supplies a finite positive-error implementation: XOR by the accessible label, swap the error bit with a prepared thermal qubit, then XOR back. A sequence of such driven swaps approaches $k_BT d_{p,\varepsilon}$ heat per register, with explicit finite-step relative-entropy excess. The full protocol in Appendix~\ref{sec:maintenance} charges gaps, switching, clock and spent baths. It does not renew the bath itself.
+The connection to the thermodynamic arrow is consequently conditional and physical. A preparation provides the stock for correlations to form; use carries them into later action; specified degradation forces a continuing process to export entropy if it restores its retained state. This heat export is not synonymous with irreversible entropy production: without a fixed nonzero exhaust-rate requirement, the Gibbs bound can be approached quasistatically with vanishing excess. Nor is renewal the only operation that can dissipate; preparation, acquisition and reading depend on their actual implementation. Their costs do not retrospectively explain the original direction. A reversible local echo, a transfer to another port, a blank reset and restoration of an entire used history have different targets, as \Fappendix[section.5]{\S S5 and \S SC} shows.
 
-A sole thermal, zero-charge chiral exhaust adds a different condition. Its long-window heat-current bound is
-\[
- \overline{\dot Q}\ge k_BT\dot s+\frac{3\hbar}{\pi c_{\rm ex}}\dot s^2,
- \qquad \dot s=\nu R d_{p,\varepsilon},
-\]
-where $\nu$ is correction frequency and $c_{\rm ex}$ is dimensionless chiral capacity. Appendix~\ref{sec:maintenance}, equations~\eqref{eq:renewal-current}--\eqref{eq:renewal-capacity}, states the exhaust assumptions and capacity bound. The thermal-qubit construction does not establish this different exhaust architecture or its sharpness. A protected bank with no entropy increment need not pay a positive renewal heat rate.
-
-\section{What records add to the formation of time}
+\section{What the record mechanism explains}
 \label{read:formation}
 
-The local operations produce relations that identify a previously unknown global order. That is the positive formation step: predecessor information is physically written, not handed to the reader as timestamps. Its limits also identify the next problem. A common state, the contact architecture, local before-and-after operations and a preparation boundary still enter the model. The protocol recovers a finite permutation; it does not yet generate continuous duration or the origin of those inputs.
+The proposed link between records, memory and temporal asymmetry is now concrete. A physical preparation supplies reusable distinctions or reference relations. Recording converts some of this stock into dependencies. Couplings inside a finite process let those dependencies select later operations. Their consequences may persist after the original memory is locally restored. If the retained organization is noisy and must be renewed, its entropy increment has a thermodynamic price under the declared bath conditions.
 
-Record accumulation and other arrows need not coincide. An initially diagonal source can leave the same records without losing its own free energy. Fresh-port records can grow along CP-divisible source dynamics, with the supply of ports growing too; distinguishability backflow is a different question. A coherent echo can reverse local entropy growth. Appendix~\ref{sec:dissipation} and Table~\ref{tab:arrows} retain these comparisons instead of compressing them into one universal arrow.
+Three decisive tests constrain this explanation. Commuting copies show that record abundance need not encode order. An uninformative or inaccessible record shows that readable history need not be valuable for a particular action. Complete inverse dynamics shows that propagation into descendants need not produce fundamental irreversibility. Together they locate the explanation in the preparation, interaction and access structure of a history, rather than in record count alone.
 
-HAFF-E supplies actual recording instruments~\cite{Liu2026PaperE}; T-DOME~I uses acquired information and retained side information in specified work tasks~\cite{Liu2026TDOME_I}. The present renewal account connects a maintained bank to T-DOME~III and Brain Anchor's choices of which access to repair~\cite{Liu2026TDOME_III,Liu2026BRAIN}. HAFF-D can use its removal rate only with that paper's matched source and exhaust conditions~\cite{Liu2026PaperD}. These are conditional uses of results, not several models already united into one apparatus. The retained interface discussion is in Appendix~\ref{sec:connection}.
+The contribution is an account of how a prepared distinction becomes a usable past and acquires consequences beyond its original carrier. Its ingredients are familiar separately: conditional records, reversible copying, feedback and entropy accounting. Their combination distinguishes three questions that record abundance alone cannot answer: what history is readable, what a given process actually uses, and what must be restored afterward. The task value and local-undo examples supply different tests of this account. They complement a low-entropy boundary explanation without deriving that boundary or introducing a new quantum law.
 
-The broader target is a history in which a clock relation, usable records and the resources orienting their acquisition form in the same physical process. Clock correlations and a directed recording boundary address different parts of that target~\cite{PageWootters1983,Albert2000}. The present construction shows what can be tested before that larger account is complete: which endpoint relations contain order, which preparation gives them direction, and what must be restored for a further record to become possible.
+There are close precedents for parts of this account. Rovelli's perspectival-arrow conjecture makes the relevant coarse-graining depend on actual subsystem couplings, while leaving the existence and selection of suitable subsystems to be explained.\footnote{C.~Rovelli, ``Is Time's Arrow Perspectival?'' (2015), \href{https://arxiv.org/abs/1505.01125}{arXiv:1505.01125}, \S\S II--IV.} Mlodinow and Brun relate the memory arrow to the thermodynamic arrow under generality and thermodynamic-robustness conditions, including a reversible-memory example.\footnote{L.~Mlodinow and T.~A.~Brun, ``On the Relation between the Psychological and Thermodynamic Arrows of Time'' (2013), \href{https://arxiv.org/abs/1310.1095}{arXiv:1310.1095}, \S\S III--IV.} Our finite composition neither replaces those statistical conditions nor derives their applicability. It isolates a different check within that discussion: how actual descendants change the restoration task after a record has been used, and which record permissions suffice for a specified feedback task.
+
+Redundant records have also been studied as records of histories, not merely of static states. Riedel, Zurek and Zwolak connect locally accessible redundant records with consistent histories and an objective past.\footnote{C.~J.~Riedel, W.~H.~Zurek and M.~Zwolak, ``The Objective Past of a Quantum Universe: Redundant Records of Consistent Histories,'' \emph{Phys. Rev. A} \textbf{93}, 032126 (2016), \href{https://doi.org/10.1103/PhysRevA.93.032126}{doi:10.1103/PhysRevA.93.032126}.} Our order test asks a different question: can the endpoint distinguish which permutation of specified contacts occurred? Copying one fixed pointer can fail that test while still producing redundant records of its value. Likewise, separating acquisition from erasure costs belongs to established information thermodynamics.\footnote{T.~Sagawa and M.~Ueda, ``Minimal Energy Cost for Thermodynamic Information Processing: Measurement and Information Erasure,'' \emph{Phys. Rev. Lett.} \textbf{102}, 250602 (2009), \href{https://doi.org/10.1103/PhysRevLett.102.250602}{doi:10.1103/PhysRevLett.102.250602}.} Here those distinctions support the connection from prepared record to subsequent use, partial reversal and conditional renewal; they are not claims of priority for the underlying principles.
+
+Maccone's reversible measurement example already requires recovery to reach the observer's memory and other records, and models the measurement by a controlled-NOT interaction.\footnote{L.~Maccone, ``Quantum Solution to the Arrow-of-Time Dilemma,'' \emph{Phys. Rev. Lett.} \textbf{103}, 080401 (2009), \href{https://doi.org/10.1103/PhysRevLett.103.080401}{doi:10.1103/PhysRevLett.103.080401}; see also \href{https://arxiv.org/abs/0912.5394}{arXiv:0912.5394}, his reply discussing the information measure and the need for a separately supplied low-entropy boundary.} The need to include such descendants in coherent recovery is therefore an established precedent. Proposition B1 gives a finite partial-echo test of that idea: the original memory is blanked while the action descendant remains, and its overlap $\gamma$ specifies the remaining source coherence. It does not establish a universal claim that entropy decreases cannot leave readable records.
+
+Other arrows can separate. Fresh-port records can grow along CP-divisible source dynamics; reduced-system information backflow is unnecessary. A recurrence can return correlations without any pointer record. Source free-energy loss depends on initial coherence, while conditional record maintenance depends on the imposed degradation and restoration target. These examples and comparisons remain in \Fappendix[section.7]{\S S7 and Table S1}; T-DOME I retains the corresponding endpoint balances and exact models. A universal identification of these arrows would contradict the examples that support the present conditional mechanism.
+
+The overlap mechanism itself is not tied to a qubit action target. Proposition~\ref{prop:used-record-echo} only needs normalized conditional vectors in $A$ and well-defined unitary $W_0,W_1$; tracing $A$ gives the same overlap on an arbitrary target Hilbert space. This algebraic scope does not establish local realizability, finite-energy control or stability in a continuous medium. Nor does a finite-record argument supply uniform long-time or thermodynamic-limit estimates. Those are the additional tests required to turn the present mechanism into a macroscopic account, rather than consequences of simply replacing a register by a field.
+
+HAFF-E supplies the physical recording instruments~\cite{Liu2026PaperE}. T-DOME I establishes task value and model-dependent use~\cite{Liu2026TDOME_I}; the current composition shows how such use changes what a partial reversal must reach. T-DOME III and Brain Anchor study choices of access and repair made from retained history~\cite{Liu2026TDOME_III,Liu2026BRAIN}. HAFF-D can use an actual entropy-removal rate only with its matched source and exhaust conditions~\cite{Liu2026PaperD}. These connections preserve the difference between a record-side mechanism, a usable body and a larger world--participant formation theory.
+
+The strongest further formation proposal is that a common physical history can supply the preparation, references, selective contacts and internal reader instead of taking them separately as ready inputs. The present work identifies a precise obstacle to that stronger claim: producing correlations does not itself produce a body that can use them, and a supplied schedule does not explain its own time parameter. It also gives a concrete route to test the claim. The same history must generate the accessible record, carry it into an implemented action and account for the stock and descendants that action leaves. Wherever that can be established, the record direction becomes a mechanism within the world rather than a chronology assigned by an external reader.
 
 \input{main_references.tex}
 \end{document}

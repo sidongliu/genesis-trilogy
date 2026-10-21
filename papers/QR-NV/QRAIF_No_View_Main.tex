@@ -1,5 +1,7 @@
 \input{shared_preamble.tex}
-\externaldocument[][nocite]{QRAIF_No_View_Appendices}[QRAIF_No_View_Appendices.pdf]
+\externaldocument[app-][nocite]{QRAIF_No_View_Appendices}[QRAIF_No_View_Appendices.pdf]
+\newcommand{\Gadd}[2]{\href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-G/HAFF_G_Appendices.pdf\##1}{#2}}
+\newcommand{\Dadd}[2]{\href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-D/HAFF_D_Appendices.pdf\##1}{#2}}
 \begin{document}
 \emergencystretch=2em
 \raggedbottom
@@ -10,7 +12,9 @@ source can it certify? These are distinct questions. A universal local
 scalar--trace filter preserves stress conservation only as a constant
 rescaling, and removing every constant vacuum source makes it zero.
 A dynamical coupling field instead carries the compensating reaction
-stress in one action. For certification through a finite quantum channel,
+stress in one action. A companion finite construction lets the same
+history-formed register select a later coupling and alter its field-port
+source; joining that prehistory to the covariant action remains a further step. For certification through a finite quantum channel,
 the distance of a source observable from the dual range equals half the
 largest source difference between equal-output states and the minimax
 absolute error from the exact output. Actual records add sampling cost.
@@ -56,8 +60,8 @@ On a connected Minkowski domain of dimension $D\ge2$, require it to
 be conserved for every smooth symmetric conserved tensor $T$, with
 smooth real scalar coefficients $a,b$. Then $a$ must be constant and
 $b=0$. If the rule must also annihilate every constant vacuum source
-$-\rho g$, it is zero. Proposition~\ref{prop:local-filter} in
-Appendix~\ref{sec:dynamic-source} proves this limited but decisive
+$-\rho g$, it is zero. Proposition~\ref{app-prop:local-filter} in
+Appendix~\ref{app-sec:dynamic-source} proves this limited but decisive
 obstruction.
 
 Constant trace-free tensors force $da=0$; the metric tensor forces
@@ -80,7 +84,7 @@ On the matter equation,
 $\nabla^\mu(fT^m_{\mu\nu})=\mathcal L_m\partial_\nu f$.
 On the $\chi$ equation its own stress has exactly the opposite
 divergence, making $T^{\rm tot}=T^\chi+fT^m$ conserved.
-Proposition~\ref{prop:selector-ward} gives the full equations and proof.
+Proposition~\ref{app-prop:selector-ward} gives the full equations and proof.
 The coupling is physical; treating $f$ as an external switch while
 omitting its reaction would give an incomplete source.
 
@@ -92,7 +96,33 @@ A vacuum-adjustment proposal must solve both changed equations with one
 calibration. A conformal modular response cannot simply be reused while
 the interaction changes the matter theory.
 
-Conjecture~\ref{conj:dynamic-interface} proposes the stronger common
+There is now a finite realization of part of the history-to-source step.
+\Gadd{theorem.addG.1}{HAFF-G's companion Addendum, Proposition G1},
+keeps the action register left by HAFF-F's record--use--undo circuit
+as the actual next program $P$, without measuring or re-preparing it.
+For source pointer probability $p$, this register selects target
+projections $R_0=(I+Z)/2$ and $R_1=(I+X)/2$ through a fixed executor.
+An independent target in $(I+.8Z)/2$ and a centered independent field
+give added port stress $(.5+.4p)f_g(u)$ in that free chiral-field
+normalization, with $\hbar=c=1$ and
+$f_g(u)=g'(u)^2/4$ for a supplied smooth compact current-coupling profile $g$.
+The source--program correlations remain in the joint account.
+Changing the physical history changes this source; merely describing
+the same history differently does not.
+
+The example forms a choice within an available coupling family, not that
+family or the covariant field $\chi$ above. Switching supplies its added
+field energy. \Dadd{theorem.addD.1}{HAFF-D's companion Addendum, Proposition D1},
+transfers this port contribution to a dilaton response under a supplied
+JT mean-source law and matched retarded data. The recording, switching
+and support stresses remain separate contributions to the full response;
+they have not been shown to cancel or reinforce the port term.
+These results specify a physical prehistory for one selector. Combining
+it with the conserved matter--selector action would require one model
+for the controller, its interaction and its total stress, rather than
+identifying the finite program with $\chi$ by notation.
+
+Conjecture~\ref{app-conj:dynamic-interface} proposes the stronger common
 matter--record--controller dynamics: retained histories form stable
 access and change total source through the same interactions. A prescribed
 coupling sequence is not that result. A test must compare formed access
@@ -108,9 +138,19 @@ source operator. It may be a finite energy or regulated bounded source;
 we do not assign an operator-norm bound to arbitrary continuum stress.
 The datum is $\tr H\rho$, while the ideal interface output is $\Lambda\rho$.
 
+For a regulated field application, specify the finite input and output
+spaces, the source operator and the trace-preserving channel on those
+spaces. Smearing or a UV/IR cutoff alone does not establish these
+conditions; retained bosonic modes, for example, can still have
+unbounded occupation. A finite occupation or energy-sector truncation
+must come with its own state and channel prescription. The theorem
+then concerns that model. Removing the cutoff requires control of
+discarded source contributions and convergence of the channel and
+estimation problem; no uniform continuum limit is asserted here.
+
 Exact output determines that datum for every input state if and only if
 $H=\Lambda^*O$ for a Hermitian output observable $O$.
-Proposition~\ref{prop:source-complete}, Appendix~\ref{sec:source},
+Proposition~\ref{app-prop:source-complete}, Appendix~\ref{app-sec:source},
 proves this by identifying the annihilator of $\ker\Lambda$ with the
 dual range. It requires no full tomography of the source.
 
@@ -118,7 +158,7 @@ When it fails, define the operator-norm distance
 \[
  \delta_H(\Lambda)=\inf_{O=O^*}\|H-\Lambda^*O\|_\infty.
 \]
-Theorem~\ref{thm:minimax} proves the sharp equality
+Theorem~\ref{app-thm:minimax} proves the sharp equality
 \[
  \delta_H(\Lambda)=
  \frac12\max_{\Lambda\rho=\Lambda\sigma}|\tr H(\rho-\sigma)|
@@ -137,7 +177,7 @@ matrix or a measurement of every dual-range observable. For an actual
 allowed POVM $F_y$ with scores $c_y$, set $O=\sum_yc_yF_y$, score width
 $w=\max c_y-\min c_y$ and residual
 $\delta_O=\|H-\Lambda^*O\|_\infty$. On $n$ independently acquired
-outputs of the same state, Proposition~\ref{prop:finite} guarantees
+outputs of the same state, Proposition~\ref{app-prop:finite} guarantees
 \[
  |\tr H\rho-\overline c|
  \le\delta_O+w\sqrt{\frac{\ln(2/\zeta)}{2n}}
@@ -178,22 +218,27 @@ Use the paired score
 The four physical joint effects, weighted by these scores, sum exactly
 to $H$. The missing interaction bias is now zero. The two noises are
 independent conditional on source labels; their outputs need not be
-independent after averaging a correlated source. Appendix~\ref{sec:completion}
+independent after averaging a correlated source. Appendix~\ref{app-sec:completion}
 retains the instruments and proof for all two-qubit input states.
 
 At $E_0=1$, $\omega=2$, $g=1/4$, $v=.6$, a conservative $95\%$
 absolute-error certificate of $.5$ needs 328 pairs and 328 ports in
 the one-port task, versus 165 pairs and 330 ports in the completed task.
 It is a tradeoff between source acquisition and port stock, not a
-universal total-energy saving. Each memory has a purity account; the
-gates, reference gain, paired labels, archive and later renewal are
-additional. The new port improves the question the interface can answer,
+universal total-energy saving. Each prepared qubit memory supplies
+$\ln2-h((1+v)/2)$ nats of purity relative to the maximally mixed state,
+where $h$ is binary entropy in nats. This is a state resource, not
+automatically a reset-work or heat cost. Those require the memory
+Hamiltonian, reservoir, available correlations and actual restoration
+endpoints; this protocol implements no thermal reset. The gates,
+reference gain, paired labels, archive and later renewal are additional.
+The new port improves the question the interface can answer,
 rather than merely giving more records of the same marginal.
 
 Even exact algebraic completeness may be ill-conditioned. For a qubit
 dephasing channel with transverse gain $\eta>0$, the source $E(I+X)$
 is reconstructed by $E(I+X/\eta)$; its sensitivity grows as $E/\eta$.
-At $\eta=0$ it acquires hidden floor $E$. Appendix~\ref{sec:conditioning}
+At $\eta=0$ it acquires hidden floor $E$. Appendix~\ref{app-sec:conditioning}
 gives commuting test states and a necessary copy count of order
 $\eta^{-2}$ at small gain. An exact dual range and a usable finite
 instrument therefore answer different questions.
@@ -203,7 +248,7 @@ instrument therefore answer different questions.
 Complete null contractions of a symmetric tensor determine it only
 up to a metric trace. In dimension $D\ge2$,
 $S_{\mu\nu}k^\mu k^\nu=0$ for every null $k$ exactly when $S=\alpha g$.
-Lemma~\ref{lem:null-trace}, Appendix~\ref{sec:vacuum}, proves this by
+Lemma~\ref{app-lem:null-trace}, Appendix~\ref{app-sec:vacuum}, proves this by
 comparing opposite null directions. If both underlying sources are
 conserved on a connected domain, the remaining $\alpha$ is constant.
 It is not an arbitrary invisible spatial profile.
@@ -231,7 +276,7 @@ The matched one-loop comparison contains
  \Delta E_\Lambda=
  \frac1{8\pi}\int a(x)^2dx\,\ln(\Lambda/\mu)+C_\mu[a]+o(1).
 \]
-Appendix~\ref{sec:material-vacuum} retains the operator, stability,
+Appendix~\ref{app-sec:material-vacuum} retains the operator, stability,
 boundaries and common counterterm. The logarithm is not a universal finite
 gravitational cost. Once couplings and finite normalization are commonly
 fixed, each profile cannot acquire a separate arbitrary zero to remove
@@ -244,7 +289,7 @@ the source data needed by a proposed response, or retain their uncertainty.
 It supplies no new gravitational eligibility law. Casimir, phase-transition
 and trace-anomaly effects require their own matched source calculations;
 their reality does not depend on a preferred reader's visibility menu
-(Appendix~\ref{sec:visibility}).
+(Appendix~\ref{app-sec:visibility}).
 
 \section{Can the account include its own reader?}
 
@@ -254,7 +299,7 @@ physical carrier, coupling and record permissions. The stronger target
 is a common dynamics in which histories change access, access selects
 action, and the total source and later records respond.
 
-The readout-closure conjecture in Appendix~\ref{sec:closure} states this
+The readout-closure conjecture in Appendix~\ref{app-sec:closure} states this
 explanatory demand and asks whether some interfaces require another level
 of structure. Its stronger possibility is testable. A typed fixed point,
 stratified model or formed executor that accounts internally for its
@@ -266,7 +311,10 @@ obstructions do not prohibit those routes.
 The world can exceed its current records while remaining available for
 improved interaction. The two-qubit protocol has shown how such an
 improvement can be physical and priced. The coupling-field action has
-shown where selection's reaction must go. Keeping those two achievements
+shown where selection's reaction must go. The same-carrier construction
+adds a concrete prehistory in which the selected port source depends on
+a record that was actually formed and used. It has not yet made that
+finite executor part of the covariant action. Keeping these achievements
 distinct leaves a sharper formation problem: generate source, sector,
 record and usable apparatus together under one law and calibration.
 Neither an unseen operator nor a philosophical slogan already solves it.

@@ -1,5 +1,5 @@
 \input{shared_preamble.tex}
-\externaldocument[][nocite]{HAFF_E_Appendices}[HAFF_E_Appendices.pdf]
+\externaldocument[app-][nocite]{HAFF_E_Appendices}[HAFF_E_Appendices.pdf]
 \begin{document}
 \emergencystretch=2em
 \raggedbottom
@@ -15,9 +15,11 @@ World structure must be able to leave consequences that other systems can use. A
 
 These are three different questions about measurement. What effects can an actual probe implement? What survives the dynamics? Which fragments carry answers that other readers can recover? The present paper follows them through a single declared interaction model instead of identifying them as one accessible algebra.
 
+The branching model connects to quantum Darwinism and spectrum broadcast structures, as discussed in Appendix~\ref{app-sec:relations}. Here we track both the records formed and the measurements available to their readers: a stable distinction, an encoded label and a sharp readable answer need not coincide.
+
 In Genesis Trilogy, HAFF studies the world side of formation, T-DOME memory and self-frameworks, and Q-RAIF their physical connection. Foundation, Consciousness, Imprint and Brain Anchor pursue sharing, self-description, readable history and embodiment. Here an initially independent memory acquires a pointer-dependent state through a physical coupling. The carrier split, pointer basis, Born rule and allowed preparation and readout operations are supplied. We ask what records that coupling actually produces.
 
-The full typed context and its algebraic conditions are in Definitions~\ref{def:probe-effects}--\ref{def:accessible-full}. We introduce only the background needed for the route below: a channel is a physical state map, an effect $0\le F\le I$ gives the probability of one outcome, and the channel's adjoint sends a probe effect back to the system effect it implements. All entropies are in nats.
+The full typed context and its algebraic conditions are in Definitions~\ref{app-def:probe-effects}--\ref{app-def:accessible-full}. We introduce only the background needed for the route below: a channel is a physical state map, an effect $0\le F\le I$ gives the probability of one outcome, and the channel's adjoint sends a probe effect back to the system effect it implements. All entropies are in nats.
 
 \section{Let a pointer meet fresh memories}
 \label{read:collision}
@@ -35,7 +37,7 @@ For initial system state $\sqrt p|0\rangle+\sqrt{1-p}|1\rangle$, $0<p<1$, the jo
 \]
 A fragment $F$ contains a specified group of memories, with conditional overlap $r_F=\prod_{k\in F}c_k$. The conditional states have become different through an actual interaction; they are not labels appended to an abstract channel.
 
-Proposition~\ref{prop:records} derives the conditional entropies and the source coherence multiplier $\prod_{k=1}^n c_k$. Its proof retains the global branching state. A definite global outcome has not been selected. Once-only contact, independence and the fragment partition are physical assumptions of this construction, not deductions from decoherence.
+Proposition~\ref{app-prop:records} derives the conditional entropies and the source coherence multiplier $\prod_{k=1}^n c_k$. Its proof retains the global branching state. A definite global outcome has not been selected. Once-only contact, independence and the fragment partition are physical assumptions of this construction, not deductions from decoherence.
 
 Suppose a reader controls $F$. Which system measurements does that grant?
 
@@ -52,7 +54,9 @@ Thus $a,b$ are the conditional probabilities of that reported outcome. Merely sp
 
 \input{statements/thm_lens.tex}
 
-The proof in Appendix~\ref{sec:model} constructs the boundary effects and convex combinations, rather than inferring attainability from an information bound. Figure~\ref{read:lens-figure} shows the restriction.
+The proof in Appendix~\ref{app-sec:model} constructs the boundary effects and convex combinations, rather than inferring attainability from an information bound. Figure~\ref{read:lens-figure} shows the restriction.
+
+To test the lens, prepare the two conditional fragment states in separate repeated trials and apply the same binary measurement to each. The outcome frequencies estimate $a$ and $b$; an independently characterized overlap fixes $r_F$. Varying the measurement samples the attainable region, with statistical uncertainty retained. Such samples test the predicted restriction, while the boundary construction in the proof establishes attainability; finitely many measurements alone do not certify the whole region.
 
 \begin{figure}[ht]
 \centering
@@ -78,13 +82,13 @@ The proof in Appendix~\ref{sec:model} constructs the boundary effects and convex
 \label{read:lens-figure}
 \end{figure}
 
-Corollary~\ref{cor:closest} gives the exact closest-test distance and Helstrom error
+Corollary~\ref{app-cor:closest} gives the exact closest-test distance and Helstrom error
 \[
  \varepsilon(r)=\frac{1-\sqrt{1-r^2}}2 .
 \]
 The span of implementable effects is already the whole pointer algebra for $0<r_F<1$, yet $\varepsilon(r_F)$ changes with the fragment. The algebra alone loses resolution.
 
-In the same model, the pointer algebra is also the fixed algebra of source dephasing. Proposition~\ref{prop:nesting} proves the overlap: fragment effects are stable pointer effects, but not all sharp stable effects are implementable. Permission, persistence and record quality have met in one model without becoming the same object.
+In the same model, the pointer algebra is also the fixed algebra of source dephasing. Proposition~\ref{app-prop:nesting} proves the overlap: fragment effects are stable pointer effects, but not all sharp stable effects are implementable. Permission, persistence and record quality have met in one model without becoming the same object.
 
 A larger fragment sharpens the test. To count records, however, we must specify what a reader is required to recover.
 
@@ -97,13 +101,13 @@ For equal priors and pure conditional states,
 \[
  \chi=h((1+r_F)/2),\qquad I_{\rm acc}=\ln2-h(\varepsilon(r_F)).
 \]
-Proposition~\ref{prop:acc} proves the optimum over all fragment POVMs, including unequal priors, and identifies the attaining measurement. At $r_F=.8$ the two information values are about $.325083$ and $.192745$ nats.
+Proposition~\ref{app-prop:acc} proves the optimum over all fragment POVMs, including unequal priors, and identifies the attaining measurement. At $r_F=.8$ the two information values are about $.325083$ and $.192745$ nats.
 
 Call a fragment a $\delta$-record when its information is at least the \emph{relative} threshold $(1-\delta)H(X)$, where $H(X)=h(p)$. Separate Holevo and readable thresholds give different minimal lengths even for independent identical memories.
 
 \input{statements/tab_lengths.tex}
 
-For example, sixty memories at $c=.8$, $p=1/2$ and $\delta=.1$ divide into twelve five-memory Holevo records, but at most eight disjoint seven-memory readable records. Proposition~\ref{prop:lengths} gives both inverse-entropy formulas and their ceilings; the table is computed from those formulas, not a count inferred from the source's entropy alone.
+For example, sixty memories at $c=.8$, $p=1/2$ and $\delta=.1$ divide into twelve five-memory Holevo records, but at most eight disjoint seven-memory readable records. Proposition~\ref{app-prop:lengths} gives both inverse-entropy formulas and their ceilings; the table is computed from those formulas, not a count inferred from the source's entropy alone.
 
 This remains one-measurement-per-fragment information. Joint coding across many independent preparations is another permission. Even a large supply of fresh fragments raises a preparation question: how much initial order must their memories contain?
 
@@ -112,26 +116,28 @@ This remains one-measurement-per-fragment information. Joint coding across many 
 
 Let a fresh memory start in $\eta_\alpha=(I+\alpha Z)/2$, $0\le\alpha\le1$, and use the controlled flip $U=P_0\otimes I+P_1\otimes X_E$. Its two conditional memory states are $(I\pm\alpha Z)/2$. Here $X_E,Z$ are memory Pauli operators. The source is completely dephased for every $\alpha$ because $\operatorname{Tr}(\eta_\alpha X_E)=0$.
 
-Readability is very different at the two ends. For $\alpha=0$ both conditional states equal $I/2$ and no record exists. For $\alpha=1$ they are perfectly readable. At intermediate $\alpha$, Proposition~\ref{prop:mixed-records} derives a parallelogram of exact effects and, for equal pointer priors,
+Readability is very different at the two ends. For $\alpha=0$ both conditional states equal $I/2$ and no record exists. For $\alpha=1$ they are perfectly readable. At intermediate $\alpha$, Proposition~\ref{app-prop:mixed-records} derives a parallelogram of exact effects and, for equal pointer priors,
 \[
  \chi=I_{\rm acc}=\ln2-h((1+\alpha)/2).
 \]
 A memory-$Z$ measurement attains it. The source channel is unchanged across the whole family, while record quality varies continuously.
 
-Pure memories are therefore not required. Proposition~\ref{prop:purity} instead gives a resource budget for pointer-controlled product ports:
+Pure memories are therefore not required. Proposition~\ref{app-prop:purity} instead gives a resource budget for pointer-controlled product ports:
 \[
  \chi(X:E_F)\le\sum_{k\in F}[\ln d_k-S(\sigma_k)] ,
 \]
 where $d_k,\sigma_k$ are each input memory's dimension and state. Its entropy argument and coherence multiplier are retained with that proposition. Preparation, reading and eventual renewal still require physical accounting; this budget is not a universal heat price.
 
-Freshness is equally concrete. With no intervening readout, export or dynamics, applying the same controlled flip twice to the \emph{same} memory returns the entire input, since $U^2=I$. Two independent fresh memories instead leave two conditional copies. Appendix~\ref{sec:spent} derives this opposing control with old correlations retained. An outside measurement record is not undone by returning a port.
+Freshness is equally concrete. With no intervening readout, export or dynamics, applying the same controlled flip twice to the \emph{same} memory returns the entire input, since $U^2=I$. Two independent fresh memories instead leave two conditional copies. Appendix~\ref{app-sec:spent} derives this opposing control with old correlations retained. An outside measurement record is not undone by returning a port.
+
+Initially correlated ports or further contacts require their actual joint evolution: the product formula for $r_F$ and the independent-fragment counts cannot simply be reused. The lens theorem itself needs only two pure conditional fragment states, not a product decomposition within either state. Mixed conditional states require a separate effect-set calculation, as the parallelogram above illustrates.
 
 Once a record can be read locally, what additional condition makes many readings publicly trustworthy?
 
 \section{Agreement needs an anchored reference}
 \label{read:public}
 
-For disjoint conditionally independent fragments, Proposition~\ref{prop:independence} computes the complete joint record law. It distinguishes agreement $A$, private correctness $C_1,C_2$ and common error $E$ through
+For disjoint conditionally independent fragments, Proposition~\ref{app-prop:independence} computes the complete joint record law. It distinguishes agreement $A$, private correctness $C_1,C_2$ and common error $E$ through
 \[
  C_1+C_2=1+A-2E .
 \]
@@ -144,7 +150,7 @@ Now supply an independently anchored preparation of the actual pointer projectio
  \Pr(\widehat C\ne C)\le
  \delta_{\rm cal}=\min\{1,e^{-n_{\rm ref}\alpha^2/2}\}.
 \]
-The preparation permission, response stability and independence are part of the protocol. Its derivation is given in Appendix~\ref{sec:calibrated}, equation~\eqref{eq:orientation-calibration}.
+The preparation permission, response stability and independence are part of the protocol. Its derivation is given in Appendix~\ref{app-sec:calibrated}, equation~\eqref{app-eq:orientation-calibration}.
 
 After calibration, each reader measures $m$ fresh target ports and uses majority vote with independent fair tie coins. Put $\epsilon_\alpha=(1-\alpha)/2$. Its private error is
 \[
@@ -155,16 +161,16 @@ The public bound retains the calibration failure.
 
 \input{statements/prop_calibrated-public.tex}
 
-The proof is in Appendix~\ref{sec:calibrated}. For $\alpha=.6$, $m=5$, $J=2$, $e_5=.05792$ and agreement is $.8908694528$. With $100$ references, $\delta_{\rm cal}=e^{-18}$; the conditional wrong-agreement bound is still about $.003766$. More readers suppress private errors, not the fixed shared calibration error.
+The proof is in Appendix~\ref{app-sec:calibrated}. For $\alpha=.6$, $m=5$, $J=2$, $e_5=.05792$ and agreement is $.8908694528$. With $100$ references, $\delta_{\rm cal}=e^{-18}$; the conditional wrong-agreement bound is still about $.003766$. More readers suppress private errors, not the fixed shared calibration error.
 
-How the readers pool their information also matters. Proposition~\ref{prop:exponents} compares joint discrimination, one-sided local tests with pooled results and majority vote. The one-sided tests attain the joint pure-state error exponent, while majority reports lose a factor two in that exponent. The matched local projector is a permission, not an inference from agreement. The complete decision rules, proof and resource conditions are in that proposition and Appendix~\ref{sec:public}.
+How the readers pool their information also matters. Proposition~\ref{app-prop:exponents} compares joint discrimination, one-sided local tests with pooled results and majority vote. The one-sided tests attain the joint pure-state error exponent, while majority reports lose a factor two in that exponent. The matched local projector is a permission, not an inference from agreement. The complete decision rules, proof and resource conditions are in that proposition and Appendix~\ref{app-sec:public}.
 
 \section{What records contribute to a shared world}
 \label{read:return}
 
 The interaction has now done three identifiable things. It creates conditional fragment states, establishes which pointer effects a reader can implement, and supports a public-correctness test once a physical standard is supplied. The formation is real but conditional: none of those results chooses the initial carrier or a unique global outcome.
 
-HAFF-A uses these fragment measurements and calibrated visibilities to certify a finite correlation geometry \cite{Liu2026PaperA}. HAFF-B locates block labels and protected quantum content in one interaction \cite{Liu2026PaperB}. HAFF-F adds intervention tags and record--swap stations to identify event order; ordinary pointer-controlled collision gates commute, so their terminal state alone cannot reveal their permutation \cite{Liu2026PaperF}. The explicit interface is retained in Appendix~\ref{sec:connection}.
+HAFF-A uses these fragment measurements and calibrated visibilities to certify a finite correlation geometry \cite{Liu2026PaperA}. HAFF-B locates block labels and protected quantum content in one interaction \cite{Liu2026PaperB}. HAFF-F asks how such records acquire a direction and become usable history. Once a record controls a later interaction, undoing its original recording contact need not undo the consequence already carried onward; the explicit record--use--undo calculation is in \href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-F/HAFF_F_Appendices.pdf\#theorem.addB.1}{HAFF-F's Addendum, Proposition B1}. A separate test concerns event order: ordinary pointer-controlled collision gates commute, so their terminal state alone cannot reveal their permutation. Intervention tags and record--swap stations can encode that order under F's one-pass conditions \cite{Liu2026PaperF}. The record/order interface is retained in Appendix~\ref{app-sec:connection}; internal use adds a further question about what those records subsequently do.
 
 Foundation~II uses declared joint preparations and response laws to separate common content from common error, and T-DOME studies what retained records let a system do \cite{FoundationII,Liu2026TDOME_I}. Q-RAIF~C treats acquired records within retained physical histories \cite{Liu2026QRAIFC}. These uses preserve their distinct inputs; shared names do not join the realizations automatically.
 

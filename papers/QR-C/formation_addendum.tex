@@ -1,0 +1,128 @@
+\clearpage
+\begingroup
+\setcounter{theorem}{0}\setcounter{equation}{0}
+\renewcommand{\thetheorem}{C\arabic{theorem}}
+\renewcommand{\theequation}{C\arabic{equation}}
+\renewcommand{\theHtheorem}{addC.\arabic{theorem}}
+\renewcommand{\theHequation}{addC.\arabic{equation}}
+\section*{Addendum: Physical Alignment}
+
+
+\noindent Companion to \href{QRAIF_C_Main.pdf\#section.4}{Q-RAIF C Main, Section 4}. The unchanged \href{QRAIF_C_Appendices.pdf\#section.5}{Appendices, Section S5}, retain the aligned-work and reduced-algebra proof. The following is an application of finite-dimensional orthogonal projection, not a new quantum dynamical law.
+
+\section*{One physical carrier and the work convention}
+
+Fix a physical identification of the propagation and control carriers with the same $\mathbb C^s$. On the real vector space $\Herm(s)$ put
+\[
+ \langle U,V\rangle=\frac1s\tr(UV),\qquad
+ \|U\|_{\rm HS,n}^2=\langle U,U\rangle .
+\]
+Hermiticity makes this a real positive definite inner product. Let independent Hermitian $\alpha_1,\ldots,\alpha_d$ define the energy-valued spatial symbol $j_{\rm prop}(p)=\sum_jp_j\alpha_j$, and suppose
+$j_{\rm prop}(p)^2=Q_{\rm prop}(p)I$ for every real momentum $p$.
+Fix an energy $E_*>0$ and put
+\[
+ \widetilde\alpha_j=\alpha_j/E_*,\qquad
+ \widetilde j(p)=j_{\rm prop}(p)/E_*,\qquad
+ Q_{jk}=\langle\widetilde\alpha_j,\widetilde\alpha_k\rangle .
+\]
+Thus $Q(p)=Q_{\rm prop}(p)/E_*^2$ and $Q$ is positive definite. This convention absorbs the energy scale into the propagation family, while retaining the original momentum coordinate and the dimensionless control operators. Commands $a\in\mathbb R^m$ give $A(a)=\sum_i a_iA_i$ with Hermitian $A_i$. No scalar-square condition on $A$ is assumed for the projection result.
+
+\begin{proposition}[Physical alignment and the transverse residual]
+\label{prop:alignment-residual}
+Define
+\[
+ B_{ji}=\langle\widetilde\alpha_j,A_i\rangle,\quad
+ C=Q^{-1}B,\quad R_i=A_i-\widetilde j(Ce_i),
+\]
+where $e_i$ is the command basis. Then $\langle\widetilde\alpha_j,R_i\rangle=0$ and
+\begin{equation}
+ G_{\rm ctrl}=B^TQ^{-1}B+G_\perp,\qquad
+ (G_{\rm ctrl})_{ik}=\langle A_i,A_k\rangle,\quad
+ (G_\perp)_{ik}=\langle R_i,R_k\rangle .
+ \label{eq:alignment-residual}
+\end{equation}
+The residual Gram matrix is positive semidefinite, and
+\[
+ G_\perp=0
+ \quad\Longleftrightarrow\quad
+ A(a)=\widetilde j(Ca)\ \hbox{for every }a
+ \quad\Longleftrightarrow\quad
+ \operatorname{span}_{\mathbb R}\{A_i\}
+ \subseteq\operatorname{span}_{\mathbb R}\{\alpha_j\}.
+\]
+When alignment holds, $C$ is its unique linear map in the specified momentum basis.
+For any other map $D:\mathbb R^m\to\mathbb R^d$, the error Gram matrix is
+\begin{equation}
+ \bigl[\langle A_i-\widetilde j(De_i),
+ A_k-\widetilde j(De_k)\rangle\bigr]_{ik}
+ =G_\perp+(C-D)^TQ(C-D).
+ \label{eq:alignment-minimum}
+\end{equation}
+Thus the projected calibration minimizes the squared mismatch for each command and $G_\perp$ is the irreducible mismatch for the fixed physical families.
+
+Under the centered independent field input, commuting-free-evolution and switch assumptions of \href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/QR-B/QRAIF_B_Appendices.pdf\#theorem.6}{Q-RAIF B, Proposition S6 (Content-independent switching work)},
+\[
+ \frac{W_{I/s}(a)}{\kappa_g}=a^TG_{\rm ctrl}a.
+\]
+If in addition $A(a)^2=Q_{\rm ctrl}(a)I$ for every $a$, then $G_{\rm ctrl}$ is the matrix of $Q_{\rm ctrl}$ and the same identity holds for every carrier state. Knowing $G_{\rm ctrl}$ and $Q$ alone does not determine $B$ or $G_\perp$, even under this all-state condition.
+\end{proposition}
+
+\begin{proof}
+For any $j,i$, $\langle\widetilde\alpha_j,R_i\rangle=B_{ji}-(QC)_{ji}=0$. Decompose $A_i=\widetilde j(Ce_i)+R_i$ and expand its Gram matrix. The cross terms vanish, and the projected Gram matrix is $C^TQC=B^TQ^{-1}B$, proving Eq.~\eqref{eq:alignment-residual}. For each command,
+\[
+ a^TG_\perp a=\Big\|\sum_i a_iR_i\Big\|_{\rm HS,n}^2\ge0.
+\]
+If $G_\perp=0$, every diagonal entry is zero and positive definiteness of the inner product gives $R_i=0$ for all $i$. The converse follows immediately. Membership in the spatial-generator span is equivalent to a zero orthogonal residual. Independence of the $\alpha_j$ gives uniqueness of $C$. Decomposing
+$A_i-\widetilde j(De_i)=R_i+\widetilde j((C-D)e_i)$
+and again using orthogonality proves Eq.~\eqref{eq:alignment-minimum}.
+
+The cited work formula is $W_\rho(a)=\kappa_g\tr(\rho A(a)^2)$, so $\rho=I/s$ gives the Gram identity without further assumptions. Under scalar squares, taking normalized trace gives $Q_{\rm ctrl}(a)=a^TG_{\rm ctrl}a$ and the identity for every $\rho$. The two qubit families below have identical $Q$ and $G_{\rm ctrl}$ but different $B,G_\perp$, proving the last assertion.
+\end{proof}
+
+\section*{Equal costs with and without physical alignment}
+
+Use the Pauli matrices $X,Y,Z$ on the fixed physical qubit and $E_*=1$. Set
+\[
+ j_{\rm prop}(p)=p_1X+p_2Z,\qquad Q=I_2 .
+\]
+The aligned control $A^{(0)}(a)=a_1X+a_2Z$ has $B=C=I_2$ and $G_\perp=0$. Instead let
+\[
+ A^{(1)}(a)=a_1X+a_2Y.
+\]
+Both families obey $A^{(r)}(a)^2=(a_1^2+a_2^2)I$ for all commands, so $G_{\rm ctrl}=I_2$ and their all-state work agrees. Normalized Pauli orthogonality gives, for the second,
+\[
+ B=C=\begin{pmatrix}1&0\\0&0\end{pmatrix},\quad
+ (R_1,R_2)=(0,Y),\quad
+ G_\perp=\begin{pmatrix}0&0\\0&1\end{pmatrix}.
+\]
+No map $D$ can give $A^{(1)}(a)=j_{\rm prop}(Da)$ for every command: evaluating at $e_2$ would require $Y$ to lie in $\operatorname{span}_{\mathbb R}\{X,Z\}$. An abstract equivalence between the two Euclidean Clifford presentations does not change this fixed-carrier obstruction.
+
+\section*{Coordinate changes, restrictions and physical changes}
+
+An invertible square command change $a=La'$ gives
+\[
+ B'=BL,\quad C'=CL,\quad
+ R'_i=\sum_kR_kL_{ki},\quad G'_\perp=L^TG_\perp L.
+\]
+Hence $G'_\perp=0$ if and only if $G_\perp=0$. An invertible momentum basis change $p=Mp'$ gives
+$Q'=M^TQM$, $B'=M^TB$, $C'=M^{-1}C$, and leaves the actual projected operators and residuals unchanged. No invertible coordinate convention removes a nonzero residual.
+
+A command restriction $a=La'$ with fewer columns gives the same congruence, but it can vanish when the restricted image lies in $\ker G_\perp$. This discards transverse controls; it is alignment of a smaller interface. In the qubit example the restriction $a_2=0$ does exactly this.
+
+A common unitary conjugation of both families preserves all the inner products, with $R_i\mapsto UR_iU^\dagger$. If only the controls are conjugated, their physical relation to the fixed propagation changes. For example $U=e^{-i\pi X/4}$ maps $Y$ to $Z$ and leaves $X$ fixed, so physically implementing this control rotation aligns the second family. It is an extra operation or coupling change, with whatever implementation resources it requires, rather than a relabelling of the original interface.
+
+\hypertarget{alignment-tests}{}
+\section*{Alignment tests and a familiar mechanism}
+
+The comparison space is $\operatorname{span}_{\mathbb R}\{\alpha_j\}$, the spatial part of the supplied symbol. It is not the span of all Hamiltonian terms. For standard Dirac matrices with $\{\alpha_j,\beta\}=0$, $\beta^2=I$ and traceless $\alpha_j$, cyclicity of trace gives $\langle\beta,\alpha_j\rangle=0$ and $\langle I,\alpha_j\rangle=0$. Scalar-potential and mass controls therefore lie entirely in the residual space in this example. For other representations C1 uses their actual projections. A transverse component is not evidence that a control is physically inadmissible.
+
+For a prescribed electromagnetic field in a fixed gauge, the standard minimally coupled Dirac Hamiltonian has spatial part $\sum_j\alpha_j(p_j-q\mathcal A_j)$, together with $m\beta+q\varphi I$ in units $c=1$. Varying $\mathcal A_j$ at fixed $m,\varphi$ gives only linear combinations of the $\alpha_j$: after normalization by $E_*$, C1 gives $G_\perp=0$. This is the familiar covariant-derivative coupling, not a new formation theorem (see Tong, \href{https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S6.html}{Quantum Field Theory, Section 6.3.1}). The statement is about the internal matrices at specified field values; it neither removes spatial field dynamics nor derives the actuator, its gauge-field access or nonminimal couplings. It supplies an existing aligned case against which a proposed formation mechanism can be compared.
+
+The cross matrix can also have an operational test, with additional permissions. Let $u_j\ne0$ be a known momentum amplitude, so $u_j\widetilde\alpha_j$ and $A_i$ have the same dimensionless units. Suppose these operators and their sum can each be coupled to the same centered independent field with the same $\kappa_g$, and the carrier is freshly prepared in $I/s$. The exact work law requires free carrier evolution to be absent or to commute with each tested coupling. A general propagation Hamiltonian need not satisfy this condition; pausing or compensating it requires additional physical control. Treating free evolution as negligible during a short pulse instead gives an approximation whose error must be bounded separately. Write $W(B)=\kappa_g\langle B,B\rangle$ for the exact experiment. Then direct expansion gives
+\[
+ B_{ji}=\frac{W(A_i+u_j\widetilde\alpha_j)-W(A_i)
+                  -W(u_j\widetilde\alpha_j)}{2\kappa_g u_j}.
+\]
+The factor $u_j$ preserves the momentum units of $B_{ji}$. Maximally mixed mean-work tests need no all-state scalar-square assumption, but require the physical sum coupling. Exact means determine $B$; finite noisy calibration supplies uncertainty bounds, not exact zero-residual certification. C1 concerns exact operators in the specified finite model. The experiment and finite-shot accuracy bound remain to be constructed.
+
+\endgroup

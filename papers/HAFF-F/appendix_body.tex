@@ -10,7 +10,7 @@ No order-dependent drift, intervening operation or retained controller
 tag is included in the compared composition.
 
 \stepcounter{theorem}
-\paragraph{Statement~\ref{prop:endpoint-order}.}
+\paragraph{Statement~\ref{main-prop:endpoint-order}.}
 The statement is in the main paper; its complete proof follows here.
 \begin{proof}
 For $i\ne j$, orthogonality of the pointer projections gives
@@ -74,7 +74,7 @@ This is notation for the hidden order, not a readout label.
 
 \stepcounter{theorem}
 \addtocounter{equation}{1}
-\paragraph{Statement~\ref{thm:label-order}.}
+\paragraph{Statement~\ref{main-thm:label-order}.}
 The statement is in the main paper; its complete proof follows here.
 \begin{proof}
 Immediately before the first visit the carrier is $Z_0$.
@@ -93,7 +93,7 @@ For $i=\operatorname{pred}_\pi(j)$ the measured sign is
 $(-1)^{N_j}$, with expectation $g_j$.
 For every other $i$, the two distinct independent fair labels have
 zero sign correlation and are independent of $N_j$, giving zero.
-This proves Eq.~\eqref{eq:predecessor-correlation}.
+This proves Eq.~\eqref{main-eq:predecessor-correlation}.
 Each column has exactly one positive entry, so it gives one
 predecessor edge. The assumed single-pass architecture makes these
 edges one chain starting at the known vertex $0$ and visiting
@@ -193,7 +193,7 @@ These are readout-relative failures. Equation~\eqref{eq:full-label-output}
 shows that the retained spent $T_j$ still contain the predecessor
 labels. Granting their measurement recovers the chain even with
 completely fair $R_j$. This differs from
-Proposition~\ref{prop:endpoint-order}, whose complete modeled endpoint
+Proposition~\ref{main-prop:endpoint-order}, whose complete modeled endpoint
 state is permutation invariant.
 
 Independence of the labels is substantive. If every $Z_i$ is one
@@ -201,7 +201,7 @@ common fair bit, all labels and record laws are the same for every
 permutation. Reconnection, repeated visits or hidden inputs can likewise
 destroy the one-pass predecessor interpretation. Merely correlating the
 $N_j$ with each other while keeping them independent of all $Z_i$
-does \emph{not} destroy Eq.~\eqref{eq:predecessor-correlation}:
+does \emph{not} destroy Eq.~\eqref{main-eq:predecessor-correlation}:
 its proof uses only the label independence and each port's bias.
 The sampling bound also survives within-trial shared noise when
 trials remain independent. Label-dependent noise or additional
@@ -305,12 +305,12 @@ In the collision model both comparisons follow the collision order. They need no
 
 \subsection{Temporal inputs}
 
-The construction uses temporal orientation at several points: the parameter of the dynamics, the order of collisions, the comparison of records at different parameter values, and a boundary condition of fresh memories at one end of the history. These comparisons describe record growth along that supplied history, not an inverse reconstruction of its unknown permutation. Proposition~\ref{prop:endpoint-order} shows that their endpoint values may leave the permutation completely unidentified. The purity account below identifies what the acquisition boundary supplies and what its use costs.
+The construction uses temporal orientation at several points: the parameter of the dynamics, the order of collisions, the comparison of records at different parameter values, and a boundary condition of fresh memories at one end of the history. These comparisons describe record growth along that supplied history, not an inverse reconstruction of its unknown permutation. Proposition~\ref{main-prop:endpoint-order} shows that their endpoint values may leave the permutation completely unidentified. The purity account below identifies what the acquisition boundary supplies and what its use costs.
 
 \section{Intervention and the agent's time order}
 \label{sec:intervention}
 
-The unknown-order reconstruction of Theorem~\ref{thm:label-order}
+The unknown-order reconstruction of Theorem~\ref{main-thm:label-order}
 uses endpoint statistics and an explicitly restricted family of contact
 histories. The following diagnostic instead compares interventions
 at already specified parameter values. Its ordering clause is an
@@ -685,7 +685,7 @@ For the static obstruction, choose the three controlled rotations
 They give exactly equal full $16\times16$ rational operators for all
 six collision orders.
 This operator check covers coherent states and references as well
-as diagonal preparations; Proposition~\ref{prop:endpoint-order}
+as diagonal preparations; Proposition~\ref{main-prop:endpoint-order}
 proves the general statement.
 
 Removing all $K$ makes the six $Y$ laws equal.

@@ -1,5 +1,5 @@
 \input{shared_preamble.tex}
-\externaldocument[][nocite]{CIII_Finite_Self_Models_Main}[CIII_Finite_Self_Models_Main.pdf]
+\externaldocument[main-][nocite]{CIII_Finite_Self_Models_Main}[CIII_Finite_Self_Models_Main.pdf]
 \title{%
   \textbf{Finite Self-Models and the Explanatory Gap:}\\
   \textbf{What a Continuing Observer Can Know About Itself}%
@@ -9,6 +9,7 @@
 \renewcommand{\thetable}{S\arabic{table}}
 \let\retainedappendix\appendix
 \renewcommand{\appendix}{\retainedappendix\renewcommand{\thesection}{S\Alph{section}}}
+\hypersetup{pdftitle={Finite Self-Models and the Explanatory Gap: What a Continuing Observer Can Know About Itself: Appendices}}
 \begin{document}
 \emergencystretch=2em
 \raggedbottom
@@ -16,11 +17,11 @@
 \vbadness=5000
 \maketitle
 \section*{Guide to the appendices}
-The \hyperref[read:question]{main paper} develops the argument and points to
+The \hyperref[main-read:question]{main paper} develops the argument and points to
 the results below where it uses them. These appendices retain the complete
 derivations, counterexamples, conditions and interpretive background, with
 their stable labels. An S prefix distinguishes their displayed numbers.
-The finite checks supplied in \texttt{scripts/} verify the specified models;
+The finite checks supplied in the \href{https://github.com/sidongliu/genesis-trilogy/tree/main/papers/C-III/scripts/}{original \texttt{scripts/} directory} verify the specified models;
 they do not certify the wider formation targets.
 \input{appendix_body.tex}
 \clearpage

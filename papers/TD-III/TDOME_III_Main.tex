@@ -1,14 +1,15 @@
 \input{shared_preamble.tex}
-\externaldocument[][nocite]{TDOME_III_Appendices}[TDOME_III_Appendices.pdf]
+\externaldocument[app-][nocite]{TDOME_III_Appendices}[TDOME_III_Appendices.pdf]
 \begin{document}
 \emergencystretch=2em
 \raggedbottom
 \maketitle
 \begin{abstract}
 A learned way of reading the world can cease to fit its own instrument.
-We ask how the history that formed a self-frame can also diagnose its
-drift, price further evidence and maintain the body that makes reading
-possible. Even record laws delay detection and leave the correction's
+We ask how an acquired reading relation can diagnose drift, price
+further evidence and maintain the body that makes reading possible.
+T-DOME II supplies one formation mechanism; the maintenance models here
+use a readout-and-calibration family with separately specified dynamics. Even record laws delay detection and leave the correction's
 sign unresolved. A scalar Gaussian comparison gives an all-policy
 long-run cost for keeping up, with continuous-precision attainment under
 stated conditions. A bounded acting model then makes bodily access part
@@ -41,8 +42,16 @@ through a wrong posterior\cite{Liu2026TDOME_I}. T-DOME II constructs a
 finite retained task--channel relation that selects a later
 read\cite{Liu2026TDOME_II}. Its formation comparison matches one test
 read, not total acquisition or processing cost: the comparator receives
-a free oracle coefficient. Here we ask how a formed relation continues
-to guide its own revision and physical availability.
+a free oracle coefficient. Here we ask how an acquired reading relation
+continues to guide its own revision and physical availability.
+
+The models have distinct retained objects: Paper I's feedback posterior
+and readout likelihood, Paper II's signed task--channel code, and this
+paper's instrument and body beliefs. Section 2 uses Paper II's in-frame
+blind spot. The gain/sign and body-gated models below instead develop
+Paper I's readout-and-calibration family; they do not evolve Paper II's
+two-bit code. Their drift, references and body transitions are supplied
+separately.
 
 Within Genesis Trilogy this is a subject-side formation problem, connected
 to HAFF's records and Q-RAIF's permitted reading and action. An observer
@@ -64,7 +73,7 @@ $p(e\mid\theta)$, where $\theta$ is its mismatch. A common limitation
 is evenness: $p(e\mid\theta)=p(e\mid-\theta)$. Every sequence of
 conditionally independent records then has the same law for the two
 signs. No statistic of that sequence identifies the direction of repair
-(Proposition~\ref{prop:first_order_nonidentifiability}).
+(Proposition~\ref{app-prop:first_order_nonidentifiability}).
 
 This is an actual blind spot of T-DOME II's two-channel reader, not only
 a chosen noise model. Let $x\sim\mathcal N(0,I_2)$, consequence
@@ -77,7 +86,7 @@ $\rho\sin\theta$ with $y$ and resolves the sign.
 Evenness also delays diagnosis. At calibration, one record's Fisher
 information vanishes. If
 $\kappa=\mathbb E_0[(\partial_\theta^2\log p(e\mid0))^2]>0$ and
-the smooth expansions can be integrated, Proposition~\ref{prop:even}
+the smooth expansions can be integrated, Proposition~\ref{app-prop:even}
 gives
 \[
  \mathcal I_1(\theta)=\kappa\theta^2+O(\theta^4),\qquad
@@ -88,7 +97,7 @@ entropy limits a test's ability to notice departure. With records at
 rate $r$, linear drift $\theta(t)=\varepsilon t$ and fixed error
 probabilities $\alpha,\beta$ with $\alpha+\beta<1$, the latter must
 reach $d_{\rm bin}(1-\beta\Vert\alpha)$, where $d_{\rm bin}$ is binary relative entropy.
-Under the global entropy bounds of Proposition~\ref{prop:detect},
+Under the global entropy bounds of Proposition~\ref{app-prop:detect},
 the necessary detection time has order $\varepsilon^{-4/5}$.
 Predetermined off-frame probes with positive prefix density and
 nonzero information at calibration change it to
@@ -97,15 +106,15 @@ $\varepsilon^{-2/3}$.
 The placement of those probes matters. A specified total fraction at
 one horizon does not fix the weighted sum of their squared arrival
 times. Early and late allocations have different sharp constants.
-Appendix~\ref{sec:detection} keeps the schedule conditions, full
+Appendix~\ref{app-sec:detection} keeps the schedule conditions, full
 constants, Gaussian formulas and proofs; the worked tests are in
-Appendix~\ref{sec:example}.
+Appendix~\ref{app-sec:example}.
 
 For the same two-channel reader under circular Brownian drift with
 generator $\sigma\Delta$, in-frame detection has sharp order
 $\sigma^{-2/3}$. A residual-variance test attains this order, while
 the frozen frame becomes worse than no memory at
-$t^*=\ln2/\sigma$ (Corollary~\ref{cor:before_failure}). Slow drift
+$t^*=\ln2/\sigma$ (Corollary~\ref{app-cor:before_failure}). Slow drift
 can therefore become visible well before the old frame loses its value.
 Yet an even signal still does not say which correction to make. A
 reference or an off-frame reading supplies a distinction that repeated
@@ -119,7 +128,7 @@ costs $w>0$ and contributes information at most $J>0$; no background
 information is free. The reader may choose a time-varying, record-adaptive
 schedule and estimate from its entire acquired history. The initial
 prior has finite Fisher information. With quadratic mismatch loss
-$c\mathbb E(\hat\theta-\theta)^2$, Theorem~\ref{thm:driftlaw}
+$c\mathbb E(\hat\theta-\theta)^2$, Theorem~\ref{app-thm:driftlaw}
 proves the long-run lower bound
 \[
  \liminf_K\frac1K\sum_{k=1}^K
@@ -132,7 +141,7 @@ variance scale entering the posterior information bound. The proof
 telescopes that bound rather than assuming a stationary policy optimal.
 Predictable within-use stopping is allowed only with the conditional
 information budget and regular likelihoods of
-Lemma~\ref{lem:stopped_score}. An unconditional average per possible
+Lemma~\ref{app-lem:stopped_score}. An unconditional average per possible
 read does not justify selection from the observed records.
 
 Gaussian priors and observations, a posterior-optimal decoder and
@@ -140,7 +149,7 @@ controllable nonnegative real precision attain the variational optimum
 with constant precision. Whole reading counts retain the
 continuous-precision relaxation as a lower bound; an admissible schedule
 is needed for equality. For T-DOME I's local quadratic loss,
-$c=k_BTG/2$, Corollary~\ref{cor:driftlaw} yields
+$c=k_BTG/2$, Corollary~\ref{app-cor:driftlaw} yields
 \[
  C-\tfrac12 k_BTG\nu^2\le L^*\le C,\qquad
  C=3\,4^{-2/3}w^{1/3}(k_BTG\nu)^{2/3}J^{-1/3},
@@ -148,7 +157,7 @@ $c=k_BTG/2$, Corollary~\ref{cor:driftlaw} yields
 in the Gaussian continuous-precision class. The leading optimum spends
 one third of its cost on references and two thirds on residual mismatch.
 Its persistent Kalman estimate trades old information against fresh
-drift. Appendix~\ref{sec:price} contains the all-policy proof, free
+drift. Appendix~\ref{app-sec:price} contains the all-policy proof, free
 information variant and scope boundaries.
 
 These assumptions decide the conclusion. A genuine free observation
@@ -158,15 +167,15 @@ its rate can also be learned. A Gaussian walk leaves a bounded physical
 gain interval; substituting a Bernoulli instrument's local metric into
 this result is only a local comparison, not an infinite-time theorem
 for that instrument. Vector and smoother-drift adaptive optima remain
-stronger targets, including Conjecture~\ref{conj:smooth}.
+stronger targets, including Conjecture~\ref{app-conj:smooth}.
 
 Natural-gradient calibration supplies another local response, not a
 universal mechanism. Its in-frame metric degenerates precisely at
 calibration; probes restore a positive metric. The update requires a
 likelihood, excitation and implementation. Its proof and local tracking
-conditions are in Appendices~\ref{app:natural_calibration} and
-\ref{subsec:lyapunov}; a prior's contribution is separately bounded in
-Appendix~\ref{sec:SRCR}.
+conditions are in Appendices~\ref{app-app:natural_calibration} and
+\ref{app-subsec:lyapunov}; a prior's contribution is separately bounded in
+Appendix~\ref{app-sec:SRCR}.
 
 \section{A standard must enter through a physical permission}
 
@@ -180,33 +189,33 @@ where $g>0$ is gain magnitude and
 $\sigma=\pm1$ its orientation. Wrong discrete settings give fair
 coins. Gain and sign have stated bounded transitions. Matched food
 feedback turns posterior polarization into work; body feedback changes
-what the same instrument reads next. Definition~\ref{def:joint} gives
+what the same instrument reads next. Definition~\ref{app-def:joint} gives
 the actual record, drive and reset permissions.
 
 Action does not break every ambiguity. Simultaneously relabelling
 $(B,X,\sigma)\mapsto(-B,-X,-\sigma)$ preserves every record of a
 read-and-flip loop while exchanging the body's loss state. Under the
-covariance conditions of Theorem~\ref{thm:gauge}, no adaptive policy
+covariance conditions of Theorem~\ref{app-thm:gauge}, no adaptive policy
 identifies a quantity moved by that symmetry. In contrast, stationary
 nondegenerate body correlations identify bath persistence, squared gain
-and actuator success (Proposition~\ref{prop:loopmoments}). Relational
+and actuator success (Proposition~\ref{app-prop:loopmoments}). Relational
 calibration is possible without absolute orientation.
 
 A labelled reference, asymmetric level assignment or known reset singles
 out a state. Jointly relabelling all those kernels and their labels
-restores the obstruction (Proposition~\ref{prop:nostandard}). The
+restores the obstruction (Proposition~\ref{app-prop:nostandard}). The
 standard is thus a physical dispatch permission, not an answer obtained
 merely by acting more often. This is the calibration counterpart of
 HAFF-G's internal executor architecture\cite{Liu2026HAFF_G}.
-Appendix~\ref{sec:autonomous} retains the full symmetry argument,
+Appendix~\ref{app-sec:autonomous} retains the full symmetry argument,
 moment inversion and ledger.
 
 Timing a reference is itself a use of history. With ideal reads and
 flips, sign and bath inversion rates $1/10$ and reference price $1/10$,
 the exact all-adaptive optimum is $2089311/43698622=0.0478118280\ldots$:
 ask after an apparent innovation or five quiet transitions. The bounded
-Bellman certificate is Proposition~\ref{prop:adaptive_exact} in
-Appendix~\ref{app:three-laws}. Predetermined gaps and record-adaptive
+Bellman certificate is Proposition~\ref{app-prop:adaptive_exact} in
+Appendix~\ref{app-app:three-laws}. Predetermined gaps and record-adaptive
 gaps have different bounds; a periodic optimum cannot be silently
 applied to adaptive requests.
 
@@ -227,7 +236,7 @@ The instrument still drifts in wall time. Disabled fragments and enable
 flags leave through inaccessible outputs, not a delayed evidence bank.
 If no elapsed-time counter is supplied, the resumed invocation averages
 over its unobserved wait. For the four-state gain/sign transition matrix
-$\mathsf K$, Proposition~\ref{prop:body_event} gives
+$\mathsf K$, Proposition~\ref{app-prop:body_event} gives
 \[
  \mathsf K_\ell=(1-d)\mathsf K+
  d r_\ell\mathsf K^2[I-(1-r_\ell)\mathsf K]^{-1},\qquad
@@ -236,12 +245,12 @@ $\mathsf K$, Proposition~\ref{prop:body_event} gives
 The first is the event kernel between working invocations, the second
 the long-run working fraction for a fixed latch. Applying the matrix on
 resumption does not imply that a processor updated itself during
-disability. Appendix~\ref{subsec:body_access} derives the geometric
+disability. Appendix~\ref{app-subsec:body_access} derives the geometric
 waiting law and positive resolvent.
 
 Access and accuracy are separate. Unobserved sign drift leaves a
 strict calibration floor even after a new noisy body read
-(Proposition~\ref{prop:body_blackout}); faster recovery improves both
+(Proposition~\ref{app-prop:body_blackout}); faster recovery improves both
 that floor and working fraction. If disability is instead absorbing
 with hazard bounded below, only finitely many readings occur almost
 surely. Informative hardware alone cannot guarantee continued learning.
@@ -258,7 +267,7 @@ death.
 There is a strict task-level reason to retain body history. Fix a static
 gain, unknown static sign, one body read per working invocation and no
 further directional record before food action. Harvest levels are chosen
-before the fresh food reading. Proposition~\ref{prop:body_memory_value}
+before the fresh food reading. Proposition~\ref{app-prop:body_memory_value}
 shows that three retained body readings earn strictly more than one;
 at $g=3/5$, $s_{\rm f}=49/50$, gross harvest rises from $0.0635939$ to
 $0.1202672$ in units of $k_BT$. A three-bit sliding record suffices.
@@ -276,7 +285,7 @@ $Y=y$ gives
 Thus two moments determine the last invocation's expected value
 $A(m,v)$, after its body-outcome entropy charge, copy-assisted food
 reset, switching and the choice to abstain
-(Proposition~\ref{prop:access_moments}). In units of $k_BT$, its
+(Proposition~\ref{app-prop:access_moments}). In units of $k_BT$, its
 two-remaining-slot latch difference is
 \[
  Q_1(b)-Q_0(b)=d[(r_1-d)A(m_2,v_2)-\kappa_{\rm sw}(2-r_1)],
@@ -293,7 +302,7 @@ difference. The example uses $d=.05$, $s_{\rm f}=.979992$,
 $\kappa_{\rm sw}=.00225388$, gains
 $.90\sqrt{1-.8^{14}}$ and $.98\sqrt{1-.8^{14}}$, switching rate
 $.0003$, horizon twelve and a priced clock at slot ten.
-Proposition~\ref{prop:repair_rates} certifies a positive sign-inversion
+Proposition~\ref{app-prop:repair_rates} certifies a positive sign-inversion
 rate $\eta_*\simeq.0002$ at which
 \[
 \begin{array}{lcc}
@@ -308,8 +317,8 @@ Both histories have positive probability from the same uniform prior
 and legal preceding latch-zero policy. At the untuned rate $.0002$,
 another pair already disproves an increasing confidence-threshold
 repair rule. Full histories, interval enclosures and prices remain in
-Appendix~\ref{subsec:body_access}; the independent static witness is
-Appendix~\ref{app:repair_static}.
+Appendix~\ref{app-subsec:body_access}; the independent static witness is
+Appendix~\ref{app-app:repair_static}.
 
 No harvest-work self-label is read back in this comparison. It would
 supply extra sign information and change the experiment. The ledger
@@ -322,7 +331,7 @@ Continued enquiry needs more than the terminal summary. If
 $\mu_3=\mathbb E_b Z^3$, the next second moment is
 $v_y=(v+y\mu_3)/(1+ym)$. Beliefs with identical $(m,v)$ can therefore
 assign different values to retaining a record for another invocation.
-Proposition~\ref{prop:enquiry_moments} supplies an explicit positive-belief
+Proposition~\ref{app-prop:enquiry_moments} supplies an explicit positive-belief
 pair and the full two-invocation value. The four distinct signed gains
 are recovered by moments zero through three. Its examples establish a
 compression obstruction, not additional reachable histories for the
@@ -354,37 +363,37 @@ any clock; no processing during disability.\\
 \bottomrule
 \end{tabular}
 \end{center}
-Table~\ref{tab:body_access_ledger} gives the full retained version.
+Table~\ref{app-tab:body_access_ledger} gives the full retained version.
 The body copy does not erase fresh sensing noise. Pure blanks or
 correlated copies change the reset menu, as proved in
-Proposition~\ref{prop:purity_copy}. Under its isolation assumptions,
-the reading tax of Proposition~\ref{prop:tax} survives even if reference
-inputs are free. Theorem~\ref{thm:ledger} keeps conditional reset,
+Proposition~\ref{app-prop:purity_copy}. Under its isolation assumptions,
+the reading tax of Proposition~\ref{app-prop:tax} survives even if reference
+inputs are free. Theorem~\ref{app-thm:ledger} keeps conditional reset,
 mismatch, reference, remaining processor, field and body costs separate
-and charges each once. Appendix~\ref{sec:cost} states when separate
+and charges each once. Appendix~\ref{app-sec:cost} states when separate
 implementation lower bounds can be added.
 
 There are concrete operating and continuing realizations, with distinct
 claims. A bounded finite-block calculation has conditional supplied-resource
 margin $.02396\,k_BT$ and body loss $.08725$ for its squeezed drive
-(Appendix~\ref{subsec:J_viability}). A separate continuing eight-state
+(Appendix~\ref{app-subsec:J_viability}). A separate continuing eight-state
 filter, with the same declared reference cap across timing policies,
 gives body loss $.10319$ for adaptive versus $.11726$ for periodic
-requests (Appendix~\ref{subsec:online_joint}). The first margin cannot
+requests (Appendix~\ref{app-subsec:online_joint}). The first margin cannot
 be assigned to the second protocol. Original scripts, fixed-seed outputs
 and their result-by-result source map accompany the appendices.
 
 Positive kernels permit finite-register approximations of the correct
-filter. Appendix~\ref{app:filter_certificates} proves a 350-model-bit
+filter. Appendix~\ref{app-app:filter_certificates} proves a 350-model-bit
 continuing certificate and a separate 150-model-bit working-invocation
 certificate. They bound quantization, not a wrong transition family or
 the physical cost of arithmetic and protected memory. The simulation
-banks in Appendix~\ref{sec:loop_world} add two useful checks. Fixed
+banks in Appendix~\ref{app-sec:loop_world} add two useful checks. Fixed
 memory weight can fail at faster drift. In a legal two-observer example,
 the estimation-optimal authority is $t=1/3$, whereas the next-step
 task-optimal authority is $t=2/3$: world loss is respectively
-$.007525$ and $.007493$ (Proposition~\ref{prop:two_optima},
-Table~\ref{tab:two_optima}). Their full protocols remain separate from
+$.007525$ and $.007493$ (Proposition~\ref{app-prop:two_optima},
+Table~\ref{app-tab:two_optima}). Their full protocols remain separate from
 the body's repair witness. The appendices retain the original local
 symbols $s,\kappa,t$ for $s_{\rm f},\kappa_{\rm sw},\mu_3$ in that witness.
 
@@ -398,6 +407,11 @@ uses belong to the same history-dependent model, rather than three
 externally supplied assessments. Equal confidence does not force equal
 action, and preserving today's optimal answer does not close tomorrow's
 enquiry.
+
+Ordinary adaptive estimation and metacognitive control explain these
+functional gains as well. A further subject claim concerns how such
+relations organize participation across tasks, and needs evidence that
+distinguishes that claim from the generic control account.
 
 That is a constructive functional step in subject formation. Its inputs
 are still substantial: record streams, bounded transition family,

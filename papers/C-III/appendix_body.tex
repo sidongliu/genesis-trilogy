@@ -112,6 +112,11 @@ For an ensemble with average $\bar\rho$ and any $\sigma$, $\E\,S(\rho\Vert\sigma
 
 The four terms come from one joint model, which is why they add. Bounds derived for different models, such as a $d/(2N)$ rate, a fibre radius and a quantization bound, cannot simply be summed. Each term has its own remedy: new permissions for the first, more records for the second, more memory for the third and a better decoder for the fourth.
 
+This is an additive decomposition, not an independence assertion.
+Changing a protocol can change several terms jointly. Estimating
+their separate sizes also requires a justified state family and record
+model; a routine report need not reveal the unobservable contribution.
+
 \begin{example}[The uniform Bloch ball read along one axis]\label{ex:bloch}
 Let the self-state be a qubit $\omega_r=\tfrac12(\mathbf 1+r\cdot\sigma)$ with $r$ uniform in the Bloch ball, and let the protocol measure $\sigma_z$ on fresh preparations of $\omega_r$. Then $p=(1+z)/2$ has prior $\mathrm{Beta}(2,2)$, and after $N$ outcomes with $K$ positive the posterior is $\mathrm{Beta}(K+2,N-K+2)$ and the optimal description is $\tfrac12(\mathbf 1+\hat z_K\sigma_z)$ with $\hat z_K=(2K-N)/(N+4)$. With $h$ the binary entropy in nats, $\E\,S(\omega_r)=1/3$ and $\E\,S(\omega_{(0,0,z)})=7/12$, so the unobservable term is exactly $1/4$ nat, and
 \begin{equation}\label{eq:RN}
@@ -311,7 +316,10 @@ the next test will read and the sign of its prediction.
 At unit signal and noise, its risk is at most $1.414155$, below $1.5$
 for every history-independent rank-one foreground, even if that
 comparator receives its exact regression coefficient.
-Training and test-read budgets match. The history thus supplies a
+The comparison fixes one test read. The comparator's reading direction is independent of
+training history and the unknown coupling, while its exact regression
+coefficient is supplied for free. Retained capacity and total
+implementation cost are not matched. The history thus supplies a
 task--channel relation that a preselected foreground lacks.
 
 The code preserves a useful decision, not the whole past or coupling.
@@ -671,6 +679,16 @@ stage labels and the finite decision table require additional
 storage. Rational branch probabilities do not require an exact
 continuous posterior register.
 
+A complete cyclic account would additionally specify the clock,
+meter and reference preparations, retained correlations, control
+Hamiltonians, reservoirs and restoration endpoints. The pulse charge
+does not determine their work or heat, and a partial trace is not a
+physical reset. Once these resources and a budget are fixed, they may
+restrict the available queries, memory or repair policies. Turning
+that restriction into a further estimation or decision lower bound
+requires a new argument for that resource model; no universal additive
+entropy penalty follows from the gate charge used here.
+
 The comparison survives finite gates. If each of at most three
 gates has pulse-area error at most $\eta$, its unitary operator
 error is at most $2\eta$ and its channel's half-diamond distance
@@ -789,6 +807,9 @@ intervals; the second row agrees with its exact rational stationary
 failure $.2726062$. These rows are finite empirical comparisons, not
 certificates of the two-step policy's stationary optimum. Every pilot
 controller uses the same three readings and the same four repairs.
+The parity-only controller lacks the two pilot permissions. Its bound
+is not surpassed within its own experiment class; the table compares
+both different permissions and different uses of the richer record.
 The memoryless comparison exhausts $4^8=65,536$ deterministic maps
 from current parity and the two pilot bits; it does not optimize all
 randomized or history-dependent rules. A direct rational enumeration
@@ -1011,6 +1032,20 @@ and adequate power. If blocking removes cause-specific return while
 the validated reflective marker remains equivalent to sham within
 that margin, the claimed dependence is refuted. Failure to reject
 a difference alone is not that refutation.
+
+One implementation of these controls would assign selective, sham
+and nonspecific-load interventions randomly after baseline calibration.
+Hold stimulus difficulty, reward contingencies and response demands
+fixed; assess sensory performance, motor execution and reward sensitivity
+in separate control trials. The load intervention should preserve the
+cause-specific return route while matching the general processing burden
+as closely as the preparation permits. These are design requirements,
+not an established assay or a guarantee that every confound is removed.
+Preregister both the marker and first-order outcome contrasts. Do not
+post-select equal-success trials as the sole comparison: success can
+itself be affected by the intervention. If disruption broadly impairs
+perception, action or motivation, a marker change alone cannot isolate
+the proposed causal-return dependence.
 
 A display-only account need not predict this selective dependence.
 A generic metacognitive controller explains all the functional

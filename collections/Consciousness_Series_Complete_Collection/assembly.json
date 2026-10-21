@@ -52,12 +52,11 @@
         {
           "id": "C-III",
           "pdf": "../../papers/C-III/CIII_Finite_Self_Models_Main.pdf",
-          "sha256": "1acc3016bc1fb113e19a1d491af97626ee3d390b01d9be89646b1c69872b8775",
+          "sha256": "f975855f268a1c72d0bca831bee18aad9cd68c0eaadc1412f9dfb3187acb10e1",
           "page_start": 45,
           "pages": 10
         }
-      ],
-      "member_cross_volume_links": 167
+      ]
     },
     "Appendices": {
       "pdf": "Consciousness_Series_Complete_Collection_Appendices.pdf",
@@ -102,12 +101,11 @@
         {
           "id": "C-III",
           "pdf": "../../papers/C-III/CIII_Finite_Self_Models_Appendices.pdf",
-          "sha256": "8e10c545ffae95c8023370cf5c0b6e7d8cab677b658c7ff9505fbad498dbdf11",
+          "sha256": "5fe6aeb126b5a555a5d51cee405b70684996ed01f1592a7700eb7720d3aae166",
           "page_start": 140,
           "pages": 28
         }
-      ],
-      "member_cross_volume_links": 6
+      ]
     }
   }
 }

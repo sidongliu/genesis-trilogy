@@ -21,19 +21,18 @@
         {
           "id": "QR-B",
           "pdf": "../../papers/QR-B/QRAIF_B_Main.pdf",
-          "sha256": "c800e02be59b709da7edd68721a7bb77ff8fa5b1761b6fc02886e51556ae06ed",
+          "sha256": "dbd633ef112fdb999a5bf012348acf2797adfd7fb54dafb88533ef34803213ed",
           "page_start": 12,
-          "pages": 9
+          "pages": 10
         },
         {
           "id": "QR-C",
           "pdf": "../../papers/QR-C/QRAIF_C_Main.pdf",
-          "sha256": "b4caf8f55c883f42a62d2948f46aa9de795e468602aa970c40c59f04b9003e47",
-          "page_start": 21,
-          "pages": 9
+          "sha256": "33daa8225bd7a0b8d32d8900851ff64a958ee74cf83dd3610b7aca3c0f94b5d1",
+          "page_start": 22,
+          "pages": 11
         }
-      ],
-      "member_cross_volume_links": 89
+      ]
     },
     "Appendices": {
       "pdf": "QRAIF_Complete_Collection_Appendices.pdf",
@@ -50,19 +49,18 @@
         {
           "id": "QR-B",
           "pdf": "../../papers/QR-B/QRAIF_B_Appendices.pdf",
-          "sha256": "4f0baf49c62e7d8d486cbf540bbecae9db47e774a8b57f4386467f413e915028",
+          "sha256": "81f944253b1c236df9c930d941adfb480773ef310f35d0225dab3e268e6020b3",
           "page_start": 27,
           "pages": 29
         },
         {
           "id": "QR-C",
           "pdf": "../../papers/QR-C/QRAIF_C_Appendices.pdf",
-          "sha256": "6587391175c6fb9d0ff697bb1eeafccc95907ec478f9e4ba9c159616148e6c76",
+          "sha256": "5e36b574f8dd99a8b5e77bd09dbdb8d909620d1f48a3a823b6b8b9235852a911",
           "page_start": 56,
-          "pages": 89
+          "pages": 92
         }
-      ],
-      "member_cross_volume_links": 14
+      ]
     }
   }
 }

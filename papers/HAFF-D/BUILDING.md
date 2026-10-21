@@ -24,3 +24,8 @@ python3 scripts/revision_execution_20261011_worker_parallel_gravity_HAFF-D_v1/ch
 ```
 
 They need NumPy and SciPy and write results beside each script. The thermal entry reads the supplied sibling file `scripts/research_learned_quantum_access_codex_20261009/checks.json`. It includes the original finite 20,000-history pilots. The response entry checks the finite symbolic identities, retained-state estimates and ODE comparison; its historical manuscript-to-manuscript proof comparison remains in the research archive. The scientific calculations are unchanged. `python3 scripts/rerun_short.py` is a separate shorter selection of headline checks.
+
+
+## Formation edition
+
+The complete formation addendum, where present, is included at the end of Appendices; its B/G/D/C displayed numbers are preserved. No separate addendum PDF is required. Other-paper PDF pointers use the public repository; within-paper pointers use the paired local PDF. Keep both PDFs and the extracted source files together.

@@ -1,7 +1,7 @@
 \input{shared_preamble.tex}
 \usepackage{etoolbox}
 \AtBeginEnvironment{tabular}{\scriptsize\setlength{\tabcolsep}{3pt}}
-\externaldocument[][nocite]{QRAIF_B_Main}[QRAIF_B_Main.pdf]
+\externaldocument[main-][nocite]{QRAIF_B_Main}[QRAIF_B_Main.pdf]
 \title{Thermodynamic Stability Constraints on Persistent Open Quantum Subsystems:\texorpdfstring{\\}{ }
 Control Algebra, Physical Actuation and Energy Cost\\[0.5ex]\large Appendices}
 \renewcommand{\thesection}{S\arabic{section}}
@@ -12,6 +12,7 @@ Control Algebra, Physical Actuation and Energy Cost\\[0.5ex]\large Appendices}
 \fi
 \let\retainedappendix\appendix
 \renewcommand{\appendix}{\retainedappendix\renewcommand{\thesection}{S\Alph{section}}}
+\hypersetup{pdftitle={Thermodynamic Stability Constraints on Persistent Open Quantum Subsystems: Control Algebra, Physical Actuation and Energy Cost: Appendices}}
 \begin{document}
 \emergencystretch=2em
 \raggedbottom
@@ -19,7 +20,7 @@ Control Algebra, Physical Actuation and Energy Cost\\[0.5ex]\large Appendices}
 \vbadness=5000
 \maketitle
 \section*{Guide to the appendices}
-The \hyperref[read:question]{main paper} develops the argument and points to
+The \hyperref[main-read:question]{main paper} develops the argument and points to
 the results below where it uses them. These appendices retain the complete
 derivations, counterexamples, conditions and interpretive background, with
 their stable labels. An S prefix distinguishes their displayed numbers.

@@ -1,9 +1,9 @@
-# Main/Appendices edition
+# Formation edition — October 21, 2026
 
-The 29 main arguments have been reorganized along their questions; full technical evidence remains in 28 accompanying Appendices. Main papers total 226 pages and Appendices 777 pages. The overview has no artificial empty appendix. Seven collections follow the same two-volume layout.
+The world–interface–subject formation line has been restored throughout the current candidates. F follows records into use and the enlarged target of reversal; G supplies an explicit same-carrier program prehistory; D derives its conditional JT port contribution, retaining the complete-source responsibility; Q-RAIF C gives the spatial alignment projection and its operational conditions. The subject papers distinguish usable task history, acquired reading frames and continuing calibration.
 
-Substantive additions include the finite history-code comparison in T-DOME II and the exact three-read non-null task certificate in Q-RAIF Null Cluster. Local conditions, attribution and evidence pointers were corrected during review. Finite A is a same-history, finite-window existence result in a specified semiclassical mean-action scalar/JT realization, with a signal of order 10^-9, not a practical gain. B (sustained thermal renewal at fixed exhaust capacity over growing runs), C (joint sharp heat export and effective return), the general formation targets and the experience bridge remain open.
+29 Main PDFs total 247 pages; 28 full Appendices PDFs total 789 pages. B1/G1/D1/C1 are included in their full Appendices. The original proofs, protocols, calculations, error accounts and previous reproducibility attachments remain. Seven collections retain their membership.
 
-Stable concept DOIs and the existing 36 record identities are preserved. A new published version DOI and publication date will be recorded only after author-authorized publication.
+Cross-model informed review and author/Codex review covered the reported scopes; old long simulations and all old appendices were not rerun or re-proved. General formation targets, B/C, experience bridges and the complete F–G–D response-to-record return remain open.
 
-The matching Zenodo versions were published on 18 October 2026. All 107 attachments were downloaded without authentication and matched to the approved files; all 36 source ZIPs passed their internal checksums. Previous published records remain unchanged. See ZENODO_RECORDS.csv for exact version DOIs.
+This edition is released on GitHub following author approval and a cross-model inventory/version spotcheck. Zenodo publication is separate and still pending: 20 existing records are planned for new versions, and 16 retain their published versions. The 36 concept DOI lines are unchanged. The Zenodo version table currently describes the verified October 18 release; no new Zenodo DOI or publication date is claimed.

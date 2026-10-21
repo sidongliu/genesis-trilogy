@@ -1,5 +1,9 @@
 \input{shared_preamble.tex}
-\externaldocument[][nocite]{Imprint_Chain_Appendices}[Imprint_Chain_Appendices.pdf]
+\externaldocument[app-][nocite]{Imprint_Chain_Appendices}[Imprint_Chain_Appendices.pdf]
+\newcommand{\Fadd}[1]{\href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-F/HAFF_F_Appendices.pdf\#theorem.addB.1}{#1}}
+\newcommand{\Gadd}[1]{\href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-G/HAFF_G_Appendices.pdf\#theorem.addG.1}{#1}}
+\newcommand{\Dadd}[1]{\href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-D/HAFF_D_Appendices.pdf\#theorem.addD.1}{#1}}
+\newcommand{\Cadd}[1]{\href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/QR-C/QRAIF_C_Appendices.pdf\#theorem.addC.1}{#1}}
 \begin{document}
 \emergencystretch=2em
 \raggedbottom
@@ -7,9 +11,12 @@
 \begin{abstract}
 The world--interface--subject route requires physical outputs that can
 become inputs, not a sequence of similarly named structures. We give
-a typed map of selected load-bearing transfers and follow one history back
-into the world that produced it. Repeated access calibrates an unknown
-sensor; retained records select its setting; a maintained port and
+a typed map of selected load-bearing transfers. A finite record--use--undo
+history supplies the very carrier that programs a later coupling;
+its field source has a conditional JT dilaton response. This formation
+prehistory is distinct from the continuing-body model developed here:
+repeated access calibrates an unknown sensor; retained records select
+its setting; a maintained port and
 finite-energy field correction then act on a continuing world.
 The world is not reset during failure or recovery. Its exact joint
 state with the body determines both controlled occupation and actual
@@ -47,21 +54,36 @@ whose access, retained history and actions become mutually dependent.
 The explanatory task is to form that organization, not merely
 describe it from outside.
 
+The physical objects used below are familiar ones: a reading is a
+quantum instrument, a retained history is a classical register, and
+an action is a record-conditioned channel. The body's availability
+is a finite Markov process coupled to that channel. Informative
+actions are already studied in dual control\cite{KlenskeHennig};
+self-calibrating tomography learns aspects of an imperfect
+measurement interface under specified controls\cite{Branczyk}.
+Here the question is how such acquired information keeps changing
+one physical carrier when the body that uses it can fail and recover.
+The series map locates the other formation problems; the instrument,
+body law and return dynamics needed for this construction are stated
+below, with their proofs in the companion appendices.
+
 Every return nevertheless needs a real interface. Updating a
 posterior changes a prediction. Selecting an instrument changes
 access. A controlled channel changes the physical carrier. A
 geometric response needs an additional physical map from that change
 to source and response. Naming each step information supplies none
 of the missing maps. We therefore first state what the theory's
-existing outputs can actually support, then construct one segment
-in which these changes belong to the same continuing process.
+existing outputs can actually support. We distinguish a finite
+formation prehistory that reaches a source and conditional response
+from a maintained return on one continuing body and world.
 
 \section{What can pass from one result to another?}
 
 A proved transfer, an interface under additional joint assumptions
 and a research hypothesis have different logical force.
-Table~\ref{read:interfaces} retains the twenty-four established
-typed entries and adds six further interfaces between existing results.
+Table~\ref{read:interfaces} retains the thirty existing selected
+entries, the two transfers with an explicit common physical prehistory,
+and adds two direct uses of T-DOME results.
 The distinction between result use and
 runtime command is essential: records can activate an actuator
 without the actuator's proof depending on that later policy.
@@ -69,12 +91,15 @@ Physical feedback is not a circular mathematical argument.
 
 The table selects load-bearing transfers rather than listing every
 result citation. In particular, result use, a conditional bridge and
-a runtime command are distinguished in its composition column.
+a runtime command are distinguished in its type column.
 It is a map of responsibilities, not a claim that every
 device can be installed in one apparatus. A fixed algebra, finite
 reading frame, task memory and standard internal Cut remain
 different types. The complete original technical account, including
-its original table, is retained in Appendix~\ref{sec:interfaces}.
+its earlier twenty-four-entry table, is retained in
+Appendix~\ref{app-sec:interfaces}. The main table has thirty-four entries, including the six later
+interfaces, two formation-prehistory transfers and the direct
+TD-I--TD-III and TD-II--C-III result uses.
 
 \input{interface_table.tex}
 
@@ -84,9 +109,72 @@ select a useful reading frame, and sensorimotor records can form
 relations that alter routing and protection. It also prevents those
 achievements from substituting for one another. A stipulated training
 counter is not a learned inter-channel relation; a represented
-propagation law is not a derived spatial dictionary. The following
-construction tests an actual common segment: acquired calibration,
-later access, maintained body, action and the continuing carrier.
+propagation law is not a derived spatial dictionary. We first follow
+a record into the selector of another coupling. The subsequent
+continuing-body construction tests a different common segment:
+acquired calibration, later access, maintained body, action and the
+continuing carrier.
+
+\section{A formed record can supply the next selector}
+
+HAFF-F follows a distinction through recording, internal use and
+inversion of the original recording contact. A source $S$ writes
+a ready memory $M$ through $U=\operatorname{CNOT}_{S\to M}$;
+that memory acts through $W=\operatorname{CNOT}_{M\to A}$ on a
+ready action qubit $A$. Applying $U^\dagger$ then leaves $M$
+blank while $A$ retains the source's pointer distinction. For a
+coherent source the surviving source--action state remains jointly
+coherent. \Fadd{HAFF-F Addendum, Proposition B1} gives the general
+conditional-action result and complete inverse. This is propagation
+of a supplied recording orientation into later use; the ready states,
+gates and their order remain inputs.
+
+HAFF-G connects that same physical $A$ as program $P$ of a fixed
+executor. No measurement and replacement program intervene.
+An independent target in $\rho_T=(I+0.8Z)/2$ has projections
+$R_0=(I+Z)/2$ and $R_1=(I+X)/2$. The program-controlled projection
+$C=|0\rangle\langle0|_P\otimes R_0+
+|1\rangle\langle1|_P\otimes R_1$ couples to an initially independent
+field. A source pointer probability $p$ gives displacement weight
+$r(p)=0.5+0.4p$. With a non-atomic field quadrature law, the two
+pointer branches protect the different target algebras $\{R_0\}'$
+and $\{R_1\}'$. \Gadd{HAFF-G Addendum, Proposition G1} proves this
+same-carrier composition. The global commutant $\{C\}'$ is fixed;
+some cross-program coherences survive. Equal pointer probabilities
+and different source phases give the same field marginal, and an
+unpolarized target makes both weights $1/2$. History selects a
+branch within the supplied repertoire, without making every selected
+distinction readable in stress.
+
+HAFF-D uses that output under a supplied semiclassical response law. A real
+smooth compact profile $g$ couples the projection to a right-moving
+scalar current after the program has formed. With centered independent
+field input the port's added stress expectation is $r(p)f_g$, where
+$f_g(u)=g'(u)^2/4$; the switching interaction supplies its energy.
+Matched retarded coefficient data in the single-chiral JT sector
+give the port difference
+$\Delta\Phi_{\rm port}=0.4(p-p')\mathcal R[f_g]$, with
+$\mathcal R$ the retarded map defined and proved in
+\Dadd{HAFF-D Addendum, Proposition D1}.
+The responding variable is the dilaton, while JT curvature remains
+fixed. Other apparatus sources must be added; they have not been
+shown equal and can reinforce or cancel the port contribution.
+
+Here the selector's value is determined by the earlier interaction,
+replacing an externally selected program value. Ready registers, the
+repertoire and the executor remain supplied. An independently prepared
+program with the same pointer distribution gives the same field marginal;
+joint source--program readings distinguish the provenance for nontrivial
+source populations. Source-conditioned field statistics can do so when
+the field branches are distinguishable. This finite history supplies neither a
+response sensor nor a response-to-program channel. Foundation III's finite A return has
+that further causal edge in a different material model. The maintained
+body and repeated calibration below have their own probes, repair law
+and scheduled field drives. Neither is an unannounced continuation
+of G1. Following the actual carrier establishes the finite provenance;
+joining further stages requires their actual states, couplings and
+resource accounts.
+\cite{HAFFF,HAFFG,HAFFD,FoundationIII}
 
 \section{The same evidence can remain temporal or be written into the world}
 
@@ -99,14 +187,18 @@ CNOT and one of $I,e^{-i\pi Y/4}$ give a matched reading when
 action $a=S$, of error $\eta$, and a fair result otherwise.
 The world population is unchanged by this read on its declared
 diagonal domain, not on arbitrary quantum states
-(Appendix~\ref{sec:model}).
+(Appendix~\ref{app-sec:model}).
+The unknown calibrated here is the direction label $S$, not the
+strength $\nu$: the likelihoods use a supplied positive $\nu$ and
+known bath statistics. Trusted rotations and an actuator remain
+physical references, even though no labeled world bit is supplied.
 
 The world also has a bath flip probability $0<d<1/2$, hence
 persistence $c=1-2d$, and a permitted physical $X$ correction.
 A paid fair randomization prepares $I/2$ without supplying its
 hidden value as a label. Use action $a=0$ for a calibration block:
 randomize, read $Y_1$, flip if $Y_1=-1$, apply one bath step,
-then read $Y_2$. Proposition~\ref{prop:pair} gives
+then read $Y_2$. Proposition~\ref{app-prop:pair} gives
 \[
  \Pr(Y_2=+1\mid S=0)=p=\frac{1+c\nu^2}{2},\qquad
  \Pr(Y_2=+1\mid S=1)=\frac12.
@@ -135,7 +227,7 @@ read remain uninformative even with adaptive orientations.
 
 After $n$ independent blocks the exact mismatch probability of
 the posterior-selected setting is the binomial overlap $q_n$
-(Eq.~\ref{eq:q}). Both finite likelihoods have full support, so
+(Eq.~\ref{app-eq:q}). Both finite likelihoods have full support, so
 $q_n>0$; for $p>1/2$ it tends to zero. Sign remains unidentifiable
 if the sensor family adds an unknown polarity: the calibration
 law depends on $\nu^2$. Counts support further inquiry; one
@@ -150,7 +242,7 @@ and keep the same world for the task. Ready epochs read it, accept
 negative-outcome feedback with independent probability $h\in(0,1]$,
 then apply the bath. The target loss is actual $\Pr(W=-1)$,
 not another decoder's report. With ideal flips, calibration changes
-the stationary occupation exactly, as Theorem~\ref{thm:return}
+the stationary occupation exactly, as Theorem~\ref{app-thm:return}
 shows. We now retain that world while the reading port fails and
 recovers, and use the actual finite-energy correction.
 
@@ -173,7 +265,7 @@ precision adds an explicit error. In contrast, imperfect active
 flips destroy the ideal active/passive second-outcome equivalence
 when $Y_1$ is discarded. The common implementation therefore does
 not silently borrow the ideal active statistic
-(Appendix~\ref{sec:joint-return}).
+(Appendix~\ref{app-sec:joint-return}).
 
 The body state is $z=(e,A)$: live bit $A$ and training age
 $0\le e\le E$. It is ready only if $e=E,A=1$, checked
@@ -191,12 +283,54 @@ randomizes the world or reissues old calibration. The calibration
 prefix presumes a prepared working port for its $2n$ reads;
 that initial preparation is paid. CPTP encoding of the finite
 body law establishes legality, not a microscopic repair mechanism.
+Writing $P_{zz'}$ for the probability of the supplied transition
+from $z$ to $z'$, it can be encoded by operators
+$K_{z'z}=\sqrt{P_{zz'}}|z'\rangle\langle z|$, whose adjoint
+products sum to the identity because each row of $P$ sums to one.
+This representation makes explicit which classical transitions
+are supplied. It neither determines their energy levels nor prices
+the auxiliaries that implement and reset them. A cyclic realization
+would have to include those auxiliaries, their correlations and
+reservoir exchanges; a heat bound cannot be read from $f$ and $E$
+alone. The result tested here is how the timing of available access
+changes later action, before choosing a microscopic repair platform.
+Figure~\ref{read:routes} separates this maintained return from its
+conditional gravitational extension.
+
+\begin{figure}[htbp]
+\centering
+\small
+\begin{tabular}{@{}P{.94\linewidth}@{}}
+\toprule
+Repeated access $\longrightarrow$ calibration record
+$\longrightarrow$ retained sensor setting\\
+\addlinespace[3pt]
+Continuing world $W_t$ $\longrightarrow$ ready probe / CNOT / reading
+$\longrightarrow$ conditional field correction and bath
+$\longrightarrow$ $W_{t+1}$ $\longrightarrow$ next reading\\
+\addlinespace[3pt]
+Body $(e,A)$ $\longrightarrow$ readiness gates the reading;
+supplied training / repair updates $(e,A)$ without resetting $W$\\
+\addlinespace[3pt]
+Commanded field coupling $\longrightarrow$ outgoing stress expectation
+$\dashrightarrow$ conditional JT dilaton response\\
+\bottomrule
+\end{tabular}
+\caption{The maintained return and its separate gravitational extension.
+Fresh probes and scheduled field packets are supplied resources.
+The dashed arrow requires the matter and boundary assumptions of
+Appendix~\ref{app-app:gravity}; no JT-response-to-controller edge is
+implemented here. The F--G--D formation prehistory of Section~3
+is a distinct construction.}
+\label{read:routes}
+\end{figure}
 
 \section{The joint history, not average readiness, controls the result}
 
 Let $P$ be the body's row-stochastic transition matrix, $r_z$ its
 readiness indicator and $\pi$ its stationary distribution as a
-column. Put $s=s_N$, $D_{zz}=c(1-hsr_z)$ and
+column. Write $s=s_N$ for the same finite-energy flip probability
+(not the sensor label $S$), and put $D_{zz}=c(1-hsr_z)$ and
 $\beta_z=chs\nu r_z$. In the matching calibration branch,
 the joint body-weighted world mean and body distribution obey
 \[
@@ -206,7 +340,7 @@ the joint body-weighted world mean and body distribution obey
 The product $\odot$ is componentwise. The wrong branch has no
 inhomogeneous term. These are moments of the actual same
 body--world process, not a mean-readiness replacement.
-Theorem~\ref{thm:joint-return} proves convergence to
+Theorem~\ref{app-thm:joint-return} proves convergence to
 \[
  v=(I-P^TD)^{-1}P^T(\beta\odot\pi),\quad
  \mathcal M=\mathbf1^Tv,\quad \rho=r^T\pi,
@@ -243,7 +377,7 @@ is a body--world correlation, not sample error.
 
 Stationarity is not a finite recovery deadline. With arbitrary
 initial health/world correlations and residual polarization after
-an imperfect final twirl, Corollary~\ref{cor:joint-prefix}
+an imperfect final twirl, Corollary~\ref{app-cor:joint-prefix}
 propagates the actual body mixing error and old world mean.
 The matching error satisfies a contracting recurrence driven by
 health error; the wrong-branch polarization decays as $c^t$.
@@ -279,7 +413,7 @@ references; their erasure is not assumed. Indefinitely supplied
 stationary operation is not finite material returning to its
 initial state or a derived thermal renewal law.
 
-Appendix~\ref{app:gravity} makes a conditional geometric extension:
+Appendix~\ref{app-app:gravity} makes a conditional geometric extension:
 use the declared outgoing matter pulse with specified semiclassical
 JT action, old field data and a driven transparent boundary.
 The dilaton and its invariant respond while JT curvature remains
@@ -288,6 +422,15 @@ endpoint uses incomplete retarded moments, not a falsely completed
 pulse. A common pulse flag does not gain independent-copy variance
 suppression. Controller, support, clock and repair stress have
 not thereby been matched to one renormalized total source.
+Appendix~\ref{app-app:gravity} separates fluctuations of pulse occurrence
+from quantum stress fluctuations within a branch. Independent pulse
+flags can suppress the former under the stated many-copy and
+gravitational-coupling scaling; they do not control the latter,
+which require separate bounds on smeared stress. Nor is the invariant
+of the mean-source solution generally the average of branch
+invariants. Thus this local response is not a controlled approximation
+to a fully quantized apparatus or a higher-dimensional spacetime;
+neither extension is established by the present calculation.
 Foundation III's finite same-history scalar/JT mean-action return
 and Q-RAIF C's full quantum constructions supply distinct results,
 not an already unified realization\cite{FoundationIII,QRAIFC}.
@@ -308,7 +451,7 @@ authorized history then gives
  \Sigma_{\rm next}=A\Sigma^+A^T+Q,
 \]
 where $A=e^{-K\Delta}$, $d=K^{-1}(I-A)B$ and
-$Q=K^{-1}(I-A^2)$. Proposition~\ref{prop:gaussian-return}
+$Q=K^{-1}(I-A^2)$. Proposition~\ref{app-prop:gaussian-return}
 proves finite iteration with no reset. Condition on the actual
 selected command and any private policy randomness; an
 unconditional law can be a mixture. Unknown parameters or a
@@ -316,6 +459,11 @@ compressed recent record do not automatically preserve this
 Gaussian sufficient state. The ten-round numerical implementation
 keeps much more than the sixteen-bit single-round record: its
 mean/covariance numbers alone use $137216$ binary64 bits.
+For $m$ real field coordinates, symmetric covariance storage takes
+$m(m+1)/2$ numbers in addition to the $m$ means: quadratic rather
+than a fixed-size memory. A direct dense covariance propagation is
+cubic in $m$ per step; structured dynamics can reduce that work,
+but binary64 storage is not a physical precision or energy certificate.
 This is neither the qubit apparatus nor a long-horizon optimum.
 
 Maintaining reading capacity can itself depend on earlier use.
@@ -325,7 +473,7 @@ rule can absorb into both ports failed with zero credit.
 With no spontaneous recovery, independent failures/decrements
 and uniformly positive no-detection probability, this happens
 almost surely even under a fixed world regime
-(Theorem~\ref{thm:credit-death}). Protected reserves or another
+(Theorem~\ref{app-thm:credit-death}). Protected reserves or another
 credit architecture change the conclusion.
 
 A second failure occurs when a reader treats a missing result
@@ -336,22 +484,26 @@ but freezes its belief while unready and continues requesting
 repair/training. Its expected first-readiness time is finite;
 at $f=1/2$ the exact worst-case time is $(E+1)(E+2)$, linear
 in $E$ for fixed $f<1/2$ and exponential for $f>1/2$
-(Theorem~\ref{thm:readiness-recovery},
-Corollary~\ref{cor:readiness-exact}). These are expectation
+(Theorem~\ref{app-thm:readiness-recovery},
+Corollary~\ref{app-cor:readiness-exact}). These are expectation
 and readiness bounds, not deterministic deadlines or all
 subsequent regime-tracking guarantees. An open-loop training
 schedule can also escape; reflection is not universally necessary
-for repair. Appendix~\ref{sec:access-maintenance} retains the
+for repair. Appendix~\ref{app-sec:access-maintenance} retains the
 finite kernels and complete price account.
 
 \section{What a world--subject organization still has to form}
 
-The common qubit process shows a genuine return: one past selects
-access, access selects a physical coupling, the coupling changes
-a world that remains present through failure, and future capability
-affects the record's value. The Gaussian process and maintenance
-counterexamples test the same demand under different permissions,
-not by filling gaps with an unannounced extra device.
+The finite F--G--D prehistory and the continuing qubit process answer
+different parts of formation. The first supplies the same action
+carrier as a later selector and follows its port source to a
+conditional response. The second shows a genuine maintained return:
+one past selects access, access selects a physical coupling, the
+coupling changes a world that remains present through failure, and
+future capability affects the record's value. The Gaussian process
+and maintenance counterexamples test the same demand under different
+permissions. Their separate results cannot be combined by identifying
+their record names.
 
 The broader subject proposal is a persistent organization integrating
 history-dependent access, a revisable model of participation and
@@ -368,10 +520,16 @@ standard Cut data already reconstruct a chiral conformal net, and
 specified seeds form internal Cuts in supplied conformal carriers
 \cite{PaperI,FoundationI}; interaction-selected finite relations have
 not yet generated those hypotheses or a higher-dimensional spatial
-limit. Records identify an unknown event order, while local sequencing
-and the evolution parameter remain supplied. Control costs and
-propagation admit conditional bridges, while their generator alignment
-still needs a physical formation mechanism. Modular consistency and
+limit. A supplied preparation asymmetry passes through record
+formation into internal use and later consequences; a separate
+experiment identifies unknown event order. The origin of that
+boundary remains unexplained; local sequencing and the evolution
+parameter are supplied. Control costs and propagation admit conditional bridges:
+zero transverse residual identifies membership in the spatial-generator
+span, and full coverage additionally requires full row rank of the
+calibration map. The aligned cost is the positive pullback of the spatial
+form; the span does not include every term of the propagation Hamiltonian. Their physical formation still needs a common
+coupling mechanism. Modular consistency and
 complete source readings fix a linearized gravitational response; the
 selecting matter and that consistency law still need one common
 dynamical realization. History already forms task-relative frames and

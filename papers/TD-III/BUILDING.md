@@ -19,3 +19,8 @@ Scientific scripts and their retained outputs are included where applicable. Pyt
 Run `python3 scripts/maintenance/checks.py` from this directory for the exact maintenance certificates and interval witnesses (requires mpmath). It also verifies the hashes of the three scientific P6b files listed in `scripts/maintenance/P6b_received.json` and reads their retained re-formation table. The public manifest contains only `m4_reformation.py`, its model dependency `m_merged.py`, and `m4_reformation_output.json`; the original 28-file research receipt also contained notes, old drafts and unrelated checks. Consequently the output reports three supplied files. Table values are unchanged. Checking that retained table does not rerun the sparse solves.
 
 To reproduce the longer re-formation calculation, run `m4_reformation.py` from `scripts/maintenance/received_P6b/scripts/` in a working copy, with NumPy and SciPy installed. This full sparse-model calculation is separate from the short exact checks above.
+
+
+## Formation edition
+
+The complete formation addendum, where present, is included at the end of Appendices; its B/G/D/C displayed numbers are preserved. No separate addendum PDF is required. Other-paper PDF pointers use the public repository; within-paper pointers use the paired local PDF. Keep both PDFs and the extracted source files together.

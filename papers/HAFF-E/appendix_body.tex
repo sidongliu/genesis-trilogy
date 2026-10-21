@@ -177,7 +177,7 @@ A reader with access to fragment $F$ implements effects on $S$ through the Heise
 obtained by coupling $S$ to $F$ through the collisions and tracing out the rest. The span of the image is all of $\mathcal P$ as soon as $0<r_F<1$, since it contains $\mathbf 1$ and the operator $\Phi_F^*(|e_0^F\rangle\langle e_0^F|)=P_0+r_F^2P_1$. The implementable effects are fewer.
 
 \stepcounter{theorem}
-\paragraph{Statement~\ref{thm:lens}.}
+\paragraph{Statement~\ref{main-thm:lens}.}
 The statement is in the accompanying main paper; the technical argument is retained here.
 
 \begin{proof}
@@ -222,7 +222,7 @@ In the record model, for every fragment $F$ with $0<r_F<1$ and every $c_k<1$,
 \end{proposition}
 
 \begin{proof}
-$U^*(\mathbf 1\otimes A)U=\sum_{x,x'}P_xP_{x'}\otimes V_x^*AV_{x'}=\sum_xP_x\otimes V_x^*AV_x$, and the partial expectation in $|\phi\rangle$ gives the formula. In the model $\mathrm{Eff}_{\mathrm{span},F}=\mathcal P$ as noted before Theorem~\ref{thm:lens}, the fixed algebra of $\mathcal D_k$ is $\mathcal P$, and $\mathrm{Eff}_F$ is the lens of Theorem~\ref{thm:lens}, which omits $P_0$.
+$U^*(\mathbf 1\otimes A)U=\sum_{x,x'}P_xP_{x'}\otimes V_x^*AV_{x'}=\sum_xP_x\otimes V_x^*AV_x$, and the partial expectation in $|\phi\rangle$ gives the formula. In the model $\mathrm{Eff}_{\mathrm{span},F}=\mathcal P$ as noted before Theorem~\ref{main-thm:lens}, the fixed algebra of $\mathcal D_k$ is $\mathcal P$, and $\mathrm{Eff}_F$ is the lens of Theorem~\ref{main-thm:lens}, which omits $P_0$.
 \end{proof}
 
 In this model every effect that the environment can report is a stable pointer effect, and the stable pointer effects are exactly the positive contractions of the span. The tests still differ. The lens measures resolution, the fixed algebra measures persistence, and redundancy, below, counts how many disjoint readers have access. A probe that is not pointer-controlled, for example one that rotates the system before recording, can reach effects outside $\operatorname{Fix}(\mathcal D_k)$; those effects are then not stable under the environment that produced the records.
@@ -262,7 +262,7 @@ Then $H(X\mid Y)=\sum_yq_yE(C_y)$.
 For $t=\sqrt{1-C^2}$, $E'(C)=C\operatorname{artanh}(t)/t\ge0$ and
 $E''(C)=(\operatorname{artanh}(t)-t)/t^3\ge0$ for $0<C<1$;
 continuity extends convexity to the endpoints. The outcome-wise Cauchy--Schwarz argument
-of Theorem~\ref{thm:lens} gives
+of Theorem~\ref{main-thm:lens} gives
 \[
  \sum_yq_yC_y
  =2\sqrt{p(1-p)}\sum_y\sqrt{a_yb_y}
@@ -304,7 +304,7 @@ $H_p(r)$ is a decreasing function of $r^2$, and $H_p(r)=(1-\delta)h(p)$ exactly 
 \end{proof}
 
 \stepcounter{table}
-\paragraph{Table~\ref{tab:lengths}.}
+\paragraph{Table~\ref{main-tab:lengths}.}
 The table is in the accompanying main paper; the technical argument is retained here.
 
 When fragments are unequal, the counts depend on the chosen partition. With equal overlaps, $m_\chi$ gives the largest Holevo count. $m_{\mathrm{op}}$ gives the largest readable count for the same pure binary ensemble at every prior.
@@ -497,7 +497,7 @@ shared contamination.
 
 \stepcounter{theorem}
 \addtocounter{equation}{1}
-\paragraph{Statement~\ref{prop:calibrated-public}.}
+\paragraph{Statement~\ref{main-prop:calibrated-public}.}
 The statement is in the accompanying main paper; the technical argument is retained here.
 \begin{proof}
 Correcting by a common sign does not change agreement. Conditional
