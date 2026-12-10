@@ -1,5 +1,19 @@
-\documentclass[12pt]{article}
-\usepackage[margin=1in]{geometry}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\thefigure}{\arabic{figure}}
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs,array}
 \usepackage{xr-hyper}
@@ -16,31 +30,33 @@
 \newcommand{\E}{\mathbb E}
 \newcommand{\R}{\mathbb R}
 \newcommand{\tr}{\operatorname{tr}}
+
+\hypersetup{pdftitle={Reference Frames Selected by History: The Capability and Cost of a Bounded Agent's Self-Frame},pdfauthor={Sidong Liu}}
+\makeatletter\let\switch@array\relax\makeatother
+\makeatletter\let\r@FirstPage\@undefined\let\r@LastPage\@undefined\let\r@LastBibItem\@undefined\makeatother
+\begin{document}
 \title{Reference Frames Selected by History:\\
 The Capability and Cost of a Bounded Agent's Self-Frame}
-\author{Sidong Liu, PhD \\
-\small iBioStratix Ltd \\
-\small \texttt{sidongliu@hotmail.com}}
-\date{October 2026}
-\hypersetup{pdftitle={Reference Frames Selected by History: The Capability and Cost of a Bounded Agent's Self-Frame},pdfauthor={Sidong Liu}}
-\begin{document}
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+\date{December 2026}
 \emergencystretch=2em
 \raggedbottom
-\maketitle
 \begin{abstract}
-How does a memory begin to organize the system that carries it? We study the step in which retained history selects what the system will read next. A finite two-channel task first exhibits the mechanism: training records form a two-bit signed-coordinate code whose one-read risk beats every history-independent direction, even with an exact coefficient supplied to that comparator. A new control allocates the same two retained bits to the same history-selected axis and an unsigned confidence flag. It has identical foreground alignment but no advantage over predicting zero. We characterize the optimal encoder for the fixed four-action decoder, without claiming optimality among all two-bit representations. General capability and information bounds then explain what such access requires. The frame's own records leave omitted directions unidentifiable; explicit drift and calibration models show when outside evidence pays. A finite quantum reference provides a separate physical realization. The subject-formation proposal is that learned relations organize the same system's future access, protection and revision. The models establish components of that proposal, not a statistical distinction from general learning or a derivation of experience.
+An acquired record can change a later action without changing the way a participant obtains its evidence. We ask how history can also form the reference through which that participant reads its world. A finite two-channel task first exhibits the mechanism: training records form a two-bit signed-coordinate code whose one-read risk beats every history-independent direction, even with an exact coefficient supplied to that comparator. A new control allocates the same two retained bits to the same history-selected axis and an unsigned confidence flag. It has identical foreground alignment but no advantage over predicting zero. We characterize the optimal encoder for the fixed four-action decoder, without claiming optimality among all two-bit representations. General capability and information bounds then explain what such access requires. The frame's own records leave omitted directions unidentifiable; explicit drift and calibration models show when outside evidence pays. A finite quantum reference provides a separate physical realization. The subject-formation proposal is that learned relations organize the same system's future access, protection and revision. The models establish components of that proposal, not a statistical distinction from general learning or a derivation of experience.
 \end{abstract}
+\maketitle
 
 \section{When memory starts choosing its own evidence}
 \label{sec:intro}
 
-Having a record is not yet knowing where to look. A system can retain many consequences of its past and still fail to identify which present channel matters. If it cannot read all channels at once, the choice of what to read becomes part of how it acts. When that choice is learned, memory begins to organize the system's own access to the world.
+An interface makes some relations available to a participant while leaving others outside its reach. The relations it can read may change with its own history. Where a system cannot read all channels at once, what it has learned determines which of the available distinctions can enter its next action. A retained past then begins to organize access itself.
 
-This is the step addressed by T-DOME~II. Paper~I asks when records are useful resources; Paper~III asks how a self-model can detect and repair its own loss of reliability. Between them lies a formation question: how can a system's history establish a reference for its next operation, and why would that reference later need revision? We call the retained task--channel relation and the reading foreground it selects a \emph{self-frame}. The term specifies a functional role. It does not place a subjective witness inside an estimator.
+\emph{Memory as a Usable Resource: Correlations, Records and Complete Endpoint Accounting}~\cite{Liu2026TDOME_I} asks when records are useful resources; \emph{Keeping a Self-Model Calibrated: Drift Detection, the Price of Keeping Up, and Reliability in a Closed Loop}~\cite{Liu2026TDOME_III} asks how a self-model can detect and repair its own loss of reliability. Between them lies a formation question: how can a system's history establish a reference for its next operation, and why would that reference later need revision? We call the retained task--channel relation and the reading foreground it selects a \emph{self-frame}. The term specifies a functional role. It does not place a subjective witness inside an estimator.
 
-The problem is close to bounded rationality, rational inattention and learning with restricted attributes \cite{Simon1955,Sims2003,CesaBianchi2011}. Our emphasis is on the feedback in access itself: history selects a foreground, and that foreground determines which history can arrive next. A useful frame can thereby become a source of its own blind spot.
+The problem is close to bounded rationality, rational inattention and learning with restricted attributes \cite{Simon1955,Sims2003,CesaBianchi2011}. Our emphasis is on the feedback in access itself: history selects a foreground, and that foreground determines which history can arrive next. A useful frame can thereby become a source of its own blind spot. Having a record is not yet knowing where to look.
 
-We begin with a fully specified finite example rather than an information bound. It lets the reader see something form, at a cost that can be counted. We then ask what makes the retained code useful, how much information a frame needs, what it hides, and how it can be revised. A quantum example is treated separately, because changing measurement permissions with a physical reference is not the same construction as choosing a classical subspace.
+A finite reader lets us follow the acquisition of a task--channel relation through actual observations and distinguish the resources used to form it from those used to retain it. Once that relation has been formed, we can ask what information gives it value, what its selected evidence hides and what a revision would require. A quantum example is treated separately, because changing measurement permissions with a physical reference is not the same construction as choosing a classical subspace.
 
 \section{A task with an unknown direction}
 \label{read:task}
@@ -68,7 +84,7 @@ A code $w\in\mathcal C$ directs one signed prediction $\widehat y=\rho\mu w\cdot
 \section{A frame formed by finite observations}
 \label{read:formation}
 
-The revealed products $y_\ell x_\ell/\rho$ have conditional mean $U$. They are observable, unlike $U$ itself. Accumulating a clipped and quantized version therefore provides a finite way to choose which signed coordinate best follows the task.
+The history must supply evidence about a direction that the apparatus has not been given. The revealed products $y_\ell x_\ell/\rho$ have conditional mean $U$. They are observable, unlike $U$ itself. Accumulating a clipped and quantized version therefore provides a finite way to choose which signed coordinate best follows the task.
 
 \input{statements/formation.tex}
 
@@ -132,9 +148,9 @@ I(U;P)\ge\Lambda^*_{D,k}(c),\qquad c=\E|PU|^2,
 \]
 where $\Lambda^*_{D,k}$ is the upper Legendre transform of the log moment-generating function of $\mathrm{Beta}(k/2,(D-k)/2)$. This is an application of the Gibbs variational principle, not new mathematics. Its equality construction specifies a joint information law, not an online learning algorithm.
 
-The distinction is important. That equality law is symmetric under $U\mapsto-U$ conditional on $P$, so retaining $P$ alone leaves the predictive mean zero. Proposition~\ref{prop:signed-model} separately bounds the signed information in $M$: $I(U;M)\ge(D/2)\E|Pm_M|^2$ in nats. Corollary~\ref{cor:price} converts the necessary information into bit capacity and outcome-bearing sample lower bounds. None of these information quantities is automatically heat. Thermodynamic prices depend on the physical implementation and are connected to Paper~I separately.
+The distinction is important. That equality law is symmetric under $U\mapsto-U$ conditional on $P$, so retaining $P$ alone leaves the predictive mean zero. Proposition~\ref{prop:signed-model} separately bounds the signed information in $M$: $I(U;M)\ge(D/2)\E|Pm_M|^2$ in nats. Corollary~\ref{cor:price} converts the necessary information into bit capacity and outcome-bearing sample lower bounds. None of these information quantities is automatically heat. Thermodynamic prices depend on the physical implementation and are connected to \emph{Memory as a Usable Resource} separately.
 
-A frame is thus a task-shaped use of memory. Its next cost follows from the evidence it excludes.
+A frame gives a retained relation a double role: it carries information about the task and determines the evidence that can reach the participant. The limits of this selection appear when that relation must itself be examined.
 
 \section{The evidence selected by a frame can hide its failure}
 \label{read:blind}
@@ -145,7 +161,7 @@ Fix the foreground $P$ and use it repeatedly. The observed pair $(Px,y)$ is Gaus
 
 With signal and noise known, in-frame likelihoods do not distinguish background directions on the same fibre. A history-conditioned prior may correlate different fibres with different background directions, so learning $Pu$ can still update the marginal background belief. With signal and noise unknown, the same residual can have a different explanation altogether: noise in the world or misalignment of the system's access. These are different claims, rather than a blanket inability to distinguish every source of error.
 
-In two channels write $u=\cos\theta\,v+\sin\theta\,v_\perp$ for a frame reading along $v$. Its in-frame regression depends on $\cos\theta$ and its residual variance is $s^2+\rho^2\sin^2\theta$. The signs $\theta$ and $-\theta$ are indistinguishable. One outside read gives the odd covariance $\operatorname{Cov}(v_\perp\cdot x,y)=\rho\sin\theta$, breaking that ambiguity. Corollary~\ref{cor:even} gives the exact Fisher information and the quadratic small-mismatch signal for $s>0$. This is the structural bridge to Paper~III's detection problem, not an identification with its separate Gaussian mean example.
+In two channels write $u=\cos\theta\,v+\sin\theta\,v_\perp$ for a frame reading along $v$. Its in-frame regression depends on $\cos\theta$ and its residual variance is $s^2+\rho^2\sin^2\theta$. The signs $\theta$ and $-\theta$ are indistinguishable. One outside read gives the odd covariance $\operatorname{Cov}(v_\perp\cdot x,y)=\rho\sin\theta$, breaking that ambiguity. Corollary~\ref{cor:even} gives the exact Fisher information and the quadratic small-mismatch signal for $s>0$. This is the structural bridge to the detection problem in \emph{Keeping a Self-Model Calibrated}, not an identification with its separate Gaussian mean example.
 
 The blind spot is relative to the allowed operations. It can be changed by a known reference or an off-frame probe. The physical reason to revise a frame is that its own continued success at selecting records does not guarantee that those records can reveal where its access has gone wrong.
 
@@ -190,18 +206,20 @@ Let $X,Y,Z$ be the Pauli operators. Two target states differ only by the sign of
 
 An invariant token ($r=0$) cannot expose that sign; $r>0$ permits a joint phase-sensitive reading. No absolute phase has been created. Source-relative preparation is a resource: covariant operations on a completely symmetric, uninformative input cannot generate the token. Its lifetime here concerns passive storage followed by one use, not indefinite reuse. The bounded-loss inequality of Proposition~\ref{prop:reference-value} gives a more general task bound in terms of asymmetry. Corollary~\ref{cor:record-frame} connects a particular noisy carrier's direct record loss and one-use frame value without identifying them with a classical subspace.
 
+The sharp quantum counterpart of the frame price is posed as Conjecture~\ref{conj:algebra}.
+
 Both implementations make the same functional point: a retained relation changes access. They do so with different physical inputs and resource accounts.
 
 \section{From a reading frame toward a formed subject}
 \label{read:subject}
 
-The finite construction shows memory becoming an operating reference: the system's past affects where it obtains its next evidence. The new two-bit control shows why this cannot be read off from memory size or foreground alignment. The blind-spot theorem then explains why selected access can require new evidence about itself. These are concrete links in the memory--self--introspection route.
+A past becomes an operating reference when the relations it retains determine where the next evidence comes from. The two-bit comparison shows why this cannot be read off from memory size or foreground alignment. The blind-spot theorem then explains why selected access can require new evidence about itself. These are concrete links in the memory--self--introspection route.
 
-The positive subject-formation proposal is broader. Learned relations should organize the same system's future access, protection and revision, across the situations in which it has to continue. Foundation~III supplies a separate learned-protection example for held quantum content. T-DOME~III supplies body-gated maintenance in which a history determines which access is worth restoring. Together they give the proposal operations to test. They do not prove that every persistent system develops a self, distinguish self-frameworks from general learning as a statistical species, or infer experience from a control benefit.
+The positive subject-formation proposal is broader. Learned relations should organize the same system's future access, protection and revision, across the situations in which it has to continue. Foundation~III supplies a separate learned-protection example for held quantum content. \emph{Keeping a Self-Model Calibrated} supplies body-gated maintenance in which a history determines which access is worth restoring. Together they give the proposal operations to test. They do not prove that every persistent system develops a self, distinguish self-frameworks from general learning as a statistical species, or infer experience from a control benefit.
 
-Within Genesis Trilogy, HAFF asks how world structure forms, T-DOME how memory, self-frameworks and self-reflection form, and Q-RAIF how those processes are physically connected. Foundation treats realization, sharing and return; Consciousness treats perspectives, self-description and experience bridges; Imprint treats reading and integration of traces; Brain Anchor studies embodied organization. The present paper supplies a history-selected reading mechanism and its limits. It takes its carrier, menu and task as inputs rather than deriving them from the global quantum state.
+Within Genesis Trilogy, HAFF asks how world structure forms, T-DOME how memory, self-frameworks and self-reflection form, and Q-RAIF how those processes are physically connected. Foundation treats realization, sharing and return; Consciousness treats perspectives, self-description and experience bridges; Imprint treats reading and integration of traces; Brain Anchor studies embodied organization. The present paper supplies a history-selected reading mechanism and its limits. It takes its carrier, menu and task as inputs rather than deriving them from the world-formation models.
 
-The next interfaces have distinct roles. Paper~I supplies thermodynamic accounting, not a premise of the Gaussian learning proof. Paper~III receives the even residual structure and develops calibration and repair under its own conditions. Consciousness~III generalizes the self-shaped unobservable fibre. Imprint and Brain Anchor offer other learned-access mechanisms; they are not several independent demonstrations of experience. The new finite-code result strengthens the explanation of what task information must survive compression. It changes none of those interfaces into a theorem of general subject formation.
+The next interfaces have distinct roles. \emph{Memory as a Usable Resource} supplies thermodynamic accounting, not a premise of the Gaussian learning proof. \emph{Keeping a Self-Model Calibrated} receives the even residual structure and develops calibration and repair under its own conditions. Consciousness~III generalizes the self-shaped unobservable fibre. Imprint and Brain Anchor offer other learned-access mechanisms; they are not several independent demonstrations of experience. The new finite-code result strengthens the explanation of what task information must survive compression. It changes none of those interfaces into a theorem of general subject formation.
 
 All previous proofs, drift tables, protocols and quantum-reference results remain in the appendices, along with the proof of Proposition~\ref{prop:code-allocation}. The remaining research question is how a task-specific learned relation becomes an organization that continues across changing tasks and bodies. The current models identify mechanisms, costs and obstructions on that route.
 

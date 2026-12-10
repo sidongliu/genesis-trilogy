@@ -1,30 +1,36 @@
 \input{shared_preamble.tex}
 \externaldocument[app-][nocite]{HAFF_E_Appendices}[HAFF_E_Appendices.pdf]
 \begin{document}
+\title{Measurement as Accessibility: 
+Measurement Permissions, Stable Records and Public Readout}
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+\date{December 2026}
+
 \emergencystretch=2em
 \raggedbottom
-\maketitle
+
 \begin{abstract}
-How does an interaction leave a record that another physical system can read? We distinguish permission to measure, persistence under dynamics and public readout. A fresh-memory collision model makes all three computable. Its exact effect set is a lens determined by the overlap of two conditional fragment states; an unchanged operator span can hide a changing measurement error. Holevo information and information obtainable by one fragment measurement require different fragment lengths. Partially mixed memories give an explicit record family whose source channel stays the same while its readability ranges from zero to perfect. Reusing the same port can reverse a record. Finally, agreement cannot fix a common unknown orientation, but independently anchored pointer preparations give a finite public-correctness certificate. Complete proofs, readout protocols and error budgets accompany these steps. The model supplies physical record formation on a given carrier, not a selection of one global outcome.
+A physical distinction becomes part of a shared world through interactions that leave readable consequences. The existence of an observable, its persistence and the precision with which a reader can measure it are different properties. We examine their relation in a specified fresh-memory collision process. The set of attainable pointer effects is an exact lens determined by the overlap of the conditional fragment states, even where their linear span is unchanged. The information encoded in a fragment and the information recoverable in one permitted measurement require different fragment lengths. Partially mixed memories can leave the source channel unchanged while their readability ranges from zero to perfect; renewed contact with a spent port can instead reverse a record. Agreement among readers does not determine a shared unknown orientation, but independently anchored pointer preparations yield a finite certificate of public correctness. These results establish physical record formation and calibrated access on a given carrier. They distinguish the relations an interaction makes available from the further problem of selecting a definite global outcome.
+
 \end{abstract}
+\maketitle
 
 \section{What makes a distinction into a readable record?}
 \label{sec:intro}
 
-World structure must be able to leave consequences that other systems can use. An algebra may identify a persistent distinction without telling us how sharply a device can report it. An environment may suppress interference without making the distinction readable in any available port. Many readers may agree without knowing that their common answer is correctly oriented.
+A distinction within a changing physical whole can persist without becoming part of another system's evidence. A coupling can protect a sector, for example, while dispersing the coherences through which its relations to other sectors could be measured. Even when an interaction leaves a trace elsewhere, the trace may not be accessible to the instruments that a reader possesses. A theory of a shared world must explain how the relations that persist become the relations that can be encountered.
 
-These are three different questions about measurement. What effects can an actual probe implement? What survives the dynamics? Which fragments carry answers that other readers can recover? The present paper follows them through a single declared interaction model instead of identifying them as one accessible algebra.
+Three questions therefore arise within the physical act of measurement. Which effects does an available instrument actually implement? Which observables does the interaction preserve? And what can other readers recover from the physical records it leaves? Quantum Darwinism and spectrum broadcast structures examine closely related questions about the distribution of records, as discussed in Appendix~\ref{app-sec:relations}. Here we follow the production and recovery of records in a single specified interaction, keeping the accessible effects and the retained content distinct.
 
-The branching model connects to quantum Darwinism and spectrum broadcast structures, as discussed in Appendix~\ref{app-sec:relations}. Here we track both the records formed and the measurements available to their readers: a stable distinction, an encoded label and a sharp readable answer need not coincide.
+The Holographic Alaya--Field Framework (HAFF) approaches the world side of this problem. The question connects directly to Q-RAIF's account of physical access and Foundation's account of shared manifestation. The present paper asks how a memory becomes physically related to what it will subsequently report. The carrier split, pointer basis, Born rule and repertoire of preparations and readout operations are supplied. The interaction, rather than an assignment of an abstract label, will create the states on which the reader acts.
 
-In Genesis Trilogy, HAFF studies the world side of formation, T-DOME memory and self-frameworks, and Q-RAIF their physical connection. Foundation, Consciousness, Imprint and Brain Anchor pursue sharing, self-description, readable history and embodiment. Here an initially independent memory acquires a pointer-dependent state through a physical coupling. The carrier split, pointer basis, Born rule and allowed preparation and readout operations are supplied. We ask what records that coupling actually produces.
+The full typed context and algebraic conditions are given in Definitions~\ref{app-def:probe-effects}--\ref{app-def:accessible-full}. A channel is a physical state map, an effect $0\le F\le I$ gives the probability of one outcome, and the adjoint of the channel determines which system effect an actual probe effect implements. All entropies are in nats.
 
-The full typed context and its algebraic conditions are in Definitions~\ref{app-def:probe-effects}--\ref{app-def:accessible-full}. We introduce only the background needed for the route below: a channel is a physical state map, an effect $0\le F\le I$ gives the probability of one outcome, and the channel's adjoint sends a probe effect back to the system effect it implements. All entropies are in nats.
-
-\section{Let a pointer meet fresh memories}
+\section{How does an encounter write a record?}
 \label{read:collision}
 
-Take a system qubit with pointer projections $P_x=|x\rangle\langle x|$, $x=0,1$. Memory qubit $k$ begins in $|0\rangle$ and collides once through
+Consider first an initially independent memory that is to acquire a distinction from a source. Take a system qubit with pointer projections $P_x=|x\rangle\langle x|$, $x=0,1$. Memory qubit $k$ begins in $|0\rangle$ and collides once through
 \[
  U_k=P_0\otimes I+P_1\otimes R_k,\qquad
  R_k|0\rangle=c_k|0\rangle+\sqrt{1-c_k^2}|1\rangle,\quad 0\le c_k\le1 .
@@ -35,16 +41,16 @@ For initial system state $\sqrt p|0\rangle+\sqrt{1-p}|1\rangle$, $0<p<1$, the jo
  +\sqrt{1-p}|1\rangle\bigotimes_k|e_{1,k}\rangle,
  \qquad \langle e_{0,k}|e_{1,k}\rangle=c_k .
 \]
-A fragment $F$ contains a specified group of memories, with conditional overlap $r_F=\prod_{k\in F}c_k$. The conditional states have become different through an actual interaction; they are not labels appended to an abstract channel.
+A fragment $F$ contains a specified group of memories, with conditional overlap $r_F=\prod_{k\in F}c_k$. The acquired relation consists of actual conditional states of the memories. It is their physical separation, rather than the mere assignment of a label, that permits a later discrimination.
 
-Proposition~\ref{app-prop:records} derives the conditional entropies and the source coherence multiplier $\prod_{k=1}^n c_k$. Its proof retains the global branching state. A definite global outcome has not been selected. Once-only contact, independence and the fragment partition are physical assumptions of this construction, not deductions from decoherence.
+Proposition~\ref{app-prop:records} derives the conditional entropies and the source coherence multiplier $\prod_{k=1}^n c_k$. The calculation retains the global branching state, with once-only contact, independence and the fragment partition as its physical inputs. The suppression of source coherence and the formation of conditional memory states are thereby established without selecting a definite global outcome.
 
-Suppose a reader controls $F$. Which system measurements does that grant?
+The record has formed through the collision. A separate question is which measurements on the source are physically available to a reader who controls only $F$.
 
-\section{The shape of a measurement permission}
+\section{What measurements does a formed record permit?}
 \label{read:permission}
 
-In this model a reader may perform any POVM on its declared fragment. For a fragment effect $0\le A\le I$, its reported system effect is
+The relation between a fragment and its source becomes an experimental permission when the reader can act on that fragment. In this model a reader may perform any POVM on its declared fragment. For a fragment effect $0\le A\le I$, its reported system effect is
 \[
  \Phi_F^*(A)=aP_0+bP_1,\qquad
  a=\langle e_0^F|A|e_0^F\rangle,\quad
@@ -54,7 +60,7 @@ Thus $a,b$ are the conditional probabilities of that reported outcome. Merely sp
 
 \input{statements/thm_lens.tex}
 
-The proof in Appendix~\ref{app-sec:model} constructs the boundary effects and convex combinations, rather than inferring attainability from an information bound. Figure~\ref{read:lens-figure} shows the restriction.
+The lens describes an attainable region of actual measurements. The proof in Appendix~\ref{app-sec:model} constructs its boundary effects and convex combinations, establishing attainability rather than only an information bound. Figure~\ref{read:lens-figure} shows the restriction.
 
 To test the lens, prepare the two conditional fragment states in separate repeated trials and apply the same binary measurement to each. The outcome frequencies estimate $a$ and $b$; an independently characterized overlap fixes $r_F$. Varying the measurement samples the attainable region, with statistical uncertainty retained. Such samples test the predicted restriction, while the boundary construction in the proof establishes attainability; finitely many measurements alone do not certify the whole region.
 
@@ -90,12 +96,12 @@ The span of implementable effects is already the whole pointer algebra for $0<r_
 
 In the same model, the pointer algebra is also the fixed algebra of source dephasing. Proposition~\ref{app-prop:nesting} proves the overlap: fragment effects are stable pointer effects, but not all sharp stable effects are implementable. Permission, persistence and record quality have met in one model without becoming the same object.
 
-A larger fragment sharpens the test. To count records, however, we must specify what a reader is required to recover.
+The physical precision of the pointer test can increase as the reader gains access to more memories. How many copies of a distinction the world contains therefore depends on what is meant by a readable copy.
 
 \section{How much of the environment is one readable record?}
 \label{read:redundancy}
 
-Write $h(u)=-u\ln u-(1-u)\ln(1-u)$ and let $X$ denote the pointer label with prior $(p,1-p)$. Holevo information $\chi(X:E_F)$ bounds the information encoded in a fragment ensemble; accessible information $I_{\rm acc}(X:E_F)$ is the largest mutual information from one permitted fragment POVM. Their values need not coincide.
+To count records, it is necessary to distinguish information in the physical ensemble from information that can enter an actual measurement outcome. Write $h(u)=-u\ln u-(1-u)\ln(1-u)$ and let $X$ denote the pointer label with prior $(p,1-p)$. Holevo information $\chi(X:E_F)$ bounds the information encoded in a fragment ensemble; accessible information $I_{\rm acc}(X:E_F)$ is the largest mutual information from one permitted fragment POVM. Their values need not coincide.
 
 For equal priors and pure conditional states,
 \[
@@ -109,41 +115,41 @@ Call a fragment a $\delta$-record when its information is at least the \emph{rel
 
 For example, sixty memories at $c=.8$, $p=1/2$ and $\delta=.1$ divide into twelve five-memory Holevo records, but at most eight disjoint seven-memory readable records. Proposition~\ref{app-prop:lengths} gives both inverse-entropy formulas and their ceilings; the table is computed from those formulas, not a count inferred from the source's entropy alone.
 
-This remains one-measurement-per-fragment information. Joint coding across many independent preparations is another permission. Even a large supply of fresh fragments raises a preparation question: how much initial order must their memories contain?
+The count concerns one measurement per fragment; joint coding across many independent preparations supplies a different physical permission. Increasing the number of fragments also increases the demand for prepared memories. What must be supplied to a recording port before the interaction can leave a usable distinction in it?
 
 \section{A port can dephase the source and record nothing}
 \label{read:mixed}
 
-Let a fresh memory start in $\eta_\alpha=(I+\alpha Z)/2$, $0\le\alpha\le1$, and use the controlled flip $U=P_0\otimes I+P_1\otimes X_E$. Its two conditional memory states are $(I\pm\alpha Z)/2$. Here $X_E,Z$ are memory Pauli operators. The source is completely dephased for every $\alpha$ because $\operatorname{Tr}(\eta_\alpha X_E)=0$.
+The source can lose coherence even when its interaction with a memory leaves no readable distinction there. Let a fresh memory start in $\eta_\alpha=(I+\alpha Z)/2$, $0\le\alpha\le1$, and use the controlled flip $U=P_0\otimes I+P_1\otimes X_E$. Its two conditional memory states are $(I\pm\alpha Z)/2$. Here $X_E,Z$ are memory Pauli operators. The source is completely dephased for every $\alpha$ because $\operatorname{Tr}(\eta_\alpha X_E)=0$.
 
-Readability is very different at the two ends. For $\alpha=0$ both conditional states equal $I/2$ and no record exists. For $\alpha=1$ they are perfectly readable. At intermediate $\alpha$, Proposition~\ref{app-prop:mixed-records} derives a parallelogram of exact effects and, for equal pointer priors,
+The record, however, depends on the physical state of the port before contact. For $\alpha=0$ both conditional states equal $I/2$ and no record exists. For $\alpha=1$ they are perfectly readable. At intermediate $\alpha$, Proposition~\ref{app-prop:mixed-records} derives a parallelogram of exact effects and, for equal pointer priors,
 \[
  \chi=I_{\rm acc}=\ln2-h((1+\alpha)/2).
 \]
 A memory-$Z$ measurement attains it. The source channel is unchanged across the whole family, while record quality varies continuously.
 
-Pure memories are therefore not required. Proposition~\ref{app-prop:purity} instead gives a resource budget for pointer-controlled product ports:
+A memory need not begin pure to become a record; its departure from complete mixing nevertheless constrains what it can acquire. Proposition~\ref{app-prop:purity} instead gives a resource budget for pointer-controlled product ports:
 \[
  \chi(X:E_F)\le\sum_{k\in F}[\ln d_k-S(\sigma_k)] ,
 \]
 where $d_k,\sigma_k$ are each input memory's dimension and state. Its entropy argument and coherence multiplier are retained with that proposition. Preparation, reading and eventual renewal still require physical accounting; this budget is not a universal heat price.
 
-Freshness is equally concrete. With no intervening readout, export or dynamics, applying the same controlled flip twice to the \emph{same} memory returns the entire input, since $U^2=I$. Two independent fresh memories instead leave two conditional copies. Appendix~\ref{app-sec:spent} derives this opposing control with old correlations retained. An outside measurement record is not undone by returning a port.
+The state of a port also has a history. Whether a memory is fresh or already carries correlations can change the very effect of its next contact. With no intervening readout, export or dynamics, applying the same controlled flip twice to the \emph{same} memory returns the entire input, since $U^2=I$. Two independent fresh memories instead leave two conditional copies. Appendix~\ref{app-sec:spent} derives this opposing control with old correlations retained. An outside measurement record is not undone by returning a port.
 
 Initially correlated ports or further contacts require their actual joint evolution: the product formula for $r_F$ and the independent-fragment counts cannot simply be reused. The lens theorem itself needs only two pure conditional fragment states, not a product decomposition within either state. Mixed conditional states require a separate effect-set calculation, as the parallelogram above illustrates.
 
-Once a record can be read locally, what additional condition makes many readings publicly trustworthy?
+A collection of readable records can support agreement among participants. To establish a shared manifestation as an accurate one, rather than simply a common answer, a further physical relation is required.
 
-\section{Agreement needs an anchored reference}
+\section{When does agreement become evidence of correctness?}
 \label{read:public}
 
-For disjoint conditionally independent fragments, Proposition~\ref{app-prop:independence} computes the complete joint record law. It distinguishes agreement $A$, private correctness $C_1,C_2$ and common error $E$ through
+A common answer has physical significance, but it need not be correctly related to the source. For disjoint conditionally independent fragments, Proposition~\ref{app-prop:independence} computes the complete joint record law. It distinguishes agreement $A$, private correctness $C_1,C_2$ and common error $E$ through
 \[
  C_1+C_2=1+A-2E .
 \]
 Agreement alone does not bound $E$ without the response law or an independent reference. A common inversion of every reader leaves their agreements unchanged.
 
-The mixed-memory model makes calibration operational. Write the target label as $z=(-1)^x$. Let every reader have the same unknown fixed orientation $C=\pm1$, so elementary reports have mean $C\alpha z$, with supplied stable $\alpha>0$. At equal target priors, $(C,z)$ and $(-C,-z)$ are observationally equivalent.
+The mixed-memory model allows the missing reference to be identified and physically supplied. Write the target label as $z=(-1)^x$. Let every reader have the same unknown fixed orientation $C=\pm1$, so elementary reports have mean $C\alpha z$, with supplied stable $\alpha>0$. At equal target priors, $(C,z)$ and $(-C,-z)$ are observationally equivalent.
 
 Now supply an independently anchored preparation of the actual pointer projection $P_0$, not a reference inverted with the same $C$. In $n_{\rm ref}$ independent reference trials it has $z=+1$. Estimating the orientation by the mean report gives
 \[
@@ -157,7 +163,7 @@ After calibration, each reader measures $m$ fresh target ports and uses majority
  e_m=\Pr\{\operatorname{Bin}(m,\epsilon_\alpha)>m/2\}
        +\tfrac12\Pr\{\operatorname{Bin}(m,\epsilon_\alpha)=m/2\}.
 \]
-The public bound retains the calibration failure.
+The following proposition gives the public bound, keeping the possible failure of the common calibration in the account.
 
 \input{statements/prop_calibrated-public.tex}
 
@@ -168,12 +174,14 @@ How the readers pool their information also matters. Proposition~\ref{app-prop:e
 \section{What records contribute to a shared world}
 \label{read:return}
 
-The interaction has now done three identifiable things. It creates conditional fragment states, establishes which pointer effects a reader can implement, and supports a public-correctness test once a physical standard is supplied. The formation is real but conditional: none of those results chooses the initial carrier or a unique global outcome.
+A physical record is more than the persistence of a distinction. In the process studied here, a source forms conditional memory states, the available instruments determine an exact set of implementable effects, and an anchored reference allows several readers to test their common answer. The same source dephasing can accompany very different records, and the same agreement can accompany incompatible orientations. What is shared is therefore determined by real connections between sources, memories, readers and reference preparations. The carrier and pointer basis are supplied, and these results concern the formation and discrimination of records rather than the selection of a global outcome.
 
-HAFF-A uses these fragment measurements and calibrated visibilities to certify a finite correlation geometry \cite{Liu2026PaperA}. HAFF-B locates block labels and protected quantum content in one interaction \cite{Liu2026PaperB}. HAFF-F asks how such records acquire a direction and become usable history. Once a record controls a later interaction, undoing its original recording contact need not undo the consequence already carried onward; the explicit record--use--undo calculation is in \href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-F/HAFF_F_Appendices.pdf\#theorem.addB.1}{HAFF-F's Addendum, Proposition B1}. A separate test concerns event order: ordinary pointer-controlled collision gates commute, so their terminal state alone cannot reveal their permutation. Intervention tags and record--swap stations can encode that order under F's one-pass conditions \cite{Liu2026PaperF}. The record/order interface is retained in Appendix~\ref{app-sec:connection}; internal use adds a further question about what those records subsequently do.
+Artificial readers provide a parallel window on how records become shared: what becomes readable and shared depends on their own physical relations of access, which need not reproduce those of human readers.
 
-Foundation~II uses declared joint preparations and response laws to separate common content from common error, and T-DOME studies what retained records let a system do \cite{FoundationII,Liu2026TDOME_I}. Q-RAIF~C treats acquired records within retained physical histories \cite{Liu2026QRAIFC}. These uses preserve their distinct inputs; shared names do not join the realizations automatically.
+\emph{From Persistent Relations to Readable Geometry}~\cite{Liu2026PaperA} examines how calibrated visibilities certify finite geometry, and \emph{Coupling, Records, and Stable Relations: Formation, Protected Content and the Lifetime of a Geometry}~\cite{Liu2026PaperB} examines how the recording of a block label can coexist with protected internal quantum content. \emph{The Arrow of Time: From Physical Records to Usable History}~\cite{Liu2026PaperF} asks what changes when an acquired record becomes the condition for another physical operation. Undoing its original recording contact need not undo consequences that have already propagated; the explicit record--use--undo calculation is in the \href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-F/HAFF_F_Appendices.pdf\#theorem.addB.1}{\emph{The Arrow of Time}, Addendum, Proposition B1}. Ordinary pointer-controlled collision gates commute, so their terminal state alone cannot identify their permutation. Intervention tags and record--swap stations can encode the order under the stated one-pass conditions \cite{Liu2026PaperF}. Appendix~\ref{app-sec:connection} retains the precise connection between record and order.
 
-The next formation question is how the pointer, partition, calibrated standards and renewed ports become available through history. The present results say what those resources accomplish and expose the controls that can defeat them. Full permission optimization, redundancy counts, mixed-port calculations, public protocols and error budgets remain in the linked appendices.
+Foundation~II uses declared joint preparations and response laws to separate common content from common error; T-DOME examines what retained records enable a participant to do \cite{FoundationII,Liu2026TDOME_I}. Q-RAIF~C treats acquired records as part of retained physical histories \cite{Liu2026QRAIFC}. To connect their realizations, the physical inputs and standards must be carried across the connection. The next formation question is how a history establishes its own pointer distinctions, partitions, calibrated standards and renewed recording ports. It is the question of how a changing world comes to contain the relations through which it can be read.
+
+\enlargethispage{\baselineskip}
 \input{main_references.tex}
 \end{document}

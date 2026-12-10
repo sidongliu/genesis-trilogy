@@ -1,0 +1,231 @@
+{
+  "title": "The Genesis Trilogy",
+  "members": [
+    "HAFF-A",
+    "HAFF-B",
+    "HAFF-C",
+    "HAFF-D",
+    "HAFF-E",
+    "HAFF-F",
+    "HAFF-G",
+    "HAFF-PS",
+    "QR-A",
+    "QR-B",
+    "QR-C",
+    "TD-I",
+    "TD-II",
+    "TD-III"
+  ],
+  "volumes": {
+    "Main": {
+      "pdf": "Genesis_Trilogy_Collection_Main.pdf",
+      "front": "frontmatter_Main.pdf",
+      "front_pages": 4,
+      "members": [
+        {
+          "id": "HAFF-A",
+          "pdf": "../../papers/HAFF-A/HAFF_A_Main.pdf",
+          "sha256": "071ac1891a2641b248af392a01d02d63df08cd64fb7f752f052d8757cfa64fea",
+          "page_start": 5,
+          "pages": 7
+        },
+        {
+          "id": "HAFF-B",
+          "pdf": "../../papers/HAFF-B/HAFF_B_Main.pdf",
+          "sha256": "e7b8d97d298835298f6cb6989f00763dc7f36bd7cc9890a1053d2716d08ad3ad",
+          "page_start": 12,
+          "pages": 5
+        },
+        {
+          "id": "HAFF-C",
+          "pdf": "../../papers/HAFF-C/HAFF_C_Main.pdf",
+          "sha256": "78e904eed57a5c59e333c362ed0a3e2c711d62da58598cd6127b2561c3cb7417",
+          "page_start": 17,
+          "pages": 6
+        },
+        {
+          "id": "HAFF-D",
+          "pdf": "../../papers/HAFF-D/HAFF_D_Main.pdf",
+          "sha256": "64237ccc16c1ba7746baef42384ec49ded9c340b3f8356b30979d2ad45468048",
+          "page_start": 23,
+          "pages": 14
+        },
+        {
+          "id": "HAFF-E",
+          "pdf": "../../papers/HAFF-E/HAFF_E_Main.pdf",
+          "sha256": "2363ff8a50312397724129a03fca1ad504e26e8452df27602af9db5bc970f56b",
+          "page_start": 37,
+          "pages": 7
+        },
+        {
+          "id": "HAFF-F",
+          "pdf": "../../papers/HAFF-F/HAFF_F_Main.pdf",
+          "sha256": "3e69d946f3e1c21bd7be9632c897e99a3c1b7ec327f49d76f2006995aec55b71",
+          "page_start": 44,
+          "pages": 11
+        },
+        {
+          "id": "HAFF-G",
+          "pdf": "../../papers/HAFF-G/HAFF_G_Main.pdf",
+          "sha256": "5917a7991c55d10fb35408ec23b0d982d80e5ef2113a2e2820718bedf1d47f2d",
+          "page_start": 55,
+          "pages": 10
+        },
+        {
+          "id": "HAFF-PS",
+          "pdf": "../../papers/HAFF-PS/HAFF_Postscript_Main.pdf",
+          "sha256": "0fb9bc26289610ef5ddce420e7f9d0298d3cf683ecfb4cee56617b7a59e7e14e",
+          "page_start": 65,
+          "pages": 7
+        },
+        {
+          "id": "QR-A",
+          "pdf": "../../papers/QR-A/QRAIF_A_Main.pdf",
+          "sha256": "d8dd67af9ffea7b93c854ce723edfc43e0af5b728ed54c60676036a409564262",
+          "page_start": 72,
+          "pages": 8
+        },
+        {
+          "id": "QR-B",
+          "pdf": "../../papers/QR-B/QRAIF_B_Main.pdf",
+          "sha256": "dbd633ef112fdb999a5bf012348acf2797adfd7fb54dafb88533ef34803213ed",
+          "page_start": 80,
+          "pages": 10
+        },
+        {
+          "id": "QR-C",
+          "pdf": "../../papers/QR-C/QRAIF_C_Main.pdf",
+          "sha256": "33daa8225bd7a0b8d32d8900851ff64a958ee74cf83dd3610b7aca3c0f94b5d1",
+          "page_start": 90,
+          "pages": 11
+        },
+        {
+          "id": "TD-I",
+          "pdf": "../../papers/TD-I/TDOME_I_Main.pdf",
+          "sha256": "63f85f15de5dbf80802ab832ed660ff76de1942956f8509252792f97295ad3a3",
+          "page_start": 101,
+          "pages": 11
+        },
+        {
+          "id": "TD-II",
+          "pdf": "../../papers/TD-II/TDOME_II_Main.pdf",
+          "sha256": "0068058ba7c81697e838b0ad877b07117fe0e81e8c48294236f4b5e2d9206c4b",
+          "page_start": 112,
+          "pages": 10
+        },
+        {
+          "id": "TD-III",
+          "pdf": "../../papers/TD-III/TDOME_III_Main.pdf",
+          "sha256": "39dade9cd7747b324579936e54b0550b2fa01bebba4c091e6ee1ddba2cb4be51",
+          "page_start": 122,
+          "pages": 9
+        }
+      ]
+    },
+    "Appendices": {
+      "pdf": "Genesis_Trilogy_Collection_Appendices.pdf",
+      "front": "frontmatter_Appendices.pdf",
+      "front_pages": 4,
+      "members": [
+        {
+          "id": "HAFF-A",
+          "pdf": "../../papers/HAFF-A/HAFF_A_Appendices.pdf",
+          "sha256": "2a24b35924e89555ae8be2b4bb0a711cae448b976608f07e5d6cd11fb0d9bfa2",
+          "page_start": 5,
+          "pages": 16
+        },
+        {
+          "id": "HAFF-B",
+          "pdf": "../../papers/HAFF-B/HAFF_B_Appendices.pdf",
+          "sha256": "dc6a4f1c35824230bcc527cd215d9beb21000f3485faa299aa210fcdf2517799",
+          "page_start": 21,
+          "pages": 13
+        },
+        {
+          "id": "HAFF-C",
+          "pdf": "../../papers/HAFF-C/HAFF_C_Appendices.pdf",
+          "sha256": "0fc3770dad5fe3cec9ef806aaaef400b5c2b3fd09a0dd17efe239a42e75e8170",
+          "page_start": 34,
+          "pages": 14
+        },
+        {
+          "id": "HAFF-D",
+          "pdf": "../../papers/HAFF-D/HAFF_D_Appendices.pdf",
+          "sha256": "3e5524ca2ac5fae41238fae0e437a45200fbce5614f1fc6eb258cf75b7b1177e",
+          "page_start": 48,
+          "pages": 99
+        },
+        {
+          "id": "HAFF-E",
+          "pdf": "../../papers/HAFF-E/HAFF_E_Appendices.pdf",
+          "sha256": "aff8eb3bbe7b3266e0cfab18956cff7c6745b0f4a94eeb4d3f5170862728ff7d",
+          "page_start": 147,
+          "pages": 16
+        },
+        {
+          "id": "HAFF-F",
+          "pdf": "../../papers/HAFF-F/HAFF_F_Appendices.pdf",
+          "sha256": "696021afdb4453e13c9871b0a6f9b20c75fd4fae4023fc318aad42ab1f1ff7f2",
+          "page_start": 163,
+          "pages": 23
+        },
+        {
+          "id": "HAFF-G",
+          "pdf": "../../papers/HAFF-G/HAFF_G_Appendices.pdf",
+          "sha256": "8314af2a248ce9887ca959efc6f917284937e5dbae7a52c775a0d1bb69a1c7d8",
+          "page_start": 186,
+          "pages": 22
+        },
+        {
+          "id": "HAFF-PS",
+          "pdf": "../../papers/HAFF-PS/HAFF_Postscript_Appendices.pdf",
+          "sha256": "e0078d2eaf3104d9f46f3ad213a82e7a3a89dfc96c6635be1ab927267492c714",
+          "page_start": 208,
+          "pages": 9
+        },
+        {
+          "id": "QR-A",
+          "pdf": "../../papers/QR-A/QRAIF_A_Appendices.pdf",
+          "sha256": "99aa7e80113ae4e479d50f8cacf545c3c028759f0a223f88c17e309ec3175112",
+          "page_start": 217,
+          "pages": 23
+        },
+        {
+          "id": "QR-B",
+          "pdf": "../../papers/QR-B/QRAIF_B_Appendices.pdf",
+          "sha256": "81f944253b1c236df9c930d941adfb480773ef310f35d0225dab3e268e6020b3",
+          "page_start": 240,
+          "pages": 29
+        },
+        {
+          "id": "QR-C",
+          "pdf": "../../papers/QR-C/QRAIF_C_Appendices.pdf",
+          "sha256": "5e36b574f8dd99a8b5e77bd09dbdb8d909620d1f48a3a823b6b8b9235852a911",
+          "page_start": 269,
+          "pages": 92
+        },
+        {
+          "id": "TD-I",
+          "pdf": "../../papers/TD-I/TDOME_I_Appendices.pdf",
+          "sha256": "15c817d9afff69e0631329c0355965b8f52c6f1e25a7fa1b846c3b0ae76bbb63",
+          "page_start": 361,
+          "pages": 23
+        },
+        {
+          "id": "TD-II",
+          "pdf": "../../papers/TD-II/TDOME_II_Appendices.pdf",
+          "sha256": "f38a406b4ce35bd1b1e5187f425766968a3ee308c92df716bc144d512b614f8a",
+          "page_start": 384,
+          "pages": 24
+        },
+        {
+          "id": "TD-III",
+          "pdf": "../../papers/TD-III/TDOME_III_Appendices.pdf",
+          "sha256": "c8cc0fb8f1a6bf1a8c3344135e8395d159b1150e70d2b8d3b9524eef69ff8bdb",
+          "page_start": 408,
+          "pages": 52
+        }
+      ]
+    }
+  }
+}

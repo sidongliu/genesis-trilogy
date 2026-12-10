@@ -1,0 +1,66 @@
+{
+  "title": "Consciousness Trilogy",
+  "members": [
+    "C-I",
+    "C-II",
+    "C-III"
+  ],
+  "volumes": {
+    "Main": {
+      "pdf": "Consciousness_Trilogy_Complete_Collection_Main.pdf",
+      "front": "frontmatter_Main.pdf",
+      "front_pages": 3,
+      "members": [
+        {
+          "id": "C-I",
+          "pdf": "../../papers/C-I/CI_Inseparability_Main.pdf",
+          "sha256": "b4201ec1373586db191e35b80550576bedb7ad0b800503954dfc93f254ad25b7",
+          "page_start": 4,
+          "pages": 8
+        },
+        {
+          "id": "C-II",
+          "pdf": "../../papers/C-II/CII_Higher_Dimensional_Main.pdf",
+          "sha256": "91a4a94aa6430e613fd8dadd952f33bb6cb03b30e288fe6d344347bbd1aa9b09",
+          "page_start": 12,
+          "pages": 9
+        },
+        {
+          "id": "C-III",
+          "pdf": "../../papers/C-III/CIII_Finite_Self_Models_Main.pdf",
+          "sha256": "f975855f268a1c72d0bca831bee18aad9cd68c0eaadc1412f9dfb3187acb10e1",
+          "page_start": 21,
+          "pages": 10
+        }
+      ]
+    },
+    "Appendices": {
+      "pdf": "Consciousness_Trilogy_Complete_Collection_Appendices.pdf",
+      "front": "frontmatter_Appendices.pdf",
+      "front_pages": 3,
+      "members": [
+        {
+          "id": "C-I",
+          "pdf": "../../papers/C-I/CI_Inseparability_Appendices.pdf",
+          "sha256": "39cef7908c066322c405ec0994c3e18fae6c7406cc5c35b2e2fb5b1526fe6fa9",
+          "page_start": 4,
+          "pages": 26
+        },
+        {
+          "id": "C-II",
+          "pdf": "../../papers/C-II/CII_Higher_Dimensional_Appendices.pdf",
+          "sha256": "9ac8b523d6f39b805cd854826c1e9f0e5cb1d1234937d2d1930216bfe211693b",
+          "page_start": 30,
+          "pages": 36
+        },
+        {
+          "id": "C-III",
+          "pdf": "../../papers/C-III/CIII_Finite_Self_Models_Appendices.pdf",
+          "sha256": "5fe6aeb126b5a555a5d51cee405b70684996ed01f1592a7700eb7720d3aae166",
+          "page_start": 66,
+          "pages": 28
+        }
+      ]
+    }
+  }
+}

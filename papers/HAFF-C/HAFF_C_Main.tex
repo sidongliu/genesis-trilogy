@@ -1,64 +1,40 @@
 \input{shared_preamble.tex}
 \externaldocument[][nocite]{HAFF_C_Appendices}[HAFF_C_Appendices.pdf]
 \begin{document}
+\title{Causation, Agency, and Existence: 
+Historical Control and Maintained Intervention}
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+\date{December 2026}
+
 \emergencystretch=2em
 \raggedbottom
-\maketitle
+
 \begin{abstract}
-A physical world must contain processes that can act within it, and those
-processes must preserve the conditions of further action. We connect these
-questions by separating records from causes, then asking what history can
-maintain. Two processes can have identical observed records and different
-responses to intervention. In a specified tracking task, retained readings
-outperform every controller restricted to the present reading. We then let
-diagnosis repair the same damageable body that supplies the next sensing
-channel. Its error remains below a matched-rate, damage-independent
-maintenance calendar's long-run bound. The finite circuit retains spent
-ports and old correlations; fresh stock supplies its operation. These
-results support a relational account of agency and existence, in which an
-organization can persist through changes of its values. They explain a
-mechanism of maintained intervention, while leaving the formation of the
-initial body, couplings and repair permissions as further problems.
+A world containing continuing participants poses a further formation problem: how can a physical organization preserve its capacity to encounter and act upon its surroundings while its own state changes? We distinguish an observed dependence from the response to a permitted intervention. Identical unperturbed records can arise from processes with different causal responses. In a specified tracking task, a history of readings outperforms every controller restricted to a present reading. We then let a diagnostic interaction direct repair of the same damageable body through which later sensing occurs. Its error remains below the long-run bound for damage-independent maintenance calendars with a matched repair rate. The finite reversible circuit accounts for spent ports, old correlations and supplied stock. These results identify a physical mechanism by which acquired records contribute to continued intervention. They motivate a relational account of agency and existence, in which what persists is an organization of effective relations rather than a fixed value. The formation of the initial body, couplings and repair repertoire remains a further physical problem.
+
 \end{abstract}
+\maketitle
 
 \section{What must persist for a process to remain an agent?}
 \label{read:question}
 
-A register can remain perfectly unchanged while doing nothing. A living
-process changes continually while continuing to sense, act and preserve
-its opportunities to do so again. If we begin with a global quantum state
-and ask how a world and its participants form, the persistence of an
-unchanging value is therefore too weak a model of agency. We need to
-understand a continuing organization of physical relations.
+There is a difference between a relation that survives a history and a participant that continues through it. A register may remain unchanged without taking part in any further process. A living body, by contrast, undergoes continual change while preserving the means by which it senses, acts and responds to damage. If a theory of world formation begins with a changing whole, it must account not only for the persistent distinctions within it but also for such continuing organizations. Their persistence concerns a capacity to act as much as the state in which they happen to be found.
 
-HAFF studies the world side of this question. Physical coarse-graining
-selects effective distinctions; couplings can protect some of them; actual
-instruments can make records readable\cite{Liu2026PaperA,Liu2026PaperB,Liu2026PaperE}.
-T-DOME asks how histories organize future access, and Q-RAIF asks how
-reading and control connect to physical action. Here we examine a bridge
-between these responsibilities: a record may help a process act, and its
-action may maintain the body through which its next record arrives.
+The Holographic Alaya--Field Framework (HAFF) approaches the world side of this problem. \emph{From Persistent Relations to Readable Geometry}~\cite{Liu2026PaperA} shows how physical coarse-graining selects enduring distinctions; \emph{Coupling, Records, and Stable Relations: Formation, Protected Content and the Lifetime of a Geometry}~\cite{Liu2026PaperB} examines how couplings can protect them; and \emph{Measurement as Accessibility: Measurement Permissions, Stable Records and Public Readout}~\cite{Liu2026PaperE} shows how actual instruments can make some of their content readable. Here the physical control studied in Q-RAIF meets the history-dependent maintenance studied in T-DOME: the consequences of a record can reach the very body through which the next record is acquired.
 
-We first need to know what counts as action. A correlation between two
-records is not enough to tell us that changing one recorded system would
-change the other. Once interventions are specified, we can ask what a
-present reading permits, what past readings add, and what keeps the
-reading route available. The binary models below make each step explicit.
-Their partition, elementary gates, world dynamics and initial stock are
-given. What they produce is the causal use of records inside that
-architecture, rather than the primitive origin of the architecture itself.
+To identify this relation we must first distinguish the evidence of dependence from the ability to intervene. We can then ask why past readings alter what a participant can accomplish in the present, and whether a reading can change the physical conditions of later action. The finite binary processes used below supply a partition, elementary gates, world dynamics and initial stock. Within that architecture the same continuing body can be diagnosed, repaired and brought into its next encounter. The history thereby becomes part of the mechanism through which an organization persists, rather than merely a sequence describing its persistence.
 
-\section{A record of dependence does not yet identify a cause}
+\section{When does a recorded relation permit intervention?}
 
-Consider two bits, $A$ and $B$. Initially $A$ is fair and $B=0$; later
+An observer may record an apparently dependable relation between two systems without being able to change one by acting upon the other. Consider two bits, $A$ and $B$. Initially $A$ is fair and $B=0$; later
 $B=A$. One process copies $A$ directly into $B$. Another has an unobserved
 fair bit $C$ that sets $A$ before the first observation and sets $B$
 afterward. Every declared joint observation at the two times agrees: the
 only histories are $(0,0,0,0)$ and $(1,0,1,1)$, with probability $1/2$.
 More observations of these same variables cannot distinguish the processes.
 
-Now replace the mechanism setting $A$ at the intermediate slot by the
-instruction ``set $A$ to zero'' or ``set $A$ to one.'' The direct copy
+The difference emerges in an actual intervention. Replace the mechanism setting $A$ at the intermediate slot by the instruction ``set $A$ to zero'' or ``set $A$ to one.'' The direct copy
 changes $B$ accordingly. In the common-cause process, $B$ still follows
 $C$. These are experimentally different causal arrangements despite their
 identical unperturbed records. Proposition~\ref{prop:same} in
@@ -67,7 +43,7 @@ instrument-relative mutual information. Particular quantum protocols can
 identify more from observational data\cite{Ried2015}; the example rules
 out a general identification of correlation with causation.
 
-To quantify the distinction, fix a process, a permitted intervention set
+A causal relation in this sense is a property of a process together with the interventions physically available within it. Fix a process, a permitted intervention set
 $\mathcal J_A$ and a readout at $B$. Write $\rho_B^J$ for the resulting
 state, or classical outcome law, after intervention $J$. Define
 \[
@@ -79,8 +55,7 @@ It lies between zero and one. It is zero exactly when the allowed
 interventions cannot change the declared output. In the two examples its
 value is respectively one and zero.
 
-Influence depends on physical permission: restricting interventions or
-discarding output cannot increase it. If all effects on $B$ pass through
+The role of the interface is explicit in this quantity: restricting interventions or discarding output cannot increase influence. If all effects on $B$ pass through
 one channel from an intermediate system $M$, its contraction coefficient
 $\eta$ gives $\kappa(A\to B)\le\eta\kappa(A\to M)$.
 Proposition~\ref{prop:influence} proves these statements, including the
@@ -88,15 +63,14 @@ classical Dobrushin formula. The channel must be the same for every
 intervention. A hidden common cause or retained side input cannot silently
 be treated as a fresh sensor channel.
 
-Records and interventions can occur in one interaction, but have different
-roles. A detached record retains a past difference; a later operation on
+The distinction also runs through the physical history of a record. Recording and intervention can occur in one interaction, yet the resulting dependence and the available causal route play different roles. A detached record retains a past difference; a later operation on
 the source cannot change its marginal. Recontact, transfer and repair can
 change it through actual couplings. This separation will let us identify
 which benefit comes from the current world and which comes from history.
 
 \section{Why the past can improve present action}
 
-Let a fair world bit $W_t$ flip independently with probability $q<1/2$
+A participant acts upon the world it can encounter, but the world it encounters now is related to the world it encountered before. To determine the physical value of that relation, let a fair world bit $W_t$ flip independently with probability $q<1/2$
 per slot. A sensor gives a reading $R_t$, and an actuator sets an action
 bit $b_{t+1}$. Success means $b_{t+1}=W_{t+1}$. A memoryless controller
 uses only the current reading and independent private randomness.
@@ -112,8 +86,7 @@ Then its failure probability obeys
  \Pr(b_{t+1}\ne W_{t+1})\ge
  \frac12[1-(1-2q)\kappa_{\rm s}\kappa_{\rm c}].
 \]
-The product expresses a physical constraint: a control route cannot
-recover a distinction the fresh sensing route has already lost.
+The product identifies where a capacity to act is limited. In this fresh sensing route, a downstream control cannot recover the distinction that an upstream channel has lost.
 Appendix~\ref{sec:agency}, Proposition~\ref{prop:viable}, proves the bound
 and states its common-cause counterexample. A correlated old register can
 help without any new sensing influence; it belongs in the memory account.
@@ -124,7 +97,7 @@ At $(q,\nu,\mu)=(.02,.1,.05)$ its risk is $.1544$.
 Even a perfect actuator restricted to this one-reading sensor cannot beat
 $.116$.
 
-Retain three successive readings and act on their majority instead. Exact
+The present reading is not the only possible source of a distinction about the world. Retain three successive readings and act on their majority instead. Exact
 enumeration gives risk $.10822784$, including the imperfect actuator.
 This beats every memoryless controller in the specified menu. The past is
 useful because a persistent world correlates its earlier states with its
@@ -136,18 +109,14 @@ Corollary~\ref{cor:memory} and Appendix~\ref{app:circuit} give the exact
 comparison. It supplies a task-specific necessity of historical
 dependence, not a theorem that every memory helps every task.
 
-This tracker still receives a functioning sensor as a standing gift.
-To explain continued participation, a record must also be able to affect
-whether the next sensor works.
+The history now changes what the tracker can accomplish, but its sensing route is still supplied at every encounter. A further step toward continued participation would let acquired evidence affect the availability of that route itself.
 
-\section{Let diagnosis maintain the same body}
+\section{How can a reading maintain the body that reads?}
 
-Give the tracker a continuing body bit $D_t$: zero is healthy, one damaged.
+The physical object to be maintained must now enter the process. Give the tracker a continuing body bit $D_t$: zero is healthy, one damaged.
 Damage arrives independently of the world after a task slot with probability $0<d<1$ and
 persists until repair. At the next slot a mixed diagnostic port produces
-$Y_t=D_t\oplus N_t$, with error probability $0<e<1/2$. Its purity is
-finite; it is the actual mixed-port instrument of HAFF-E, not access to
-hidden $D_t$.
+$Y_t=D_t\oplus N_t$, with error probability $0<e<1/2$. Its finite purity gives a mixed-port recording instrument of the kind developed in \emph{Measurement as Accessibility}; the controller receives the record rather than hidden $D_t$.
 
 When $Y_t=1$, swap a fresh healthy blank into the body and retain the old
 body state in the spent port. Otherwise leave it alone. With $D_t'$ the
@@ -157,7 +126,7 @@ post-repair body, the physical order is
  \ \xrightarrow{\text{sense and act}}\ (R_t,b_{t+1})
  \ \xrightarrow{\text{new damage}}\ D_{t+1}.
 \]
-It is the same continuing body, with its state changed by repair. A
+The repair changes the state of the continuing body rather than substituting a newly supplied sensing apparatus. A
 healthy body gives the original sensor error $\nu$; a damaged body gives
 a fair, uninformative reading. Concretely,
 \[
@@ -168,8 +137,7 @@ The fair-noise bit remains retained but outside the controller's readout
 menu. Reading it jointly would change the sensing task. Diagnostic
 orientation and error are known or separately calibrated.
 
-Write $x_t=\Pr(D_t=1)$ and $z_t=\Pr(D_t'=1)$. Only a damaged body missed
-by diagnosis remains damaged, so
+The effect of this feedback can be followed from encounter to encounter. Write $x_t=\Pr(D_t=1)$ and $z_t=\Pr(D_t'=1)$. Only a damaged body missed by diagnosis remains damaged, so
 \[
  z_t=ex_t,\qquad x_{t+1}=d+(1-d)ex_t,
  \qquad x_*=\frac{d}{1-(1-d)e}.
@@ -186,7 +154,7 @@ zero. The diagnostic record therefore changes the physical condition of
 later intervention. It does more than improve confidence about a past
 answer.
 
-Could an equally frequent maintenance schedule do just as well? Compare
+The causal role of the record is especially clear if the resources spent on repair are matched. Could an equally frequent maintenance schedule do just as well? Compare
 calendars independent of damage and all information about it, including
 diagnostic and world-sensor histories. Allow private randomization, and
 fix their long-run repair frequency. At $d=e=.1$ the diagnosis policy has
@@ -197,18 +165,11 @@ mean risk at least $.22172020$ in the same present-reading control menu.
 Its optimum balances gaps of five and six slots. Proposition~\ref{prop:calendar}
 proves the integer convexity bound for all calendars in this class.
 
-The comparison matches repair rate and the other per-slot port inputs,
-with one unit charged per actual repair. It does not match repair counts
-on every trajectory or establish an optimum over all record-based
-policies. In particular, inferring damage from older world-sensor readings
-is another historical strategy, outside the calendar class. The
-three-reading tracker and this diagnostic circuit establish distinct
-uses of history; the maintenance policy itself uses the current diagnosis.
+The comparison isolates the contribution of a reading by matching the long-run repair rate and other per-slot port inputs, with one unit charged per actual repair. Individual trajectories need not spend the same number of repairs. The class of independent calendars also leaves open strategies that infer damage from older world-sensor readings. The three-reading tracker and this diagnostic circuit illustrate two distinct ways in which records contribute to agency: one brings earlier encounters into action, and the other uses the current diagnosis to preserve the physical condition of a later encounter.
 
 \section{A maintained boundary has a resource history}
 
-For $n$ slots the circuit supplies nine fresh ports per slot and retains
-every spent one. Three begin blank; the other six contain the specified
+The continuation of a physical organization has a material history, not simply an error rate. For $n$ slots the circuit supplies nine fresh ports per slot and retains every spent one. Three begin blank; the other six contain the specified
 diagnostic, sensor and randomizing states. The maximum repair stock is
 $n$, even though expected repairs from a healthy start are at most
 $n\times.18791209$. An average activation rate does not specify stock
@@ -224,28 +185,23 @@ a maximally mixed preparation. It is neither measured dissipated heat
 nor the net work consumed by the run. Blank supply, storage, routing,
 gates and subsequent renewal still require physical provision.
 
-The model thus produces continued sensing over a supplied finite window.
-It invites a stronger boundary hypothesis: an agent is organized by
+Within its supplied finite window the circuit therefore maintains a physical route of intervention. This suggests a way of identifying an organizational boundary by what the process does: an agent is organized by
 relations whose future availability its own retained records help
 regulate. A selective test holds current discrimination, damage law and
 repair resources fixed while removing the use of diagnosis. A resulting
 loss of later sensing tests that causal path. Destroying a sensor or
 reducing stock would not isolate it.
 
-Formation asks more. The initial sensor, diagnostic orientation and repair
-menu are supplied here. History should also establish some of the
-relations later used by sensing, action or protection. T-DOME studies
+An organization that maintains a supplied route presents the next formation problem. The initial sensor, diagnostic orientation and repair menu are supplied here; a stronger history would establish some of the relations subsequently used in sensing, action or protection. T-DOME studies
 learned self-frameworks and priced calibration, while Brain Anchor
 studies learned routing and protection\cite{Liu2026TDOME_III,LiuBrainAnchor}.
 They offer mechanisms for that additional step in their own models.
 A common transition law, permissions and resource ledger are still needed
 before combining them with this body circuit.
 
-\section{Relational reality and the reach of the argument}
+\section{What persists when the values of a participant change?}
 
-The body remains organized while its stored values change. Its persistence
-is neither an intrinsic property of a state alone nor a reader's agreement
-to call it an agent. Repair and its absence have reproducible consequences
+The body in the preceding process remains organized while its stored values change. Its persistence is a property of the relations among sensing, diagnosis, intervention and repair, rather than an intrinsic property of one state or a reader's agreement to call it an agent. Repair and its absence have reproducible consequences
 for later sensing. We propose relational existence for such structures:
 they are well defined, stable and causally effective within a physical
 context of coupling, history and observation window. Changing that
@@ -274,15 +230,9 @@ resemblance is not independent physical evidence. Neither quantum
 correlation nor repair proves experience, ethical valuation or karmic
 continuity.
 
-Returning to the global question, the advance is specific. Recorded
-dependence has been separated from causal permission; history has been
-shown to extend a declared task capability; and a diagnostic record has
-been made to maintain the same body's next sensing route. These are
-pieces of a world that contains continuing participants. The next
-formation problem is how the couplings and repairable relations
-themselves arise and are coordinated across demands. Preserving that
-question makes the finite mechanism explanatory without mistaking its
-given architecture for the whole world.
+The distinction with which we began can now be given a physical form. A history of observed dependence does not establish a route of intervention; a declared intervention does establish a response that can be tested. Earlier encounters can enlarge the action capability of a participant, and the consequences of a diagnostic encounter can maintain the same physical body through which the participant subsequently senses. The organization persists through changes of its states because its relations are effective in its continuation.
+
+These mechanisms give substance to a relational notion of agency and existence within specified physical conditions. They also lead back to world formation. How can the couplings, diagnostics and repairable relations on which a participant depends themselves arise through its history, and how can their resource demands be coordinated? The finite construction locates the question in the physical organization of a continuing participant rather than in a choice of words for its observed behaviour.
 
 \input{references.tex}
 \end{document}

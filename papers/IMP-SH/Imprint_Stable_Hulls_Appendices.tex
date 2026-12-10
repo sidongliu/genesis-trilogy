@@ -1,6 +1,5 @@
 \input{shared_preamble.tex}
 \externaldocument[][nocite]{Imprint_Stable_Hulls_Main}[Imprint_Stable_Hulls_Main.pdf]
-\title{Stable Hulls as Imprint Integration:\\Relations, Anchors and the Cost of Joint Reading\\[0.5ex]\large Appendices}
 \renewcommand{\thesection}{S\arabic{section}}
 \renewcommand{\theequation}{S\arabic{equation}}
 \renewcommand{\thetable}{S\arabic{table}}
@@ -9,7 +8,12 @@
 \fi
 \let\retainedappendix\appendix
 \renewcommand{\appendix}{\retainedappendix\renewcommand{\thesection}{S\Alph{section}}}
+\makeatletter\let\r@FirstPage\@undefined\let\r@LastPage\@undefined\let\r@LastBibItem\@undefined\makeatother
 \begin{document}
+\title{Appendices to ``Stable Hulls as Imprint Integration: Relations, Anchors and the Cost of Joint Reading''}
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+\date{December 2026}
 \emergencystretch=2em
 \raggedbottom
 \hbadness=5000
@@ -22,6 +26,7 @@ derivations, counterexamples, conditions and interpretive background, with
 their stable labels. An S prefix distinguishes their displayed numbers.
 The finite checks supplied in \texttt{scripts/} verify the specified models;
 they do not certify the wider formation targets.
+\sloppy
 \input{appendix_body.tex}
 \input{references.tex}
 \end{document}

@@ -1,5 +1,18 @@
-\documentclass[12pt,a4paper]{article}
-\usepackage[margin=1in]{geometry}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
 \usepackage{amsmath,amssymb,amsthm,bm}
 \usepackage{xr-hyper}
 \usepackage{hyperref}
@@ -15,14 +28,9 @@
 \newtheorem{remark}[theorem]{Remark}
 \newtheorem{corollary}[theorem]{Corollary}
 
-\title{Thermodynamic Stability Constraints on Persistent Open Quantum Subsystems:\texorpdfstring{\\}{ }
-Control Algebra, Physical Actuation and Energy Cost}
 
-\author{Sidong Liu, PhD \\
-\small iBioStratix Ltd \\
-\small \texttt{sidongliu@hotmail.com}}
-
-\date{October 2026}
 
 
 \hypersetup{hidelinks}
+
+\makeatletter\let\switch@array\relax\makeatother

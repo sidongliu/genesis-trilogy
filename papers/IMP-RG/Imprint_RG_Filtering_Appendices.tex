@@ -1,14 +1,17 @@
 \input{shared_preamble.tex}
 \externaldocument[main-][nocite]{Imprint_RG_Filtering_Main}[Imprint_RG_Filtering_Main.pdf]
-\title{Renormalization and Imprint Filtering:\\
-Source Identification, Memory, and Calibration\\[0.5ex]\large Appendices}
 \renewcommand{\thesection}{S\arabic{section}}
 \renewcommand{\theequation}{S\arabic{equation}}
 \renewcommand{\thetable}{S\arabic{table}}
 \let\retainedappendix\appendix
 \renewcommand{\appendix}{\retainedappendix\renewcommand{\thesection}{S\Alph{section}}}
 \hypersetup{pdftitle={Renormalization and Imprint Filtering: Source Identification, Memory, and Calibration: Appendices}}
+\makeatletter\let\r@FirstPage\@undefined\let\r@LastPage\@undefined\let\r@LastBibItem\@undefined\makeatother
 \begin{document}
+\title{Appendices to ``Renormalization and Imprint Filtering: Source Identification, Memory, and Calibration''}
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+\date{December 2026}
 \emergencystretch=2em
 \raggedbottom
 \hbadness=5000
@@ -21,6 +24,7 @@ derivations, counterexamples, conditions and interpretive background, with
 their stable labels. An S prefix distinguishes their displayed numbers.
 The finite checks supplied in \texttt{scripts/} verify the specified models;
 they do not certify the wider formation targets.
+\sloppy
 \input{appendix_body.tex}
 \input{references.tex}
 \end{document}

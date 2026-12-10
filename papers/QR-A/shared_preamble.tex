@@ -1,5 +1,18 @@
-\documentclass[12pt]{article}
-\usepackage[margin=1in]{geometry}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{graphicx}
 \usepackage{xr-hyper}
@@ -23,14 +36,9 @@
 \newcommand{\conv}{\operatorname{conv}}
 \newcommand{\Herm}{\operatorname{Herm}}
 
-\title{Lorentzian Read-out from Local Unitary Propagation:\\
-Clifford Relations, Causal Cones and Spectral Mass}
 
-\author{Sidong Liu, PhD \\
-\small iBioStratix Ltd \\
-\small \texttt{sidongliu@hotmail.com}}
-
-\date{October 2026}
 
 
 \hypersetup{hidelinks}
+
+\makeatletter\let\switch@array\relax\makeatother

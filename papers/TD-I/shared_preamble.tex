@@ -3,8 +3,22 @@
 % T-DOME three-paper series, Paper I -- October 2026 revision
 % ============================================================
 
-\documentclass[12pt]{article}
-\usepackage[margin=1in]{geometry}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\thefigure}{\arabic{figure}}
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{xr-hyper}
 \usepackage[hidelinks]{hyperref}
@@ -12,7 +26,6 @@
 \usepackage{booktabs}
 \usepackage{physics}
 \usepackage{graphicx}
-\usepackage{caption}
 \usepackage{array}
 \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
 \graphicspath{{TDOME_I_supplement/}}
@@ -25,14 +38,31 @@
 \newtheorem{corollary}[theorem]{Corollary}
 \newtheorem{conjecture}[theorem]{Conjecture}
 
-\title{Memory as a Usable Resource:\\
-Correlations, Records and Complete Endpoint Accounting}
 
-\author{Sidong Liu, PhD \\
-\small iBioStratix Ltd \\
-\small \texttt{sidongliu@hotmail.com}}
-
-\date{Revised October 2026}
 
 
 \hypersetup{hidelinks}
+
+\makeatletter\let\switch@array\relax\makeatother
+
+% Preserve original named destinations used by explicit companion-PDF links.
+% REVTeX/Hyperref names its section anchors differently from article.
+\usepackage{xparse}
+\newif\ifGTinappendix
+\let\GToriginalappendix\appendix
+\renewcommand{\appendix}{\GToriginalappendix\global\GTinappendixtrue}
+\let\GToriginalsection\section
+\let\GToriginalsubsection\subsection
+\let\GToriginalsubsubsection\subsubsection
+\RenewDocumentCommand{\section}{s o m}{%
+  \IfBooleanTF{#1}{\GToriginalsection*{#3}}{%
+    \IfNoValueTF{#2}{\GToriginalsection{#3}}{\GToriginalsection[#2]{#3}}%
+    \ifGTinappendix\pdfdest name{appendix.\Alph{section}} xyz\else\pdfdest name{section.\arabic{section}} xyz\fi}}
+\RenewDocumentCommand{\subsection}{s o m}{%
+  \IfBooleanTF{#1}{\GToriginalsubsection*{#3}}{%
+    \IfNoValueTF{#2}{\GToriginalsubsection{#3}}{\GToriginalsubsection[#2]{#3}}%
+    \ifGTinappendix\pdfdest name{subsection.\Alph{section}.\arabic{subsection}} xyz\else\pdfdest name{subsection.\arabic{section}.\arabic{subsection}} xyz\fi}}
+\RenewDocumentCommand{\subsubsection}{s o m}{%
+  \IfBooleanTF{#1}{\GToriginalsubsubsection*{#3}}{%
+    \IfNoValueTF{#2}{\GToriginalsubsubsection{#3}}{\GToriginalsubsubsection[#2]{#3}}%
+    \ifGTinappendix\pdfdest name{subsubsection.\Alph{section}.\arabic{subsection}.\arabic{subsubsection}} xyz\else\pdfdest name{subsubsection.\arabic{section}.\arabic{subsection}.\arabic{subsubsection}} xyz\fi}}

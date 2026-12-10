@@ -1,0 +1,30 @@
+{
+  "theorem_aliases": {
+    "thm:criterion": "thm:entropy-pure",
+    "prop:ghz": "prop:finite-metrics",
+    "conj:process-locality": "conj:locality"
+  },
+  "equation_aliases": {
+    "eq:intrinsic-rates": [
+      "2",
+      "3",
+      "theorem.2.1"
+    ],
+    "eq:criterion": [
+      "5",
+      "6",
+      "theorem.4.1"
+    ],
+    "eq:ec": [
+      "7",
+      "9",
+      "theorem.5.2"
+    ],
+    "eq:diam-radius": [
+      "8",
+      "9",
+      "theorem.5.2"
+    ]
+  },
+  "note": "AUX-only; frozen Main TeX/PDF unchanged. Equation links target their parent theorem anchors."
+}

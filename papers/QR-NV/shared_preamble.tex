@@ -1,5 +1,19 @@
-\documentclass[12pt,a4paper]{article}
-\usepackage[margin=1in]{geometry}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
 \usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array}
 \usepackage{xr-hyper}
 \usepackage[hidelinks]{hyperref}
@@ -14,9 +28,5 @@
 \newcommand{\ran}{\operatorname{ran}}
 \newcommand{\E}{\mathbb E}
 \hypersetup{pdftitle={No View from Nowhere: Source Selection, Physical Reaction and Read-out Closure in Q-RAIF},pdfauthor={Sidong Liu}}
-\title{\textbf{No View from Nowhere}\\\large Source Selection, Physical Reaction and Read-out Closure in Q-RAIF}
-\author{Sidong Liu, PhD\\\small iBioStratix Ltd\\\small\texttt{sidongliu@hotmail.com}}
-\date{October 2026 working revision\\\small Series record DOI:
-\href{https://doi.org/10.5281/zenodo.20284454}{10.5281/zenodo.20284454}}
-
 \hypersetup{hidelinks}
+\makeatletter\let\switch@array\relax\makeatother

@@ -1,13 +1,22 @@
 \input{shared_preamble.tex}
 \externaldocument[app-][nocite]{TDOME_III_Appendices}[TDOME_III_Appendices.pdf]
+\makeatletter\let\r@FirstPage\@undefined\let\r@LastPage\@undefined\let\r@LastBibItem\@undefined\makeatother
 \begin{document}
+\title{Keeping a Self-Model Calibrated:\\
+Drift Detection, the Price of Keeping Up,\\
+and Reliability in a Closed Loop}
+
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+
+\date{December 2026}
 \emergencystretch=2em
 \raggedbottom
-\maketitle
 \begin{abstract}
-A learned way of reading the world can cease to fit its own instrument.
-We ask how an acquired reading relation can diagnose drift, price
-further evidence and maintain the body that makes reading possible.
+A relation learned through a changing history may remain in a participant
+after the conditions that made it reliable have changed. We ask how that
+acquired relation can take part in diagnosing drift, obtaining further
+evidence and maintaining the body through which the evidence arrives.
 T-DOME II supplies one formation mechanism; the maintenance models here
 use a readout-and-calibration family with separately specified dynamics. Even record laws delay detection and leave the correction's
 sign unresolved. A scalar Gaussian comparison gives an all-policy
@@ -24,33 +33,32 @@ separate numerical realizations are retained in the appendices; they do
 not combine into an indefinitely renewed apparatus or an experience
 criterion.
 \end{abstract}
+\maketitle
 
 \section{How does a formed frame remain answerable to the world?}
 \label{read:question}
 
-A process can learn which of its channels matters to a task, retain that
-relation and let it select the next reading. It has not thereby learned
-how long the relation will remain correct. Its instrument can change;
-the body that supports its readings can fail. A useful history must then
+The organization that makes a world readable is itself part of that
+changing world. A process can learn which of its channels matters to a
+task, retain that relation and let it select the next reading. Neither
+the relation to the task nor the body that supports the reading is
+guaranteed to remain as it was. A learned way of reading the world can cease to fit its own instrument. A useful history must then
 do more than repeat a successful answer. It must expose error, distinguish
 possible causes and help decide whether restoring access is worth its
 price.
 
 This is the third step of the memory--self--introspection route.
-T-DOME I prices task-relevant records and the loss from interpreting them
-through a wrong posterior\cite{Liu2026TDOME_I}. T-DOME II constructs a
-finite retained task--channel relation that selects a later
-read\cite{Liu2026TDOME_II}. Its formation comparison matches one test
+\emph{Memory as a Usable Resource: Correlations, Records and Complete Endpoint Accounting}~\cite{Liu2026TDOME_I} prices task-relevant records and the loss from interpreting them through a wrong posterior. \emph{Reference Frames Selected by History: The Capability and Cost of a Bounded Agent's Self-Frame}~\cite{Liu2026TDOME_II} constructs a finite retained task--channel relation that selects a later read. Its formation comparison matches one test
 read, not total acquisition or processing cost: the comparator receives
 a free oracle coefficient. Here we ask how an acquired reading relation
 continues to guide its own revision and physical availability.
 
-The models have distinct retained objects: Paper I's feedback posterior
-and readout likelihood, Paper II's signed task--channel code, and this
-paper's instrument and body beliefs. Section 2 uses Paper II's in-frame
-blind spot. The gain/sign and body-gated models below instead develop
-Paper I's readout-and-calibration family; they do not evolve Paper II's
-two-bit code. Their drift, references and body transitions are supplied
+The models have distinct retained objects: \emph{Memory as a Usable Resource}'s feedback posterior
+and readout likelihood, the signed task--channel code in \emph{Reference Frames}, and this
+paper's instrument and body beliefs. Section 2 uses the in-frame
+blind spot of \emph{Reference Frames}. The gain/sign and body-gated models below instead develop
+\emph{Memory as a Usable Resource}'s readout-and-calibration family; they do not evolve the
+two-bit code of \emph{Reference Frames}. Their drift, references and body transitions are supplied
 separately.
 
 Within Genesis Trilogy this is a subject-side formation problem, connected
@@ -75,7 +83,7 @@ conditionally independent records then has the same law for the two
 signs. No statistic of that sequence identifies the direction of repair
 (Proposition~\ref{app-prop:first_order_nonidentifiability}).
 
-This is an actual blind spot of T-DOME II's two-channel reader, not only
+This is an actual blind spot of the two-channel reader in \emph{Reference Frames}, not only
 a chosen noise model. Let $x\sim\mathcal N(0,I_2)$, consequence
 $y=\rho u\cdot x+\xi$ with noise variance $s^2>0$, and let the frame
 read only $v\cdot x$. The angle from $v$ to the task direction $u$ is
@@ -148,7 +156,7 @@ Gaussian priors and observations, a posterior-optimal decoder and
 controllable nonnegative real precision attain the variational optimum
 with constant precision. Whole reading counts retain the
 continuous-precision relaxation as a lower bound; an admissible schedule
-is needed for equality. For T-DOME I's local quadratic loss,
+is needed for equality. For \emph{Memory as a Usable Resource}'s local quadratic loss,
 $c=k_BTG/2$, Corollary~\ref{app-cor:driftlaw} yields
 \[
  C-\tfrac12 k_BTG\nu^2\le L^*\le C,\qquad
@@ -182,8 +190,7 @@ Appendix~\ref{app-sec:SRCR}.
 An acting body supplies some of the missing distinctions. The joint
 model has a persistent diagonal body bit $B=\pm1$, fresh fair food
 pointer $X=\pm1$, pointer records, a bounded instrument and a paid
-field-driven flip imported from Q-RAIF B, with its drive-state success
-law and energy account\cite{Liu2026QRAIF_B}. The instrument reads with likelihood
+field-driven flip imported from \emph{Thermodynamic Stability Constraints on Persistent Open Quantum Subsystems: Control Algebra, Physical Actuation and Energy Cost}~\cite{Liu2026QRAIF_B}, with its drive-state success law and energy account. The instrument reads with likelihood
 $(1+m\sigma g x)/2$ for outcome $m=\pm1$ and carrier $x=\pm1$,
 where $g>0$ is gain magnitude and
 $\sigma=\pm1$ its orientation. Wrong discrete settings give fair
@@ -206,7 +213,7 @@ out a state. Jointly relabelling all those kernels and their labels
 restores the obstruction (Proposition~\ref{app-prop:nostandard}). The
 standard is thus a physical dispatch permission, not an answer obtained
 merely by acting more often. This is the calibration counterpart of
-HAFF-G's internal executor architecture\cite{Liu2026HAFF_G}.
+the internal executor architecture of \emph{Structural Limits of Unification: History-Formed Permissions and the Reach of Internal Explanation}~\cite{Liu2026HAFF_G}.
 Appendix~\ref{app-sec:autonomous} retains the full symmetry argument,
 moment inversion and ledger.
 
@@ -340,7 +347,7 @@ the internal model must preserve.
 
 \section{What must be supplied to keep the loop running?}
 
-The principal resource declarations cannot be inferred from a posterior.
+The ability to act on an acquired model depends on resources carried by the body and its surroundings, not just on the information in that model.
 Let each fragment contain $n$ elementary memories, each field packet have
 mean occupation $N$, and its dimensionless gate strength be $\lambda$.
 For the access-gated comparison the declarations are:
@@ -399,7 +406,7 @@ symbols $s,\kappa,t$ for $s_{\rm f},\kappa_{\rm sw},\mu_3$ in that witness.
 
 \section{A model that participates in maintaining its own access}
 
-The retained relation has acquired three different causal roles. It
+What changes when a participant can inquire into the reliability of its own access? In these models the retained relation has acquired three different causal roles. It
 authorizes a task only when its expected value pays its charges; it
 forecasts what another permitted record could change; and it prices
 restoring the body that will make a later invocation possible. These
@@ -413,16 +420,30 @@ functional gains as well. A further subject claim concerns how such
 relations organize participation across tasks, and needs evidence that
 distinguishes that claim from the generic control account.
 
-That is a constructive functional step in subject formation. Its inputs
-are still substantial: record streams, bounded transition family,
+Subject formation here concerns an acquired relation that takes part in
+maintaining the access through which further relations can be acquired.
+The constructions depend on supplied record streams, a bounded transition family,
 reference labels, body gate, drive, clocks where used and processing
 permissions. Forming those structures together and attaining a complete
 cyclic processing and heat-transport ledger remain stronger tasks.
 Recurrent optimal repair without an elapsed-time counter is not proved
-by the finite witness. BRAIN's multiport body needs its own clock and
-kernel mapping\cite{Liu2026BRAIN}; Foundation III's history-selected
+by the finite witness. The multiport body in \emph{The Brain as a Plastic Observable-Algebra Network: Learning Shared Access from Sensorimotor History}~\cite{Liu2026BRAIN} needs its own clock and kernel mapping; Foundation III's history-selected
 protection and physical return have their own resource
 protocol\cite{Liu2026FIII}.
+
+Taken together, the three papers address a loop in the formation of a
+participant. Retained history selects access, and the readings and actions
+made possible by that access shape the history retained next. The blind
+spots of a selected frame can require evidence from outside it, while the
+acquired model can decide whether paying to restore the body that supports
+access is worthwhile. The feedback loop thus concerns the formation and
+maintenance of the conditions of further participation, with its links
+exhibited in separate models rather than established here in one continuing
+physical history. These mechanisms concern actual relations of access, whether the
+reader is biological or artificial. This account can be tested through the interventions
+proposed in \emph{Memory as a Usable Resource}~\cite{Liu2026TDOME_I}:
+substituting history from an unrelated coupling and disrupting the relevant
+relation while holding record count fixed.
 
 Consciousness III asks whether maintained dispositional self-knowledge
 and causal return bear on reflective continuity\cite{Liu2026CIII}.

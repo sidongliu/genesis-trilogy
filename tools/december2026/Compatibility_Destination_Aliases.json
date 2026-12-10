@@ -1,0 +1,167 @@
+{
+  "HAFF_D_Appendices.pdf": {
+    "appendix.E": {
+      "target": "section*.50",
+      "evidence": "SE: Modular definitions and candidate checks, printed page 58",
+      "occurrences": 1
+    },
+    "subsection.6.1": {
+      "target": "section*.20",
+      "evidence": "S6.1: Conservation before geometric interpretation, printed page 18",
+      "occurrences": 2
+    },
+    "subsection.6.2": {
+      "target": "section*.21",
+      "evidence": "S6.2: The second-order test, printed page 19",
+      "occurrences": 1
+    },
+    "appendix.J": {
+      "target": "section*.77",
+      "evidence": "SJ: Supported apparatus and an acquired-record source return, printed page 102",
+      "occurrences": 1
+    },
+    "appendix.A": {
+      "target": "section*.39",
+      "evidence": "SA: Finite-return estimates and spatial clock work, printed page 40",
+      "occurrences": 1
+    },
+    "appendix.D": {
+      "target": "section*.49",
+      "evidence": "SD: Common-action implementations and their unresolved joins, printed page 57",
+      "occurrences": 2
+    },
+    "appendix.B": {
+      "target": "section*.43",
+      "evidence": "SB: Complete export and gravitational transport, printed page 47",
+      "occurrences": 1
+    },
+    "appendix.H": {
+      "target": "section*.69",
+      "evidence": "SH: Running horizons, source states and clocks, printed page 87",
+      "occurrences": 2
+    },
+    "appendix.C": {
+      "target": "section*.47",
+      "evidence": "SC: Sustained renewal and a sharp informative return, printed page 52",
+      "occurrences": 1
+    },
+    "subsection.8.2": {
+      "target": "section*.25",
+      "evidence": "S8.2: The source of a calibrated feedback actuator, printed page 21",
+      "occurrences": 2
+    }
+  },
+  "HAFF_D_Main.pdf": {
+    "section.2": {
+      "target": "section*.4",
+      "evidence": "2: The same history selects a coupling and emits a field, printed page 3",
+      "occurrences": 1
+    }
+  },
+  "HAFF_Postscript_Appendices.pdf": {
+    "equation.2": {
+      "target": "equation.A.2",
+      "evidence": "eq:number, S2, Appendix SA",
+      "occurrences": 1
+    }
+  },
+  "HAFF_F_Appendices.pdf": {
+    "subsection.B.1": {
+      "target": "section*.26",
+      "evidence": "SB.1: Partly mixed ports: acquisition, reading and action, printed page 20",
+      "occurrences": 3
+    },
+    "subsection.B.2": {
+      "target": "section*.27",
+      "evidence": "SB.2: Old references change the acquisition boundary, printed page 22",
+      "occurrences": 2
+    },
+    "section.1": {
+      "target": "section*.3",
+      "evidence": "S1: When the complete endpoint forgets the order, printed page 2",
+      "occurrences": 1
+    },
+    "section.2": {
+      "target": "section*.5",
+      "evidence": "S2: A chain recorded without timestamps, printed page 3",
+      "occurrences": 1
+    },
+    "appendix.A": {
+      "target": "section*.24",
+      "evidence": "SA: Exact checks of the order protocol, printed page 19",
+      "occurrences": 1
+    },
+    "subsection.2.3": {
+      "target": "section*.9",
+      "evidence": "S2.3: What removes identification, printed page 5",
+      "occurrences": 1
+    },
+    "section.3": {
+      "target": "section*.10",
+      "evidence": "S3: Which boundary gives the chain a direction?, printed page 6",
+      "occurrences": 1
+    },
+    "section.7": {
+      "target": "section*.18",
+      "evidence": "S7: Records and dissipation, printed page 14",
+      "occurrences": 3
+    },
+    "section.5": {
+      "target": "section*.15",
+      "evidence": "S5: Intervention and the agent's time order, printed page 9",
+      "occurrences": 1
+    }
+  },
+  "HAFF_F_Main.pdf": {
+    "section.3": {
+      "target": "section*.5",
+      "evidence": "3: When a trace enters the process that uses it, printed page 4",
+      "occurrences": 2
+    }
+  },
+  "HAFF_G_Appendices.pdf": {
+    "section.5": {
+      "target": "section*.7",
+      "evidence": "S5: A self-grounding selection, printed page 9",
+      "occurrences": 1
+    },
+    "section.8": {
+      "target": "section*.10",
+      "evidence": "S8: What the executor leaves specified, printed page 16",
+      "occurrences": 1
+    },
+    "appendix.A": {
+      "target": "section*.13",
+      "evidence": "SA: Proofs and constructions for sharp selection, printed page 20",
+      "occurrences": 1
+    }
+  },
+  "CIII_Finite_Self_Models_Appendices.pdf": {
+    "subsection.7.1": {
+      "target": "section*.23",
+      "evidence": "S7.1: Which equivalence an experiment establishes, printed page 19",
+      "occurrences": 1
+    }
+  },
+  "HAFF_G_Main.pdf": {
+    "section.2": {
+      "target": "section*.4",
+      "evidence": "2: A formed record becomes the next program, printed page 3",
+      "occurrences": 1
+    }
+  },
+  "CIII_Finite_Self_Models_Main.pdf": {
+    "section.7": {
+      "target": "section*.12",
+      "evidence": "7: A reflective bridge must risk more than a control claim, printed page 10",
+      "occurrences": 4
+    }
+  },
+  "Imprint_World_as_Imprint_Main.pdf": {
+    "section.7": {
+      "target": "section*.9",
+      "evidence": "7: A self as maintained participation, printed page 9",
+      "occurrences": 2
+    }
+  }
+}

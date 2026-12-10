@@ -1,13 +1,18 @@
 \input{shared_preamble.tex}
 \externaldocument[][nocite]{QRAIF_A_Appendices}[QRAIF_A_Appendices.pdf]
+\makeatletter\let\r@FirstPage\@undefined\let\r@LastPage\@undefined\let\r@LastBibItem\@undefined\makeatother
 \begin{document}
+\title{Lorentzian Read-out from Local Unitary Propagation:\\
+Clifford Relations, Causal Cones and Spectral Mass}
+
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+
+\date{December 2026}
 \emergencystretch=2em
 \raggedbottom
-\maketitle
 \begin{abstract}
-How can propagation acquire a Lorentzian read-out when the costs of control
-are positive? We begin with a finite-range unitary step and separate its
-control norm, characteristic shell, spacetime form and spectral mass. For
+For human observers, propagation and control take place in a world with a Lorentzian geometry, even though the physical costs of control are positive. To understand how those structures can be related, we distinguish four properties of a finite-range unitary step: its control norm, characteristic shell, spacetime form and spectral mass. For
 a first-order Hermitian symbol with independent spatial coefficients, all
 bands share one quadratic shell exactly when the coefficients satisfy the
 corresponding Clifford relations. The frequency of the supplied evolution
@@ -22,29 +27,16 @@ point is a further result. These steps locate a conditional physical
 interface, leaving the carrier, time, accessible momentum window and
 formation of aligned control as distinct responsibilities.
 \end{abstract}
+\maketitle
 
 \section{Where could an indefinite direction come from?}
 \label{read:question}
 
-A process can pay a positive cost to control another process. Nothing in
-that fact says that the world through which either propagates must carry
-a Lorentzian metric. A positive quadratic form remains positive after
-every invertible change of variables. Writing one coordinate with a minus
-sign would add a new physical claim.
+An interaction changes relations, and some of those changes can be used to control later events. For human observers, the propagation of a physical influence has a Lorentzian geometry. Yet the energy used to control a process can be described by a positive quadratic form. What connects these two properties of physical interaction? A positive quadratic form remains positive under every invertible change of variables; the relative minus sign requires a physical origin of its own.
 
-Genesis Trilogy asks how a world, its readers and their physical interfaces
-form from a global quantum description. HAFF follows selected distinctions
-and geometric reconstruction, T-DOME follows historical organization, and
-Q-RAIF asks how control and reading connect to physical propagation. This
-paper pursues one precise part: which propagation condition supplies an
-indefinite read-out, and what must still be given before it becomes the
-common spacetime of interacting matter?
+In the Genesis Trilogy, the Holographic Alaya--Field Framework studies how changing relations can sustain persistent and readable forms. Q-RAIF asks how the operations available to a participant are connected to the propagation of physical effects. Human spacetime is one demanding case of that connection, rather than a geometry assigned to every possible interface. We ask what property of propagation supplies an indefinite characteristic form and what enables interacting matter to share it.
 
-We start with a local unitary dynamics, rather than assume Clifford
-generators for a chosen signature. The lattice of positions, neighborhood
-and step time are supplied. This does not yet explain their origin, but it
-lets us identify exactly which later structure follows from them. Four
-objects will remain separate:
+A local unitary dynamics with supplied lattice positions, neighbourhood and step time makes the question precise. Instead of assigning Clifford generators for a chosen signature, we ask which algebraic relations follow from the propagation itself. The following four quantities describe distinct aspects of the process:
 \begin{center}
 \small
 \begin{tabular}{P{2.6cm}P{4.7cm}P{5.8cm}}
@@ -59,9 +51,7 @@ Spectral mass & Rest gap and momentum curvature in a selected band & Positive-en
 \end{tabular}
 \end{center}
 Appendix~\ref{sec:objects} gives the definitions and
-Proposition~\ref{prop:sylvester} proves the positivity obstruction. The
-distinction is essential to finding a physical bridge rather than an
-identity between unlike quantities.
+Proposition~\ref{prop:sylvester} proves the positivity obstruction. The physical bridge must be established between these distinct properties of an interaction.
 
 \section{A unitary step makes a spectral question possible}
 
@@ -126,15 +116,11 @@ quadratic physical cone while its unconstrained symbol also has a flat
 band. The theorem covers every internal band, not that constrained class
 (Remark~\ref{rem:boundary}).
 
-These conditions give the argument its reach. The signature follows from
-the single-shell property of the supplied Hermitian evolution. The
-absence of birefringence, the linear band point and the evolution time
-still have to be physically obtained.
+Within this supplied Hermitian evolution, the single shell determines the signature. The physical origin of the linear band point, the absence of birefringence and the evolution time is a separate problem. Even when a single shell is present, the carrier itself limits the directions in which it can propagate.
 
 \section{What a finite carrier permits, and what a calibration certifies}
 
-Clifford relations constrain how many independent spatial directions a
-carrier can support. Write $s=2^\nu m$ with odd $m$. Then
+A spatial direction in this model is a momentum direction coupled to an independent internal generator. The size of the carrier therefore constrains the number of directions a single shell can sustain. Write $s=2^\nu m$ with odd $m$. Then
 \[
  d+[\mu\ne0]\le2\nu+1.
 \]
@@ -152,8 +138,7 @@ conjecture asks for a physical reason to favor full coupling and the
 qubit itself; it does not derive three dimensions from irreducibility
 (Conjecture~\ref{conj:minimal}).
 
-Finite records must also distinguish an exact identity from an approximate
-one. Proposition~\ref{prop:residual} in Appendix~\ref{sec:residual}
+The dimension bound concerns exact generators. A reader, however, encounters their relations through finite records and must distinguish an exact identity from an approximate one. Proposition~\ref{prop:residual} in Appendix~\ref{sec:residual}
 propagates calibrated anticommutator residuals and implementation error
 into a bound on each squared band energy. It is a forward certificate on
 the stated momentum window. It neither repairs approximate generators
@@ -168,8 +153,7 @@ than its average over the carrier.
 
 \section{A lattice reader must say which speed it reads}
 
-Here a read-out dictionary is the specified map from calibrated walk
-parameters to quantities such as rest energy, mass and inferred speed.
+The characteristic form governs a particular part of a walk's propagation. To find out what a physical reader can infer, we must connect its calibrated walk parameters to rest energy, mass and speed through a specified read-out dictionary.
 An effect menu is the set of measurement effects the reader is actually
 allowed to implement; a small such set need not certify an operator norm.
 
@@ -204,7 +188,7 @@ reduces that leakage. Which node, momentum window and speed observable
 the instrument reaches are therefore physical parts of the read-out map
 (Appendix~\ref{sec:readout}).
 
-That map can be calibrated. The companion mass--energy protocol uses
+That map can be calibrated. The protocol in \emph{Recovering Mass--Energy Equivalence within Algebraic Lorentzian Read-out: Spectral Mass, Lattice Windows and Finite Records} uses
 actual mixed-memory records, a uniform zero mode on a supplied ring and
 a fresh Gaussian oscillator drive to certify the coin angle
 \cite{Liu2026QRAIF_ME}. Appendix~\ref{sec:actual-cone} propagates its
@@ -222,7 +206,7 @@ testable failure boundary rather than global Lorentzian validity.
 
 \section{Why one species' shell is not everyone's spacetime}
 
-Suppose two species separately have quadratic spatial forms $Q_1,Q_2$.
+A cone read from one species does not yet constitute a common geometry for interacting matter. Suppose two species separately have quadratic spatial forms $Q_1,Q_2$.
 An off-diagonal one-particle coupling can mix them without changing those
 principal blocks. It cannot make their squared symbol scalar when
 $Q_1\ne Q_2$: Theorem~\ref{thm:mixing} gives a nonzero
@@ -267,33 +251,23 @@ further counterexamples, kept in Appendix~\ref{sec:species}.
 
 \section{Returning the shell to the physical interface}
 
-The single-shell result supplies an exact relation that other parts of
-the theory can consume. For a centered independent field input, Q-RAIF B
-prices a control generator by the expectation of its square. If a
+The characteristic form becomes part of a physical interface when the generators determining propagation also govern operations a participant can perform. For a centered independent field input, \emph{Thermodynamic Stability Constraints on Persistent Open Quantum Subsystems: Control Algebra, Physical Actuation and Energy Cost}\cite{Liu2026QRAIF_B} prices a control generator by the expectation of its square. If a
 calibrated invertible map makes that control the actual spatial symbol,
 state-independent charging is equivalent to the scalar-square shell
-condition\cite{Liu2026QRAIF_B}. Appendix~\ref{sec:physical-interfaces}
+condition. Appendix~\ref{sec:physical-interfaces}
 keeps the energy scale, alignment and commuting-free-evolution
 conditions. Its work form is the positive spatial pullback; it is not
 $\omega^2-Q$.
 
-Q-RAIF C uses the closed carrier's generators for an exact representation
-\cite{Liu2026QRAIF_C}. Discarding its drive is a different channel problem.
+\emph{Representing Control in the World: Retained History, Physical Sources and Renewal in Q-RAIF}\cite{Liu2026QRAIF_C} uses the closed carrier's generators for an exact representation. Discarding its drive instead gives a reduced channel whose accessible algebra must be determined.
 The mass--energy interface additionally needs the selected positive band
 and its positive-energy Poincar\'e representation; a symmetric pair of
 symbol eigenvalues alone does not supply either. A finite lattice window
 is not closed under arbitrary boosts.
 
-The world problem has consequently advanced to identifiable physical
-relations. A local Hermitian evolution with one shell supplies a Lorentzian
-characteristic form; its finite carrier constrains dimensions; actual
-records can calibrate a window; sufficiently accumulated interactions can
-align distinct speeds. A common interacting infrared regime, the origin
-of the carrier and clock, and historical formation of control alignment
-remain stronger generation tasks. The modular and geometric connections
+The question was how a positive control cost could be connected to propagation with an indefinite signature. A local Hermitian evolution with one shell supplies a Lorentzian characteristic form, while its finite carrier constrains the dimensions it can sustain. Records can certify the dictionary of a particular walk, and sufficiently accumulated interactions can align initially distinct speeds. These are successive physical relations, each with its own conditions. A common interacting infrared regime, the origin of the carrier and clock, and the historical formation of control alignment remain to be explained. The modular and geometric connections
 in Appendix~\ref{sec:relations} require their own continuum and state
-conditions. The present cone can enter those questions as a conditional
-output, without being treated as the spacetime of every possible process.
+conditions. The common matter cone sought in Conjecture S21 is a premise of the common-action conjecture in \emph{Selection, Maintenance and Gravitational Response: History-Formed Couplings and a Common Geometric Law}\cite{Liu2026HAFFD} (Conjecture S7.1): matter sources and geometric response must obey one law, giving physical content to the proposed account of gravity as adiabatic algebra evolution (Conjecture S4.2). An interface whose executable operations are not carried by those propagation generators, such as an artificial reader at the level of its operational relations, need not read out that cone. For human observers, the matter of the reader itself must share the cone with the matter it reads. The conditional cone established here gives those further inquiries a definite structure to connect to the relations through which human observers encounter their world.
 
 \input{references.tex}
 \end{document}

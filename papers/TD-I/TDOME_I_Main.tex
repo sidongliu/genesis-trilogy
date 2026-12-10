@@ -1,17 +1,25 @@
 % Copyright (c) 2025-2026 Sidong Liu. CC BY 4.0.
 \input{shared_preamble.tex}
 \newcommand{\TDappendix}[2]{\href{TDOME_I_Appendices.pdf\##1}{T-DOME I Appendices, #2}}
-\newcommand{\Fmain}[2]{\href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-F/HAFF_F_Main.pdf\##1}{HAFF-F, #2}}
+\newcommand{\Fmain}[2]{\href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/HAFF-F/HAFF_F_Main.pdf\##1}{\emph{The Arrow of Time}, #2}}
+\makeatletter\let\r@FirstPage\@undefined\let\r@LastPage\@undefined\let\r@LastBibItem\@undefined\makeatother
 \begin{document}
+\title{Memory as a Usable Resource:\\
+Correlations, Records and Complete Endpoint Accounting}
+
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+
+\date{December 2026}
 \emergencystretch=2em
 \raggedbottom
-\maketitle
 \begin{abstract}
-How does a physical past become a capability of the process that carries it?
-Our proposal is that records become usable history through their role in
-later action: they retain distinctions relevant to that action, enter an
-implemented control, and are interpreted through a readout that can be
-calibrated. A diagonal-pointer feedback task makes these relations precise.
+Changing relations can leave traces that endure long after the interaction
+that produced them. A continuing participant faces a further question:
+what makes those traces part of its own ability to act? We examine how
+retained distinctions enter an implemented control and acquire value through
+a readout that can itself be calibrated. A diagonal-pointer feedback task
+makes these relations precise.
 Its maximum gross work gain is accessible classical information times
 $k_BT$; history compression loses exactly its task-conditional information,
 and a wrong posterior has a relative-entropy price. A statistic preserving
@@ -26,16 +34,16 @@ begins with task-defined internal use; forming a participant that maintains
 and revises its access across changing tasks requires the further
 organization studied in the rest of the series.
 \end{abstract}
+\maketitle
 
 \section{What can a process do with its past?}
 \label{read:question}
 
-A world can retain a trace without containing a reader of that trace.
-Light may carry a distinction away from an event, a material change may
-preserve it, and a later interaction may respond to it. The formation
-question begins when that dependence becomes part of a finite process's
-own subsequent activity. What makes its past a resource for what it does
-next?
+The persistence of a relation and the persistence of a participant are
+different physical problems. A material change can outlast the interaction
+that formed it, and a later interaction may respond to that change. But
+a past becomes part of a participant only through relations within its
+continuing activity. What makes that past a resource for what it does next?
 
 Our answer concerns a relation among history, access and action. A process
 retains distinctions that matter to a later operation. Its physical
@@ -74,7 +82,7 @@ than define a subject by assumption.
 \section{From a physical trace to an internal action}
 \label{read:trace}
 
-HAFF-F supplies a minimal physical meaning of internal use. A source
+\emph{The Arrow of Time: From Physical Records to Usable History}~\cite{Liu2026HAFF_F} supplies a minimal physical meaning of internal use. A source
 first writes a memory $M$; that same register then controls an operation
 on an action target $A$ within the declared process. Changing $M$ before
 that operation changes what happens to $A$, while omitting the coupling
@@ -91,7 +99,7 @@ whether the retained distinction improves an allowed action. If the
 next task concerns a bit independent of all recorded variables, its
 mutual information with those records is zero, however well they reveal
 the order of earlier events. A chronology and an action-relevant history
-answer different questions. HAFF-F's acquired mixed records and complete
+answer different questions. \emph{The Arrow of Time}'s acquired mixed records and complete
 resource account supply the input for the feedback task below; its
 three-register reversal experiment has no thermal harvest hidden in it.
 
@@ -285,11 +293,11 @@ posterior of that full state can still be recursively sufficient; the
 example has discarded a key on which the next observation depends.
 A change of task can require still other distinctions.
 
-This is where T-DOME II begins. A current feedback posterior describes
+This is the question developed in \emph{Reference Frames Selected by History: The Capability and Cost of a Bounded Agent's Self-Frame}~\cite{Liu2026TDOME_II}. A current feedback posterior describes
 what the source is likely to be. A code selecting the next reading
 describes which relation the process should interrogate. The latter
-need not be sufficient for the former, or conversely. Paper II's learned
-task--channel code tests how retained history changes access itself;
+need not be sufficient for the former, or conversely. The learned
+task--channel code in \emph{Reference Frames} tests how retained history changes access itself;
 its learning proof has its own task and resource assumptions
 \cite{Liu2026TDOME_II}. The two papers give complementary mechanisms
 of task-shaped memory, rather than one universal compressed state.
@@ -359,12 +367,11 @@ when prepared from the degenerate thermal state. Reuse can pay for
 calibration; an apparatus that drifts too quickly cannot amortize it
 under the same assumptions. The scalar drift result stated in
 \TDappendix{theorem.22}{\S S6.5, Proposition S22, ``Drift law for self-calibration''}
-has its full proof in T-DOME III and its own Gaussian/precision
+has its full proof in \emph{Keeping a Self-Model Calibrated: Drift Detection, the Price of Keeping Up, and Reliability in a Closed Loop}~\cite{Liu2026TDOME_III}, under its Gaussian/precision
 conditions.
 
-The formed object here is modest but specific: reference interactions
-can build a representation of the readout, and later use can justify its
-cost. A fixed well-matched controller may work without learning that
+The reference interactions form a representation of the relation through
+which the process reads, and its later use can justify the cost of forming it. A fixed well-matched controller may work without learning that
 representation. When the readout is unknown or changes, calibration
 provides a mechanism for keeping the process's interpretation responsive
 to its own coupling. This is a positive step toward self-reference,
@@ -429,15 +436,15 @@ A memory kernel, a trace-distance revival and a readable historical
 record are consequently different objects. The temporal-influence
 discussion in \TDappendix{section.8}{\S S8, ``Operational temporal relations''}
 keeps their counterexamples and supplied time parameter separate from
-HAFF-F's order reconstruction. None of these diagnostics alone fixes the
+\emph{The Arrow of Time}'s order reconstruction. None of these diagnostics alone fixes the
 sign of the full ledger. A physical capability is funded by specific
 states and couplings, even when its reduced description is called memory.
 
 \section{From useful history to an organized participant}
 \label{read:participant}
 
-The proposal can now be stated more strongly than ``memory helps.'' A
-retained distinction changes which operation a process can successfully
+The value of a past depends on what it becomes in a continuing process. A
+retained distinction changes which operation that process can successfully
 perform. Task-shaped compression preserves what that operation needs;
 a readout model determines whether the distinction is used correctly;
 reference history can improve the model. These relations give past
@@ -487,13 +494,13 @@ change later reading choices and performance. If it supports
 maintenance, disrupting the relevant relation should affect what the
 process can keep available, even when record count is held fixed.
 Failure of those interventions to reveal the proposed dependence would
-undercut that mechanism in the system tested. T-DOME II studies how
+undercut that mechanism in the system tested. \emph{Reference Frames} studies how
 history selects the next channel and foreground\cite{Liu2026TDOME_II}.
-T-DOME III studies how such an organization diagnoses, reads and
+\emph{Keeping a Self-Model Calibrated} studies how such an organization diagnoses, reads and
 maintains its body while its interface changes\cite{Liu2026TDOME_III}.
 Their own constructions and permission classes carry those claims.
-The thermal price here is not a premise of Paper II's Gaussian formation
-proof. Paper III uses the local work-loss comparison only under its
+The thermal price here is not a premise of the Gaussian formation
+proof in \emph{Reference Frames}. \emph{Keeping a Self-Model Calibrated} uses the local work-loss comparison only under its
 stated local or quadratic-loss conditions.
 
 The remaining formation gap is physical and organizational. This task

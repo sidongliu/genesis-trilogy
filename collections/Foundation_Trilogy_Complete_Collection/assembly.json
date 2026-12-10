@@ -1,5 +1,6 @@
 {
   "title": "Foundation Trilogy",
+  "edition": "December 2026",
   "members": [
     "F-I",
     "F-II",
@@ -10,59 +11,65 @@
       "pdf": "Foundation_Trilogy_Complete_Collection_Main.pdf",
       "front": "frontmatter_Main.pdf",
       "front_pages": 3,
+      "intro_page": 3,
       "members": [
         {
           "id": "F-I",
           "pdf": "../../papers/F-I/Foundation_I_v2_Main.pdf",
-          "sha256": "6d97f7458d6adada5630b04a6989b195ecce399698e5e9a0fd00c263eddeab47",
+          "sha256": "1c28016267202a0faf569e7116755a83cedd105936f8c92240162b8b7d9ef7c4",
           "page_start": 4,
-          "pages": 8
+          "pages": 11
         },
         {
           "id": "F-II",
           "pdf": "../../papers/F-II/Foundation_II_Main.pdf",
-          "sha256": "34695add4251a0554227a71b2bf1a2fc32ae4988e0797359803310061f30da4c",
-          "page_start": 12,
-          "pages": 8
+          "sha256": "049103582ca7425424ca97d2570174f2b5729f9164173f8484966c3cd2c01373",
+          "page_start": 15,
+          "pages": 11
         },
         {
           "id": "F-III",
           "pdf": "../../papers/F-III/Foundation_III_Main.pdf",
-          "sha256": "137d5f812bf5e7ff5d69599da0b6b8c29b64093871e55bf678da55b913eace96",
-          "page_start": 20,
-          "pages": 8
+          "sha256": "1bb44106efe3aecf10f577c7966ca5ec247c182eeefb61e731607566a20915cb",
+          "page_start": 26,
+          "pages": 11
         }
       ],
-      "member_cross_volume_links": 71
+      "pages": 36,
+      "sha256": "ba0670402941c2a9eceea44a4de9160f28161766efceeb58f9ac6315e6c00e43"
     },
     "Appendices": {
       "pdf": "Foundation_Trilogy_Complete_Collection_Appendices.pdf",
       "front": "frontmatter_Appendices.pdf",
       "front_pages": 3,
+      "intro_page": 3,
       "members": [
         {
           "id": "F-I",
           "pdf": "../../papers/F-I/Foundation_I_v2_Appendices.pdf",
-          "sha256": "8080f2f8aad667dfbb4c914d88f411468c489126f21658dfc3d8bc14bda221bb",
+          "sha256": "10d327bb1331ddb4efb743179a73f20a9561995b9fa546267567ebc7797b2709",
           "page_start": 4,
-          "pages": 26
+          "pages": 36
         },
         {
           "id": "F-II",
           "pdf": "../../papers/F-II/Foundation_II_Appendices.pdf",
-          "sha256": "8e6962262565a34e19108ffb263a79de8b7a500602443a190ba4ef1cede238fa",
-          "page_start": 30,
-          "pages": 20
+          "sha256": "95babc077c7e4f535ac9fb6a2f4642bb67e473e0c8d5cf6094c98ccb8421346d",
+          "page_start": 40,
+          "pages": 27
         },
         {
           "id": "F-III",
           "pdf": "../../papers/F-III/Foundation_III_Appendices.pdf",
-          "sha256": "07228809f538e31297744da6f6d4dab64b543f825343d96106dcbd6b87b2976e",
-          "page_start": 50,
-          "pages": 28
+          "sha256": "2a2e2654a71a366d3a24faaaef4d08f1a512d28f227e36294fefaf56e4d776de",
+          "page_start": 67,
+          "pages": 38
         }
       ],
-      "member_cross_volume_links": 3
+      "pages": 104,
+      "sha256": "f4446df5c5f74dca02d6759421b8c3fd1e35011ba1a5eb53f8f4bf07bc3fc413"
     }
-  }
+  },
+  "historical_assembly_sha256": "32b8fdc10b40cbd7ff24be67f540d4f167a6d1adff4fdb86cdfc88999095bd77",
+  "overview_in_main": false
 }

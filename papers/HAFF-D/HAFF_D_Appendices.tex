@@ -1,12 +1,21 @@
 \input{shared_preamble.tex}
 \externaldocument[main-][nocite]{HAFF_D_Main}[HAFF_D_Main.pdf]
-\title{Selection, Maintenance and Gravitational Response: History-Formed Couplings and a Common Geometric Law\\[0.5ex]\large Appendices}
-\hypersetup{hidelinks,pdftitle={Selection, Maintenance and Gravitational Response: Appendices}}
+
 \renewcommand{\thesection}{S\arabic{section}}
 \renewcommand{\theequation}{S\arabic{equation}}
 \renewcommand{\thetable}{S\arabic{table}}
-\hypersetup{pdftitle={Selection, Maintenance and Gravitational Response: History-Formed Couplings and a Common Geometric Law: Appendices}}
+\makeatletter
+\let\GTfrontmaketitle\maketitle
+\renewcommand{\maketitle}{\GTfrontmaketitle\def\abstract{\par\begingroup\small\begin{center}\textbf{Abstract}\end{center}}\def\endabstract{\par\endgroup}}
+\makeatother
+\usepackage{etoolbox}
+\AtBeginEnvironment{tabular}{\footnotesize\setlength{\baselineskip}{12pt}\renewcommand{\arraystretch}{0.9}}
 \begin{document}
+\title{Appendices to ``Selection, Maintenance and Gravitational Response: History-Formed Couplings and a Common Geometric Law''}
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+\date{December 2026}
+
 \emergencystretch=2em
 \raggedbottom
 \hbadness=5000

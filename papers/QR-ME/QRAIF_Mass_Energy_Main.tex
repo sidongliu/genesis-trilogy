@@ -1,13 +1,18 @@
 \input{shared_preamble.tex}
 \externaldocument[][nocite]{QRAIF_Mass_Energy_Appendices}[QRAIF_Mass_Energy_Appendices.pdf]
+\makeatletter\let\r@FirstPage\@undefined\let\r@LastPage\@undefined\let\r@LastBibItem\@undefined\makeatother
 \begin{document}
+\title{Recovering Mass--Energy Equivalence within Algebraic Lorentzian Read-out: Spectral Mass, Lattice Windows and Finite Records}
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+\date{December 2026}
 \emergencystretch=2em
 \raggedbottom
-\maketitle
 \begin{abstract}
-An instrument can report a mass without reading the invariant mass of a
-relativistic spectrum. We distinguish the required positive-energy
-translation representation from a finite device's dictionary. In a
+For human observers, mass and energy belong to the physical relations
+read through relativistic geometry. A finite instrument must acquire the
+relations that warrant such a reading. We distinguish a positive-energy
+translation representation from the dictionary used by a finite device. In a
 continuum forward-cone representation, the mass of mean four-momentum
 is at least mean spectral mass; equality means support on a single causal
 ray, which need not be sharp for massless states. A coined lattice walk
@@ -15,39 +20,46 @@ adds dispersion bias and a complete domain beyond which its inferred
 mass square is negative and the reading must be rejected. A fresh Gaussian
 field pulse then realizes the coin setting and fixes its resonance
 lifetime. Actual mixed-memory records at two time scales resolve phase
-aliasing and certify the setting at finite confidence. This connects
-setting, persistence and reading in a supplied apparatus, while preserving
-the separate problems of physical clock formation, accessible sectors and
-fundamental particle masses.
+aliasing and certify the setting at finite confidence. The result connects setting, persistence and reading within a supplied
+apparatus, making precise the further formation problems of physical
+clocks, accessible translation sectors and fundamental particle masses.
 \end{abstract}
+\maketitle
 
 \section{Which mass has the instrument measured?}
 \label{read:question}
 
-Mass and energy can be readings of the same four-momentum. That geometric
-statement does not guarantee that a finite instrument has accessed the
-relevant four-momentum, chosen its positive branch or stayed within the
-window where its conversion formula applies. A device can instead report
-packet spread, lattice dispersion or an aliased phase as a change of mass.
+What makes a distinction in a changing physical world recognizable as
+mass? For a human observer, mass and energy are related through the
+geometry of four-momentum. To read that relation, an instrument must
+reach the appropriate momentum sector, resolve its positive branch and
+operate within the validity of its conversion rule. Otherwise packet
+spread, lattice dispersion or an aliased phase can appear as a change
+of mass.
 
-Q-RAIF studies how a process inside the world reads and acts on it. In
-Genesis Trilogy this interface connects HAFF's world structure with
-T-DOME's historical organization of readers. Q-RAIF A identifies a
-Lorentzian characteristic form for a supplied local unitary propagation
-with a single shell; B attaches physical work and accuracy to an actual
-field actuator\cite{Liu2026QRAIFA,Liu2026QRAIFB}. Here we ask when a mass
-reading is warranted and how the conditions enter an actual record.
+Q-RAIF asks how the relations through which a participant acts connect
+with the propagation of physical effects. Within the Genesis Trilogy,
+HAFF studies the formation of persistent relations and T-DOME the
+historical organization of readers. \emph{Lorentzian Read-out from Local Unitary Propagation: Clifford Relations, Causal Cones and Spectral Mass}~\cite{Liu2026QRAIFA}
+identifies a Lorentzian characteristic form for a supplied local unitary
+propagation with a single shell; \emph{Thermodynamic Stability Constraints on Persistent Open Quantum Subsystems: Control Algebra, Physical Actuation and Energy Cost}~\cite{Liu2026QRAIFB}
+attaches physical work and accuracy to an actual field actuator. We now
+ask when a mass reading is warranted and how its conditions enter an
+actual record. Human relativistic geometry is the physical case under
+study, rather than a geometry assigned to every possible interface.
 
-We will first specify what makes relativistic mass meaningful. We then
-compare it with the mass computed from mean readings, identify the
-lattice dictionary's rejection region, and make its mass-setting coin
-both physical and readable. The Lorentzian arena, carrier, time and
-initial permissions remain supplied. The result concerns how a finite
-reader gains a justified mass-setting certificate, rather than why the
-Standard Model has its particular masses.
+A relativistic mass first requires a physical momentum representation.
+Even within that representation, mean readings and spectral values
+need not agree. A lattice instrument adds its own range of validity,
+and a setting within that range must be physically maintained and read.
+We follow these questions through a supplied Lorentzian arena, carrier,
+clock and repertoire of operations. The resulting certificate concerns
+a finite mass setting; the formation of fundamental particle masses
+requires the separate dynamics discussed below.
 
 \section{A relativistic spectrum requires more than a discrete step}
 
+The first question is what the momentum readings must represent.
 Use local orthonormal coordinates with signature $(-,+,\ldots,+)$ and
 $P=(E/c,\mathbf p)$. An observer is a future unit timelike vector $u$.
 For a future causal momentum, define
@@ -96,7 +108,8 @@ finite-spacing band into an exact boost-invariant shell.
 
 \section{A mean reading can be heavier than its spectral components}
 
-Let $\mu_\rho$ be the joint momentum distribution in a represented state.
+A justified spectral representation still leaves a choice of what the
+instrument estimates. Let $\mu_\rho$ be the joint momentum distribution in a represented state.
 Write $N(P)=\sqrt{-g(P,P)}$ on the forward cone. Spectral mass is the
 distribution of $N(P)/c$; an instrument that instead combines mean
 energy and momentum produces
@@ -135,7 +148,9 @@ free positive momenta cannot substitute for that account.
 
 \section{Before estimating a bias, check that the reading is real}
 
-For a supplied one-dimensional walk, coin rotation by
+A finite carrier may support a useful approximation to the continuum
+relations only over a particular range of readings. For a supplied
+one-dimensional walk, coin rotation by
 $0<\theta<\pi/2$ precedes conditional translation by $\pm a$ in time
 $\tau$. Its dispersion is
 $\cos(\omega\tau)=\cos\theta\cos(ka)$.
@@ -196,7 +211,9 @@ real mass.
 
 \section{A physical coin setting has a finite resonance lifetime}
 
-In the continuum symbol, a mass term anticommutes with the propagation
+A mass parameter that occurs in a propagation law must also have a
+physical setting if it is to be controlled. In the continuum symbol, a
+mass term anticommutes with the propagation
 coefficients. In three spatial dimensions a massive single-shell carrier
 needs at least four internal dimensions: two Weyl components coupled by
 the mass term. Appendix~\ref{sec:control} explains that algebraic slot
@@ -244,12 +261,13 @@ trials cannot share one unpriced noise history.
 
 \section{Records must resolve the phase branch they use}
 
+The lifetime of a setting determines which measurements can resolve it.
 To read the resonance, prepare independent zero-mode coins. After $j$
 pulses choose a calibrated $J=X$ or $Z$ axis, couple to a fresh memory
 of polarization $0<v\le1$ and read a binary outcome. The actual
 controlled-memory effects are $F_y^{(J)}=(I+yvJ)/2$, $y=\pm1$.
 The quadratures are measured in separate trials. Their basis, gain and
-clock are physical references, as in HAFF-E\cite{PaperE}.
+clock are physical references, as in \emph{Measurement as Accessibility: Measurement Permissions, Stable Records and Public Readout}~\cite{PaperE}.
 
 Read at $j=1$ and $j=n>1$, using $M$ trials for each of the four
 blocks. The two empirical vectors estimate
@@ -283,12 +301,14 @@ clock, archive and spent ports all remain in the ledger.
 
 \section{What mass--energy read-out has explained}
 
-The conditional invariant relation and the finite measurement task now
-have a concrete connection. A represented positive continuum sector
-defines spectral mass; mean readings have a precise non-collinearity
-bias; a lattice dictionary has its own real window; an actual field
-actuator supplies a coin setting and lifetime; independent recorded
-quadratures certify that setting with paid phase unwrapping.
+The question with which we began was how an instrument can come to
+read mass rather than merely assign a number to its records. A represented
+positive continuum sector defines spectral mass and determines the
+non-collinearity bias of mean readings. A lattice instrument has a
+separate window of validity. Within the supplied walk, an actual field
+actuator sets the coin and determines its resonance lifetime, while
+independent recorded quadratures certify the setting with paid phase
+unwrapping.
 
 The Standard Model fills the chirality-coupling slot through Higgs and
 Yukawa dynamics, while composite hadron masses require QCD field and
@@ -299,12 +319,13 @@ distinction between changing an effective sector and changing the fixed
 source-state notation. In curved geometry, a conserved global energy
 also needs a suitable time symmetry\cite{Wald1984}.
 
-Returning to the formation problem, the unresolved objects are specific:
-the usable translation sector, carrier, spatial support and clock,
-non-rest transport under the real channel, and a sustainable source-and-
-return apparatus. A finite resonance certificate removes one ideal
-read-out assumption. It does not create those remaining physical
-conditions, and its meaning depends on keeping them visible.
+The finite resonance certificate takes one step from a formal
+propagation parameter to a relation a reader can actually establish.
+The formation question is now more precise: how the usable translation
+sector, carrier, spatial support and clock arise, how the real channel
+supports non-rest transport, and how the source and return apparatus
+can be sustained together. These are the further conditions under which
+a mass reading could belong to the continuing history of its reader.
 
 \input{references.tex}
 \end{document}

@@ -1,5 +1,18 @@
-\documentclass[12pt,a4paper]{article}
-\usepackage[margin=1in]{geometry}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[T1]{fontenc}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\thefigure}{\arabic{figure}}
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
 \usepackage{amsmath,amssymb,amsthm,booktabs,array}
 \usepackage{xr-hyper}
 \usepackage[hidelinks]{hyperref}
@@ -10,10 +23,8 @@
 \newtheorem{definition}[theorem]{Definition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\Var}{\operatorname{Var}}
-\title{Renormalization and Imprint Filtering:\\
-Source Identification, Memory, and Calibration}
-\author{Sidong Liu, PhD\\iBioStratix Ltd\\
-\texttt{sidongliu@hotmail.com}}
-\date{October 2026}
+
 
 \hypersetup{hidelinks}
+
+\makeatletter\let\switch@array\relax\makeatother

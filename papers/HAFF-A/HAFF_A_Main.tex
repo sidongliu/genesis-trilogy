@@ -1,237 +1,302 @@
-\documentclass[12pt,a4paper]{article}
-\usepackage{arxiv}
-\usepackage{amsmath,amssymb,amsfonts,amsthm}
-\usepackage{physics}
-\usepackage{graphicx}
-\usepackage{array,booktabs}
-\usepackage{xr-hyper}
-\usepackage{hyperref}
-\externaldocument[][nocite]{HAFF_A_Appendices}[HAFF_A_Appendices.pdf]
-\hypersetup{pdftitle={Physical Coarse-Graining and the Problem of Emergent Geometry: The Holographic Alaya-Field Framework},pdfauthor={Sidong Liu}}
-\renewcommand{\shorttitle}{Physical Coarse-Graining and Emergent Geometry}
-\AtBeginDocument{\setlength{\headheight}{14.5pt}}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools,bm,graphicx,booktabs,longtable,tabularx}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{amsthm}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
-\newtheorem{corollary}[theorem]{Corollary}
-\newtheorem{definition}[theorem]{Definition}
-\newtheorem{remark}[theorem]{Remark}
-\newtheorem{example}[theorem]{Example}
 \newtheorem{conjecture}[theorem]{Conjecture}
-\title{Physical Coarse-Graining and the Problem of Emergent Geometry:\\
-The Holographic Alaya--Field Framework}
-\author{Sidong Liu, PhD \\[0.6ex] iBioStratix Ltd \\[0.8ex]
-\texttt{sidongliu@hotmail.com}}
-\date{October 2026}
+\renewcommand{\thetheorem}{\arabic{section}.\arabic{theorem}}
 \begin{document}
-\emergencystretch=2em
-\raggedbottom
-\hbadness=5000
-\vbadness=5000
-\maketitle
+\title{From Persistent Relations to Readable Geometry}
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+\date{December 2026}
 \begin{abstract}
-A global quantum state does not specify which of its degrees of freedom should count as the parts of a world. How can a physical process select persistent distinctions, make their relations readable, and support a spatial interpretation? We follow these questions in order. In a finite commuting-dephasing model, the fixed algebra selects direct-sum sectors and their coherence-decay rates define Euclidean relations. Coherent experiments can identify those rates; sector-label records cannot. An exact qubit criterion then shows why entropy alone does not identify the reduction. With tensor sites and a distance rule explicitly supplied, a GHZ experiment produces and certifies different finite geometries from the same source and operation family. These results establish steps in selection and reconstruction, rather than deriving spatial locality. The remaining formation problem is stated as a same-process conjecture: persistent organization and calibrated transfer responses must arise together and admit a common local limit. Complete proofs, measurement protocols and error budgets accompany the main argument.
+Physics describes a world of systems, interactions and regions, yet an account of how a spatial world emerges cannot simply inherit those divisions. The first question is what makes some distinctions within a changing whole persistent and physically accessible. We examine this question through specified quantum processes rather than by assigning a spatial partition in advance. In a finite commuting-dephasing system, the dynamics select persistent direct-sum sectors and determine Euclidean relations between their coupling signatures. Coherent probes can recover these relations, while measurements confined to the sectors cannot. An exact qubit criterion shows why equal output entropies need not establish operational equivalence. In a separate experiment with supplied tensor sites and a reconstruction rule, calibrated records certify non-isometric finite metrics, with explicit confidence and resource costs. Taken together, these results distinguish the formation of persistent parts, the readability of their relations and the emergence of spatial locality. A same-history conjecture asks whether persistent organization and calibrated transport can arise together and approach a common local continuum limit.
 \end{abstract}
+\maketitle
+\section{From a global state to a world with parts}\label{from-a-global-state-to-a-world-with-parts}
 
-\section{From a global state to a world with parts}
-\label{sec:intro}
+A physical description usually begins with a world already divided into things. Quantum theory assigns states to systems and subsystems; field theory speaks of observables associated with regions; experiments distinguish what is prepared, what interacts and what is measured. These divisions make physical reasoning possible. Yet a theory that seeks to explain the emergence of geometry cannot take all of them for granted. It must also ask how a changing physical process makes some distinctions persistent enough to function as parts of a world.
 
-We begin with a global quantum state. Before calling any of its degrees of freedom a particle, an apparatus or a region, we ask what makes those divisions physically significant. Writing down a state on a Hilbert space does not, by itself, answer this question. Entanglement is defined relative to subsystems; a distance relates objects already distinguished. If we start by assigning those objects to spatial positions, a subsequent reconstruction of geometry has inherited part of what it was meant to explain.
+Two familiar strategies exemplify the structural issue. One studies how interactions suppress quantum coherence after separating a system from what surrounds it; another seeks geometrical meaning in correlations between previously identified parts of a total state. Both begin with a description of the relevant parts. This leaves a prior question: why should a particular division of the whole, among the divisions that can be written mathematically, acquire physical significance?
 
-This is a problem about physical structure, not just notation. Observable algebras can induce subsystem descriptions \cite{Zanardi2001,Zanardi2004}. A fixed pure state can even be given different prescribed Schmidt decompositions by tailoring the observables \cite{HarshmanRanade2011}. Thus an entanglement pattern, without an account of the observables and their availability, cannot select a unique division into parts. The question is what the interactions actually preserve, distinguish and expose to further interactions.
+A global quantum state alone cannot settle this question. Entanglement is relative to a subsystem description, and a distance relates objects already distinguished. Observable algebras can induce different subsystem structures \cite{ref1,ref2}; even the entanglement properties attributed to a fixed pure vector can change with the observables assigned to it \cite{ref3}. Choosing an algebra, however, is not yet explaining why the corresponding observations can be made. The physically consequential distinction is between a decomposition that can be written and one whose content an interaction preserves, exposes and makes available for further action.
 
-The Holographic Alaya--Field Framework (HAFF) approaches the world side of this problem. Its starting object is an unfactorized source; the name \emph{Alaya-Field} borrows from Yog\=ac\=ara without assigning the source a mind. To find a physical basis for parts, we study what interactions preserve before assigning those parts a geometry. The finite models below test steps in that route; they are not a derivation of the source itself.\footnote{The algebraic source is $(\mathcal H_U,\mathcal A_U,\Omega)$ with a cyclic and separating vector. The finite calculations use density operators on declared carriers. A pure carrier vector does not separate its full matrix algebra, and a Type~III source has no intrinsic trace entropy \cite{Haag1996}. No Type~III entropy formula is obtained from the finite models.}
+The Holographic Alaya--Field Framework (HAFF) addresses this world-side problem. Its algebraic source is described by a Hilbert space, an algebra of observables and a state. The term \emph{Alaya--Field}, borrowed from Yogācāra, names the unfactorized starting description; it does not assign consciousness to the source. We use these mathematical objects to examine changing relations and the relatively enduring forms they may sustain, without identifying the formal description with the whole of reality. For human observers, spatial geometry is one form in which such organization becomes manifest. Why that form is available remains a question for the theory, not an assumption built into its starting point.
 
-We take one such step at a time. First, can an interaction choose persistent parts without a spatial partition? Second, what relations between them can another physical system read? Third, when do those relations justify a geometry, and when would that geometry deserve to be called space? Dynamics is needed to ask the first question: the global state alone supplies neither the coupling nor its time scale. Our first model therefore states those inputs, then asks which further choices they remove.
+The present paper follows a connected sequence of physical questions. A given interaction may select distinctions that persist without first arranging them in space. The rates governing those distinctions may determine relations, but determining a relation does not make it readable. Even readable data need a justified reconstruction rule before they can support a claim about geometry. We establish exact results for each of these tasks, then identify the further dynamical bridge needed to call the resulting structure space.
 
-Throughout, a quantum channel is a completely positive trace-preserving map on states; its adjoint acts on observables. A fixed algebra consists of observables left unchanged by the evolution. Its centre contains the distinctions common to all its operators. We introduce tensor sites, mutual information and a distance rule only when the reconstruction experiment needs them. Proofs and additional tests are in the accompanying appendices; their labels are linked directly from this text.
+The finite calculations use declared carriers and density matrices; in the broader algebraic formulation the source is \((\mathcal H_U,\mathcal A_U,\Omega)\), with \(\Omega\) cyclic and separating. A pure vector is not separating for a full finite matrix algebra, and type-III algebras do not admit an intrinsic trace entropy \cite{ref4}. The finite and algebraic settings therefore have distinct technical conditions. A channel acts as a completely positive, trace-preserving map on states and by its adjoint on observables. We introduce a spatial site representation only when an experiment explicitly requires one. The corresponding proofs, measurement constructions and error budgets are collected in the Appendices.
 
-\section{What can an interaction select?}
-\label{read:selection}
+\section{What an interaction makes persistent}\label{what-an-interaction-makes-persistent}
 
-Consider a finite carrier with commuting Hermitian coupling operators $A_k$ and positive rates $\gamma_k$. In a specified interaction picture, let
-\begin{equation}
-\mathcal L(X)=-\frac12\sum_k\gamma_k[A_k,[A_k,X]],\qquad
-\Phi_t=e^{t\mathcal L}.
-\label{read:generator}
-\end{equation}
-The carrier, its division from the environment, the operators and the clock used for $t$ are supplied. No spatial arrangement of the carrier's internal sectors is needed. This is the standard commuting-dephasing setting, not a proposed derivation of all microscopic dynamics \cite{Fagnola2019}.
+Consider a finite quantum carrier acted upon by commuting Hermitian operators \(A_k\), with positive dephasing rates \(\gamma_k\). In a specified interaction picture the observable dynamics is
 
-Ask what survives this process. The Hilbert--Schmidt identity
 \[
--\langle X,\mathcal L(X)\rangle
-=\frac12\sum_k\gamma_k\|[A_k,X]\|^2
+\mathcal L(X)=-\frac12\sum_k\gamma_k[A_k,[A_k,X]],
+\qquad \Phi_t=e^{t\mathcal L}. \tag{1}
 \]
-shows that the fixed observables are exactly those commuting with every coupling. Simultaneous eigenspaces then give the following result.
 
-\input{statements/sectors.tex}
+This is a familiar physical setting \cite{ref7}. Its carrier, coupling operators, separation from the environment and time parameter are given. What is not separately assigned is a spatial arrangement of the distinctions that survive the interaction. The process itself answers which observables remain unchanged. Indeed,
 
-The construction is known \cite{Fagnola2019}. Its role here is physical: once the coupling has been supplied, we need not independently choose these effective sectors. Operators inside a sector survive, while coherences joining different sectors decay. The result chooses a direct sum of alternatives, not a tensor product of spatial pieces. A two-dimensional surviving sector can itself carry quantum content; it is not just one classical outcome.
-
-A small example will remain useful. On a four-dimensional carrier choose
-\begin{equation}
-A=\operatorname{diag}(0,0,1,2),\qquad \gamma>0.
-\label{read:example}
-\end{equation}
-The process selects three sectors of dimensions $2,1,1$. Labelling them by their coupling eigenvalues $0,1,2$, their cross-sector rates are
 \[
-D_{01}=D_{12}=\gamma/2,\qquad D_{02}=2\gamma.
+-\langle X,\mathcal L(X)\rangle_{\mathrm{HS}}
+=\frac12\sum_k\gamma_k\|[A_k,X]\|_2^2.
 \]
-No choice of basis within the first sector changes this answer. An arbitrary basis split of that sector would add a distinction which the process itself did not select.
 
-An experiment lasts a finite time, so exact fixed points are not enough. At every finite $t$ all corner multipliers $e^{-tD_{ab}}$ are nonzero: the channel still spans the full operator algebra. Its effective resolution can nevertheless be sharply limited. The finite-window certificate, Proposition~\ref{prop:intrinsic-window} in the appendices, controls the worst-case disturbance of an entire block on $[0,T]$. It compares within-cluster rates, through minimum enclosing radii, with the smallest cross-cluster rate. When its two inequalities hold, the proposed block algebra is stable and has no stable strict extension. The uniqueness assertion concerns the certified cluster partitions, not every algebra that could be rotated through the carrier. A failed certificate does not prove that no useful partition exists.
+The identity vanishes exactly when \(X\) commutes with every \(A_k\). The persistent observables consequently form the fixed algebra \(\mathcal B=\operatorname{Fix}(\Phi)=\ker\mathcal L\). Its centre distinguishes blocks that the process preserves, while the full algebra within each block retains any surviving quantum degrees of freedom.
 
-We have obtained persistent distinctions from a given process. To learn whether they support a world accessible to other systems, we next need to know which relations can leave readable records.
+\begin{proposition}[Intrinsic sectors of a dephasing process]\label{prop:intrinsic-sectors}
+Let \(P_a\), \(a\in V\), be the minimal nonzero projections of \(Z(\mathcal B)\). Then
 
-\section{A relation is not yet a readable relation}
-\label{read:relations}
-
-The decay rates already have a geometry. Define the vectors
 \[
-u_a=(\sqrt{\gamma_k/2}\,a_k(a))_k .
+\mathcal H=\bigoplus_{a\in V}P_a\mathcal H,
+\qquad
+\mathcal B=\bigoplus_{a\in V}\mathcal B(P_a\mathcal H).
 \]
-Then $D_{ab}=\|u_a-u_b\|^2$, so
-\begin{equation}
-d_D(a,b)=\sqrt{D_{ab}}
-\label{read:rate-distance}
-\end{equation}
-is an ordinary Euclidean distance between the sectors' distinct coupling signatures. In our example the three signatures lie at $0,\sqrt{\gamma/2},2\sqrt{\gamma/2}$ on a line. This is a precise relation selected by the process. Its units are $\mathrm{time}^{-1/2}$, however, not length; its embedding dimension measures independent noise coordinates, not spatial dimension.
 
-How could this relation be known? Prepare a coherent superposition of vectors in sectors $a$ and $b$, let it evolve for a known time $t$, and measure the corresponding coherence observable. Its visibility is
+The projections are determined by the semigroup up to relabelling. Writing \(A_kP_a=a_k(a)P_a\), for every \(X\in P_a\mathcal B(\mathcal H)P_b\),
+
 \[
-v_{ab}(t)=e^{-tD_{ab}},\qquad D_{ab}=-t^{-1}\log v_{ab}(t).
+\mathcal L(X)=-D_{ab}X,
+\qquad
+D_{ab}=\frac12\sum_k\gamma_k\bigl(a_k(a)-a_k(b)\bigr)^2. \tag{2}
 \]
-When both the true and estimated visibilities lie in $[v_{\min},1]$ with $v_{\min}>0$, an error $\zeta$ in visibility gives an error at most $\zeta/(t v_{\min})$ in the inferred rate. A sample mean can be clipped to that interval when the true visibility is known to lie there. Independent repetitions give the explicit concentration bound of Proposition~\ref{prop:rate-identification}. These are physical permissions: the preparation and measurement must be available, rather than inferred from the existence of the algebra.
 
-Now restrict every preparation and instrument to the selected blocks. The same example then has an entirely different experimental status. Sector populations are constant, and the permitted instruments never create cross-sector coherence. Every adaptive record law is independent of the cross-sector rates (Proposition~\ref{prop:sector-blindness}). A second set of couplings can therefore change the rate geometry without changing any record available under those permissions. An elegant relation in the equations need not be readable by the proposed observer.
+Thus \(D_{aa}=0\), and \(D_{ab}>0\) for distinct selected sectors. Simultaneous unitary conjugation changes the representation but not these rates.
+\end{proposition}
 
-Environmental recording adds another distinction. For the complete pure-environment realization, the trace distance of two conditional environmental states is
+This standard fixed-algebra construction \cite{ref7} has a direct physical interpretation: the interactions leave the entire algebra inside a persistent block intact, while suppressing coherence between distinct blocks. They select a \emph{direct sum} of alternatives, not a tensor decomposition into spatial sites.
+
+For a four-dimensional carrier take
+
 \[
-q_{ab}(t)=\sqrt{1-e^{-2tD_{ab}}}.
+A=\operatorname{diag}(0,0,1,2),\qquad\gamma>0. \tag{3}
 \]
-For equal priors, their optimal discrimination success probability is $(1+q_{ab})/2$.
-Access to a fragment need not attain it. Indeed, the same system channel at a fixed time can arise from a pure environmental pointer or from an inaccessible purification of a mixed pointer, while leaving different information in the part that can actually be read (Example~\ref{ex:purifier-access}). The statement is about the fixed-time channel; it does not identify their whole multi-time dynamics.
 
-Thus the process selects sectors, its rates relate them, and a particular interface determines which relations become records. None of these steps has yet moved population from one sector to another. That missing motion will matter when we return to space. Before doing so, we need a reliable way to tell whether two proposed reductions really differ.
+Its three selected sectors have dimensions \(2,1,1\), and the rates between them are \(D_{01}=D_{12}=\gamma/2\) and \(D_{02}=2\gamma\). A change of basis inside the two-dimensional sector does not create a further physical division: its internal observables continue to survive together. This is a simple example of the difference between choosing a mathematical basis and letting dynamics determine a persistent distinction.
 
-\section{Why entropy alone cannot identify the reduction}
-\label{read:entropy}
+Exact persistence is an ideal limit. During a finite experiment every multiplier \(e^{-tD_{ab}}\) remains nonzero, although a distinction can already be stable to the resolution relevant to a given task. Appendix Proposition S2.2 supplies a finite-window certificate, comparing the disturbance within proposed clusters to the weakest rate separating them. Under its two inequalities the certified block algebra is stable on \([0,T]\) and has no stable strict extension among the certified partitions. It thereby attaches a finite observation scale to the structural selection, while leaving the choice of coupling and task resolution explicit.
 
-If reconstruction uses entropy, it is tempting to treat equal entropy profiles as evidence that two reductions are equivalent. Qubits give an exact test of that inference. Write the two channels in Bloch coordinates as $\Phi_i:r\mapsto M_i r+t_i$, and put
+This first result makes a limited but important move: within a specified process, the persistent parts need not be added as another independent mathematical choice. It remains to ask whether the relations selected along with them can become part of anyone's evidence.
+
+\section{The distance between a relation and a record}\label{the-distance-between-a-relation-and-a-record}
+
+The rates in Proposition 2.1 already determine an exact geometry of coupling signatures. Define
+
 \[
-A=M_1^TM_1-M_2^TM_2,\quad
-b=M_1^Tt_1-M_2^Tt_2,\quad c=\|t_1\|^2-\|t_2\|^2.
+u_a=\bigl(\sqrt{\gamma_k/2}\,a_k(a)\bigr)_k,
+\qquad D_{ab}=\|u_a-u_b\|^2,
+\qquad d_D(a,b)=\sqrt{D_{ab}}. \tag{4}
 \]
-Qubit entropy is a strictly decreasing function of output Bloch length. The difference of squared lengths is the quadratic polynomial $r^TAr+2b^Tr+c$.
 
-\input{statements/entropy.tex}
+Distinct selected sectors therefore occupy distinct points of a Euclidean signature space. In the example above the points lie at \(0,\sqrt{\gamma/2},2\sqrt{\gamma/2}\) on a line. This distance is invariant under relabelling and common unitary conjugation. It expresses how strongly the interaction distinguishes the sectors through dephasing; its units are \(\mathrm{time}^{-1/2}\), not physical length, and its embedding dimension is not a claim about the dimension of space.
 
-Comparing $r$ and $-r$ on the unit sphere removes the linear part; a symmetric quadratic form constant on that sphere must be scalar. That short argument explains the criterion. The appendices give the full proof, its mixed-input consequences and finite-copy tests. In particular, nine prescribed pure probes suffice for the exact algebraic test; finite SWAP measurements test departures from it at stated confidence, not exact equality from finitely many outcomes.
+There are two ways to confront this geometry experimentally. If a reader can prepare coherence between two sectors and later measure the corresponding interference, the visibility obeys
 
-The obstruction can be stronger than equality on pure inputs. Take $M_1=pI$, $M_2=p\operatorname{diag}(1,-1,1)$ and zero translations, with $0<p\le1/3$. Both maps are completely positive and have equal output entropy on \emph{every} input. Yet neither can simulate the other by a channel after its output: that would require transposition, which is not completely positive (Example~\ref{ex:reflection}). Entropy has forgotten an operational distinction.
-
-Even the generated observable algebra forgets resolution. Two nonzero depolarizing channels generate the same full matrix algebra, while the stronger one-way degradation cannot be reversed (Proposition~\ref{prop:algebra}). A reconstruction must therefore name the channel, the effects that can be read and the rule using their records. These requirements lead to a finite experiment in which each ingredient is explicit.
-
-\section{Can records certify different finite geometries?}
-\label{read:ghz}
-
-We now change the question deliberately. Instead of trying to derive spatial sites, we supply three tensor sites and ask whether an actual record protocol can certify different geometries under one fixed rule. We first compare the resulting metrics, then show how noisy records certify their difference; the sampling and calibration derivations are in the appendices. The sites are not the direct-sum sectors of Section~\ref{read:selection}. This example tests reconstruction and its costs; it does not supply that earlier formation problem with a spatial answer.
-
-Keep four ingredients fixed: the three-qubit GHZ state $(|000\rangle+|111\rangle)/\sqrt2$, the three tensor positions, the family of local bit-flip operations, and the rule assigning edge length $1/I_{ij}$ to positive pair mutual information. Change only how the flip probabilities are distributed among the sites. The Pauli operator $X_i$ flips bit $i$, and $\mathrm{Ad}_{X_i}(\rho)=X_i\rho X_i$. Here $I(A:B)=S(A)+S(B)-S(AB)$ in nats, with $S(\rho)=-\operatorname{Tr}(\rho\ln\rho)$ and binary entropy $h(x)=-x\ln x-(1-x)\ln(1-x)$. Weaker correlation means a longer edge, and the distance is the shortest path through the edges. Mutual information itself is not a metric.
-
-\input{statements/ghz.tex}
-
-The differing diameters rule out isometry under any relabelling. In particular, the first and third configurations spend the same expected flip count, $0.3$, but do not give the same geometry. This count is not a claim about equal hardware energy or reset cost. Nor did the rule choose itself: $\ell=1/I$ is supplied. What the calculation establishes is that the same source, site representation and rule can yield demonstrably different finite metrics when a physical process changes.
-
-To make the difference observable, each flip channel can be implemented by a local noise ancilla. After the noise stage, fresh record ancillas interact with each site's $Z$ pointer. This order matters: continued $X$ noise and $Z$ recording do not jointly protect a nontrivial exact fixed algebra. The recording stage preserves the two-site diagonal marginals used here, although it can change the full three-site coherence.
-
-Let the two conditional record states at site $i$ have overlap $r_i$. Their prescribed local discrimination measurement has visibility $v_i=\sqrt{1-r_i^2}$. For outcomes $Y_i\in\{-1,1\}$ the joint record law gives
-\begin{equation}
-\mathbb E(Y_iY_j)=v_iv_jc_{ij},\qquad
-c_{ij}=(1-2p_i)(1-2p_j).
-\label{read:visibility}
-\end{equation}
-For $K$ configurations, collect $n$ independently prepared triples per configuration with fresh ancillas. Calibration has failure probability at most $\delta_{\rm cal}$ and, on its success event, provides $\widehat v_i\in[0,1]$, $\widehat v_i\ge\nu>0$, and $|\widehat v_i-v_i|\le\xi$. Define
 \[
-\widehat c_{ij}=\operatorname{clip}_{[-1,1]}
-\frac{n^{-1}\sum_{s=1}^n Y_i^{(s)}Y_j^{(s)}}{\widehat v_i\widehat v_j},
-\qquad f(c)=\ln2-h((1+c)/2).
+v_{ab}(t)=e^{-tD_{ab}},\qquad
+D_{ab}=-t^{-1}\log v_{ab}(t).
 \]
-Here $z_i\in\{-1,1\}$ denotes the pointer value after the flips. Conditional on the complete pointer string $z$, the local record measurements are independent and obey
+
+A calibrated coherence measurement consequently identifies the rate. When the true and estimated visibilities remain above \(v_{\min}>0\), an estimation error at most \(\zeta\) in visibility implies a rate error at most \(\zeta/(tv_{\min})\); Appendix Proposition S3.1 gives the finite-copy confidence statement. Preparation and measurement are actual operations here, not consequences deduced merely from the existence of \(D_{ab}\).
+
+Now imagine a reader whose preparations and instruments are confined to the persistent blocks. Such a reader can observe block populations and internal block content but cannot create or interrogate the coherences joining distinct blocks. Every adaptive record law in this restricted repertoire is independent of the cross-block rates (Appendix Proposition S3.2). Two different sets of couplings may thus give different signature geometries yet exactly the same history of records for that reader. Mathematical distinction and operational distinction have parted company.
+
+Environmental records add another layer. With the complete pure-environment realization, two conditional environmental states associated with sectors \(a,b\) have trace distance
+
 \[
-\Pr(Y_1=y_1,Y_2=y_2,Y_3=y_3\mid z)
-=\prod_{i=1}^3\frac{1+y_i v_i z_i}{2}.
+q_{ab}(t)=\sqrt{1-e^{-2tD_{ab}}},
 \]
-The pointer string has the distribution induced by the GHZ source and the independent flips. This is the measurement law of the conditional product record state in equation~\eqref{eq:joint-record} of the appendices; it is not a consequence of the local visibilities alone. Under that law, the full finite-data statement is:
 
-\input{statements/certificate.tex}
+so their optimal equal-prior discrimination probability is \((1+q_{ab}(t))/2\). But a reader with access only to a fragment of the environment need not attain this value. Appendix Example S3.3 shows that a fixed-time system channel can admit different realizations leaving different information in the fragment the reader actually controls; equality of that one-time channel does not assert equality of the full multi-time history.
 
-This converts observed records, rather than inaccessible pointer values, into a metric confidence region. For the equal-flip-count pair above and record overlap $0.2$, the specified-visibility protocol uses $1\,217\,920$ preparations per configuration at confidence $0.95$. If visibility is unknown, the stated calibration protocol instead uses $10\,961\,278$ reference preparations per site and $3\,086\,894$ main runs per configuration. Preparations, ancillas and local measurements are counted separately in the appendices. The large numbers are part of the result: finite distinguishability is not free geometric access.
+The sequence is now clear. An interaction can choose enduring sectors and place them in an exact relational geometry. The same process need not grant a particular reader the instruments required to see that geometry. To reconstruct physical structure from what is recorded, we must know not only which invariants exist, but what the recorded experiment can discriminate.
 
-A common unmodelled readout error can invalidate the inversion. Multiplying every local outcome by the same random sign changes each local visibility but leaves pair products unchanged. Separate reference tests then fail to justify dividing the pair correlation by those visibilities. Joint calibration or a validated conditional model is needed. Likewise, zero visibility erases the information, and nearly zero mutual information makes the inverse-distance rule unstable. A finite certificate controls sampling under its physical assumptions; it does not certify those assumptions from the same data.
+\section{Why an entropy profile does not determine a physical reduction}\label{why-an-entropy-profile-does-not-determine-a-physical-reduction}
 
-The experiment has answered a concrete question about readable geometry. It also makes the remaining question sharper: what would turn such a task-defined metric into a spatial structure produced by the world itself?
+Entropy is often a useful summary of quantum structure, especially when correlations are proposed as ingredients of a geometry. Yet a summary can preserve the quantity one calculates while forgetting an operation one might wish to perform. The distinction is exact even for a qubit.
 
-\section{When would the relations become space?}
-\label{read:space}
+Represent two qubit channels in Bloch coordinates by \(\Phi_i:r\mapsto M_ir+t_i\), and define
 
-Return to the dephasing example. The process selected three sectors and a line of coupling signatures. But it leaves every sector population unchanged. A coherence rate says how alternatives become distinguishable, not how a signal travels between them. Giving the carrier a Hamiltonian connecting the sectors adds new physical information. In degenerate sectors even this need not yield a closed scalar jump equation, because the surviving internal quantum state can influence transfer. A calibrated transition generator must be identified separately.
+\[
+A=M_1^{\mathsf T}M_1-M_2^{\mathsf T}M_2,
+\quad b=M_1^{\mathsf T}t_1-M_2^{\mathsf T}t_2,
+\quad c=\|t_1\|^2-\|t_2\|^2.
+\]
 
-Suppose those interventions do identify a connected reversible generator with rates $q_{ab}$ and stationary weights $\pi_a>0$. Here $q_{ab}$ denotes transition rates, not the earlier record trace distance. Its response defines the energy form and local quadratic variation
+The output entropy depends monotonically on the length of the Bloch vector. On a pure input, \(\|r\|=1\), the difference between the squared output lengths is \(r^{\mathsf T}Ar+2b^{\mathsf T}r+c\).
+
+\begin{theorem}[Equal entropy on all pure inputs]\label{thm:entropy-pure}
+The two channels have equal output entropy for every pure input \textbf{if and only if} some real \(\alpha\) satisfies
+
+\[
+A=\alpha I,\qquad b=0,\qquad c=-\alpha. \tag{5}
+\]
+\end{theorem}
+
+The necessity follows by comparing \(r\) and \(-r\) and observing that a quadratic form constant on the unit sphere must be scalar. The Appendices give the complete proof, its consequences for mixed inputs, the exact nine-probe algebraic criterion and finite-copy SWAP-based tests.
+
+Equal entropy, however, is weaker than operational interchangeability. Consider \(M_1=pI\), \(M_2=p\operatorname{diag}(1,-1,1)\), both with zero translation and \(0<p\leq1/3\). The associated completely positive channels have the same output entropy for \emph{every} input. Neither can nevertheless be obtained by applying a channel after the output of the other: the required transformation is transposition, which is not completely positive (Appendix Example S4.3). Likewise, two nonzero depolarizing channels can generate the same observable algebra without providing the same reversible measurement resolution (Appendix Proposition S1.2).
+
+This is why an algebraic or entropic reconstruction needs a physical account of the underlying channels and attainable effects. A geometry inferred from statistical summaries acquires experimental meaning through the operations that make those summaries readable. The next construction gives a finite case in which the metric comparison itself can be certified from records.
+
+\section{When records support a geometrical claim}\label{when-records-support-a-geometrical-claim}
+
+To make a geometry measurable, we now undertake a different task. The selected sectors of Section 2 were a direct-sum organization of one carrier. Here we deliberately \textbf{supply three tensor sites} and a fixed rule for turning pair correlations into edge lengths. The question is whether physical records distinguish the resulting finite geometries when the interaction changes, and at what confidence and cost.
+
+Start with the three-qubit GHZ state \((|000\rangle+|111\rangle)/\sqrt2\). Each site undergoes a local bit-flip channel, with probability \(0<p_i<1/2\):
+
+\[
+\Phi_p=\bigotimes_{i=1}^{3}\bigl[(1-p_i)\operatorname{id}+p_i\operatorname{Ad}_{X_i}\bigr],
+\qquad p_i=\frac{1-e^{-2\gamma_i t}}2.
+\]
+
+Let \(I_{ij}=S(\rho_i)+S(\rho_j)-S(\rho_{ij})\) be the pair mutual information in nats. The reconstruction rule assigns the edge \(\{i,j\}\) the length \(1/I_{ij}\) when \(I_{ij}>0\), and uses shortest paths for distance. Mutual information is not itself a metric; the rule, including the sites and graph, is part of this experiment's stated structure.
+
+\begin{proposition}[Non-isometric finite geometries]\label{prop:finite-metrics}
+With the foregoing state, channels and rule,
+
+\[
+c_{ij}=(1-2p_i)(1-2p_j),\qquad
+I_{ij}=\ln2-h\!\left(\frac{1+c_{ij}}2\right)>0,
+\]
+
+where \(h(x)=-x\ln x-(1-x)\ln(1-x)\). Varying the \(p_i\) produces finite metric spaces not related by any relabelling of the sites.
+\end{proposition}
+
+The following explicit configurations demonstrate the claim:
+
+
+\begin{table}[htbp]
+\centering
+\caption{Different finite metrics under a fixed GHZ source and reconstruction rule.}
+\label{tab:ghz}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{ccc}
+Flip probabilities & Pair mutual informations & Diameter \\
+\hline
+$(0.1,0.1,0.1)$ & $(0.221753694,0.221753694,0.221753694)$ & $4.509507747$ \\
+$(0.05,0.1,0.2)$ & $(0.288183695,0.153870839,0.120090263)$ & $8.327069751$ \\
+$(0.05,0.1,0.15)$ & $(0.288183695,0.214256042,0.166239219)$ & $6.015427679$ \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+
+The first and third configurations have the same expected flip count, \(\sum_i p_i=0.3\), while their diameters differ. Under the stated intervention family and reconstruction rule, changing the interaction changes an invariant of the resulting finite metric.
+
+The metric is still an inference unless its correlations can be read. Implement the noise channels with ancillas, then bring fresh recording ancillas into contact with each site's \(Z\) pointer. The \emph{order} is essential: the recording stage preserves the two-site diagonal marginals used by this task, whereas simultaneous continuing \(X\)-noise and \(Z\)-recording do not preserve the same nontrivial fixed content. Write \(r_i\) for the overlap of the two conditional record states at site \(i\); the declared local discrimination measurement has visibility \(v_i=\sqrt{1-r_i^2}\). Its reports \(Y_i\in\{-1,1\}\) obey
+
+\[
+\mathbb E(Y_iY_j)=v_iv_jc_{ij}. \tag{6}
+\]
+
+For pointer values \(z_i\in\{-1,1\}\), the full conditional record law is
+\[
+\operatorname{Pr}(Y_1=y_1,Y_2=y_2,Y_3=y_3\mid z)
+  =\prod_{i=1}^{3}\frac{1+y_i v_i z_i}{2},
+\qquad y_i\in\{-1,1\}.
+\]
+The reports are conditionally independent given the complete pointer string \(z\), whose distribution is induced by the GHZ source and the independent flips. This law, stated in Appendix (S10), is the physical premise of (6); individual visibilities alone do not determine the required joint distribution. Calibrating \(v_i\) and collecting independent recorded triples makes the pair correlations estimable.
+
+\begin{theorem}[Record-to-metric confidence certificate]\label{thm:record-metric}
+Consider \(K\) configurations with \(n\) independently prepared triples each, under the specified record law (S10). Let the calibration event fail with probability at most \(\delta_{\mathrm{cal}}\); on its success, suppose all estimated visibilities satisfy \(\hat v_i\in[0,1]\), \(\hat v_i\geq\nu>0\) and \(|\hat v_i-v_i|\leq\xi\). Form \(\hat c_{ij}\) by dividing the empirical average of \(Y_iY_j\) by \(\hat v_i\hat v_j\) and clipping to \([-1,1]\). For every \(\tau>0\), with probability at least
+
+\[
+1-\delta_{\mathrm{cal}}-6K e^{-n\tau^2/2},
+\qquad
+|\hat c_{ij}-c_{ij}|\leq e_c:=\frac{\tau+2\xi}{\nu^2}
+\quad\text{for all }3K\text{ pairs}. \tag{7}
+\]
+
+For each pair, intersect the interval with the correlation domain,
+\(J_{ij}=[\hat c_{ij}-e_c,\hat c_{ij}+e_c]\cap[-1,1]\), and define
+\[
+I^-_{ij}=\min_{c\in J_{ij}} f(c),\qquad
+I^+_{ij}=\max_{c\in J_{ij}} f(c),\qquad
+f(c)=\ln2-h\!\left(\frac{1+c}{2}\right).
+\]
+Since \(f\) is even and not monotone on \([-1,1]\), the extrema must be taken over the whole interval, rather than inferred by treating its endpoints as ordered bounds. If all \(I^-_{ij}>0\), compute shortest-path metrics \(d^-\) and \(d^+\) using edge lengths \(1/I^+_{ij}\) and \(1/I^-_{ij}\), respectively. The true metric and its diameter are bounded entrywise by \(d^-\leq d\leq d^+\). Disjoint diameter intervals certify non-isometry on the stated confidence event. More explicitly, if \(|c_{ij}|,|\hat c_{ij}|\leq b<1\), set \(e_I=\operatorname{artanh}(b)e_c\). When \(I_{ij}\geq\mu>e_I\),
+
+\[
+\|\hat d-d\|_\infty\leq R:=\frac{2e_I}{\mu(\mu-e_I)}. \tag{8}
+\]
+
+For two configurations whose true diameter gap is \(\Delta>4R\), their estimated diameter intervals of radius \(R\) are disjoint on that event.
+\end{theorem}
+
+The complete calibration, concentration argument and conversion to edge-length and diameter intervals are in Appendix SC.
+
+These error bars have a physical price. For the equal-flip-count pair with record overlap \(0.2\), the specified-visibility protocol requires \textbf{1,217,920 preparations per configuration} at confidence \(0.95\). With initially unknown visibilities, the stated calibration instead uses \textbf{10,961,278 reference preparations per site} and \textbf{3,086,894 main runs per configuration}. These counts make the finite cost of the stated record protocol explicit.
+
+The confidence certificate is as trustworthy as its physical record model. A common unmodelled orientation error can leave pair reports unchanged while invalidating separately calibrated visibilities; zero visibility destroys the required information, and vanishing pair information makes the reciprocal-length rule unstable. These conditions delimit when the experimental certificate applies. Once the sites and rule are supplied, real interactions and records can establish differences that are invariant under relabelling. What is left open is a more demanding question: can the relations that support such geometry give rise to space without being assigned spatial roles beforehand?
+
+\section{From relational distance to spatial locality}\label{from-relational-distance-to-spatial-locality}
+
+The dephasing process selected persistent sectors and a distance between their coupling signatures. But its sector populations remain constant. Decay of coherence describes how alternatives become distinguishable; it does not describe a process carrying a disturbance from one selected sector to another. Geometry in the spatial sense requires a physically justified account of that transmission.
+
+A Hamiltonian coupling the sectors would supply additional dynamics. For degenerate sectors, even the existence of inter-sector transfer need not close into a scalar jump process, since surviving within-sector quantum information may affect it. Suppose that actual interventions identify a \emph{connected reversible transition generator} with rates \(q_{ab}\) and faithful stationary weights \(\pi_a\). Its Dirichlet energy and local quadratic variation take the form
+
 \[
 \mathcal E(f,f)=\frac12\sum_{a,b}\pi_aq_{ab}(f_b-f_a)^2,
-\qquad\Gamma(f)(a)=\frac12\sum_bq_{ab}(f_b-f_a)^2.
+\qquad
+\Gamma(f)(a)=\frac12\sum_bq_{ab}(f_b-f_a)^2.
 \]
-For a reference rate $r_0>0$ a task may then define
-\begin{equation}
-d_{\Gamma,r_0}(a,b)=\sup\{f_a-f_b:\Gamma(f)(c)\le r_0
-\text{ for every }c\}.
-\label{read:response-distance}
-\end{equation}
-On a finite connected graph this is a finite separating metric. It is dimensionless for dimensionless $f$; conversion to length still needs calibration. It is neither the effective resistance nor a uniquely compulsory choice of distance. For diffusion forms, an intrinsic distance has a standard energy-measure construction, with additional conditions for nondegeneracy and agreement with topology \cite{Sturm1995}.
 
-This conditional route matters because a physical intervention fixes the response before the spatial interpretation is chosen. It is not yet an emergence mechanism. An arbitrary Hamiltonian support can already encode an arbitrary interaction graph. The stronger task is to obtain the persistent parts and their local response structure together, rather than placing spatial locality in that graph at the start.
+For a calibrated reference rate \(r_0>0\), one may define the response distance
 
-\input{statements/locality.tex}
+\[
+d_{\Gamma,r_0}(a,b)=\sup\bigl\{f_a-f_b:\Gamma(f)(c)\leq r_0\ \text{for every }c\bigr\}. \tag{9}
+\]
 
-The conjecture gives the formation problem a definite target. A proposed realization must produce the refining blocks, allowed preparations, calibrated kernels and limiting form in one microscopic family. It must distinguish what its history selects from what its architecture assumes. Failure of block closure, surviving long-range shortcuts or inequivalent limiting distances under response-preserving descriptions would defeat the proposed realization. The main competing explanation is that locality was already installed in the couplings.
+On a finite connected graph this gives a finite separating metric. With dimensionless \(f\) it remains dimensionless; any interpretation in physical lengths requires further calibration. It is not the effective-resistance metric, nor is it a uniquely compulsory definition of spatial distance. Strongly local Dirichlet forms possess a corresponding intrinsic-distance construction under additional nondegeneracy and topological conditions \cite{ref8}. The significant change from the dephasing geometry is the physical \emph{response}: the generator can be probed through interventions that move between sectors.
 
-Even with an independently justified local dictionary, finite access poses
-a further problem. Conjecture~\ref{conj:finite-geometry} proposes that
-enlarging readable record fragments and calibrating their readout can
-make inferred geometry converge while the generated algebra stays
-unchanged. Visibility, sample count and dictionary stability must jointly
-overcome error amplification; growing graphs or vanishing-information
-edges may defeat convergence. Deriving space and reconstructing a known
-spatial dictionary are different achievements.
+Yet merely adding an arbitrary Hamiltonian does not explain locality. Its matrix elements may already contain whatever interaction graph one hoped to derive. The stronger question requires selection of persistent parts, the emergence of operationally identifiable transfer relations, and a local continuum description to be consequences of the \emph{same microscopic family}, rather than three unrelated inputs.
 
-\section{What this contributes to world formation}
-\label{read:return}
+\begin{conjecture}[Locality from process-selected relations]\label{conj:locality}
+There are families of finite carriers, specified by noise and Hamiltonian operators without assigning their matrix entries to spatially local gates, for which interaction histories produce refining persistent block descriptions and calibrated transfer responses on those blocks. Under refinement these responses admit a common continuum limit described by a nondegenerate strongly local Dirichlet form. After calibration, the distances (9) converge with these descriptions to the nondegenerate intrinsic distance of that limit. This distance is unchanged by alternative descriptions preserving the response, stationary weights and reference rate.
+\end{conjecture}
 
-We began with a global state and asked why it should admit a world of persistent, related parts. In the specified dynamics, the answer has a first concrete component: the fixed algebra selects a direct-sum organization, and the coherence rates select relations between its sectors. Experiments distinguish those relations only when the appropriate coherent ports are available. At the next step, the qubit obstruction and the recorded GHZ construction show what a reconstruction rule can lose and what finite records can certify.
+This conjecture states the physical formation target. A realization would have to exhibit the blocks, permitted preparations, calibrated transfer kernels and continuum limiting form within one microscopic history. It would also have to discriminate between locality selected by the process and locality already encoded in the allowed couplings. Failed block closure, persistent long-range shortcuts or incompatible intrinsic distances under response-preserving descriptions would count against a proposed realization.
 
-For these finite models, the spatial step remains a formation problem. The rates do not transport populations, the GHZ sites are supplied, and neither calculation derives a spatial dictionary. The same-process conjecture asks how interaction histories could supply that connection.
+A complementary problem concerns finite access once a spatial dictionary has been justified. Appendix Conjecture S6.2 (Finite permissions approaching geometric access) asks whether enlarging readable record fragments and calibrating their readout can make inferred geometries converge even while the algebra generated by the effects stays unchanged. Visibility, sample count, growing graph size and the stability of the chosen dictionary determine whether the inference succeeds. This is a question about learning a geometry through improving interfaces; Conjecture 6.1 asks about forming a local geometry through the physical history itself. Both are parts of a larger account of how a world can become persistent, readable and spatial.
 
-There is already a complementary geometric reconstruction in the conformal setting. From a complete standard half-sided modular inclusion and its cyclic separating vector, Consciousness I uses the established correspondence to recover positive translations and a strongly additive chiral net. Its stress-seed construction also forms an internal Cut in a supplied conformal carrier and vacuum \cite{Liu2026CI}. The missing bridge is from the finite interaction-selected organization here to those modular hypotheses, and onward to higher-dimensional spatial dynamics. It is not the absence of a geometric reconstruction in every class.
+\section{What this contributes to world formation}\label{what-this-contributes-to-world-formation}
 
-Within Genesis Trilogy, HAFF studies world structure, T-DOME studies the formation of memory, self-frameworks and self-reflection, and Q-RAIF studies their physical interface. Foundation addresses realization, sharing and return; Consciousness addresses perspectives, self-description and testable experience bridges; Imprint addresses the readability and integration of traces; Brain Anchor studies embodied organization. This paper contributes the world-side distinction between selected parts, readable relations and spatial interpretation.
+The question with which we began was why the parts of a world should be physically distinguished at all. A finite dephasing process gives one answer within its declared dynamics: interactions select persistent direct-sum sectors and determine the rates that distinguish them. These rates endow the selected sectors with a Euclidean relation, independent of arbitrary basis choices inside a surviving block. The distinction is real within the model, even when a particular interface cannot read it.
 
-Paper~B supplies related formation and persistence mechanisms under stated couplings \cite{Liu2026PaperB}. The finite blocks here can motivate accessible effects, but their use in Foundation~I additionally needs that paper's seed and closure conditions; they do not generate a conformal net or a standard Cut. Imprint's scale question asks which readable relations survive changed resolution and at what cost \cite{LiuImprintRG}. These are conditional connections, not one device built by concatenating the examples.
+That last qualification leads to the second part of the argument. The same cross-sector relation is recoverable with coherent preparations yet absent from every record of a reader confined to block operations. The distinction between mathematical structure and physical access cannot be removed merely by writing an observable algebra. The exact qubit entropy criterion makes the point in another form: equal entropic descriptions do not necessarily describe mutually simulable operations. Access is part of what gives a structural description experimental content.
 
-The following guide locates the retained technical results. All proofs, finite-copy tests, examples and calibration budgets remain available in the accompanying appendices.
-\begin{center}
-\small
-\begin{tabular}{p{0.32\textwidth}p{0.56\textwidth}}
-\toprule
-Question & Appendix result or protocol\\
-\midrule
-Which parts survive? & Proposition~\ref{prop:intrinsic-sectors}; finite-window Proposition~\ref{prop:intrinsic-window} and Appendix~\ref{app:window-proof}.\\[0.6ex]
-Who can read the relations? & Propositions~\ref{prop:rate-identification}, \ref{prop:sector-blindness}; Example~\ref{ex:purifier-access}.\\[0.6ex]
-What does entropy fail to identify? & Theorem~\ref{thm:criterion}; Example~\ref{ex:reflection}; finite probes and SWAP bounds in Appendix~\ref{app:entropy-tests}.\\[0.6ex]
-Can records certify a metric? & Proposition~\ref{prop:ghz}, Theorem~\ref{thm:record-metric}; complete calibration in Appendix~\ref{app:record-proof}.\\[0.6ex]
-What would support a spatial reading? & Conjectures~\ref{conj:process-locality} and~\ref{conj:finite-geometry}; alternative connectivity examples in Appendix~\ref{sec:optional-connectivity}.\\
-\bottomrule
-\end{tabular}
-\end{center}
+With supplied tensor sites and an explicit reconstruction rule, the GHZ experiment shows that a reader can do more than discuss geometry in principle. Calibrated records can distinguish non-isometric finite metric spaces with an explicit confidence and resource account. The sites and rule make the question well posed; the physical records determine what can be certified. The resulting finite geometry is therefore neither a matter of arbitrary coordinate labelling nor a demonstration that spatial locality has already been formed.
 
-\input{main_references.tex}
+Spatial locality is the remaining bridge. Dephasing supplies persistence without transport; conditional transfer dynamics supply a possible response distance without explaining how local couplings arise. Conjecture 6.1 asks whether a single evolving family can produce the persistence and the local response together. Its mathematical target is a nondegenerate strongly local continuum form, while Appendix Conjecture S6.2 addresses the finite permissions through which such a geometry might become readable. A separate conformal reconstruction in \textbf{Consciousness I} connects a supplied standard half-sided modular inclusion to positive translations and a chiral net; its relation to the finite process-selected organization remains a further bridge \cite{ref9}.
+
+\emph{Coupling, Records, and Stable Relations: Formation, Protected Content and the Lifetime of a Geometry} develops related persistence mechanisms under declared couplings \cite{ref5}; their use in the Foundation analysis still requires its own seed and closure conditions. \emph{Renormalization and Imprint Filtering: Source Identification, Memory, and Calibration} examines which records and relations remain readable across changes of resolution and at what calibration cost \cite{ref6}.
+
+Within the Genesis Trilogy, HAFF examines the formation of world structure and records, Q-RAIF the physical conditions of access and control, and T-DOME the history through which a participant can retain and revise its own relations. The Foundation, Consciousness, Imprint and Brain Anchor studies develop different parts of those connections. This paper supplies the first world-side move: from a given interaction to persistent distinctions, from those distinctions to readable relations, and from the records of an actual task to a finite geometrical claim.
+
+The larger question remains open in a productive, exact form. Can changing relations, without a spatial world already arranged for them, sustain both the parts we distinguish and the local geometry through which we encounter them? What this paper has established determines the first steps; what it has not yet established has become a well-defined problem for the next ones.
+
+\section*{Guide to the accompanying Appendices}
+The independent Appendices retain full proofs, measurement protocols, resource counts and error budgets. Proposition S2.2 and Appendix SA analyse finite persistence; Propositions S3.1 and S3.2 and Example S3.3 establish readout limits; Example S4.3 and Appendix SB treat entropy and channel inequivalence; Appendix SC gives the record-to-metric confidence certificate; Appendix SD examines the absence of a canonical tensor factorization; Conjecture S6.2 and Appendix SE address finite geometric access and connectivity.
+
+\begin{thebibliography}{9}
+\bibitem{ref1} P. Zanardi, ``Virtual Quantum Subsystems'', \emph{Phys. Rev.~Lett.} \textbf{87}, 077901 (2001).
+\bibitem{ref2} P. Zanardi, D. A. Lidar and S. Lloyd, ``Quantum Tensor Product Structures are Observable Induced'', \emph{Phys. Rev.~Lett.} \textbf{92}, 060402 (2004).
+\bibitem{ref3} N. L. Harshman and K. S. Ranade, ``Observables can be tailored to change the entanglement of any pure state'', \emph{Phys. Rev.~A} \textbf{84}, 012303 (2011), arXiv:1102.0955.
+\bibitem{ref4} R. Haag, \emph{Local Quantum Physics: Fields, Particles, Algebras}, Springer-Verlag (1996).
+\bibitem{ref5} S. Liu, \emph{Coupling, Records, and Stable Relations: Formation, Protected Content and the Lifetime of a Geometry}, Zenodo (2026), concept DOI: 10.5281/zenodo.18367060.
+\bibitem{ref6} S. Liu, \emph{Renormalization and Imprint Filtering: Source Identification, Memory, and Calibration}, Zenodo (2026), concept DOI: 10.5281/zenodo.20151451.
+\bibitem{ref7} F. Fagnola, J. E. Gough, H. I. Nurdin and L. Viola, ``Mathematical Models of Markovian Dephasing'', arXiv:1811.11784 (2019).
+\bibitem{ref8} K.-T. Sturm, ``On the geometry defined by Dirichlet forms'', in \emph{Seminar on Stochastic Analysis, Random Fields and Applications}, \emph{Progress in Probability} \textbf{36}, 231--242 (1995).
+\bibitem{ref9} S. Liu, \emph{Geometry Relative to a Cut: Selection, Generation and Modular Inseparability}, 2026, concept DOI: 10.5281/zenodo.19607387.
+\end{thebibliography}
 \end{document}

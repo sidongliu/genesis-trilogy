@@ -1,0 +1,66 @@
+{
+  "title": "Thermodynamic Dynamics of Observer-Memory Entanglement",
+  "members": [
+    "TD-I",
+    "TD-II",
+    "TD-III"
+  ],
+  "volumes": {
+    "Main": {
+      "pdf": "TDOME_Complete_Collection_Main.pdf",
+      "front": "frontmatter_Main.pdf",
+      "front_pages": 3,
+      "members": [
+        {
+          "id": "TD-I",
+          "pdf": "../../papers/TD-I/TDOME_I_Main.pdf",
+          "sha256": "63f85f15de5dbf80802ab832ed660ff76de1942956f8509252792f97295ad3a3",
+          "page_start": 4,
+          "pages": 11
+        },
+        {
+          "id": "TD-II",
+          "pdf": "../../papers/TD-II/TDOME_II_Main.pdf",
+          "sha256": "0068058ba7c81697e838b0ad877b07117fe0e81e8c48294236f4b5e2d9206c4b",
+          "page_start": 15,
+          "pages": 10
+        },
+        {
+          "id": "TD-III",
+          "pdf": "../../papers/TD-III/TDOME_III_Main.pdf",
+          "sha256": "39dade9cd7747b324579936e54b0550b2fa01bebba4c091e6ee1ddba2cb4be51",
+          "page_start": 25,
+          "pages": 9
+        }
+      ]
+    },
+    "Appendices": {
+      "pdf": "TDOME_Complete_Collection_Appendices.pdf",
+      "front": "frontmatter_Appendices.pdf",
+      "front_pages": 3,
+      "members": [
+        {
+          "id": "TD-I",
+          "pdf": "../../papers/TD-I/TDOME_I_Appendices.pdf",
+          "sha256": "15c817d9afff69e0631329c0355965b8f52c6f1e25a7fa1b846c3b0ae76bbb63",
+          "page_start": 4,
+          "pages": 23
+        },
+        {
+          "id": "TD-II",
+          "pdf": "../../papers/TD-II/TDOME_II_Appendices.pdf",
+          "sha256": "f38a406b4ce35bd1b1e5187f425766968a3ee308c92df716bc144d512b614f8a",
+          "page_start": 27,
+          "pages": 24
+        },
+        {
+          "id": "TD-III",
+          "pdf": "../../papers/TD-III/TDOME_III_Appendices.pdf",
+          "sha256": "c8cc0fb8f1a6bf1a8c3344135e8395d159b1150e70d2b8d3b9524eef69ff8bdb",
+          "page_start": 51,
+          "pages": 52
+        }
+      ]
+    }
+  }
+}

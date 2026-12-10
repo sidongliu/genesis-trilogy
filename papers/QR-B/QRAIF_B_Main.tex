@@ -1,13 +1,17 @@
 \input{shared_preamble.tex}
 \externaldocument[app-][nocite]{QRAIF_B_Appendices}[QRAIF_B_Appendices.pdf]
 \begin{document}
+\title{Thermodynamic Stability Constraints on Persistent Open Quantum Subsystems:\texorpdfstring{\\}{ }
+Control Algebra, Physical Actuation and Energy Cost}
+
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+
+\date{December 2026}
 \emergencystretch=2em
 \raggedbottom
-\maketitle
 \begin{abstract}
-Why should physical control have any structural relation to propagation?
-Persistence and positive feedback cost alone do not select a Clifford
-algebra. A specified field coupling gives a stronger criterion: with a
+A relation that endures may become part of a participant's means of acting, but its persistence alone does not determine how a physical intervention will propagate. The algebra of a control operation has to be connected to the interaction that performs it. A specified field coupling gives a stronger criterion: with a
 centered field initially independent of the controlled carrier, switching
 work is independent of every unknown carrier state exactly when a linear
 control family squares to a scalar quadratic form. This gives Clifford
@@ -21,25 +25,14 @@ bank, with all spent outputs retained. These mechanisms price an actual
 interface while preserving the stronger question of how aligned
 couplings, permissions and a sustainable apparatus form.
 \end{abstract}
+\maketitle
 
 \section{A control law must have a physical way into the world}
 \label{read:question}
 
-A controller can ask for a correction in an internal model. A physical
-coupling must still execute it. If we want to connect the organization of
-a continuing subsystem with the world through which it propagates, the
-cost and algebra of that coupling should be calculated together. A
-positive penalty attached to a formal command does not establish the
-connection.
+A continuing participant must be able to change some of the relations on which its continuation depends. A correction represented in its internal model becomes a physical action only through an actual coupling. If the organization of that participant is to be connected to the world in which it acts, the algebra of its operations and the physical expenditure that implements them must be accounted for together.
 
-Within Genesis Trilogy, HAFF studies world structure and records, T-DOME
-studies the historical formation of self-frameworks and their calibration,
-and Q-RAIF studies the physical interfaces between them. Here the aim is
-to find a testable condition under which control and propagation share
-structure, then determine what an actual finite actuator can maintain.
-The inquiry is broader than designing a cheap gate: its outcome should
-identify which relation has been explained and which still enters as a
-calibration or formation input.
+Within the Genesis Trilogy, Q-RAIF asks how physical relations of access and control acquire their form, with human relativistic geometry as one demanding case. Here we ask how an operation can be both a physical expenditure and an operation on the same generators that govern propagation. Having established a condition for that relation, we follow the coupling into a finite actuator and ask what it enables a participant to maintain.
 
 Persistence alone is insufficient. A gradient controller has descent
 $\dot\lambda=-\Gamma G^{-1}\nabla V$ only with an appropriate positive
@@ -50,14 +43,11 @@ presentation. Appendix~\ref{app-sec:algebra} gives the full equation and
 Proposition~\ref{app-prop:descent}; associativity is a scope condition on
 ordinary composed operators, rather than a prohibition on other models.
 
-We therefore turn to a coupling whose operation and physical response
-are both known. The same coupling will first be used as a calibration
-test, then with a driven input as an actuator. Those are different input
-conditions and must not be silently identified.
+A field coupling makes this question accessible through its physical response. A centered input will allow us to test the algebra by measuring switching work; a driven input will allow the same coupling to execute a correction. The two preparations serve different purposes.
 
 \section{The work of one encounter constrains its generators}
 
-Take a free right-moving scalar field with current $j(u)$ and normal-ordered
+Consider a free right-moving scalar field with current $j(u)$ and normal-ordered
 stress $T_{uu}=:j^2:$. In units $\hbar=1$,
 $[j(u),j(v)]=i\delta'(u-v)/2$. A real smooth compact switch $g$
 couples a finite carrier through a fixed Hermitian command
@@ -88,7 +78,7 @@ Appendix~\ref{app-sec:forms} proves these statements and the equivalence
  \{A_i,A_j\}=2(Q_{\rm ctrl})_{ij}I .
  \end{split}
 \]
-The last step is polarization. The resulting form is positive
+The last step is polarization. Thus the physical requirement that unknown content not change the price of an operation constrains the algebra of its generators. The resulting form is positive
 semidefinite, and positive definite for an injective command map. It then
 defines the control family's Euclidean Clifford algebra. The physical
 condition is all-state charging under these field inputs, not positivity
@@ -144,7 +134,7 @@ components evolve at momentum $p$. The map $C$ identifies which of these
 physical generator combinations a command excites. It is not a choice
 of coordinates that can align unrelated couplings by definition.
 
-Two positive forms cannot supply their own calibration. For
+What matters is not merely the shape of two positive forms, but whether they arise from the same physical generators. For
 $J(p)=p_1X+p_2Z$ and $C=\operatorname{diag}(1,2)$, the spatial shell is
 $p_1^2+p_2^2$ but $K_{\rm op}/\kappa_g=\operatorname{diag}(1,4)$ in
 units $E_*=1$. The actual response relating those generators must be
@@ -158,9 +148,7 @@ $J(p)=p_1X+p_2Z$ but control $A(a)=a_1X+a_2Y$, in units $E_*=1$.
 Both square to the same Euclidean quadratic form; both control charges
 are independent of the carrier state. Yet the second control acts outside
 the real span of the propagation generators. No invertible relabelling
-of commands removes that transverse component. Q-RAIF C makes this
-distinction explicit through an orthogonal decomposition of the actual
-operators: \href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/QR-C/QRAIF_C_Appendices.pdf\#theorem.addC.1}
+of commands removes that transverse component. \emph{Representing Control in the World: Retained History, Physical Sources and Renewal in Q-RAIF}\cite{Liu2026QRAIF_C} makes this distinction explicit through an orthogonal decomposition of the actual operators: \href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/QR-C/QRAIF_C_Appendices.pdf\#theorem.addC.1}
 {Proposition C1 in its Appendix Addendum} separates the aligned work
 form from a positive residual Gram matrix. A zero residual gives
 containment in the spatial-generator span; reaching every spatial propagation direction
@@ -170,7 +158,7 @@ coupling and physically forming that shared coupling are different tasks.
 The tested span is spatial: scalar-potential and mass controls may be
 transverse without being inadmissible. A known aligned example is minimal
 electromagnetic coupling: at fixed mass and scalar potential, varying the
-vector potential changes the same matrices that multiply momentum. Q-RAIF C's
+vector potential changes the same matrices that multiply momentum. The \emph{Representing Control} paper's
 \href{https://raw.githubusercontent.com/sidongliu/genesis-trilogy/main/papers/QR-C/QRAIF_C_Appendices.pdf\#alignment-tests}{addendum}
 states this local Dirac example and the additional permissions needed to
 measure cross overlaps by work polarization. The formation question is then
@@ -181,17 +169,13 @@ If a mass coefficient $\beta$ separately obeys $\beta^2=I$ and
 $\{\beta,\alpha_i\}=0$, then
 $[\omega\beta-\beta J(p)]^2=[\omega^2-Q_{\rm prop}(p)]I$.
 Here $\omega$ is conjugate to the supplied time. This is where the
-Lorentzian relative sign enters, as developed in Q-RAIF A
-\cite{Liu2026QRAIF_A}; the positive work form remains a spatial pullback.
-Choosing a descent metric equal to that work form can be a sensible
-design, but it adds no theorem that a stable body automatically acquires
-the aligned propagation generators.
+Lorentzian relative sign enters, as developed in \emph{Lorentzian Read-out from Local Unitary Propagation: Clifford Relations, Causal Cones and Spectral Mass}\cite{Liu2026QRAIF_A}; the positive work form remains a spatial pullback.
+The work form can guide the choice of a descent metric, but that choice does not
+by itself supply the aligned propagation generators.
 
 \section{Make one correction, and keep its outgoing field in the account}
 
-The same coupling that priced a centered control encounter can execute
-a correction when its input is driven. We now track both the operation
-on the bit and the field left by that operation.
+The work relation concerns a centered field. To turn the same coupling into a physical correction, we prepare a drive and follow the joint evolution. Both the operation on the controlled bit and the changes carried away by the field belong to the history of the encounter.
 
 For a concrete actuator let the controlled bit be degenerate and couple
 through its Pauli $X$. The switch defines a normalized field mode $b$,
@@ -262,13 +246,7 @@ an independent-noise feedback proof after silently reusing that packet.
 
 \section{Calibration and actuation must meet the same task}
 
-The world bit represents a physical fact maintained at a target value,
-as in Imprint Chain's continuing feedback task\cite{Liu2026Chain}.
-The task and likelihood are shared model definitions; the actuator success
-law above and the contraction below are proved here independently, so this
-model reference does not borrow a downstream proof of those results.
-This lets one compare calibration error and actuator error in the same
-loss, rather than treating gate quality as the task itself.
+The physical value of a correction depends on what the participant needs to maintain. We therefore place the imperfect actuator in the continuing feedback task of the Imprint Chain\cite{Liu2026Chain}, where a bit represents a physical fact to be kept at a target value. With the shared task and likelihood as definitions, the independently proved actuator law and contraction allow calibration and control errors to be compared through the same loss.
 
 Let a continuing $Z$-diagonal world bit $W=\pm1$ have target $+1$.
 Each bath interval flips it with probability $0<d<1/2$, so $c=1-2d$.
@@ -344,7 +322,7 @@ counts. Restoring $\hbar$ multiplies each field energy by $\hbar$.
 
 \section{Inquiry can preserve content, if its ports are really available}
 
-A body may need to calibrate while it is carrying unknown quantum content.
+A participant cannot always put aside the content it needs to preserve while it learns how to act. A body carrying unknown quantum content may have to inquire into its own interface without changing that content.
 On the supplied code $\operatorname{span}\{|01\rangle,|10\rangle\}$,
 let $Z_L$ have eigenvalues $+1,-1$ in that order. An unknown gain $\alpha>0$
 and command $a$ give residual $m=1-\alpha a$ and field interaction
@@ -407,7 +385,7 @@ infinite thermal cycle.
 
 \section{The return path and the remaining formation question}
 
-An outgoing source must still become a readable consequence. In a
+The consequences of a physical operation do not become part of a participant's evidence simply because they propagate. For a return to be useful, the outgoing source must give rise to a readable distinction. In a
 translation-only return experiment, all branch dependence is in delays
 applied to independent-of-branch probes with nonnegative Hamiltonians.
 Theorem~\ref{app-thm:delayed-readout}, Appendix~\ref{app-sec:readback}, includes
@@ -421,8 +399,7 @@ $E$ is total input probe energy and $\Delta\tau$ the largest absolute
 delay difference. The sharp family permits oppositely signed delays;
 the bound need not be attained by a specified probe Hamiltonian or a
 same-sign layout. Other branch markers, frequency signals or preparation
-changes alter the readout problem. HAFF-D uses a conditional geometric
-inverse\cite{Liu2026HAFFD}; that inverse does not build these probes,
+changes alter the readout problem. \emph{Selection, Maintenance and Gravitational Response: History-Formed Couplings and a Common Geometric Law}\cite{Liu2026HAFFD} uses a conditional geometric inverse; that inverse does not build these probes,
 their clock or reflecting boundary.
 
 Likewise, the long-window chiral entropy-export bound retained in
@@ -433,9 +410,7 @@ for the same energy. The finite bank realizes inquiry and transfer;
 it does not establish sharp continuous exhaust or its joint attainment
 with a nonvanishing return.
 
-The central connection is now concrete. All-state work under centered,
-independent calibration input imposes a scalar-square control algebra.
-Actual alignment with propagation gives the spatial work bridge. The
+The physical relation sought at the beginning can now be stated precisely. Under centered, independent calibration input, all-state work selects a scalar-square control algebra. Actual alignment of those generators with propagation gives the spatial work bridge. The
 same interaction can implement a finite correction whose error and
 source are accounted for, and acquired records can improve a stable
 feedback task. Held-content inquiry shows how the interface itself can
@@ -446,9 +421,7 @@ The stronger aim is to explain which histories form those aligned
 couplings, encodings and permissions. T-DOME, Imprint and Brain Anchor
 study historical organization that can use such operations, with their
 own bodies and budgets\cite{Liu2026TDOME_III,Liu2026Chain,Liu2026Brain}.
-A priced device supports that formation question by making its inputs
-and consequences testable. It does not remove the question by supplying
-the correct executor at the start.
+By accounting for the physical inputs and consequences of an operation, the priced device makes that formation question experimentally accessible. The next step is to understand how the history of a continuing participant can itself make such operations available.
 
 \input{references.tex}
 \end{document}

@@ -1,0 +1,66 @@
+{
+  "title": "Quantum Reference Algebra for Information Flow",
+  "members": [
+    "QR-A",
+    "QR-B",
+    "QR-C"
+  ],
+  "volumes": {
+    "Main": {
+      "pdf": "QRAIF_Complete_Collection_Main.pdf",
+      "front": "frontmatter_Main.pdf",
+      "front_pages": 3,
+      "members": [
+        {
+          "id": "QR-A",
+          "pdf": "../../papers/QR-A/QRAIF_A_Main.pdf",
+          "sha256": "d8dd67af9ffea7b93c854ce723edfc43e0af5b728ed54c60676036a409564262",
+          "page_start": 4,
+          "pages": 8
+        },
+        {
+          "id": "QR-B",
+          "pdf": "../../papers/QR-B/QRAIF_B_Main.pdf",
+          "sha256": "dbd633ef112fdb999a5bf012348acf2797adfd7fb54dafb88533ef34803213ed",
+          "page_start": 12,
+          "pages": 10
+        },
+        {
+          "id": "QR-C",
+          "pdf": "../../papers/QR-C/QRAIF_C_Main.pdf",
+          "sha256": "33daa8225bd7a0b8d32d8900851ff64a958ee74cf83dd3610b7aca3c0f94b5d1",
+          "page_start": 22,
+          "pages": 11
+        }
+      ]
+    },
+    "Appendices": {
+      "pdf": "QRAIF_Complete_Collection_Appendices.pdf",
+      "front": "frontmatter_Appendices.pdf",
+      "front_pages": 3,
+      "members": [
+        {
+          "id": "QR-A",
+          "pdf": "../../papers/QR-A/QRAIF_A_Appendices.pdf",
+          "sha256": "99aa7e80113ae4e479d50f8cacf545c3c028759f0a223f88c17e309ec3175112",
+          "page_start": 4,
+          "pages": 23
+        },
+        {
+          "id": "QR-B",
+          "pdf": "../../papers/QR-B/QRAIF_B_Appendices.pdf",
+          "sha256": "81f944253b1c236df9c930d941adfb480773ef310f35d0225dab3e268e6020b3",
+          "page_start": 27,
+          "pages": 29
+        },
+        {
+          "id": "QR-C",
+          "pdf": "../../papers/QR-C/QRAIF_C_Appendices.pdf",
+          "sha256": "5e36b574f8dd99a8b5e77bd09dbdb8d909620d1f48a3a823b6b8b9235852a911",
+          "page_start": 56,
+          "pages": 92
+        }
+      ]
+    }
+  }
+}

@@ -1,6 +1,18 @@
-\documentclass[12pt]{article}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
 
-\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\thefigure}{\arabic{figure}}
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{mathtools}
 \usepackage{mathrsfs}
@@ -43,19 +55,9 @@
 \setlength{\LTright}{0pt}
 
 
-\title{%
-  \textbf{Geometry Relative to a Cut:}\\
-  \textbf{Selection, Generation and Modular Inseparability}%
-}
 
-\author{
-  Sidong Liu, PhD \\
-  \small iBioStratix Ltd \\
-  \small \texttt{sidongliu@hotmail.com}
-}
-
-\date{October 2026}
 
 \hypersetup{pdftitle={Geometry Relative to a Cut: Selection, Generation and Modular Inseparability},pdfauthor={Sidong Liu}}
 
 \hypersetup{hidelinks}
+\makeatletter\let\switch@array\relax\makeatother

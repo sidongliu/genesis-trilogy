@@ -1,5 +1,6 @@
 {
   "title": "The Holographic Alaya-Field Framework",
+  "edition": "December 2026",
   "members": [
     "HAFF-A",
     "HAFF-B",
@@ -15,127 +16,142 @@
       "pdf": "HAFF_Complete_Collection_Main.pdf",
       "front": "frontmatter_Main.pdf",
       "front_pages": 4,
+      "intro_page": 3,
       "members": [
         {
-          "id": "HAFF-A",
-          "pdf": "../../papers/HAFF-A/HAFF_A_Main.pdf",
-          "sha256": "071ac1891a2641b248af392a01d02d63df08cd64fb7f752f052d8757cfa64fea",
+          "id": "HAFF-ABS",
+          "pdf": "../../papers/HAFF-ABS/HAFF_Abstract_Main.pdf",
+          "sha256": "c4b032123632f1801c70e4c32749fbee726786a01daa162200f2a31f6fdd9a10",
           "page_start": 5,
           "pages": 7
         },
         {
+          "id": "HAFF-A",
+          "pdf": "../../papers/HAFF-A/HAFF_A_Main.pdf",
+          "sha256": "6c05fec210fd370fa1bdf2fa689ff4ba3030ac4074d5537282f5bf5dff5b0654",
+          "page_start": 12,
+          "pages": 14
+        },
+        {
           "id": "HAFF-B",
           "pdf": "../../papers/HAFF-B/HAFF_B_Main.pdf",
-          "sha256": "e7b8d97d298835298f6cb6989f00763dc7f36bd7cc9890a1053d2716d08ad3ad",
-          "page_start": 12,
-          "pages": 5
+          "sha256": "4367f249323d84fe22702d8ac4561e577f96ce712fc42345cb324a046e5cffc6",
+          "page_start": 26,
+          "pages": 10
         },
         {
           "id": "HAFF-C",
           "pdf": "../../papers/HAFF-C/HAFF_C_Main.pdf",
-          "sha256": "78e904eed57a5c59e333c362ed0a3e2c711d62da58598cd6127b2561c3cb7417",
-          "page_start": 17,
-          "pages": 6
+          "sha256": "a982a30d5a892f7a4e26fcddb43b236df64e356cd73f5a1b46d003d3c17f8e20",
+          "page_start": 36,
+          "pages": 10
         },
         {
           "id": "HAFF-D",
           "pdf": "../../papers/HAFF-D/HAFF_D_Main.pdf",
-          "sha256": "64237ccc16c1ba7746baef42384ec49ded9c340b3f8356b30979d2ad45468048",
-          "page_start": 23,
-          "pages": 14
+          "sha256": "ab54705a1f0159f3abb8b9729e7184d06504d6f0788d293dcd9ed2b635415f68",
+          "page_start": 46,
+          "pages": 20
         },
         {
           "id": "HAFF-E",
           "pdf": "../../papers/HAFF-E/HAFF_E_Main.pdf",
-          "sha256": "2363ff8a50312397724129a03fca1ad504e26e8452df27602af9db5bc970f56b",
-          "page_start": 37,
-          "pages": 7
+          "sha256": "aef003114964c91e77354d352ad47612782181d7b58cb249680fb021001f997a",
+          "page_start": 66,
+          "pages": 10
         },
         {
           "id": "HAFF-F",
           "pdf": "../../papers/HAFF-F/HAFF_F_Main.pdf",
-          "sha256": "3e69d946f3e1c21bd7be9632c897e99a3c1b7ec327f49d76f2006995aec55b71",
-          "page_start": 44,
-          "pages": 11
+          "sha256": "535b608a0cafaa51af725ddd01815a92caaa7f76e1d7498dbf549495d6685d0e",
+          "page_start": 76,
+          "pages": 17
         },
         {
           "id": "HAFF-G",
           "pdf": "../../papers/HAFF-G/HAFF_G_Main.pdf",
-          "sha256": "5917a7991c55d10fb35408ec23b0d982d80e5ef2113a2e2820718bedf1d47f2d",
-          "page_start": 55,
-          "pages": 10
+          "sha256": "b2f3d5c07cd114ea06db5de1e799637ccdd20d4608a0e189b8dece5f513c761e",
+          "page_start": 93,
+          "pages": 15
         },
         {
           "id": "HAFF-PS",
           "pdf": "../../papers/HAFF-PS/HAFF_Postscript_Main.pdf",
-          "sha256": "0fb9bc26289610ef5ddce420e7f9d0298d3cf683ecfb4cee56617b7a59e7e14e",
-          "page_start": 65,
-          "pages": 7
+          "sha256": "8491c0f48a8072e16cf97ad235a2bd308b6eb0dd04964ca85533733ce7e1c80e",
+          "page_start": 108,
+          "pages": 10
         }
-      ]
+      ],
+      "pages": 117,
+      "sha256": "7fdfb13147e788d13647fb4f9658ee377f58599a6492f077b66ed2490b0ebcde"
     },
     "Appendices": {
       "pdf": "HAFF_Complete_Collection_Appendices.pdf",
       "front": "frontmatter_Appendices.pdf",
       "front_pages": 4,
+      "intro_page": 3,
       "members": [
         {
           "id": "HAFF-A",
           "pdf": "../../papers/HAFF-A/HAFF_A_Appendices.pdf",
-          "sha256": "2a24b35924e89555ae8be2b4bb0a711cae448b976608f07e5d6cd11fb0d9bfa2",
+          "sha256": "12b31f50904dee71fc39bd239651e7adaceb75e1d147ae9b93335236ea7536f1",
           "page_start": 5,
-          "pages": 16
+          "pages": 31
         },
         {
           "id": "HAFF-B",
           "pdf": "../../papers/HAFF-B/HAFF_B_Appendices.pdf",
-          "sha256": "dc6a4f1c35824230bcc527cd215d9beb21000f3485faa299aa210fcdf2517799",
-          "page_start": 21,
-          "pages": 13
+          "sha256": "37f20eb910e1889eab550cd25765761b9a4d808c21ef687237bf0a3395d59f1f",
+          "page_start": 36,
+          "pages": 24
         },
         {
           "id": "HAFF-C",
           "pdf": "../../papers/HAFF-C/HAFF_C_Appendices.pdf",
-          "sha256": "0fc3770dad5fe3cec9ef806aaaef400b5c2b3fd09a0dd17efe239a42e75e8170",
-          "page_start": 34,
-          "pages": 14
+          "sha256": "7f46b41ea8191e70dabc28c429d90fe32d0e83e67b516f24999b2efd77040c5f",
+          "page_start": 60,
+          "pages": 22
         },
         {
           "id": "HAFF-D",
           "pdf": "../../papers/HAFF-D/HAFF_D_Appendices.pdf",
-          "sha256": "3e5524ca2ac5fae41238fae0e437a45200fbce5614f1fc6eb258cf75b7b1177e",
-          "page_start": 48,
-          "pages": 99
+          "sha256": "6ce6acf006e4ad3640e23b0b911faa8631f4e2f9bfe52b6c1296fb8dee9f0e0c",
+          "page_start": 82,
+          "pages": 133
         },
         {
           "id": "HAFF-E",
           "pdf": "../../papers/HAFF-E/HAFF_E_Appendices.pdf",
-          "sha256": "aff8eb3bbe7b3266e0cfab18956cff7c6745b0f4a94eeb4d3f5170862728ff7d",
-          "page_start": 147,
-          "pages": 16
+          "sha256": "178c2a37d7caa1d8a9946ef57a4f7d1ba535175ef56501decdf817dd937bbc24",
+          "page_start": 215,
+          "pages": 21
         },
         {
           "id": "HAFF-F",
           "pdf": "../../papers/HAFF-F/HAFF_F_Appendices.pdf",
-          "sha256": "696021afdb4453e13c9871b0a6f9b20c75fd4fae4023fc318aad42ab1f1ff7f2",
-          "page_start": 163,
-          "pages": 23
+          "sha256": "e88a5681bdf6e37b5dbfc0b4dfb6542dc6260ed54064b35aa0da49df7b1b6a99",
+          "page_start": 236,
+          "pages": 32
         },
         {
           "id": "HAFF-G",
           "pdf": "../../papers/HAFF-G/HAFF_G_Appendices.pdf",
-          "sha256": "8314af2a248ce9887ca959efc6f917284937e5dbae7a52c775a0d1bb69a1c7d8",
-          "page_start": 186,
-          "pages": 22
+          "sha256": "9aa546268b558d821364e269269bfede2be1bf5863928ef9badc548d793f3400",
+          "page_start": 268,
+          "pages": 29
         },
         {
           "id": "HAFF-PS",
           "pdf": "../../papers/HAFF-PS/HAFF_Postscript_Appendices.pdf",
-          "sha256": "e0078d2eaf3104d9f46f3ad213a82e7a3a89dfc96c6635be1ab927267492c714",
-          "page_start": 208,
-          "pages": 9
+          "sha256": "5d49eb541a1333d4ba016172ae7d75a6be0ee568801750f7dc20cac7a1a45550",
+          "page_start": 297,
+          "pages": 13
         }
-      ]
+      ],
+      "pages": 309,
+      "sha256": "61256c22bc1af23e004512c11940eacad8973c6261c9f2e538420c940301d918"
     }
-  }
+  },
+  "historical_assembly_sha256": "63c4062a8ca8fc21661d9bde41206395a821febf47e2ce308ef3739d169b5c70",
+  "overview_in_main": true
 }

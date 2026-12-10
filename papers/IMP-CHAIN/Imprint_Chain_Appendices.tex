@@ -1,6 +1,5 @@
 \input{shared_preamble.tex}
 \externaldocument[main-][nocite]{Imprint_Chain_Main}[Imprint_Chain_Main.pdf]
-\title{The Imprint Chain:\\Records, Self-Calibration, and Physical Feedback\\[0.5ex]\large Appendices}
 \renewcommand{\thesection}{S\arabic{section}}
 \renewcommand{\theequation}{S\arabic{equation}}
 \renewcommand{\thetable}{S\arabic{table}}
@@ -10,7 +9,13 @@
 \let\retainedappendix\appendix
 \renewcommand{\appendix}{\retainedappendix\renewcommand{\thesection}{S\Alph{section}}}
 \hypersetup{pdftitle={The Imprint Chain: Records, Self-Calibration, and Physical Feedback: Appendices}}
+\makeatletter\let\r@FirstPage\@undefined\let\r@LastPage\@undefined\let\r@LastBibItem\@undefined\makeatother
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{\dimexpr#1-5pt\relax}@{\hspace{5pt}}}
 \begin{document}
+\title{Appendices to ``The Imprint Chain: Records, Self-Calibration, and Physical Feedback''}
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+\date{December 2026}
 \emergencystretch=2em
 \raggedbottom
 \hbadness=5000
@@ -23,6 +28,7 @@ derivations, counterexamples, conditions and interpretive background, with
 their stable labels. An S prefix distinguishes their displayed numbers.
 The finite checks supplied in \texttt{scripts/} verify the specified models;
 they do not certify the wider formation targets.
+\sloppy
 \input{appendix_body.tex}
 \input{references.tex}
 \end{document}

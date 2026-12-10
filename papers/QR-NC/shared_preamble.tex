@@ -1,5 +1,19 @@
-\documentclass[12pt,a4paper]{article}
-\usepackage[margin=1in]{geometry}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage{booktabs,array,enumitem}
 \usepackage{xr-hyper}
@@ -14,10 +28,5 @@
 \newcommand{\E}{\mathbb E}
 \newcommand{\R}{\mathbb R}
 \newcommand{\clip}{\operatorname{clip}}
-\title{\textbf{The Null Cluster}\\
-\large A Closed Source Task and the Null-Boundary Programme}
-\author{Sidong Liu, PhD\\\small iBioStratix Ltd\\\small\texttt{sidongliu@hotmail.com}}
-\date{October 2026 working revision\\\small Series record DOI:
-\href{https://doi.org/10.5281/zenodo.20283057}{10.5281/zenodo.20283057}}
-
 \hypersetup{hidelinks}
+\makeatletter\let\switch@array\relax\makeatother

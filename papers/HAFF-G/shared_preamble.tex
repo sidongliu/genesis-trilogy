@@ -2,15 +2,17 @@
 % Paper G: Internal Selection and Revisable Organization
 % October 2026 working revision.
 
-\documentclass[12pt,a4paper]{article}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
 \usepackage{amsmath,amssymb,amsfonts,amsthm}
 \usepackage{xr-hyper}
 \usepackage{hyperref}
-\hypersetup{pdftitle={Structural Limits of Unification: Internal Selection, Revisable Permissions and Physical Sources},pdfauthor={Sidong Liu}}
-\usepackage{geometry}
 \usepackage{booktabs}
-\geometry{margin=1in}
-
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -24,16 +26,26 @@
 \newcommand{\proj}[1]{|#1\rangle\!\langle #1|}
 \newcommand{\Tr}{\operatorname{Tr}}
 
-\title{Structural Limits of Unification:\\
-Internal Selection, Revisable Permissions and Physical Sources}
 
-\author{
-  Sidong Liu, PhD \\
-  iBioStratix Ltd \\
-  \texttt{sidongliu@hotmail.com}
-}
 
-\date{October 2026}
+
+
+
+
 
 
 \hypersetup{hidelinks}
+
+% Preserve original article-style numbering under REVTeX.
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\makeatletter
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
+\interfootnotelinepenalty=0
+
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\makeatother

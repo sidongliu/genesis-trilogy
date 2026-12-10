@@ -2,34 +2,46 @@
 % Essay C: Causation, Agency, and Existence
 % October 2026 working revision.
 
-\documentclass[11pt,a4paper]{article}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{xr-hyper}
 \usepackage{hyperref}
-\usepackage{geometry}
 \usepackage{booktabs}
 \usepackage{array}
 \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
-\geometry{margin=1in}
-
 \newtheorem{definition}{Definition}[section]
 \newtheorem{proposition}[definition]{Proposition}
 \newtheorem{corollary}[definition]{Corollary}
 \newtheorem{remark}[definition]{Remark}
 
-\title{Causation, Agency, and Existence:\\
-Historical Control and Maintained Intervention}
 
-\author{
-  Sidong Liu, PhD \\
-  iBioStratix Ltd \\
-  \texttt{sidongliu@hotmail.com}
-}
 
-\date{October 2026}
 
-\hypersetup{pdftitle={Causation, Agency, and Existence: Historical Control and Maintained Intervention},pdfauthor={Sidong Liu}}
+
+
+
 
 \hypersetup{hidelinks}
+\makeatletter
+\let\switch@array\relax
+\makeatother
+
+% Preserve original article-style numbering under REVTeX.
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\makeatletter
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
+\interfootnotelinepenalty=0
+
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\makeatother

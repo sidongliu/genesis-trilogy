@@ -1,5 +1,6 @@
 {
   "title": "Consciousness Trilogy",
+  "edition": "December 2026",
   "members": [
     "C-I",
     "C-II",
@@ -10,57 +11,65 @@
       "pdf": "Consciousness_Trilogy_Complete_Collection_Main.pdf",
       "front": "frontmatter_Main.pdf",
       "front_pages": 3,
+      "intro_page": 3,
       "members": [
         {
           "id": "C-I",
           "pdf": "../../papers/C-I/CI_Inseparability_Main.pdf",
-          "sha256": "b4201ec1373586db191e35b80550576bedb7ad0b800503954dfc93f254ad25b7",
+          "sha256": "bff798ea09b19f95c9bd38208b9c8cd290bf7c52d6e61f8dadeee558bc5af620",
           "page_start": 4,
-          "pages": 8
+          "pages": 12
         },
         {
           "id": "C-II",
           "pdf": "../../papers/C-II/CII_Higher_Dimensional_Main.pdf",
-          "sha256": "91a4a94aa6430e613fd8dadd952f33bb6cb03b30e288fe6d344347bbd1aa9b09",
-          "page_start": 12,
-          "pages": 9
+          "sha256": "3ee0b8a5531b7bc0cf4818c55e48bb94e5fb952567b364f982355e6ef4c60560",
+          "page_start": 16,
+          "pages": 12
         },
         {
           "id": "C-III",
           "pdf": "../../papers/C-III/CIII_Finite_Self_Models_Main.pdf",
-          "sha256": "f975855f268a1c72d0bca831bee18aad9cd68c0eaadc1412f9dfb3187acb10e1",
-          "page_start": 21,
-          "pages": 10
+          "sha256": "061b9871c2fa28c310166b19d346616e98357799787b76d260e2d0a382d725c3",
+          "page_start": 28,
+          "pages": 14
         }
-      ]
+      ],
+      "pages": 41,
+      "sha256": "e7c55eb3ed12c3ed4481aca08ad6b383132be92836cca670a7d74acbb8cf7e40"
     },
     "Appendices": {
       "pdf": "Consciousness_Trilogy_Complete_Collection_Appendices.pdf",
       "front": "frontmatter_Appendices.pdf",
       "front_pages": 3,
+      "intro_page": 3,
       "members": [
         {
           "id": "C-I",
           "pdf": "../../papers/C-I/CI_Inseparability_Appendices.pdf",
-          "sha256": "39cef7908c066322c405ec0994c3e18fae6c7406cc5c35b2e2fb5b1526fe6fa9",
+          "sha256": "031c2d9afe4290058133ba4fea8ab4fa923f1242f51b5f9efe99969ea2a50408",
           "page_start": 4,
-          "pages": 26
+          "pages": 35
         },
         {
           "id": "C-II",
           "pdf": "../../papers/C-II/CII_Higher_Dimensional_Appendices.pdf",
-          "sha256": "9ac8b523d6f39b805cd854826c1e9f0e5cb1d1234937d2d1930216bfe211693b",
-          "page_start": 30,
-          "pages": 36
+          "sha256": "0244c1dc0351e76f3c98375dfe566ebefd12cfddb4351ce93a1c6bb9ebceda5f",
+          "page_start": 39,
+          "pages": 50
         },
         {
           "id": "C-III",
           "pdf": "../../papers/C-III/CIII_Finite_Self_Models_Appendices.pdf",
-          "sha256": "5fe6aeb126b5a555a5d51cee405b70684996ed01f1592a7700eb7720d3aae166",
-          "page_start": 66,
-          "pages": 28
+          "sha256": "5f0d955da5b46e0262a1671cf355db20bd4520f28a5d1017376e91f1dc53c762",
+          "page_start": 89,
+          "pages": 37
         }
-      ]
+      ],
+      "pages": 125,
+      "sha256": "d4c291b0f020f16dca3ebf10754373aa41f04d2c0508b3ad1989a7a2d9f31342"
     }
-  }
+  },
+  "historical_assembly_sha256": "7350b121796eadb8f7fa2069296af0daf6dee2da839ee71f9ecfe0c9527ed6ef",
+  "overview_in_main": false
 }

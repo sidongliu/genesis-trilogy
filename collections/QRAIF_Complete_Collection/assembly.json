@@ -1,5 +1,6 @@
 {
   "title": "Quantum Reference Algebra for Information Flow",
+  "edition": "December 2026",
   "members": [
     "QR-A",
     "QR-B",
@@ -10,57 +11,65 @@
       "pdf": "QRAIF_Complete_Collection_Main.pdf",
       "front": "frontmatter_Main.pdf",
       "front_pages": 3,
+      "intro_page": 3,
       "members": [
         {
           "id": "QR-A",
           "pdf": "../../papers/QR-A/QRAIF_A_Main.pdf",
-          "sha256": "d8dd67af9ffea7b93c854ce723edfc43e0af5b728ed54c60676036a409564262",
+          "sha256": "703d3e2a57f4ebf72ff60491df07e107cb2497018591e4901b83a10240d50dbd",
           "page_start": 4,
-          "pages": 8
+          "pages": 11
         },
         {
           "id": "QR-B",
           "pdf": "../../papers/QR-B/QRAIF_B_Main.pdf",
-          "sha256": "dbd633ef112fdb999a5bf012348acf2797adfd7fb54dafb88533ef34803213ed",
-          "page_start": 12,
-          "pages": 10
+          "sha256": "792ee9ecc599e583c0d44804a08e1282c0769d7dfa5cb100a6b289d971e3d2a3",
+          "page_start": 15,
+          "pages": 13
         },
         {
           "id": "QR-C",
           "pdf": "../../papers/QR-C/QRAIF_C_Main.pdf",
-          "sha256": "33daa8225bd7a0b8d32d8900851ff64a958ee74cf83dd3610b7aca3c0f94b5d1",
-          "page_start": 22,
-          "pages": 11
+          "sha256": "b3376c3960c0af3068774691d9ffa19dfa895afd7493d8eecfe0290da3c04685",
+          "page_start": 28,
+          "pages": 15
         }
-      ]
+      ],
+      "pages": 42,
+      "sha256": "1e7b08ace51aa64cf98dfa7dad5095b61a94159ea7a025910bc87efcc2021f33"
     },
     "Appendices": {
       "pdf": "QRAIF_Complete_Collection_Appendices.pdf",
       "front": "frontmatter_Appendices.pdf",
       "front_pages": 3,
+      "intro_page": 3,
       "members": [
         {
           "id": "QR-A",
           "pdf": "../../papers/QR-A/QRAIF_A_Appendices.pdf",
-          "sha256": "99aa7e80113ae4e479d50f8cacf545c3c028759f0a223f88c17e309ec3175112",
+          "sha256": "8112256f40ff6081654f717ec64b0b8b74c2ee2050924c6c36f7459280caadcb",
           "page_start": 4,
-          "pages": 23
+          "pages": 30
         },
         {
           "id": "QR-B",
           "pdf": "../../papers/QR-B/QRAIF_B_Appendices.pdf",
-          "sha256": "81f944253b1c236df9c930d941adfb480773ef310f35d0225dab3e268e6020b3",
-          "page_start": 27,
-          "pages": 29
+          "sha256": "5c9d43c214b0d73bc4ec4e634079440c2dba62134bd6bdf62ce3e0838d808e2f",
+          "page_start": 34,
+          "pages": 40
         },
         {
           "id": "QR-C",
           "pdf": "../../papers/QR-C/QRAIF_C_Appendices.pdf",
-          "sha256": "5e36b574f8dd99a8b5e77bd09dbdb8d909620d1f48a3a823b6b8b9235852a911",
-          "page_start": 56,
-          "pages": 92
+          "sha256": "a350610c18e348bdd649e1ea7a8a6e022743fcd8f723eb8e19ae0fa2ef720417",
+          "page_start": 74,
+          "pages": 116
         }
-      ]
+      ],
+      "pages": 189,
+      "sha256": "b545b39685fa995db9da09223bf891b367c8ba46e81622bf3b7e2052ac19e9b6"
     }
-  }
+  },
+  "historical_assembly_sha256": "b985dcac79b0e42b1b39dabd07f938bdfedc2fbaf64c3ad79a023eb60c58c8b8",
+  "overview_in_main": false
 }

@@ -3,8 +3,22 @@
 % T-DOME three-paper series, Paper III -- October 2026 revision
 % ============================================================
 
-\documentclass[12pt]{article}
-\usepackage[margin=1in]{geometry}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\thefigure}{\arabic{figure}}
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{xr-hyper}
 \usepackage[hidelinks]{hyperref}
@@ -28,15 +42,9 @@
 
 \newcommand{\E}{\mathbb E}
 
-\title{Keeping a Self-Model Calibrated:\\
-Drift Detection, the Price of Keeping Up,\\
-and Reliability in a Closed Loop}
 
-\author{Sidong Liu, PhD \\
-\small iBioStratix Ltd \\
-\small \texttt{sidongliu@hotmail.com}}
-
-\date{Revised October 2026}
 
 
 \hypersetup{hidelinks}
+
+\makeatletter\let\switch@array\relax\makeatother

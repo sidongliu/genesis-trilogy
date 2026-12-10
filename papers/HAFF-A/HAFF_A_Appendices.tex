@@ -1,20 +1,19 @@
-\documentclass[12pt,a4paper]{article}
-\usepackage{arxiv}
-\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,amsthm,mathtools,bm}
 \usepackage{physics}
 \usepackage{graphicx}
 \usepackage{xr-hyper}
-\usepackage{hyperref}
+\usepackage[hidelinks]{hyperref}
 \externaldocument[][nocite]{HAFF_A_Main}[HAFF_A_Main.pdf]
 \usepackage{tikz}
 \usetikzlibrary{shapes,arrows}
 \usepackage{bbm}
 \usepackage{array}
 \usepackage{booktabs}
-\hypersetup{pdftitle={HAFF A: Appendices},pdfauthor={Sidong Liu}}
-\renewcommand{\shorttitle}{HAFF A: Appendices}
-\AtBeginDocument{\setlength{\headheight}{14.5pt}}
-
+\hypersetup{pdftitle={Appendices to From Persistent Relations to Readable Geometry},pdfauthor={Sidong Liu}}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{corollary}[theorem]{Corollary}
@@ -27,24 +26,15 @@
 \renewcommand{\thefigure}{S\arabic{figure}}
 \let\HAFFappendix\appendix
 \renewcommand{\appendix}{\HAFFappendix\renewcommand{\thesection}{S\Alph{section}}}
-
-\title{Physical Coarse-Graining and the Problem of Emergent Geometry:\\
-The Holographic Alaya--Field Framework\\[0.5ex]\large Appendices}
-
-\author{
-  Sidong Liu, PhD \\[0.6ex]
-  iBioStratix Ltd \\[0.8ex]
-  \texttt{sidongliu@hotmail.com}
-}
-
-\date{October 2026}
-
 \begin{document}
+\title{Appendices to ``From Persistent Relations to Readable Geometry''}
+\author{Sidong Liu}
+\affiliation{iBioStratix Ltd}
+\date{December 2026}
+\maketitle
 \emergencystretch=2em
 \raggedbottom
-\hbadness=5000
-\vbadness=5000
-\maketitle
+
 \section*{Guide to the appendices}
 These appendices retain the definitions, derivations, examples and protocols supporting the accompanying main argument. The statements of five central results appear in the main paper; their proofs and surrounding technical analysis are here. Original stable labels are retained in exactly one of the two documents. Appendix sections start at S1; the main paper follows its own argument order.
 
@@ -1284,13 +1274,13 @@ J.\ Stat.\ Mech.\ \textbf{2007}, P08024 (2007),
 arXiv:0705.2024.
 
 \bibitem{Liu2026PaperB}
-S.~Liu, \emph{Coupling, Records, and Stable Relations: Formation, Protected Content and the Lifetime of a Geometry}, Zenodo (2026), DOI: 10.5281/zenodo.18367060.
+S.~Liu, \emph{Coupling, Records, and Stable Relations: Formation, Protected Content and the Lifetime of a Geometry}, Zenodo (2026), concept DOI: 10.5281/zenodo.18367060.
 
 \bibitem{Liu2026PaperE}
-S.~Liu, \emph{Measurement as Accessibility: Measurement Permissions, Stable Records and Public Readout}, Zenodo (2026), DOI: 10.5281/zenodo.18400065.
+S.~Liu, \emph{Measurement as Accessibility: Measurement Permissions, Stable Records and Public Readout}, Zenodo (2026), concept DOI: 10.5281/zenodo.18400065.
 
 \bibitem{LiuImprintRG}
-S.~Liu, \emph{Renormalization and Imprint Filtering: Source Identification, Memory, and Calibration}, Zenodo (2026), DOI: 10.5281/zenodo.20151451.
+S.~Liu, \emph{Renormalization and Imprint Filtering: Source Identification, Memory, and Calibration}, Zenodo (2026), concept DOI: 10.5281/zenodo.20151451.
 
 \bibitem{Fagnola2019}
 F.~Fagnola, J.~E.~Gough, H.~I.~Nurdin and L.~Viola,
@@ -1310,4 +1300,3 @@ Applications}, Progress in Probability \textbf{36},
 \end{thebibliography}
 
 \end{document}
-

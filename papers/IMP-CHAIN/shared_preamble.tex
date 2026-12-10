@@ -1,5 +1,18 @@
-\documentclass[11pt,a4paper]{article}
-\usepackage[margin=1in]{geometry}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[T1]{fontenc}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\thefigure}{\arabic{figure}}
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
 \usepackage{amsmath,amssymb,amsthm,booktabs,array,longtable}
 \usepackage{xr-hyper}
 \usepackage[hidelinks]{hyperref}
@@ -12,8 +25,11 @@
 \newcommand{\Prb}{\mathbb P}
 \newcommand{\tr}{\operatorname{tr}}
 \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
-\title{The Imprint Chain:\\Records, Self-Calibration, and Physical Feedback}
-\author{Sidong Liu, PhD\\iBioStratix Ltd\\\texttt{sidongliu@hotmail.com}}
-\date{October 2026}
+
 
 \hypersetup{hidelinks}
+
+\makeatletter\let\switch@array\relax\makeatother
+
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\def\baselinestretch{1}\fontsize{9}{12}\selectfont}

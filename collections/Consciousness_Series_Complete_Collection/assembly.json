@@ -1,5 +1,6 @@
 {
   "title": "The Consciousness Series",
+  "edition": "December 2026",
   "members": [
     "F-I",
     "F-II",
@@ -13,99 +14,107 @@
       "pdf": "Consciousness_Series_Complete_Collection_Main.pdf",
       "front": "frontmatter_Main.pdf",
       "front_pages": 3,
+      "intro_page": 3,
       "members": [
         {
           "id": "F-I",
           "pdf": "../../papers/F-I/Foundation_I_v2_Main.pdf",
-          "sha256": "6d97f7458d6adada5630b04a6989b195ecce399698e5e9a0fd00c263eddeab47",
+          "sha256": "1c28016267202a0faf569e7116755a83cedd105936f8c92240162b8b7d9ef7c4",
           "page_start": 4,
-          "pages": 8
+          "pages": 11
         },
         {
           "id": "F-II",
           "pdf": "../../papers/F-II/Foundation_II_Main.pdf",
-          "sha256": "34695add4251a0554227a71b2bf1a2fc32ae4988e0797359803310061f30da4c",
-          "page_start": 12,
-          "pages": 8
+          "sha256": "049103582ca7425424ca97d2570174f2b5729f9164173f8484966c3cd2c01373",
+          "page_start": 15,
+          "pages": 11
         },
         {
           "id": "F-III",
           "pdf": "../../papers/F-III/Foundation_III_Main.pdf",
-          "sha256": "137d5f812bf5e7ff5d69599da0b6b8c29b64093871e55bf678da55b913eace96",
-          "page_start": 20,
-          "pages": 8
+          "sha256": "1bb44106efe3aecf10f577c7966ca5ec247c182eeefb61e731607566a20915cb",
+          "page_start": 26,
+          "pages": 11
         },
         {
           "id": "C-I",
           "pdf": "../../papers/C-I/CI_Inseparability_Main.pdf",
-          "sha256": "b4201ec1373586db191e35b80550576bedb7ad0b800503954dfc93f254ad25b7",
-          "page_start": 28,
-          "pages": 8
+          "sha256": "bff798ea09b19f95c9bd38208b9c8cd290bf7c52d6e61f8dadeee558bc5af620",
+          "page_start": 37,
+          "pages": 12
         },
         {
           "id": "C-II",
           "pdf": "../../papers/C-II/CII_Higher_Dimensional_Main.pdf",
-          "sha256": "91a4a94aa6430e613fd8dadd952f33bb6cb03b30e288fe6d344347bbd1aa9b09",
-          "page_start": 36,
-          "pages": 9
+          "sha256": "3ee0b8a5531b7bc0cf4818c55e48bb94e5fb952567b364f982355e6ef4c60560",
+          "page_start": 49,
+          "pages": 12
         },
         {
           "id": "C-III",
           "pdf": "../../papers/C-III/CIII_Finite_Self_Models_Main.pdf",
-          "sha256": "f975855f268a1c72d0bca831bee18aad9cd68c0eaadc1412f9dfb3187acb10e1",
-          "page_start": 45,
-          "pages": 10
+          "sha256": "061b9871c2fa28c310166b19d346616e98357799787b76d260e2d0a382d725c3",
+          "page_start": 61,
+          "pages": 14
         }
-      ]
+      ],
+      "pages": 74,
+      "sha256": "75e1612888f1c011b177abc0e5460930f647e62e23b692d11aa074367fe77f04"
     },
     "Appendices": {
       "pdf": "Consciousness_Series_Complete_Collection_Appendices.pdf",
       "front": "frontmatter_Appendices.pdf",
       "front_pages": 3,
+      "intro_page": 3,
       "members": [
         {
           "id": "F-I",
           "pdf": "../../papers/F-I/Foundation_I_v2_Appendices.pdf",
-          "sha256": "8080f2f8aad667dfbb4c914d88f411468c489126f21658dfc3d8bc14bda221bb",
+          "sha256": "10d327bb1331ddb4efb743179a73f20a9561995b9fa546267567ebc7797b2709",
           "page_start": 4,
-          "pages": 26
+          "pages": 36
         },
         {
           "id": "F-II",
           "pdf": "../../papers/F-II/Foundation_II_Appendices.pdf",
-          "sha256": "8e6962262565a34e19108ffb263a79de8b7a500602443a190ba4ef1cede238fa",
-          "page_start": 30,
-          "pages": 20
+          "sha256": "95babc077c7e4f535ac9fb6a2f4642bb67e473e0c8d5cf6094c98ccb8421346d",
+          "page_start": 40,
+          "pages": 27
         },
         {
           "id": "F-III",
           "pdf": "../../papers/F-III/Foundation_III_Appendices.pdf",
-          "sha256": "07228809f538e31297744da6f6d4dab64b543f825343d96106dcbd6b87b2976e",
-          "page_start": 50,
-          "pages": 28
+          "sha256": "2a2e2654a71a366d3a24faaaef4d08f1a512d28f227e36294fefaf56e4d776de",
+          "page_start": 67,
+          "pages": 38
         },
         {
           "id": "C-I",
           "pdf": "../../papers/C-I/CI_Inseparability_Appendices.pdf",
-          "sha256": "39cef7908c066322c405ec0994c3e18fae6c7406cc5c35b2e2fb5b1526fe6fa9",
-          "page_start": 78,
-          "pages": 26
+          "sha256": "031c2d9afe4290058133ba4fea8ab4fa923f1242f51b5f9efe99969ea2a50408",
+          "page_start": 105,
+          "pages": 35
         },
         {
           "id": "C-II",
           "pdf": "../../papers/C-II/CII_Higher_Dimensional_Appendices.pdf",
-          "sha256": "9ac8b523d6f39b805cd854826c1e9f0e5cb1d1234937d2d1930216bfe211693b",
-          "page_start": 104,
-          "pages": 36
+          "sha256": "0244c1dc0351e76f3c98375dfe566ebefd12cfddb4351ce93a1c6bb9ebceda5f",
+          "page_start": 140,
+          "pages": 50
         },
         {
           "id": "C-III",
           "pdf": "../../papers/C-III/CIII_Finite_Self_Models_Appendices.pdf",
-          "sha256": "5fe6aeb126b5a555a5d51cee405b70684996ed01f1592a7700eb7720d3aae166",
-          "page_start": 140,
-          "pages": 28
+          "sha256": "5f0d955da5b46e0262a1671cf355db20bd4520f28a5d1017376e91f1dc53c762",
+          "page_start": 190,
+          "pages": 37
         }
-      ]
+      ],
+      "pages": 226,
+      "sha256": "d7f2e0f8f4c26325651f500b4635fd994e8d292bc7333dfd7e1a56cf98c6cde8"
     }
-  }
+  },
+  "historical_assembly_sha256": "f592e26acb60c445f173831601ea8151b9bfd5463c49c22a475ebc085cd5acbc",
+  "overview_in_main": false
 }

@@ -1,5 +1,6 @@
 {
   "title": "Thermodynamic Dynamics of Observer-Memory Entanglement",
+  "edition": "December 2026",
   "members": [
     "TD-I",
     "TD-II",
@@ -10,57 +11,65 @@
       "pdf": "TDOME_Complete_Collection_Main.pdf",
       "front": "frontmatter_Main.pdf",
       "front_pages": 3,
+      "intro_page": 3,
       "members": [
         {
           "id": "TD-I",
           "pdf": "../../papers/TD-I/TDOME_I_Main.pdf",
-          "sha256": "63f85f15de5dbf80802ab832ed660ff76de1942956f8509252792f97295ad3a3",
+          "sha256": "477995477db4fdd135019f9f2bc84b959a11e6f66a6c0c9949e21ef5ed776028",
           "page_start": 4,
-          "pages": 11
+          "pages": 14
         },
         {
           "id": "TD-II",
           "pdf": "../../papers/TD-II/TDOME_II_Main.pdf",
-          "sha256": "0068058ba7c81697e838b0ad877b07117fe0e81e8c48294236f4b5e2d9206c4b",
-          "page_start": 15,
-          "pages": 10
+          "sha256": "82b82cc79112c020c3a85786e81e27eff4366adc6cae2297c1767506d1caf95a",
+          "page_start": 18,
+          "pages": 13
         },
         {
           "id": "TD-III",
           "pdf": "../../papers/TD-III/TDOME_III_Main.pdf",
-          "sha256": "39dade9cd7747b324579936e54b0550b2fa01bebba4c091e6ee1ddba2cb4be51",
-          "page_start": 25,
-          "pages": 9
+          "sha256": "8954150bf5a0a65bd311c283dbab3ce5b2c5cf456b719bb5a4b6aa2c486b0e58",
+          "page_start": 31,
+          "pages": 13
         }
-      ]
+      ],
+      "pages": 43,
+      "sha256": "773c7df929e275b4de39825bf0c4313266006d97bc59bc36df2f64a4939736cb"
     },
     "Appendices": {
       "pdf": "TDOME_Complete_Collection_Appendices.pdf",
       "front": "frontmatter_Appendices.pdf",
       "front_pages": 3,
+      "intro_page": 3,
       "members": [
         {
           "id": "TD-I",
           "pdf": "../../papers/TD-I/TDOME_I_Appendices.pdf",
-          "sha256": "15c817d9afff69e0631329c0355965b8f52c6f1e25a7fa1b846c3b0ae76bbb63",
+          "sha256": "f13272cb944510e0215efe168409d31fdc0c8d9d6bd3a6873345ea85f2409bc7",
           "page_start": 4,
-          "pages": 23
+          "pages": 30
         },
         {
           "id": "TD-II",
           "pdf": "../../papers/TD-II/TDOME_II_Appendices.pdf",
-          "sha256": "f38a406b4ce35bd1b1e5187f425766968a3ee308c92df716bc144d512b614f8a",
-          "page_start": 27,
-          "pages": 24
+          "sha256": "4713b58499907a615000742f435588f1248201329a324baeecd38474cd755332",
+          "page_start": 34,
+          "pages": 31
         },
         {
           "id": "TD-III",
           "pdf": "../../papers/TD-III/TDOME_III_Appendices.pdf",
-          "sha256": "c8cc0fb8f1a6bf1a8c3344135e8395d159b1150e70d2b8d3b9524eef69ff8bdb",
-          "page_start": 51,
-          "pages": 52
+          "sha256": "accd2a4841f6dbbc12a7dba82bd9b93534d12ca37147125a3965b8fb656e3b97",
+          "page_start": 65,
+          "pages": 68
         }
-      ]
+      ],
+      "pages": 132,
+      "sha256": "81bc4f9a9dbddd2954a78b395688eea4a7a91a35e45a01ce4fff4251480af502"
     }
-  }
+  },
+  "historical_assembly_sha256": "db04412cecdbd828c84e89786aab0ce548eb3baf120d509e1009a4ea01f5d6c1",
+  "overview_in_main": false
 }

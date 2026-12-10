@@ -1,6 +1,19 @@
-\documentclass[12pt,a4paper]{article}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
 
-\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{mathtools}
 \usepackage{xr-hyper}
@@ -9,7 +22,7 @@
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{enumitem}
-\usepackage[T1]{fontenc}
+
 
 
 \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
@@ -31,19 +44,5 @@
 \newcommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 
-\title{%
-  \textbf{Recovering Mass--Energy Equivalence}\\
-  \textbf{within Algebraic Lorentzian Read-out}\\
-  \large Spectral Mass, Lattice Windows and Finite Records%
-}
-
-\author{
-  Sidong Liu, PhD \\
-  \small iBioStratix Ltd \\
-  \small \texttt{sidongliu@hotmail.com}
-}
-
-\date{October 2026}
-
-
 \hypersetup{hidelinks}
+\makeatletter\let\switch@array\relax\makeatother

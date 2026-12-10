@@ -4,7 +4,7 @@ How do a world, a physical interface and a subject form? The papers approach thi
 
 ## Reading this edition
 
-**Formation edition — October 21, 2026.** This GitHub edition includes the reviewed formation revisions and full paired Main/Appendices volumes. The matching Zenodo update is published and publicly verified: 20 existing records have new versions, with 59 attachments downloaded and hash-checked; 16 other records retain their October 18 versions. See [exact version DOIs](ZENODO_RECORDS.csv), whose operation column distinguishes updated and retained records. All 20 new records default to their Main PDF in the public preview. Earlier versions remain available through each concept DOI.
+**December 2026 Edition.** This GitHub edition contains the December 2026 versions of all 29 papers (29 Main and 28 Appendices PDFs) and the seven paired Main/Appendices collections. Zenodo versions for this edition are pending; each concept DOI below currently resolves to its October 2026 version. See [exact version DOIs](ZENODO_RECORDS.csv). Earlier versions remain available through each concept DOI.
 
 The finite F–G–D connection follows the same action carrier into a later program and conditional port response. It establishes a traceable program value while ready registers, coupling repertoire, executor and timing remain inputs. Q-RAIF C tests spatial-generator alignment and identifies minimal vector-potential coupling as a familiar aligned case. The four formation addenda are included at the end of their full Appendices, with their B/G/D/C result numbers retained.
 
@@ -23,8 +23,8 @@ Finite A is a same-history, finite-window existence result in a specified semicl
 | F-I — Foundation I: From Source to Manifestation. Accessible Algebras from a Source, Its Noise and a Readable Seed | [PDF](papers/F-I/Foundation_I_v2_Main.pdf) | [PDF](papers/F-I/Foundation_I_v2_Appendices.pdf) | [10.5281/zenodo.19627786](https://doi.org/10.5281/zenodo.19627786) |
 | F-II — Foundation II: Shared Manifestation. Shared Structure, Public Calibration and Different Histories | [PDF](papers/F-II/Foundation_II_Main.pdf) | [PDF](papers/F-II/Foundation_II_Appendices.pdf) | [10.5281/zenodo.19641372](https://doi.org/10.5281/zenodo.19641372) |
 | F-III — Foundation III: The Perfuming Loop. Held Content, Learned Frames and Physical Return | [PDF](papers/F-III/Foundation_III_Main.pdf) | [PDF](papers/F-III/Foundation_III_Appendices.pdf) | [10.5281/zenodo.19642189](https://doi.org/10.5281/zenodo.19642189) |
-| HAFF-A — Physical Coarse-Graining and the Problem of Emergent Geometry: The Holographic Alaya-Field Framework | [PDF](papers/HAFF-A/HAFF_A_Main.pdf) | [PDF](papers/HAFF-A/HAFF_A_Appendices.pdf) | [10.5281/zenodo.18361706](https://doi.org/10.5281/zenodo.18361706) |
-| HAFF-ABS — The Holographic Alaya-Field Framework: World, Interface and Subject | [PDF](papers/HAFF-ABS/HAFF_Abstract_Main.pdf) | — | [10.5281/zenodo.18416482](https://doi.org/10.5281/zenodo.18416482) |
+| HAFF-A — From Persistent Relations to Readable Geometry | [PDF](papers/HAFF-A/HAFF_A_Main.pdf) | [PDF](papers/HAFF-A/HAFF_A_Appendices.pdf) | [10.5281/zenodo.18361706](https://doi.org/10.5281/zenodo.18361706) |
+| HAFF-ABS — The Holographic Alaya–Field Framework: World, Interface and Subject | [PDF](papers/HAFF-ABS/HAFF_Abstract_Main.pdf) | — | [10.5281/zenodo.18416482](https://doi.org/10.5281/zenodo.18416482) |
 | HAFF-B — Coupling, Records, and Stable Relations: Formation, Protected Content and the Lifetime of a Geometry | [PDF](papers/HAFF-B/HAFF_B_Main.pdf) | [PDF](papers/HAFF-B/HAFF_B_Appendices.pdf) | [10.5281/zenodo.18367060](https://doi.org/10.5281/zenodo.18367060) |
 | HAFF-C — Causation, Agency, and Existence: Historical Control and Maintained Intervention | [PDF](papers/HAFF-C/HAFF_C_Main.pdf) | [PDF](papers/HAFF-C/HAFF_C_Appendices.pdf) | [10.5281/zenodo.18374805](https://doi.org/10.5281/zenodo.18374805) |
 | HAFF-D — Selection, Maintenance and Gravitational Response: History-Formed Couplings and a Common Geometric Law | [PDF](papers/HAFF-D/HAFF_D_Main.pdf) | [PDF](papers/HAFF-D/HAFF_D_Appendices.pdf) | [10.5281/zenodo.18388881](https://doi.org/10.5281/zenodo.18388881) |
@@ -39,16 +39,16 @@ Finite A is a same-history, finite-window existence result in a specified semicl
 | QR-A — Lorentzian Read-out from Local Unitary Propagation: Clifford Relations, Causal Cones and Spectral Mass | [PDF](papers/QR-A/QRAIF_A_Main.pdf) | [PDF](papers/QR-A/QRAIF_A_Appendices.pdf) | [10.5281/zenodo.18525876](https://doi.org/10.5281/zenodo.18525876) |
 | QR-B — Thermodynamic Stability Constraints on Persistent Open Quantum Subsystems: Control Algebra, Physical Actuation and Energy Cost | [PDF](papers/QR-B/QRAIF_B_Main.pdf) | [PDF](papers/QR-B/QRAIF_B_Appendices.pdf) | [10.5281/zenodo.18525890](https://doi.org/10.5281/zenodo.18525890) |
 | QR-C — Representing Control in the World: Retained History, Physical Sources and Renewal in Q-RAIF | [PDF](papers/QR-C/QRAIF_C_Main.pdf) | [PDF](papers/QR-C/QRAIF_C_Appendices.pdf) | [10.5281/zenodo.18528934](https://doi.org/10.5281/zenodo.18528934) |
-| QR-ME — Recovering Mass-Energy Equivalence within Algebraic Lorentzian Read-out: Spectral Mass, Lattice Windows and Finite Records | [PDF](papers/QR-ME/QRAIF_Mass_Energy_Main.pdf) | [PDF](papers/QR-ME/QRAIF_Mass_Energy_Appendices.pdf) | [10.5281/zenodo.20280951](https://doi.org/10.5281/zenodo.20280951) |
+| QR-ME — Recovering Mass–Energy Equivalence within Algebraic Lorentzian Read-out: Spectral Mass, Lattice Windows and Finite Records | [PDF](papers/QR-ME/QRAIF_Mass_Energy_Main.pdf) | [PDF](papers/QR-ME/QRAIF_Mass_Energy_Appendices.pdf) | [10.5281/zenodo.20280951](https://doi.org/10.5281/zenodo.20280951) |
 | QR-NC — The Null Cluster: A Closed Source Task and the Null-Boundary Programme | [PDF](papers/QR-NC/QRAIF_Null_Cluster_Main.pdf) | [PDF](papers/QR-NC/QRAIF_Null_Cluster_Appendices.pdf) | [10.5281/zenodo.20283057](https://doi.org/10.5281/zenodo.20283057) |
 | QR-NV — No View from Nowhere: Source Selection, Physical Reaction and Read-out Closure in Q-RAIF | [PDF](papers/QR-NV/QRAIF_No_View_Main.pdf) | [PDF](papers/QR-NV/QRAIF_No_View_Appendices.pdf) | [10.5281/zenodo.20284454](https://doi.org/10.5281/zenodo.20284454) |
 | TD-I — Memory as a Usable Resource: Correlations, Records and Complete Endpoint Accounting | [PDF](papers/TD-I/TDOME_I_Main.pdf) | [PDF](papers/TD-I/TDOME_I_Appendices.pdf) | [10.5281/zenodo.18574342](https://doi.org/10.5281/zenodo.18574342) |
-| TD-II — Reference Frames Selected by History: The Capability and Cost of a Bounded Agent's Self-Frame | [PDF](papers/TD-II/TDOME_II_Main.pdf) | [PDF](papers/TD-II/TDOME_II_Appendices.pdf) | [10.5281/zenodo.18579703](https://doi.org/10.5281/zenodo.18579703) |
+| TD-II — Reference Frames Selected by History: The Capability and Cost of a Bounded Agent’s Self-Frame | [PDF](papers/TD-II/TDOME_II_Main.pdf) | [PDF](papers/TD-II/TDOME_II_Appendices.pdf) | [10.5281/zenodo.18579703](https://doi.org/10.5281/zenodo.18579703) |
 | TD-III — Keeping a Self-Model Calibrated: Drift Detection, the Price of Keeping Up, and Reliability in a Closed Loop | [PDF](papers/TD-III/TDOME_III_Main.pdf) | [PDF](papers/TD-III/TDOME_III_Appendices.pdf) | [10.5281/zenodo.18591771](https://doi.org/10.5281/zenodo.18591771) |
 
 ### Collections
 
-The two volumes have covers, contents, reading maps and direct cross-volume links. Collection membership is unchanged. Q-RAIF companions, Imprint and BRAIN retain their separate records.
+The two volumes have covers, contents, reading maps and direct cross-volume links. The HAFF overview (Concept DOI 10.5281/zenodo.18416482) is new to the Main volumes of The Holographic Alaya-Field Framework and The Genesis Trilogy. It appears before HAFF Paper A and keeps its own record. Q-RAIF companions, Imprint and BRAIN retain their separate records.
 
 | Collection | Main | Appendices | Concept DOI |
 |---|---|---|---|
@@ -64,10 +64,10 @@ The two volumes have covers, contents, reading maps and direct cross-volume link
 
 TeX sources, their local dependencies and scientific reproduction inputs accompany the PDFs. See [BUILDING.md](BUILDING.md). On Zenodo, each record supplies Main.pdf, Appendices.pdf (where present), and one Sources_and_Supplements.zip. Extract that ZIP using its included instructions.
 
-The edition received Claude cross-model informed review and Codex author self-review. This is not blind review, third-party certification or a claim that all old proofs and long simulations were rerun.
+The October 21, 2026 edition received Claude cross-model informed review and Codex author self-review. This is not blind review, third-party certification or a claim that all old proofs and long simulations were rerun.
 
 ## Earlier editions
 
-[July 2026 archive](archive/2026-07-24/README.md). Earlier Zenodo versions remain available through each concept DOI. Historical repository archives are retained, not replaced by this staging overlay.
+[October 21, 2026 formation edition](https://github.com/sidongliu/genesis-trilogy/tree/97391f1827db4b2a986b882cd7e1b4c896060494) (commit 97391f1). [July 2026 archive](archive/2026-07-24/README.md). Earlier Zenodo versions remain available through each concept DOI.
 
 Author: Sidong Liu, PhD · iBioStratix Ltd · sidongliu@hotmail.com. Licensed under [CC BY 4.0](LICENSE).

@@ -2,8 +2,21 @@
 % Q-RAIF Paper C: physical representation and retained-history interfaces
 % ============================================================
 
-\documentclass[12pt]{article}
-\usepackage[margin=1in]{geometry}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{xr-hyper}
 \usepackage[hidelinks]{hyperref}
@@ -25,12 +38,29 @@
 \newcommand{\tr}{\operatorname{tr}}
 \newcommand{\Herm}{\operatorname{Herm}}
 
-\title{Representing Control in the World:\\
-Retained History, Physical Sources and Renewal in Q-RAIF}
 
-\author{Sidong Liu, PhD \\
-\small iBioStratix Ltd \\
-\small \texttt{sidongliu@hotmail.com}}
 
-\date{October 2026}
 
+\makeatletter\let\switch@array\relax\makeatother
+
+% Preserve original named destinations used by explicit companion-PDF links.
+% REVTeX/Hyperref names its section anchors differently from article.
+\usepackage{xparse}
+\newif\ifGTinappendix
+\let\GToriginalappendix\appendix
+\renewcommand{\appendix}{\GToriginalappendix\global\GTinappendixtrue}
+\let\GToriginalsection\section
+\let\GToriginalsubsection\subsection
+\let\GToriginalsubsubsection\subsubsection
+\RenewDocumentCommand{\section}{s o m}{%
+  \IfBooleanTF{#1}{\GToriginalsection*{#3}}{%
+    \IfNoValueTF{#2}{\GToriginalsection{#3}}{\GToriginalsection[#2]{#3}}%
+    \ifGTinappendix\pdfdest name{appendix.\Alph{section}} xyz\else\pdfdest name{section.\arabic{section}} xyz\fi}}
+\RenewDocumentCommand{\subsection}{s o m}{%
+  \IfBooleanTF{#1}{\GToriginalsubsection*{#3}}{%
+    \IfNoValueTF{#2}{\GToriginalsubsection{#3}}{\GToriginalsubsection[#2]{#3}}%
+    \ifGTinappendix\pdfdest name{subsection.\Alph{section}.\arabic{subsection}} xyz\else\pdfdest name{subsection.\arabic{section}.\arabic{subsection}} xyz\fi}}
+\RenewDocumentCommand{\subsubsection}{s o m}{%
+  \IfBooleanTF{#1}{\GToriginalsubsubsection*{#3}}{%
+    \IfNoValueTF{#2}{\GToriginalsubsubsection{#3}}{\GToriginalsubsubsection[#2]{#3}}%
+    \ifGTinappendix\pdfdest name{subsubsection.\Alph{section}.\arabic{subsection}.\arabic{subsubsection}} xyz\else\pdfdest name{subsubsection.\arabic{section}.\arabic{subsection}.\arabic{subsubsection}} xyz\fi}}

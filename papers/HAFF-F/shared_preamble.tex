@@ -2,18 +2,20 @@
 % Conditions for a temporal direction
 % October 2026 revision
 
-\documentclass[12pt,a4paper]{article}
+\documentclass[aps,physrev,preprint,groupedaddress,nofootinbib,titlepage]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
 \usepackage{amsmath,amssymb,amsfonts,amsthm}
 \usepackage{physics}
 \usepackage{xr-hyper}
 \usepackage{hyperref}
-\hypersetup{pdftitle={Records, Order and Intervention: Conditions for a Temporal Direction},pdfauthor={Sidong Liu}}
-\usepackage{geometry}
 \usepackage{array}
 \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
 \usepackage{booktabs}
-\geometry{margin=1in}
-
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{corollary}[theorem]{Corollary}
@@ -21,14 +23,28 @@
 \newtheorem{definition}[theorem]{Definition}
 \newtheorem{remark}[theorem]{Remark}
 
-\title{Records, Order and Intervention:\\
-Conditions for a Temporal Direction}
 
-\author{
-  Sidong Liu, PhD \\
-  iBioStratix Ltd \\
-  \texttt{sidongliu@hotmail.com}
-}
 
-\date{Revised October 2026}
+
+
+
+
 \hypersetup{hidelinks}
+
+\makeatletter
+\let\switch@array\relax
+\makeatother
+
+% Preserve original article-style numbering under REVTeX.
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\thetable}{\arabic{table}}
+\makeatletter
+\let\GTrevtexappendix\appendix
+\renewcommand{\appendix}{\GTrevtexappendix\@removefromreset{equation}{section}\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}}
+\makeatother
+\interfootnotelinepenalty=0
+
+\makeatletter
+\AtBeginDocument{\def\p@subsection{}\def\p@subsubsection{}}
+\makeatother
