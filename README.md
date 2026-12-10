@@ -4,7 +4,7 @@ How do a world, a physical interface and a subject form? The papers approach thi
 
 ## Reading this edition
 
-**December 2026 Edition.** This GitHub edition contains the December 2026 versions of all 29 papers (29 Main and 28 Appendices PDFs) and the seven paired Main/Appendices collections. Zenodo versions for this edition are pending; each concept DOI below currently resolves to its October 2026 version. See [exact version DOIs](ZENODO_RECORDS.csv). Earlier versions remain available through each concept DOI.
+**December 2026 Edition.** This GitHub edition contains the December 2026 versions of all 29 papers (29 Main and 28 Appendices PDFs) and the seven paired Main/Appendices collections. The matching Zenodo update is published and publicly verified: 36 existing records have new versions. See [exact version DOIs](ZENODO_RECORDS.csv). Earlier versions remain available through each concept DOI.
 
 The finite F–G–D connection follows the same action carrier into a later program and conditional port response. It establishes a traceable program value while ready registers, coupling repertoire, executor and timing remain inputs. Q-RAIF C tests spatial-generator alignment and identifies minimal vector-potential coupling as a familiar aligned case. The four formation addenda are included at the end of their full Appendices, with their B/G/D/C result numbers retained.
 

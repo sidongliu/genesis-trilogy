@@ -9,10 +9,12 @@
   },
   "collection_pages": 2258,
   "previous_github_commit": "97391f1827db4b2a986b882cd7e1b4c896060494",
-  "github_edition_date": null,
-  "zenodo_publication_dates": null,
-  "zenodo_updated_records": null,
-  "zenodo_new_attachments": null,
+  "github_edition_date": "2026-12-10",
+  "zenodo_publication_dates": [
+    "2026-12-10"
+  ],
+  "zenodo_updated_records": 36,
+  "zenodo_new_attachments": 107,
   "zenodo_records_manifest": "ZENODO_RECORDS.csv",
   "records": [
     {
@@ -20,289 +22,289 @@
       "concept_doi": "10.5281/zenodo.20044329",
       "previous_record_id": "23444826",
       "previous_version_doi": "10.5281/zenodo.23444826",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061283",
+      "new_record_id": "25061283"
     },
     {
       "id": "C-I",
       "concept_doi": "10.5281/zenodo.19607387",
       "previous_record_id": "23444831",
       "previous_version_doi": "10.5281/zenodo.23444831",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061284",
+      "new_record_id": "25061284"
     },
     {
       "id": "C-II",
       "concept_doi": "10.5281/zenodo.19607543",
       "previous_record_id": "23444836",
       "previous_version_doi": "10.5281/zenodo.23444836",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061285",
+      "new_record_id": "25061285"
     },
     {
       "id": "C-III",
       "concept_doi": "10.5281/zenodo.19607724",
       "previous_record_id": "23548602",
       "previous_version_doi": "10.5281/zenodo.23548602",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061286",
+      "new_record_id": "25061286"
     },
     {
       "id": "F-I",
       "concept_doi": "10.5281/zenodo.19627786",
       "previous_record_id": "23444853",
       "previous_version_doi": "10.5281/zenodo.23444853",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061382",
+      "new_record_id": "25061382"
     },
     {
       "id": "F-II",
       "concept_doi": "10.5281/zenodo.19641372",
       "previous_record_id": "23444859",
       "previous_version_doi": "10.5281/zenodo.23444859",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061379",
+      "new_record_id": "25061379"
     },
     {
       "id": "F-III",
       "concept_doi": "10.5281/zenodo.19642189",
       "previous_record_id": "23444860",
       "previous_version_doi": "10.5281/zenodo.23444860",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061383",
+      "new_record_id": "25061383"
     },
     {
       "id": "HAFF-A",
       "concept_doi": "10.5281/zenodo.18361706",
       "previous_record_id": "23444824",
       "previous_version_doi": "10.5281/zenodo.23444824",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25060027",
+      "new_record_id": "25060027"
     },
     {
       "id": "HAFF-ABS",
       "concept_doi": "10.5281/zenodo.18416482",
       "previous_record_id": "23548485",
       "previous_version_doi": "10.5281/zenodo.23548485",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061388",
+      "new_record_id": "25061388"
     },
     {
       "id": "HAFF-B",
       "concept_doi": "10.5281/zenodo.18367060",
       "previous_record_id": "23444884",
       "previous_version_doi": "10.5281/zenodo.23444884",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061434",
+      "new_record_id": "25061434"
     },
     {
       "id": "HAFF-C",
       "concept_doi": "10.5281/zenodo.18374805",
       "previous_record_id": "23444887",
       "previous_version_doi": "10.5281/zenodo.23444887",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061430",
+      "new_record_id": "25061430"
     },
     {
       "id": "HAFF-D",
       "concept_doi": "10.5281/zenodo.18388881",
       "previous_record_id": "23548627",
       "previous_version_doi": "10.5281/zenodo.23548627",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061446",
+      "new_record_id": "25061446"
     },
     {
       "id": "HAFF-E",
       "concept_doi": "10.5281/zenodo.18400065",
       "previous_record_id": "23548650",
       "previous_version_doi": "10.5281/zenodo.23548650",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061456",
+      "new_record_id": "25061456"
     },
     {
       "id": "HAFF-F",
       "concept_doi": "10.5281/zenodo.18400425",
       "previous_record_id": "23548647",
       "previous_version_doi": "10.5281/zenodo.23548647",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061466",
+      "new_record_id": "25061466"
     },
     {
       "id": "HAFF-G",
       "concept_doi": "10.5281/zenodo.18402907",
       "previous_record_id": "23548681",
       "previous_version_doi": "10.5281/zenodo.23548681",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061473",
+      "new_record_id": "25061473"
     },
     {
       "id": "HAFF-PS",
       "concept_doi": "10.5281/zenodo.18407367",
       "previous_record_id": "23548680",
       "previous_version_doi": "10.5281/zenodo.23548680",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061486",
+      "new_record_id": "25061486"
     },
     {
       "id": "IMP-CHAIN",
       "concept_doi": "10.5281/zenodo.20151594",
       "previous_record_id": "23548802",
       "previous_version_doi": "10.5281/zenodo.23548802",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061629",
+      "new_record_id": "25061629"
     },
     {
       "id": "IMP-RG",
       "concept_doi": "10.5281/zenodo.20151451",
       "previous_record_id": "23548830",
       "previous_version_doi": "10.5281/zenodo.23548830",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061630",
+      "new_record_id": "25061630"
     },
     {
       "id": "IMP-SH",
       "concept_doi": "10.5281/zenodo.20151508",
       "previous_record_id": "23444906",
       "previous_version_doi": "10.5281/zenodo.23444906",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061628",
+      "new_record_id": "25061628"
     },
     {
       "id": "IMP-W",
       "concept_doi": "10.5281/zenodo.20122718",
       "previous_record_id": "23444909",
       "previous_version_doi": "10.5281/zenodo.23444909",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061631",
+      "new_record_id": "25061631"
     },
     {
       "id": "QR-A",
       "concept_doi": "10.5281/zenodo.18525876",
       "previous_record_id": "23444913",
       "previous_version_doi": "10.5281/zenodo.23444913",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061688",
+      "new_record_id": "25061688"
     },
     {
       "id": "QR-B",
       "concept_doi": "10.5281/zenodo.18525890",
       "previous_record_id": "23548829",
       "previous_version_doi": "10.5281/zenodo.23548829",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061691",
+      "new_record_id": "25061691"
     },
     {
       "id": "QR-C",
       "concept_doi": "10.5281/zenodo.18528934",
       "previous_record_id": "23548838",
       "previous_version_doi": "10.5281/zenodo.23548838",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061692",
+      "new_record_id": "25061692"
     },
     {
       "id": "QR-ME",
       "concept_doi": "10.5281/zenodo.20280951",
       "previous_record_id": "23444922",
       "previous_version_doi": "10.5281/zenodo.23444922",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061695",
+      "new_record_id": "25061695"
     },
     {
       "id": "QR-NC",
       "concept_doi": "10.5281/zenodo.20283057",
       "previous_record_id": "23444926",
       "previous_version_doi": "10.5281/zenodo.23444926",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061739",
+      "new_record_id": "25061739"
     },
     {
       "id": "QR-NV",
       "concept_doi": "10.5281/zenodo.20284454",
       "previous_record_id": "23548837",
       "previous_version_doi": "10.5281/zenodo.23548837",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061740",
+      "new_record_id": "25061740"
     },
     {
       "id": "TD-I",
       "concept_doi": "10.5281/zenodo.18574342",
       "previous_record_id": "23548848",
       "previous_version_doi": "10.5281/zenodo.23548848",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061741",
+      "new_record_id": "25061741"
     },
     {
       "id": "TD-II",
       "concept_doi": "10.5281/zenodo.18579703",
       "previous_record_id": "23444938",
       "previous_version_doi": "10.5281/zenodo.23444938",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061882",
+      "new_record_id": "25061882"
     },
     {
       "id": "TD-III",
       "concept_doi": "10.5281/zenodo.18591771",
       "previous_record_id": "23548862",
       "previous_version_doi": "10.5281/zenodo.23548862",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061883",
+      "new_record_id": "25061883"
     },
     {
       "id": "HAFF_Complete_Collection",
       "concept_doi": "10.5281/zenodo.18452194",
       "previous_record_id": "23548699",
       "previous_version_doi": "10.5281/zenodo.23548699",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061884",
+      "new_record_id": "25061884"
     },
     {
       "id": "QRAIF_Complete_Collection",
       "concept_doi": "10.5281/zenodo.18548704",
       "previous_record_id": "23548849",
       "previous_version_doi": "10.5281/zenodo.23548849",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25061885",
+      "new_record_id": "25061885"
     },
     {
       "id": "TDOME_Complete_Collection",
       "concept_doi": "10.5281/zenodo.18593180",
       "previous_record_id": "23548863",
       "previous_version_doi": "10.5281/zenodo.23548863",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25062102",
+      "new_record_id": "25062102"
     },
     {
       "id": "Genesis_Trilogy_Collection",
       "concept_doi": "10.5281/zenodo.18608021",
       "previous_record_id": "23548619",
       "previous_version_doi": "10.5281/zenodo.23548619",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25062101",
+      "new_record_id": "25062101"
     },
     {
       "id": "Foundation_Trilogy_Complete_Collection",
       "concept_doi": "10.5281/zenodo.19642398",
       "previous_record_id": "23444865",
       "previous_version_doi": "10.5281/zenodo.23444865",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25062105",
+      "new_record_id": "25062105"
     },
     {
       "id": "Consciousness_Trilogy_Complete_Collection",
       "concept_doi": "10.5281/zenodo.19608174",
       "previous_record_id": "23548618",
       "previous_version_doi": "10.5281/zenodo.23548618",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25062291",
+      "new_record_id": "25062291"
     },
     {
       "id": "Consciousness_Series_Complete_Collection",
       "concept_doi": "10.5281/zenodo.19643449",
       "previous_record_id": "23548603",
       "previous_version_doi": "10.5281/zenodo.23548603",
-      "version_doi": null,
-      "new_record_id": null
+      "version_doi": "10.5281/zenodo.25062303",
+      "new_record_id": "25062303"
     }
   ],
-  "zenodo_records_manifest_status": "previous_verified_publication"
+  "zenodo_records_manifest_status": "verified_publication"
 }

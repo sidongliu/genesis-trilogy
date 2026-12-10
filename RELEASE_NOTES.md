@@ -4,4 +4,4 @@ This edition publishes the December 2026 versions of the 29 papers: 29 Main PDFs
 
 Relative to the October 21 edition, the changed sources are TeX files, with one new cross-reference alias file for HAFF Paper A; scientific scripts, data and figures are byte-identical. The December build tools are in tools/december2026/. Historical PDF destination names used by earlier cross-paper links are preserved as aliases.
 
-Zenodo versions for this edition are pending. See ZENODO_RECORDS.csv for the exact current version mapping.
+The matching Zenodo update is published and publicly verified: 36 existing records have new versions. See ZENODO_RECORDS.csv for the exact current version mapping.
