@@ -3,7 +3,7 @@
 **《本源三部曲》 / The Genesis Trilogy**  
 刘思东 / Sidong Liu · 2026-12-10
 
-> 同一个关系整体里，接口向外成世界之相，向内成自我之相，两者一起形成。
+> 同一个关系整体里，接口向外成世界之相，向内成自我之相，两者一起形成。这是理解理论“世界—接口—主体”生成关系的核心哲学表述。
 
 ## 一、关系与成相
 
@@ -53,7 +53,7 @@
 
 The Chinese text above is authoritative.
 
-> Within one and the same relational whole, interfaces act outwards to form the manifestation of the world and inwards to form the manifestation of the self. The two form together.
+> Within one and the same relational whole, interfaces act outwardly to form the manifestation of the world and inwardly to form the manifestation of the self. The two form together. This is the central philosophical statement for understanding the generative relationship between world, interface and subject in the theory.
 
 ### 1. Relations and manifestation
 
