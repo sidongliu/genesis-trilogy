@@ -1,7 +1,9 @@
-# 作者声明 / Author's Statement
+# 关系论：作者声明 / Theory of Relations (ToR): Author's Statement
 
 **《本源三部曲》 / The Genesis Trilogy**  
 刘思东 / Sidong Liu · 2026-12-10
+
+关系论（Theory of Relations，简称 ToR）最初形成于《本源三部曲》（Genesis Trilogy，简称 GT）及其相关研究。《本源三部曲》作为关系论的奠基性著作，沿用其历史书名和出版名称。
 
 > 同一个关系整体里，接口向外成世界之相，向内成自我之相，两者一起形成。这是理解理论“世界—接口—主体”生成关系的核心哲学表述。
 
@@ -52,6 +54,8 @@
 ## English translation
 
 The Chinese text above is authoritative.
+
+The Theory of Relations (ToR) was first developed through the Genesis Trilogy (GT) and its companion studies. The trilogy retains its original title as the foundational work of the theory.
 
 > Within one and the same relational whole, interfaces act outwardly to form the manifestation of the world and inwardly to form the manifestation of the self. The two form together. This is the central philosophical statement for understanding the generative relationship between world, interface and subject in the theory.
 
