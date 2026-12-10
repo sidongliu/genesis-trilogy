@@ -2,6 +2,13 @@
 
 How do a world, a physical interface and a subject form? The papers approach this question through HAFF, Q-RAIF, T-DOME, Foundation, Consciousness, Imprint and Brain Anchor. Finite constructions test the mechanisms and their costs; they do not replace the formation problem.
 
+## Author's Statement / 作者声明
+
+> 同一个关系整体里，接口向外成世界之相，向内成自我之相，两者一起形成。
+> Within one and the same relational whole, interfaces act outwards to form the manifestation of the world and inwards to form the manifestation of the self. The two form together.
+
+[Author's Statement — 中文原文 / English translation](AUTHOR_STATEMENT.md)
+
 ## Reading this edition
 
 **December 2026 Edition.** This GitHub edition contains the December 2026 versions of all 29 papers (29 Main and 28 Appendices PDFs) and the seven paired Main/Appendices collections. The matching Zenodo update is published and publicly verified: 36 existing records have new versions. See [exact version DOIs](ZENODO_RECORDS.csv). Earlier versions remain available through each concept DOI.
