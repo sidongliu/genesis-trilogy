@@ -2,8 +2,6 @@
 
 The Theory of Relations (ToR) was first developed through the Genesis Trilogy (GT) and its companion studies. The trilogy retains its original title as the foundational work of the theory.
 
-关系论（Theory of Relations，简称 ToR）最初形成于《本源三部曲》（Genesis Trilogy，简称 GT）及其相关研究。《本源三部曲》作为关系论的奠基性著作，沿用其历史书名和出版名称。
-
 How do a world, a physical interface and a subject form? The papers approach this question through HAFF, Q-RAIF, T-DOME, Foundation, Consciousness, Imprint and Brain Anchor. Finite constructions test the mechanisms and their costs; they do not replace the formation problem.
 
 ## Author's Statement / 作者声明
