@@ -8,7 +8,7 @@ How do a world, a physical interface and a subject form? The papers approach thi
 
 [Memory / 记忆](https://sidongliu.github.io/genesis-trilogy/zh/memory.html) · [A shared world / 共享世界](https://sidongliu.github.io/genesis-trilogy/zh/shared-world.html) · [Self / 自我](https://sidongliu.github.io/genesis-trilogy/zh/self.html) · [《你为什么是你》 · ISBN 978-7-5491-3247-8](https://sidongliu.github.io/genesis-trilogy/zh/book.html)
 
-Sidong Liu · 刘思东 · [ORCID 0009-0000-3180-2936](https://orcid.org/0009-0000-3180-2936). The Chinese book is separately copyrighted. The repository licence covers the research materials, not the book.
+Dr Sidong Liu · 刘思东博士 · [ORCID 0009-0000-3180-2936](https://orcid.org/0009-0000-3180-2936). The Chinese book is separately copyrighted. The repository licence covers the research materials, not the book.
 
 ## Author's Statement / 作者声明
 
@@ -85,7 +85,7 @@ The October 21, 2026 edition received Claude cross-model informed review and Cod
 
 [October 21, 2026 formation edition](https://github.com/sidongliu/genesis-trilogy/tree/97391f1827db4b2a986b882cd7e1b4c896060494) (commit 97391f1). [July 2026 archive](archive/2026-07-24/README.md). Earlier Zenodo versions remain available through each concept DOI.
 
-Author: Sidong Liu, PhD · iBioStratix Ltd · sidongliu@hotmail.com. Licensed under [CC BY 4.0](LICENSE).
+Author: Dr Sidong Liu · iBioStratix Ltd · sidongliu@hotmail.com. Licensed under [CC BY 4.0](LICENSE).
 
 _觉我，是认识自身如何形成，也认识自身认识的局限。
 觉他，是将已经获得的认识化为实际作用，为其他智能的觉察创造条件，而不是要求它们接受自己的答案。
