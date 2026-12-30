@@ -4,6 +4,12 @@ The Theory of Relations (ToR) was first developed through the Genesis Trilogy (G
 
 How do a world, a physical interface and a subject form? The papers approach this question through HAFF, Q-RAIF, T-DOME, Foundation, Consciousness, Imprint and Brain Anchor. Finite constructions test the mechanisms and their costs; they do not replace the formation problem.
 
+[English guide](https://sidongliu.github.io/genesis-trilogy/) · [中文入口](https://sidongliu.github.io/genesis-trilogy/zh/) · [Author / 作者](https://sidongliu.github.io/genesis-trilogy/author.html) · [Papers and abstracts / 论文与摘要](https://sidongliu.github.io/genesis-trilogy/research.html)
+
+[Memory / 记忆](https://sidongliu.github.io/genesis-trilogy/zh/memory.html) · [A shared world / 共享世界](https://sidongliu.github.io/genesis-trilogy/zh/shared-world.html) · [Self / 自我](https://sidongliu.github.io/genesis-trilogy/zh/self.html) · [《你为什么是你》 · ISBN 978-7-5491-3247-8](https://sidongliu.github.io/genesis-trilogy/zh/book.html)
+
+Sidong Liu · 刘思东 · [ORCID 0009-0000-3180-2936](https://orcid.org/0009-0000-3180-2936). The Chinese book is separately copyrighted. The repository licence covers the research materials, not the book.
+
 ## Author's Statement / 作者声明
 
 > 同一个关系整体里，接口向外成世界之相，向内成自我之相，两者一起形成。这是理解理论“世界—接口—主体”生成关系的核心哲学表述。
