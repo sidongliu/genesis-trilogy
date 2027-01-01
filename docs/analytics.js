@@ -59,4 +59,67 @@
   addEventListener('pageshow', e => { if (e.persisted && enabled !== allowed()) location.reload(); });
   render();
   if (enabled) load();
+
+  // Both languages read one aggregate. This does not send an analytics event.
+  const source = 'https://raw.githubusercontent.com/sidongliu/genesis-trilogy/visits/visits.json';
+  let displayed = 0, lastRead = 0, snapshot;
+  const counts = document.createElement('div');
+  counts.className = 'visit-counts';
+  const london = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit'
+  });
+  const updatedFormat = new Intl.DateTimeFormat(zh ? 'zh-CN' : 'en-GB', {
+    timeZone: 'Europe/London', year: 'numeric', month: 'short', day: 'numeric',
+    hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+  });
+  function showVisits(data) {
+    const {total, today, updated} = data;
+    const at = Date.parse(updated);
+    if (!Number.isSafeInteger(total) || !Number.isSafeInteger(today) ||
+        total < today || today < 0 || !Number.isFinite(at) || at < displayed) return;
+    const sameDay = london.format(at) === london.format(new Date());
+    const count = (label, value) => {
+      const item = document.createElement('span');
+      const number = document.createElement('strong');
+      number.textContent = value.toLocaleString(zh ? 'zh-CN' : 'en-GB');
+      item.append(label + ' ', number);
+      return item;
+    };
+    const time = document.createElement('time');
+    time.dateTime = updated;
+    time.textContent = (zh ? '更新于 ' : 'Updated ') + updatedFormat.format(at) +
+      (zh ? '（英国时间）' : ' UK time');
+    counts.replaceChildren(
+      count(zh ? '累计访问' : 'Total Visits', total),
+      count(sameDay ? (zh ? '今日访问' : 'Visits Today') :
+        (zh ? '上次更新当日访问' : 'Visits on last update date'), today), time);
+    panel.before(counts);
+    displayed = at;
+    snapshot = data;
+  }
+  async function readVisits(cache) {
+    const response = await fetch(source, {cache, credentials: 'omit', referrerPolicy: 'no-referrer'});
+    if (!response.ok) throw new Error('No visit snapshot');
+    showVisits(await response.json());
+  }
+  // A failed refresh never replaces a valid snapshot with zero.
+  function refreshVisits() {
+    if (document.hidden) return;
+    if (snapshot) showVisits(snapshot);
+    if (Date.now() - lastRead < 300000) return;
+    lastRead = Date.now();
+    readVisits('default').catch(() => readVisits('force-cache')).catch(() => {});
+  }
+  function nextHour() {
+    // Relabel stale figures at the hour and fetch after the scheduled :07 refresh.
+    const delay = 3600000 - Date.now() % 3600000;
+    setTimeout(() => {
+      if (snapshot) showVisits(snapshot);
+      setTimeout(refreshVisits, 17 * 60000);
+      nextHour();
+    }, delay);
+  }
+  refreshVisits();
+  nextHour();
+  document.addEventListener('visibilitychange', refreshVisits);
 })();
