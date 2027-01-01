@@ -8,11 +8,22 @@
 
   const zh = document.documentElement.lang.startsWith('zh');
   const key = 'genesis-trilogy:analytics:v1';
-  const panel = document.createElement('details');
+  const privacy = document.createElement('button');
+  privacy.type = 'button';
+  privacy.className = 'privacy-link';
+  privacy.textContent = zh ? '隐私' : 'Privacy';
+  privacy.setAttribute('aria-haspopup', 'dialog');
+  const panel = document.createElement('dialog');
   panel.id = 'analytics-choice';
-  panel.style.cssText = 'font-size:.9rem;max-width:100%;flex-basis:100%';
-  const label = document.createElement('summary');
-  label.style.cursor = 'pointer';
+  panel.setAttribute('aria-labelledby', 'analytics-heading');
+  const label = document.createElement('strong');
+  label.id = 'analytics-heading';
+  const close = document.createElement('button');
+  close.type = 'button';
+  close.textContent = zh ? '返回' : 'Close';
+  close.autofocus = true;
+  close.onclick = () => panel.close();
+  privacy.onclick = () => panel.showModal();
   const note = document.createElement('p');
   note.textContent = zh
     ? '为改进本站，您可以允许 Cloudflare 统计访问次数、浏览量、国家或地区、来源网站、热门页面及加载性能。Cloudflare 会接收 IP 地址用于判断大致地区，数据可能在境外处理。统计不使用 Cookie 或用户指纹。仅在本浏览器保存同意选择 90 天，可随时关闭。'
@@ -23,8 +34,9 @@
   note.append(' ', info);
   const toggle = document.createElement('button');
   toggle.type = 'button';
-  panel.append(label, note, toggle);
-  (document.querySelector('footer') || document.body).append(panel);
+  panel.append(label, note, toggle, close);
+  (document.querySelector('footer') || document.body).append(privacy);
+  document.body.append(panel);
   function allowed() {
     try { return Number(localStorage.getItem(key)) > Date.now(); }
     catch { return false; }
@@ -93,7 +105,7 @@
       count(zh ? '累计访问' : 'Total Visits', total),
       count(sameDay ? (zh ? '今日访问' : 'Visits Today') :
         (zh ? '上次更新当日访问' : 'Visits on last update date'), today), time);
-    panel.before(counts);
+    privacy.after(counts);
     displayed = at;
     snapshot = data;
   }
