@@ -1,0 +1,66 @@
+name: Visits
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish validated totals
+        type: boolean
+        default: false
+  schedule:
+    - cron: '7 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: publish-visits
+  cancel-in-progress: false
+jobs:
+  visits:
+    if: github.repository == 'sidongliu/genesis-trilogy' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check configuration
+        id: config
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        run: |
+          if [[ -n "$CF_API_TOKEN" && -n "$CF_ACCOUNT_ID" ]]; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo '::notice::Missing read-only Cloudflare configuration. No update.'
+          fi
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        if: steps.config.outputs.ready
+        with:
+          sparse-checkout: /visits.py
+          sparse-checkout-cone-mode: false
+      - name: Read previous aggregate
+        if: steps.config.outputs.ready
+        id: previous
+        run: |
+          if git ls-remote --exit-code --heads origin refs/heads/visits > /dev/null; then
+            git fetch --no-tags --depth=1 origin refs/heads/visits
+            echo "parent=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_OUTPUT"
+            git show FETCH_HEAD:visits.json > previous.json
+          else
+            test "$?" = 2
+            echo '::notice::First run requires manual publication.'
+          fi
+      - name: Verify and query Cloudflare
+        if: steps.config.outputs.ready && (steps.previous.outputs.parent || github.event_name == 'workflow_dispatch')
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        run: python3 visits.py
+      - name: Publish only aggregate JSON
+        if: steps.config.outputs.ready && (inputs.publish || (github.event_name == 'schedule' && steps.previous.outputs.parent))
+        env:
+          PARENT: ${{ steps.previous.outputs.parent }}
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          blob=$(git hash-object -w visits.json)
+          tree=$(printf '100644 blob %s\tvisits.json\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" ${PARENT:+-p "$PARENT"} -m 'Refresh London visit totals')
+          git push origin "$commit:refs/heads/visits"
